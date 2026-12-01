@@ -1,0 +1,8 @@
+.share-card { background: linear-gradient(180deg, #fff0bd, #ffe28a); color: var(--ink); border-radius: 18px; padding: 18px 16px; margin: 12px 0; box-shadow: 0 5px 0 var(--gold-d), 0 10px 18px rgba(0,0,0,.25); position: relative; text-align: center; }
+.share-card.share-personal { background: linear-gradient(180deg, #e9f6ff, #c9e8f7); box-shadow: 0 5px 0 #2b8fd0, 0 10px 18px rgba(0,0,0,.25); }
+.share-tag { display: inline-block; font-size: .72rem; letter-spacing: .08em; font-weight: 700; color: var(--burg-d); background: var(--gold); border-radius: 999px; padding: 3px 12px; margin-bottom: 8px; }
+.share-personal .share-tag { background: var(--sky); }
+.share-title { font-family: Georgia, serif; font-weight: 800; font-size: 1.1rem; margin: 4px 0 10px; }
+.share-line { margin: 4px 0; font-weight: 600; }
+.share-copy { margin-top: 14px; }
+.share-status { min-height: 1.2em; font-size: .85rem; color: var(--walnut); }
