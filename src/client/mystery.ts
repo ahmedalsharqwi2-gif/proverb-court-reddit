@@ -379,6 +379,10 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       if (c.top.length) { cm.append(el('h4', null, 'Top scores')); c.top.forEach((x, i) => cm.append(el('div', 'lb', `${i + 1}. u/${x.user}  ${x.score}`))); }
       root.append(cm);
     }
+    if (!('perk' in api)) {
+      const un = el('section', 'mys-card unlock'); un.append(hootSprite('hoot-hint', 72), el('h3', null, 'Your own investigation is open'), el('p', 'muted', 'You closed your first case. Now Hoot has a case picked for you, in your own order, that never touches the shared boards.'));
+      const ub = el('button', 'cta', 'Start my investigation'); ub.addEventListener('click', () => { unlock(); play('doors'); void openPersonal(h, onBack); }); un.append(ub); root.append(un);
+    }
     const shareBtn = el('button', 'ghost', 'Share result (no spoilers)');
     shareBtn.addEventListener('click', () => { const n = Number(/(\d+)$/.exec(m.id)?.[1] ?? 0); openShareCard({ el, root, onExit: () => render() }, { mode: 'perk' in api ? 'personal' : 'ranked', caseNumber: n || 1, score: rv.breakdown.total, verdictCorrect: rv.verdictCorrect, questionsUsed: m.questionBudget - sess.questionsLeft, questionBudget: m.questionBudget }); });
     root.append(shareBtn);
