@@ -83,7 +83,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   }
 
   function intro(): void {
-    root.replaceChildren(head('Court of Mysteries'));
+    root.replaceChildren(head('The Court'));
     const hero = el('section', 'mys-hero');
     hero.append(hootSprite('hoot-welcome', 120));
     const t = el('div', 'mys-title'); t.append(el('small', null, m.subtitle), el('h1', null, m.title));
@@ -399,8 +399,10 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
 
 function soundButton(h: H): HTMLElement {
   const b = h.el('button', 'snd'); b.type = 'button';
-  const paint = () => { b.textContent = isMuted() ? 'Sound off' : 'Sound on'; b.setAttribute('aria-pressed', String(!isMuted())); b.setAttribute('aria-label', isMuted() ? 'Turn sound on' : 'Mute sound'); };
-  b.style.padding = '0 10px'; paint();
+  const on = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+  const off = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+  const paint = () => { b.innerHTML = isMuted() ? off : on; b.setAttribute('aria-pressed', String(!isMuted())); b.setAttribute('aria-label', isMuted() ? 'Turn sound on' : 'Mute sound'); };
+  paint();
   b.addEventListener('click', () => { unlock(); setMuted(!isMuted()); paint(); });
   return b;
 }

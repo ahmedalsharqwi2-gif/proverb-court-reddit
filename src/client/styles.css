@@ -404,3 +404,10 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 .desk { background: url(art/scene/bg-desk.webp) center top / 100% auto no-repeat, #3a2412; min-height: 112vw; padding: 15% 13% 14% 17%; border-radius: 14px; }
 .verdict-bg { position: relative; }
 .verdict-bg::before { content: ''; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(61,15,34,.72), rgba(61,15,34,.86)), url(art/scene/bg-court.webp) center / cover no-repeat; }
+.topbar { flex-wrap: nowrap; gap: 8px; }
+.topbar .logo { white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; flex: 1 1 auto; }
+.topbar .logo span:last-child { overflow: hidden; text-overflow: ellipsis; }
+.topbar .back-btn, .topbar .link-btn, .topbar a { white-space: nowrap; }
+.snd { display: inline-flex; align-items: center; justify-content: center; padding: 0; flex: 0 0 44px; width: 44px; height: 44px; }
+.chips { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.chip { text-align: center; white-space: nowrap; }
