@@ -1,0 +1,240 @@
+{
+ "id": "mystery-126",
+ "title": "The Festival Fund",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Ilu Alafia, a made-up Yoruba town, where the drum festival is paid from a fund kept in the elders' chest",
+ "intro": "Three days before the drum festival, the elders' chest stood open and the festival fund was gone. The lock was opened with its own key, and the town began to look at faces rather than records. Four people stood near that fund. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "kayode",
+   "name": "Kayode",
+   "role": "The guild master",
+   "blurb": "Leads the weavers' guild, speaks for the festival, and is much praised in the town."
+  },
+  {
+   "id": "sade",
+   "name": "Sade",
+   "role": "The chest keeper",
+   "blurb": "Keeps the elders' chest and the key ring in her house."
+  },
+  {
+   "id": "adebayo",
+   "name": "Adebayo",
+   "role": "The master drummer",
+   "blurb": "Leads the festival drumming and was away at a wedding."
+  },
+  {
+   "id": "funmilayo",
+   "name": "Funmilayo",
+   "role": "The weaver",
+   "blurb": "Found the chest standing open and raised the alarm."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "chest",
+   "title": "The elders' chest",
+   "kind": "object",
+   "glance": "The chest that held the fund.",
+   "detail": "The lock was opened with its own key, turned smooth, no pry marks anywhere on the wood."
+  },
+  {
+   "id": "slate",
+   "title": "The keeper's visitor slate",
+   "kind": "register",
+   "glance": "Sade's slate of who borrows what.",
+   "detail": "The chest key went out once this month, to Kayode, to fetch the festival banners, and came back the same evening."
+  },
+  {
+   "id": "docket",
+   "title": "The moneylender's docket",
+   "kind": "document",
+   "glance": "A docket from the moneylender by the gate.",
+   "detail": "Kayode cleared a pressing debt two days after the fund vanished, paid in mixed small coin."
+  },
+  {
+   "id": "payment",
+   "title": "The wedding payment",
+   "kind": "receipt",
+   "glance": "The neighboring town's payment cloth for the wedding drummers.",
+   "detail": "Adebayo drummed a wedding across the river the night the chest was opened, his mark beside the payment."
+  },
+  {
+   "id": "tally",
+   "title": "The night market tally",
+   "kind": "register",
+   "glance": "Funmilayo's stall tally from the night market.",
+   "detail": "Her cloth sales run through the whole evening, each line witnessed by a buyer's mark."
+  },
+  {
+   "id": "bead",
+   "title": "The coral bead",
+   "kind": "object",
+   "glance": "A coral bead found inside the empty chest.",
+   "detail": "A sandal-strap bead. Kayode's left sandal strap is missing its bead, the knot fresh."
+  }
+ ],
+ "questions": [
+  {
+   "id": "kayode-key",
+   "characterId": "kayode",
+   "text": "Did you ever hold the chest key?",
+   "answer": "Never. The banners came to the square by other hands."
+  },
+  {
+   "id": "kayode-debt",
+   "characterId": "kayode",
+   "text": "Do you owe anyone money?",
+   "answer": "I owe no man. A guild master stands on his own."
+  },
+  {
+   "id": "kayode-bead",
+   "characterId": "kayode",
+   "text": "Do you know this bead?",
+   "answer": "Coral is common. Many sandals shed beads."
+  },
+  {
+   "id": "sade-key",
+   "characterId": "sade",
+   "text": "Who held the key this month?",
+   "answer": "It went out once, to the guild master, for the banners, and my slate records it. It came back the same evening."
+  },
+  {
+   "id": "sade-lock",
+   "characterId": "sade",
+   "text": "Was the lock forced?",
+   "answer": "Turned smooth with its own key. No pry marks, or I would have said so first."
+  },
+  {
+   "id": "sade-fund",
+   "characterId": "sade",
+   "text": "When did you last see the fund whole?",
+   "answer": "At the counting before the full moon, sealed in the chest."
+  },
+  {
+   "id": "adebayo-night",
+   "characterId": "adebayo",
+   "text": "Where were you that night?",
+   "answer": "Across the river, drumming a wedding till the cocks. Their payment cloth carries my mark."
+  },
+  {
+   "id": "adebayo-fund",
+   "characterId": "adebayo",
+   "text": "Did you know where the fund was kept?",
+   "answer": "Everyone knows the chest. Few know the key. I knew neither well."
+  },
+  {
+   "id": "adebayo-drum",
+   "characterId": "adebayo",
+   "text": "Do you need a new drum?",
+   "answer": "My drum sings true. A drummer's name is his instrument."
+  },
+  {
+   "id": "funmilayo-alarm",
+   "characterId": "funmilayo",
+   "text": "How did you find the chest?",
+   "answer": "Open, when I brought the banner cloth at dawn. I called the street at once."
+  },
+  {
+   "id": "funmilayo-evening",
+   "characterId": "funmilayo",
+   "text": "Where were you the evening before?",
+   "answer": "At the night market, selling cloth. My tally is witnessed line by line."
+  },
+  {
+   "id": "funmilayo-key",
+   "characterId": "funmilayo",
+   "text": "Did you ever hold the key?",
+   "answer": "Never. I weave; I do not keep."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "kayode",
+   "text": "Kayode took the fund to pay his debt"
+  },
+  {
+   "id": "sade",
+   "text": "Sade took the fund from her own keeping"
+  },
+  {
+   "id": "adebayo",
+   "text": "Adebayo took the fund for new drums"
+  },
+  {
+   "id": "funmilayo",
+   "text": "Funmilayo took the fund and raised the alarm to cover it"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-key",
+   "text": "Kayode said he never held the key and owes no man, but the keeper's slate records the key in his hands that evening, and the moneylender's docket shows his debt cleared in mixed small coin two days after the fund vanished."
+  },
+  {
+   "id": "r-keeper",
+   "text": "The chest was in the keeper's house, so she must have taken the fund from her own keeping."
+  },
+  {
+   "id": "r-drummer",
+   "text": "The drummer leads the festival, so he must have taken the fund for new drums."
+  },
+  {
+   "id": "r-alarm",
+   "text": "The weaver found the chest, so she must have taken the fund and raised the alarm to cover it."
+  }
+ ],
+ "solution": {
+  "verdictId": "kayode",
+  "reasonId": "r-key",
+  "decisive": [
+   "e:slate",
+   "e:docket",
+   "q:kayode-key"
+  ],
+  "contradictions": [
+   {
+    "id": "c-key",
+    "summary": "Kayode says he never held the chest key, but the keeper's slate records the key in his hands that evening.",
+    "pairs": [
+     [
+      "q:kayode-key",
+      "e:slate"
+     ]
+    ]
+   },
+   {
+    "id": "c-debt",
+    "summary": "Kayode says he owes no man, but the moneylender's docket shows his pressing debt cleared in mixed small coin two days after the fund vanished.",
+    "pairs": [
+     [
+      "q:kayode-debt",
+      "e:docket"
+     ]
+    ]
+   }
+  ],
+  "truth": "Kayode borrowed the chest key for the banners and kept the evening to himself: he opened the lock smooth, took the fund, and paid the moneylender before the town could wonder. His praise-name carried him past the first questions, but a slate, a docket and a shed bead have no praise-names; they only keep what happened. Sade recorded the lending openly, Adebayo drummed across the river till the cocks, and Funmilayo's evening is witnessed line by line.",
+  "missed": {
+   "e:slate": "The key went out to Kayode that evening.",
+   "e:docket": "His debt was cleared two days after, in mixed coin.",
+   "q:kayode-key": "Ask Kayode about the key; the slate answers him.",
+   "q:kayode-debt": "Ask Kayode about debts; the docket answers him.",
+   "e:bead": "A coral bead inside the chest, and a fresh knot on his sandal."
+  }
+ },
+ "proverb": {
+  "ar": "ìwà l'ẹwà",
+  "en": "Character is beauty.",
+  "note": "A Yoruba proverb. The Ipilese collection of Yoruba proverbs on character lists it first, with the literal gloss 'character is the beauty' and the meaning that beauty is a property of character, not of appearance. The Harvard Gazette's profile of the scholar Funlayo Wood quotes the same saying above her office door, 'character is beauty.' No origin story is used.",
+  "sources": [
+   "https://ipilese.com/read/21-owe/owe-iwa-character",
+   "https://gsas.harvard.edu/news/search-beauty"
+  ]
+ },
+ "explanation": "The town weighed faces; the case weighed records. Kayode's praise-name and easy tongue were the brightest cloth in the square, and they were worth nothing against a slate and a docket kept by plain hands. The quiet keeping of things, the lending written down, the tally witnessed line by line, is what held true when the fund was gone. The keeper, the drummer and the weaver each have records that clear them."
+}

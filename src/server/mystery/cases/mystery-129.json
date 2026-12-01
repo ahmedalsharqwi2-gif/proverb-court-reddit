@@ -1,0 +1,240 @@
+{
+ "id": "mystery-129",
+ "title": "The Light Sacks",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Vered, a made-up farming village, where the mill fills flour sacks for every hearth and a rumor has run all season",
+ "intro": "All season the talk ran that the mill's sacks came up light, and all season the miller swore his scale was honest. The baker weighed her sacks and put the village's doubt in writing. Someone was telling less than the truth, and the rumor, it turns out, was telling more. Four people stood near that flour. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "eitan",
+   "name": "Eitan",
+   "role": "The night porter",
+   "blurb": "Watches the mill's night store and signs the watch book."
+  },
+  {
+   "id": "noam",
+   "name": "Noam",
+   "role": "The miller",
+   "blurb": "Owns the mill and bears the brunt of the season's talk."
+  },
+  {
+   "id": "tali",
+   "name": "Tali",
+   "role": "The baker",
+   "blurb": "Weighed her sacks, found them light and complained in writing."
+  },
+  {
+   "id": "rina",
+   "name": "Rina",
+   "role": "The bookkeeper",
+   "blurb": "Keeps the mill's grain ledger and its scale tickets."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "tickets",
+   "title": "The scale tickets",
+   "kind": "register",
+   "glance": "The mill's scale tickets for the season.",
+   "detail": "Day weights run true. The night store's weights come out lower by the same small margin, night after night."
+  },
+  {
+   "id": "sack",
+   "title": "The hidden sack",
+   "kind": "object",
+   "glance": "A flour sack found under kindling in Eitan's shed.",
+   "detail": "It bears the mill's stamp and holds flour skimmed to exactly the margin the night tickets show."
+  },
+  {
+   "id": "watchbook",
+   "title": "The night watch book",
+   "kind": "register",
+   "glance": "The mill's watch book for the season.",
+   "detail": "The night store duty is signed by Eitan alone, in his own hand, on every night the margin appears."
+  },
+  {
+   "id": "ledger",
+   "title": "The grain ledger",
+   "kind": "register",
+   "glance": "The mill's grain ledger.",
+   "detail": "Grain in and flour out agree honestly; the only loss in the whole book sits in the night store."
+  },
+  {
+   "id": "letter",
+   "title": "The baker's letter",
+   "kind": "document",
+   "glance": "Tali's letter to the village council.",
+   "detail": "Dated, specific, naming her sacks and weights, and asking openly for a re-weigh before the council."
+  },
+  {
+   "id": "cart",
+   "title": "The carter's manifest",
+   "kind": "register",
+   "glance": "The carter's manifest for the market runs.",
+   "detail": "Every load left the mill at full weight, signed at loading by the carter and the miller together."
+  }
+ ],
+ "questions": [
+  {
+   "id": "eitan-nights",
+   "characterId": "eitan",
+   "text": "Who watched the night store those nights?",
+   "answer": "I slept at home. My boy kept the watch, I signed for him after."
+  },
+  {
+   "id": "eitan-shed",
+   "characterId": "eitan",
+   "text": "What is in your shed?",
+   "answer": "Kindling and tools. You are welcome to look, there is nothing of the mill's there."
+  },
+  {
+   "id": "eitan-margin",
+   "characterId": "eitan",
+   "text": "Why do night weights run low?",
+   "answer": "Scales drift at night, everyone says so. Ask the bookkeeper."
+  },
+  {
+   "id": "noam-scale",
+   "characterId": "noam",
+   "text": "Is your scale honest?",
+   "answer": "Honest, and weighed against the council's weights twice a year. My name is on the mill."
+  },
+  {
+   "id": "noam-loads",
+   "characterId": "noam",
+   "text": "How do your loads leave the mill?",
+   "answer": "Full weight, signed at loading by the carter and me together. The manifest keeps it."
+  },
+  {
+   "id": "noam-rumor",
+   "characterId": "noam",
+   "text": "What do you make of the talk?",
+   "answer": "Talk costs nothing and takes everything. I begged for a weighing in the open."
+  },
+  {
+   "id": "tali-sacks",
+   "characterId": "tali",
+   "text": "What did you find?",
+   "answer": "Sacks light by the same small margin, again and again. I weighed, I wrote to the council, I asked for a re-weigh in the open."
+  },
+  {
+   "id": "tali-aim",
+   "characterId": "tali",
+   "text": "Do you gain from the mill's shame?",
+   "answer": "I lose. My loaves need that mill's flour, and the village needs my loaves."
+  },
+  {
+   "id": "tali-letter",
+   "characterId": "tali",
+   "text": "Why in writing?",
+   "answer": "So no one could say it was gossip. A letter sits still and can be checked."
+  },
+  {
+   "id": "rina-ledger",
+   "characterId": "rina",
+   "text": "What does your ledger say?",
+   "answer": "Grain in and flour out agree. The loss sits only in the night store, and I wrote that plainly."
+  },
+  {
+   "id": "rina-tickets",
+   "characterId": "rina",
+   "text": "Are the tickets yours?",
+   "answer": "Day tickets, yes. Night store weights come in with the watch, signed by the watcher."
+  },
+  {
+   "id": "rina-who",
+   "characterId": "rina",
+   "text": "Who signed the night watch?",
+   "answer": "The porter. His hand is on every night the margin appears."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "eitan",
+   "text": "Eitan skimmed the night store and blamed the drift of scales"
+  },
+  {
+   "id": "noam",
+   "text": "Noam shorted the sacks at his own mill"
+  },
+  {
+   "id": "tali",
+   "text": "Tali made up light sacks to shame a competitor"
+  },
+  {
+   "id": "rina",
+   "text": "Rina cooked the grain ledger to hide a theft"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-watch",
+   "text": "Eitan said his boy kept the night watch and his shed holds only kindling and tools, but the watch book is signed in his own hand on every night the margin appears, and a stamped sack of skimmed flour lies under his kindling."
+  },
+  {
+   "id": "r-miller",
+   "text": "The sacks left the miller's mill light, so the miller must have shorted them himself."
+  },
+  {
+   "id": "r-baker",
+   "text": "The baker raised the complaint, so she must have made up light sacks to shame the mill."
+  },
+  {
+   "id": "r-ledger",
+   "text": "The bookkeeper kept the books, so she must have cooked them to hide a theft."
+  }
+ ],
+ "solution": {
+  "verdictId": "eitan",
+  "reasonId": "r-watch",
+  "decisive": [
+   "e:watchbook",
+   "e:sack",
+   "q:eitan-nights"
+  ],
+  "contradictions": [
+   {
+    "id": "c-nights",
+    "summary": "Eitan says his boy kept the night watch and he only signed after, but the watch book entries on the margin nights are in his own hand.",
+    "pairs": [
+     [
+      "q:eitan-nights",
+      "e:watchbook"
+     ]
+    ]
+   },
+   {
+    "id": "c-shed",
+    "summary": "Eitan says his shed holds only kindling and tools, but under the kindling lies a stamped mill sack holding flour skimmed to the exact margin.",
+    "pairs": [
+     [
+      "q:eitan-shed",
+      "e:sack"
+     ]
+    ]
+   }
+  ],
+  "truth": "The season's rumor named the miller, and the rumor was wrong in its name and right in its weight. Eitan skimmed the night store by a small fixed margin, night after night, and let the talk spend itself on Noam. The margin was too regular to be drift, and the stamped sack under his kindling matched it to the ounce. Noam's loads left at full weight under two signatures, Tali put her name and numbers in an open letter, and Rina wrote the loss plainly where a cooked book would have hidden it.",
+  "missed": {
+   "e:watchbook": "The margin nights carry Eitan's own hand.",
+   "e:sack": "Skimmed flour, mill-stamped, under his kindling.",
+   "q:eitan-nights": "Ask Eitan about the watch; the watch book answers him.",
+   "q:eitan-shed": "Ask Eitan about his shed; the sack answers him.",
+   "e:tickets": "The margin is small, fixed and nightly, no drift."
+  }
+ },
+ "proverb": {
+  "ar": "אין עשן בלי אש",
+  "en": "There is no smoke without fire.",
+  "note": "A Hebrew folk saying. The Milog dictionary explains: when there are signs or rumors pointing to something negative, there is a grain of truth in them, and the matter most likely happened. The Avnyon dictionary gives the same folk sense, marked as a popular saying. No origin story is used.",
+  "sources": [
+   "https://milog.co.il/%D7%90%D7%99%D7%9F_%D7%A2%D7%A9%D7%9F_%D7%91%D7%9C%D7%99_%D7%90%D7%A9",
+   "https://milononline.net/%D7%90%D7%99%D7%9F_%D7%A2%D7%A9%D7%9F_%D7%91%D7%9C%D7%99_%D7%90%D7%A9"
+  ]
+ },
+ "explanation": "The village had the haze right and the hearth wrong. Talk said the mill's sacks ran light, and talk was true; talk named the miller, and there it missed. The haze rose from Eitan's nightly skimming, small and regular, and the stamped sack under his kindling was the hearth of it. The miller, the baker and the bookkeeper each have records that clear them."
+}

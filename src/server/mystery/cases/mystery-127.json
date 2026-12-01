@@ -1,0 +1,240 @@
+{
+ "id": "mystery-127",
+ "title": "The Palm Leaf",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Kalvettu, a made-up Tamil town of manuscript copyists, where the library buys old palm leaves for its collection",
+ "intro": "A visiting scholar sold the town library a palm-leaf manuscript said to be two hundred years old, and the librarian's doubt has fallen on the whole town of copyists. The leaf praises a harvest cake that no writer of that age could have named. Four people stood near that leaf. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "selvan",
+   "name": "Selvan",
+   "role": "The senior copyist",
+   "blurb": "The town's master of old scripts, keeper of the copyists' workshop."
+  },
+  {
+   "id": "karthik",
+   "name": "Karthik",
+   "role": "The visiting scholar",
+   "blurb": "Brought the leaf to the library and named his source openly."
+  },
+  {
+   "id": "meena",
+   "name": "Meena",
+   "role": "The librarian",
+   "blurb": "Catalogued the leaf and raised the first doubt."
+  },
+  {
+   "id": "valli",
+   "name": "Valli",
+   "role": "The leaf supplier",
+   "blurb": "Seasons and sells blank palm leaves to the copyists."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "leaf",
+   "title": "The palm-leaf manuscript",
+   "kind": "object",
+   "glance": "The manuscript the library bought.",
+   "detail": "The script is a fine imitation of the old hand, but one verse praises cakes of maize, a grain no writer of that age in this region could have named."
+  },
+  {
+   "id": "ink",
+   "title": "The ink sample",
+   "kind": "object",
+   "glance": "A scraping of the manuscript's ink.",
+   "detail": "Fresh lampblack bound with a new gum, not the soot-and-oil mixture the old leaves carry."
+  },
+  {
+   "id": "offcuts",
+   "title": "The workshop offcuts",
+   "kind": "object",
+   "glance": "Palm-leaf offcuts from Selvan's workshop bin.",
+   "detail": "Cut to the manuscript's exact leaf size, the punch holes spaced the same, the trimmings fresh."
+  },
+  {
+   "id": "register",
+   "title": "The acquisition register",
+   "kind": "register",
+   "glance": "The library's register of purchases.",
+   "detail": "Karthik's entry names his source in plain words: the leaf came to him from Selvan, for sale to the library."
+  },
+  {
+   "id": "letter",
+   "title": "The supplier's letter",
+   "kind": "document",
+   "glance": "Valli's delivery letter to the workshop.",
+   "detail": "She supplied blank seasoned leaves to Selvan last month, the count and price written plain."
+  },
+  {
+   "id": "catalogue",
+   "title": "The librarian's note",
+   "kind": "document",
+   "glance": "Meena's dated catalogue note.",
+   "detail": "She flagged the maize verse as impossible the day the leaf arrived, before any money moved."
+  }
+ ],
+ "questions": [
+  {
+   "id": "selvan-source",
+   "characterId": "selvan",
+   "text": "Did you know this leaf before it reached the library?",
+   "answer": "I first saw it on the librarian's table. I had no hand in its coming."
+  },
+  {
+   "id": "selvan-craft",
+   "characterId": "selvan",
+   "text": "Has your workshop cut leaves this season?",
+   "answer": "We copy on old stock. No leaves were cut this season."
+  },
+  {
+   "id": "selvan-maize",
+   "characterId": "selvan",
+   "text": "What do you make of the maize verse?",
+   "answer": "A late copyist's slip, perhaps. Old hands made slips too."
+  },
+  {
+   "id": "karthik-source",
+   "characterId": "karthik",
+   "text": "Where did you get the leaf?",
+   "answer": "From the senior copyist, who said it came from an estate sale. I wrote his name in the register, as I always do."
+  },
+  {
+   "id": "karthik-doubt",
+   "characterId": "karthik",
+   "text": "Did you doubt the leaf?",
+   "answer": "The script looked old to me. The grain in the verse, I admit, I read past."
+  },
+  {
+   "id": "karthik-money",
+   "characterId": "karthik",
+   "text": "What did you earn?",
+   "answer": "A courier's fee, declared at the gate. The sale money went back with the source's share."
+  },
+  {
+   "id": "meena-doubt",
+   "characterId": "meena",
+   "text": "When did you first doubt the leaf?",
+   "answer": "The day it arrived. My note is dated. No money moved while my doubt stood."
+  },
+  {
+   "id": "meena-script",
+   "characterId": "meena",
+   "text": "Is the script a true old hand?",
+   "answer": "A fine imitation. Too fine in places, like a face with no lines."
+  },
+  {
+   "id": "meena-who",
+   "characterId": "meena",
+   "text": "Who could imitate the old hand here?",
+   "answer": "Few living. The workshop teaches it; that is honest craft, until it is not."
+  },
+  {
+   "id": "valli-supply",
+   "characterId": "valli",
+   "text": "What did you supply this season?",
+   "answer": "Blank seasoned leaves, counted and priced in my letter. What hands do with blanks, I do not see."
+  },
+  {
+   "id": "valli-old",
+   "characterId": "valli",
+   "text": "Can blanks be made to look old?",
+   "answer": "Smoke and juice can age a surface. They cannot age what is written past a verse's time."
+  },
+  {
+   "id": "valli-letter",
+   "characterId": "valli",
+   "text": "Is your delivery letter complete?",
+   "answer": "Every bundle is in it. My scale and my letter agree."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "selvan",
+   "text": "Selvan forged the leaf and sold it through the visitor"
+  },
+  {
+   "id": "karthik",
+   "text": "Karthik forged the leaf and played the innocent seller"
+  },
+  {
+   "id": "meena",
+   "text": "Meena forged the leaf to raise the library's fame"
+  },
+  {
+   "id": "valli",
+   "text": "Valli doctored blank leaves to sell them as ancient"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-source",
+   "text": "Selvan said he first saw the leaf on the librarian's table and cut no leaves this season, but the visitor's register entry names him as the source, and his workshop bin holds fresh offcuts cut to the manuscript's exact size and hole spacing."
+  },
+  {
+   "id": "r-seller",
+   "text": "The visitor brought the leaf and took a fee, so he must have forged it and played the innocent."
+  },
+  {
+   "id": "r-librarian",
+   "text": "The library gained a rare leaf, so the librarian must have forged it for fame."
+  },
+  {
+   "id": "r-supplier",
+   "text": "The leaf came from the supplier's stock, so she must have doctored blanks to sell as ancient."
+  }
+ ],
+ "solution": {
+  "verdictId": "selvan",
+  "reasonId": "r-source",
+  "decisive": [
+   "e:register",
+   "e:offcuts",
+   "q:selvan-craft"
+  ],
+  "contradictions": [
+   {
+    "id": "c-source",
+    "summary": "Selvan says he first saw the leaf on the librarian's table, but the acquisition register names him as the source, written by the visitor who names his sources openly.",
+    "pairs": [
+     [
+      "q:selvan-source",
+      "e:register"
+     ]
+    ]
+   },
+   {
+    "id": "c-craft",
+    "summary": "Selvan says no leaves were cut this season, but his workshop bin holds fresh offcuts cut to the manuscript's exact size and punch spacing.",
+    "pairs": [
+     [
+      "q:selvan-craft",
+      "e:offcuts"
+     ]
+    ]
+   }
+  ],
+  "truth": "Selvan knew the old hand better than anyone living, and he did not know that a grain's name could date a verse. He wrote the leaf, aged its face with smoke and gum, and sent it to the library through a traveling scholar who names his sources as a matter of habit. One verse about maize, a grain that had not reached this region in the age the leaf claims, betrayed the fistful of knowledge against the vastness he could not hold. Karthik wrote his source in plain words, Meena flagged the verse before any money moved, and Valli's blanks left her scale with the count written plain.",
+  "missed": {
+   "e:register": "The visitor names his source in plain words.",
+   "e:offcuts": "Fresh offcuts, exact size and spacing.",
+   "q:selvan-source": "Ask Selvan about the leaf's coming; the register answers him.",
+   "q:selvan-craft": "Ask Selvan about cutting; the offcuts answer him.",
+   "e:leaf": "The maize verse dates the leaf past its claimed age."
+  }
+ },
+ "proverb": {
+  "ar": "கற்றது கைம்மண் அளவு, கல்லாதது உலகளவு",
+  "en": "What we grasp is a fistful; what we have not grasped is the wide world.",
+  "note": "A Tamil proverb. Decode Tamil's proverb list gives it in the form 'katradhu kaimman alavu, kallaadhadhu ulagalavu.' The TNPSC study material glosses the same lines: the extent of knowledge is vast, and what we have grasped is very small. No origin story is used.",
+  "sources": [
+   "https://decodetamil.com/tamil-proverbs/",
+   "https://tnpscstudymaterial.com/pazhamozhigal-porul-arithal-tnpsc-notes/"
+  ]
+ },
+ "explanation": "He mastered the old hand, and one verse undid him. Selvan could imitate every stroke of two centuries ago, but he did not hold the small fact that maize had no name in that age here, and the vastness of what he had not grasped is what the case rests on. The scholar, the librarian and the supplier each have records that clear them."
+}

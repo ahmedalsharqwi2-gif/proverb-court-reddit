@@ -1,0 +1,240 @@
+{
+ "id": "mystery-128",
+ "title": "The Span Fund",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the valley and the events are invented. Only the proverb is real folklore.",
+ "setting": "Glyn Hela, a made-up Welsh slate valley, where every household gave to a fund to repair the river span after the flood",
+ "intro": "The flood took the river span in spring, and the valley gave from every household to rebuild it. By autumn the span still stood broken, and the fund's account stood empty, paid out to a quarry road that runs to one man's land. Four people stood near that money. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "gwyn",
+   "name": "Gwyn",
+   "role": "The council chairman",
+   "blurb": "Heads the valley council and owns the land the new quarry road runs to."
+  },
+  {
+   "id": "eleri",
+   "name": "Eleri",
+   "role": "The valley treasurer",
+   "blurb": "Keeps the fund's books and its bank papers."
+  },
+  {
+   "id": "rhys",
+   "name": "Rhys",
+   "role": "The road contractor",
+   "blurb": "Built the quarry road and was paid from the fund's account."
+  },
+  {
+   "id": "mair",
+   "name": "Mair",
+   "role": "The schoolmistress",
+   "blurb": "Drove the fund collection from door to door."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "minutebook",
+   "title": "The council minute book",
+   "kind": "register",
+   "glance": "The council's minutes for the year.",
+   "detail": "The repair vote is recorded in spring. In summer, a diversion order to the quarry road is entered, initialed by the chairman."
+  },
+  {
+   "id": "contract",
+   "title": "The contractor's book",
+   "kind": "register",
+   "glance": "Rhys's contract book.",
+   "detail": "Road work on the chairman's land, done and billed, the invoice line marked 'span works' though no stone of it touched the river."
+  },
+  {
+   "id": "bank",
+   "title": "The bank draft record",
+   "kind": "document",
+   "glance": "The fund's bank draft record.",
+   "detail": "The account paid the contractor in two drafts, each signed by Gwyn alone, against the rule of two signatures."
+  },
+  {
+   "id": "survey",
+   "title": "The surveyor's report",
+   "kind": "document",
+   "glance": "The surveyor's report on the span.",
+   "detail": "The piers stand sound and the repair is costed modestly; the report notes no work begun by autumn."
+  },
+  {
+   "id": "collection",
+   "title": "The collection list",
+   "kind": "register",
+   "glance": "Mair's door-to-door collection list.",
+   "detail": "Every household's gift is entered, witnessed and totaled, and her total matches the fund's opening balance to the penny."
+  },
+  {
+   "id": "letter",
+   "title": "The treasurer's letter",
+   "kind": "document",
+   "glance": "Eleri's letter to the council, dated in summer.",
+   "detail": "She protests the diversion in plain terms, refuses to sign for it, and asks that her refusal be entered."
+  }
+ ],
+ "questions": [
+  {
+   "id": "gwyn-sign",
+   "characterId": "gwyn",
+   "text": "Did you sign anything touching the fund?",
+   "answer": "Nothing. The fund's papers were the treasurer's charge, not mine."
+  },
+  {
+   "id": "gwyn-minutes",
+   "characterId": "gwyn",
+   "text": "Was a diversion ever put before you?",
+   "answer": "Never. The council voted repairs, and repairs only."
+  },
+  {
+   "id": "gwyn-road",
+   "characterId": "gwyn",
+   "text": "Who gains from the quarry road?",
+   "answer": "The valley gains. Better cartage for everyone, in time."
+  },
+  {
+   "id": "eleri-refusal",
+   "characterId": "eleri",
+   "text": "Did you sign the drafts?",
+   "answer": "No. I refused, in writing, and asked that my refusal be entered. My letter is dated."
+  },
+  {
+   "id": "eleri-books",
+   "characterId": "eleri",
+   "text": "Do your books match the bank?",
+   "answer": "To the penny. The money went out on the chairman's signature, not mine."
+  },
+  {
+   "id": "eleri-rule",
+   "characterId": "eleri",
+   "text": "What is the signature rule?",
+   "answer": "Two signatures on every draft. Both drafts carry one."
+  },
+  {
+   "id": "rhys-work",
+   "characterId": "rhys",
+   "text": "What work were you paid for?",
+   "answer": "Road work to the chairman's land, done and measured. My book shows every cart of stone."
+  },
+  {
+   "id": "rhys-invoice",
+   "characterId": "rhys",
+   "text": "Why does the invoice say span works?",
+   "answer": "That was the account I was told to bill. The work is real; men can measure it tomorrow."
+  },
+  {
+   "id": "rhys-who",
+   "characterId": "rhys",
+   "text": "Who ordered the billing so?",
+   "answer": "The chairman signed the order and the drafts. I build roads; I do not keep funds."
+  },
+  {
+   "id": "mair-collection",
+   "characterId": "mair",
+   "text": "How was the collection kept?",
+   "answer": "Door to door, every gift written and witnessed. My total matches the opening balance to the penny."
+  },
+  {
+   "id": "mair-span",
+   "characterId": "mair",
+   "text": "Did the repair ever begin?",
+   "answer": "Not a stone. The children still cross by the ford, and it frightens me."
+  },
+  {
+   "id": "mair-chairman",
+   "characterId": "mair",
+   "text": "Did you speak to the chairman about it?",
+   "answer": "Often. He said the road would serve the valley better, and the span could wait."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "gwyn",
+   "text": "Gwyn diverted the span fund to his quarry road"
+  },
+  {
+   "id": "eleri",
+   "text": "Eleri diverted the fund through her own books"
+  },
+  {
+   "id": "rhys",
+   "text": "Rhys billed the fund for phantom work"
+  },
+  {
+   "id": "mair",
+   "text": "Mair kept part of the door-to-door collection"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-drafts",
+   "text": "Gwyn said he signed nothing touching the fund and no diversion came before him, but both bank drafts carry his single signature against the two-signature rule, and the diversion order in the minute book bears his initials."
+  },
+  {
+   "id": "r-treasurer",
+   "text": "The treasurer kept the books, so she must have diverted the fund through them."
+  },
+  {
+   "id": "r-contractor",
+   "text": "The contractor was paid from the fund, so he must have billed for phantom work."
+  },
+  {
+   "id": "r-collector",
+   "text": "The schoolmistress handled the collection, so she must have kept part of it."
+  }
+ ],
+ "solution": {
+  "verdictId": "gwyn",
+  "reasonId": "r-drafts",
+  "decisive": [
+   "e:bank",
+   "e:minutebook",
+   "q:gwyn-sign"
+  ],
+  "contradictions": [
+   {
+    "id": "c-sign",
+    "summary": "Gwyn says he signed nothing touching the fund, but the bank record shows both drafts paid on his single signature, against the two-signature rule.",
+    "pairs": [
+     [
+      "q:gwyn-sign",
+      "e:bank"
+     ]
+    ]
+   },
+   {
+    "id": "c-minutes",
+    "summary": "Gwyn says no diversion came before him, but the council minute book carries the diversion order with his initials.",
+    "pairs": [
+     [
+      "q:gwyn-minutes",
+      "e:minutebook"
+     ]
+    ]
+   }
+  ],
+  "truth": "The valley gave for a span, and its chairman spent the gift on a road to his own land: he entered the diversion in the minutes, billed the road as span works, and signed both drafts alone against the rule. A head of a community is meant to carry its people across; this one carried their money to his own gate. Eleri refused in writing and is on record, Rhys built real road and billed as he was told, and Mair's collection matches the opening balance to the penny.",
+  "missed": {
+   "e:bank": "Both drafts signed by Gwyn alone.",
+   "e:minutebook": "The diversion order bears his initials.",
+   "q:gwyn-sign": "Ask Gwyn about signatures; the bank record answers him.",
+   "q:gwyn-minutes": "Ask Gwyn about the diversion; the minute book answers him.",
+   "e:survey": "The repair was costed modestly and never begun."
+  }
+ },
+ "proverb": {
+  "ar": "a fo ben, bid bont",
+  "en": "Whoever would be a leader, let him be a bridge.",
+  "note": "A Welsh proverb. The English Wikiquote list of Welsh proverbs gives it with the English equivalent: he who would be a leader, let him be a bridge. The History of Wales profile of Bran the Blessed gives the same words, 'whoever would be head, let him be the bridge,' from the tale of a king who lay down as a bridge for his army. No origin story is used.",
+  "sources": [
+   "https://en.wikiquote.org/wiki/Welsh_proverbs",
+   "https://historyofwales.cymru/en/people/bran-fendigaid"
+  ]
+ },
+ "explanation": "The saying asks the head of a community to be the thing that carries its people across. Gwyn was trusted to carry the valley across its river, and instead he carried its money to his own gate, signing alone where the rule asked two. The drafts and the minutes are the planks of the case. The treasurer, the contractor and the schoolmistress each have records that clear them."
+}
