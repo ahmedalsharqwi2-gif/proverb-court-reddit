@@ -333,3 +333,4 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 .map-pin { position: absolute; transform: translate(-50%, -50%); width: 30%; padding: 0; border: 0; background: none; cursor: pointer; }
 .map-pin img { width: 100%; display: block; } .map-pin:focus-visible { outline: 3px solid #ffd36b; border-radius: 12px; }
 .map-pin.locked { opacity: .9; }
+.mys-card .ghost { color: #7a1f45; border: 2px solid #7a1f45; background: transparent; }
