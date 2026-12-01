@@ -1,0 +1,240 @@
+{
+ "id": "mystery-097",
+ "title": "The Brass Water Clock of Qasr Nakhla",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Qasr Nakhla, a made-up oasis town with a town hall that keeps a two-hundred-year-old brass water clock",
+ "intro": "The town hall of Qasr Nakhla keeps an old brass water clock whose engraved hour scale is its pride. On Friday morning the scale was found scoured almost smooth: the fine lines that mark the hours were gone, and the clock cannot be read or restored. Nobody wanted it harmed. Four people had reason to be near it on Thursday. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "fadl",
+   "name": "Fadl",
+   "role": "The hall caretaker",
+   "blurb": "Keeps the hall key and the cleaning cupboard. Proud of how bright he keeps the brass."
+  },
+  {
+   "id": "ramy",
+   "name": "Ramy",
+   "role": "The metalworker",
+   "blurb": "Was hired to inspect the clock for a proper restoration next week."
+  },
+  {
+   "id": "salma",
+   "name": "Salma",
+   "role": "The town registrar",
+   "blurb": "Keeps the marriage and birth registry in the hall's front room."
+  },
+  {
+   "id": "hoda",
+   "name": "Hoda",
+   "role": "The schoolteacher",
+   "blurb": "Brought her class to see the clock on Thursday morning."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "rag",
+   "title": "The cleaning rag",
+   "kind": "object",
+   "glance": "A rag found in the caretaker's bucket in the cleaning cupboard.",
+   "detail": "The rag is stiff and stained green-gold, with a sharp sour smell. It carries a gritty residue of fine scouring sand mixed with a strong acid cleaner. The same gold-brown colour is on the bucket handle."
+  },
+  {
+   "id": "key-log",
+   "title": "The hall key log",
+   "kind": "register",
+   "glance": "A sign-out sheet for the hall's cupboard and clock-room key.",
+   "detail": "On Thursday the clock-room key was signed out at four in the afternoon and back in at six, both times in the caretaker's own hand. Nobody else signed for it from noon on Thursday until Friday morning."
+  },
+  {
+   "id": "ironmonger",
+   "title": "The ironmonger's credit book",
+   "kind": "register",
+   "glance": "A page from the ironmonger's credit book.",
+   "detail": "On Wednesday a bottle of strong brass-cleaning acid and a tub of scouring sand were sold on the hall's tab. The label says it is for heavy tarnish only and warns against use on engraved or antique work."
+  },
+  {
+   "id": "bus",
+   "title": "Ramy's bus ticket",
+   "kind": "receipt",
+   "glance": "A stamped bus ticket and a workshop receipt.",
+   "detail": "Ramy took the Thursday ten o'clock bus to the provincial town for a metals fair and bought a stamped fair pass. The return bus left at eight at night."
+  },
+  {
+   "id": "registry",
+   "title": "The registry day book",
+   "kind": "register",
+   "glance": "The registrar's book of the day's entries.",
+   "detail": "Eleven entries between one and six o'clock on Thursday, each countersigned by a family, in the front room of the hall, which has no door into the clock room."
+  },
+  {
+   "id": "school",
+   "title": "The school trip sheet",
+   "kind": "document",
+   "glance": "A sheet with the class register and a photograph.",
+   "detail": "The class visited the clock from eleven until noon on Thursday, and a photograph taken at ten to twelve shows the hour scale with every line sharp. The class was back at school for the afternoon, with the head teacher's roll signed until five."
+  }
+ ],
+ "questions": [
+  {
+   "id": "fadl-touch",
+   "characterId": "fadl",
+   "text": "Did you do anything to the clock on Thursday?",
+   "answer": "Only dusted it with a dry cloth, as I do every week. I never use anything else on antique brass."
+  },
+  {
+   "id": "fadl-where",
+   "characterId": "fadl",
+   "text": "When were you last in the clock room?",
+   "answer": "I locked it at noon on Thursday and did not go back in until Friday morning, when I found it."
+  },
+  {
+   "id": "fadl-brass",
+   "characterId": "fadl",
+   "text": "How do you keep the hall brass?",
+   "answer": "Bright. People say you can see yourself in my doorknobs."
+  },
+  {
+   "id": "ramy-where",
+   "characterId": "ramy",
+   "text": "Where were you on Thursday?",
+   "answer": "At the metals fair in the provincial town. I left on the ten o'clock bus."
+  },
+  {
+   "id": "ramy-plan",
+   "characterId": "ramy",
+   "text": "What was your plan for the clock?",
+   "answer": "Look it over, then restore it with the right oils next week. Nothing abrasive, ever."
+  },
+  {
+   "id": "ramy-key",
+   "characterId": "ramy",
+   "text": "Did you have the clock-room key?",
+   "answer": "Never. The caretaker has it, and I would only have it next week."
+  },
+  {
+   "id": "salma-where",
+   "characterId": "salma",
+   "text": "Where were you on Thursday?",
+   "answer": "At the registry from one until six, with a family at my desk every half hour."
+  },
+  {
+   "id": "salma-clock",
+   "characterId": "salma",
+   "text": "Do you go in the clock room?",
+   "answer": "Not unless the caretaker opens it. There is no door from my room."
+  },
+  {
+   "id": "salma-care",
+   "characterId": "salma",
+   "text": "How do you feel about the clock?",
+   "answer": "It is the town's pride. I would not touch it."
+  },
+  {
+   "id": "hoda-where",
+   "characterId": "hoda",
+   "text": "Where were you on Thursday?",
+   "answer": "With my class at the clock until noon, then back at school until five."
+  },
+  {
+   "id": "hoda-clock",
+   "characterId": "hoda",
+   "text": "What state was the clock in?",
+   "answer": "Perfect at noon. We photographed the scale. The children counted the lines."
+  },
+  {
+   "id": "hoda-touch",
+   "characterId": "hoda",
+   "text": "Did the children touch it?",
+   "answer": "No. Hands behind backs. The caretaker was watching them."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "fadl",
+   "text": "Fadl scoured the scale in the afternoon, trying to make it shine"
+  },
+  {
+   "id": "ramy",
+   "text": "Ramy scoured the scale before the restoration"
+  },
+  {
+   "id": "salma",
+   "text": "Salma scoured the scale"
+  },
+  {
+   "id": "hoda",
+   "text": "Hoda's class marred the scale"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-rag",
+   "text": "The scale was perfect at noon, the key was signed out in the caretaker's own hand from four until six, a rag with acid and sand was in his bucket, and he swore he used only a dry cloth and never went back in after noon."
+  },
+  {
+   "id": "r-trade",
+   "text": "The metalworker is the only one with the skill and the tools to scour brass."
+  },
+  {
+   "id": "r-hall",
+   "text": "The registrar works in the same hall and could have slipped in."
+  },
+  {
+   "id": "r-class",
+   "text": "The children were the last known to be in the room."
+  }
+ ],
+ "solution": {
+  "verdictId": "fadl",
+  "reasonId": "r-rag",
+  "decisive": [
+   "e:rag",
+   "e:key-log",
+   "q:fadl-touch"
+  ],
+  "contradictions": [
+   {
+    "id": "c-touch",
+    "summary": "Fadl says he used only a dry cloth, but a stiff rag stained green-gold with sand and strong acid cleaner was in his own bucket.",
+    "pairs": [
+     [
+      "q:fadl-touch",
+      "e:rag"
+     ]
+    ]
+   },
+   {
+    "id": "c-where",
+    "summary": "Fadl says he locked the clock room at noon and did not go back in until Friday, but the key log shows the key signed out at four and back at six on Thursday, both times in his hand.",
+    "pairs": [
+     [
+      "q:fadl-where",
+      "e:key-log"
+     ]
+    ]
+   }
+  ],
+  "truth": "Fadl saw the clock's brass looking dull after the school visit and could not stand it. He bought the strongest tarnish remover and a tub of sand on the hall's tab, signed the key out on Thursday afternoon and scrubbed the scale until every engraved line was gone. He locked up proud, then found the damage on Friday, and he told himself the story of the dry cloth. Ramy was at the fair, Salma was at her desk, and Hoda's class photographed the scale intact at noon.",
+  "missed": {
+   "e:rag": "A rag with strong acid cleaner and scouring sand is in the caretaker's own bucket.",
+   "e:key-log": "The key log shows the caretaker took the key on Thursday afternoon.",
+   "q:fadl-touch": "Ask the caretaker what he did to the clock; the rag in his bucket can answer him.",
+   "q:fadl-where": "Ask when he last entered the clock room; the key log can answer him.",
+   "e:ironmonger": "Strong acid and sand were bought on the hall's tab on Wednesday."
+  }
+ },
+ "proverb": {
+  "ar": "جه يكحلها عماها",
+  "en": "He set out to darken her lashes with kohl and ruined her sight.",
+  "note": "An Egyptian Arabic folk proverb. The magazine Nahwalhadaf ('Ala ra'y al-mathal' series) explains it as someone who wanted to beautify or correct something and ruined it entirely, like one who tried to line the eyelids with kohl and put out the eye. Youm7 (14 May 2017) presents it as one of the proverbs from Egyptian folklore, said of someone who tries to help or improve and spoils instead, and retells a story of its origin; that story is the paper's own claim and is not used or verified here.",
+  "sources": [
+   "https://www.nahwalhadaf.com/157/12581/%D8%AC%D9%87-%D9%8A%D9%83%D8%AD%D9%84%D9%87%D8%A7-%D8%B9%D9%85%D8%A7%D9%87%D8%A7/",
+   "https://www.youm7.com/story/2017/5/14/%D8%A7%D8%B9%D8%B1%D9%81-%D8%A3%D8%B5%D9%84-%D8%A7%D9%84%D9%85%D8%AB%D9%84-%D9%8A%D8%B9%D9%86%D9%89-%D8%A5%D9%8A%D9%87-%D8%AC%D9%87-%D9%8A%D9%83%D8%AD%D9%84%D9%87%D8%A7-%D8%B9%D9%85%D8%A7%D9%87%D8%A7/3233416"
+  ]
+ },
+ "explanation": "Nobody in this case meant harm. The caretaker wanted the brass to shine and wiped out what made it valuable. The solution rests on two things he said that his own bucket and the key sheet contradict. The metalworker, the registrar and the teacher each have paper that puts them somewhere else."
+}

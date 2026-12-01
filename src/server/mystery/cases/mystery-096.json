@@ -1,0 +1,240 @@
+{
+ "id": "mystery-096",
+ "title": "The Slashed Cloth of Souk Hadid",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the market and the events are invented. Only the proverb is real folklore.",
+ "setting": "Souk Hadid, a made-up riverside market town with a cloth row, a dye yard and a ferry across the river",
+ "intro": "At dawn, cloth merchant Mona was at the watch house before the market opened. Overnight, she said, someone had forced her storeroom door, slashed three bolts of silk and taken four hundred pounds from the cash drawer. She named her rival, the dye-seller Hatem, as the one who did it. The elders must say who is behind the damage. Four people are involved. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "mona",
+   "name": "Mona",
+   "role": "The cloth merchant",
+   "blurb": "Owns the slashed silk and the empty cash drawer. First at the watch house this morning."
+  },
+  {
+   "id": "hatem",
+   "name": "Hatem",
+   "role": "The dye-seller",
+   "blurb": "Mona's rival in the cloth row. Runs the dye vats behind the market."
+  },
+  {
+   "id": "nabil",
+   "name": "Nabil",
+   "role": "The night watchman",
+   "blurb": "Walks the market rounds from dusk until dawn."
+  },
+  {
+   "id": "ines",
+   "name": "Ines",
+   "role": "The neighbor",
+   "blurb": "Keeps the shop next to Mona's storeroom."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "door",
+   "title": "The carpenter's note on the storeroom door",
+   "kind": "document",
+   "glance": "A short note from the carpenter who looked at the door at sunrise.",
+   "detail": "The hasp was torn off, but the screws and nearly all the splinters lie on the street step outside. The dust on the inside sill is untouched. The carpenter writes that a bar used from the street would drop splinters into the room, and that these were pushed out from within."
+  },
+  {
+   "id": "ferry",
+   "title": "The ferry stub",
+   "kind": "receipt",
+   "glance": "A small ferry stub from the lost-and-found drawer at the river landing.",
+   "detail": "A season-pass stub in Mona's name, clipped for the last crossing toward the market side at twenty to midnight on the night in question. The ferryman has initialed it. The first crossing back to the market side next morning is not until after sunrise."
+  },
+  {
+   "id": "vat-book",
+   "title": "The dye yard tally book",
+   "kind": "register",
+   "glance": "The guild inspector's night book for the dye yard.",
+   "detail": "The inspector signed for the vats every hour from ten at night until four in the morning, noting Hatem at the vats each time, stirring the indigo batch that cannot be left."
+  },
+  {
+   "id": "slate",
+   "title": "The watchman's round slate",
+   "kind": "register",
+   "glance": "The slate where the night watchman chalks his rounds.",
+   "detail": "Eleven rounds chalked between dusk and dawn, each with a gate clock punch, none longer than a normal walk. At the far gate at midnight, back at the cloth row at ten past one."
+  },
+  {
+   "id": "midwife",
+   "title": "The midwife's note",
+   "kind": "document",
+   "glance": "A note written by the midwife of the lower quarter.",
+   "detail": "Ines was at the midwife's house all night with her sister, who gave birth at dawn. The midwife and the sister's husband both signed."
+  },
+  {
+   "id": "letter",
+   "title": "A letter to the cloth guild",
+   "kind": "document",
+   "glance": "A letter on the guild's desk, dated a week ago.",
+   "detail": "Mona wrote to the guild asking that Hatem's stall licence be taken away, for late dye deliveries that had spoiled her orders. The guild has not yet answered."
+  }
+ ],
+ "questions": [
+  {
+   "id": "mona-door",
+   "characterId": "mona",
+   "text": "How did the thief get in?",
+   "answer": "Through the street door. It was forced with a bar. I saw the hasp torn off when I arrived."
+  },
+  {
+   "id": "mona-night",
+   "characterId": "mona",
+   "text": "Where were you that night?",
+   "answer": "At home across the river from nine o'clock. I did not come back until I went straight to the watch house at dawn."
+  },
+  {
+   "id": "mona-loss",
+   "characterId": "mona",
+   "text": "What was taken?",
+   "answer": "Four hundred pounds from the drawer, and three silk bolts slashed beyond saving."
+  },
+  {
+   "id": "hatem-where",
+   "characterId": "hatem",
+   "text": "Where were you that night?",
+   "answer": "At my vats, stirring a batch of indigo that spoils if left. The inspector signed the book hourly."
+  },
+  {
+   "id": "hatem-quarrel",
+   "characterId": "hatem",
+   "text": "Do you have a quarrel with Mona?",
+   "answer": "She says my dye is late. It is not. But I would never slash another merchant's cloth."
+  },
+  {
+   "id": "hatem-key",
+   "characterId": "hatem",
+   "text": "Could you have got into her storeroom?",
+   "answer": "I have never had a key to it, and I was at the vats all night."
+  },
+  {
+   "id": "nabil-round",
+   "characterId": "nabil",
+   "text": "What are your rounds?",
+   "answer": "Dusk to dawn, gate to gate. I chalk each one. At midnight I was at the far gate."
+  },
+  {
+   "id": "nabil-door",
+   "characterId": "nabil",
+   "text": "Did you see the storeroom door?",
+   "answer": "At ten past one it looked shut. I did not try it."
+  },
+  {
+   "id": "nabil-see",
+   "characterId": "nabil",
+   "text": "Did you see anyone near the cloth row?",
+   "answer": "Nobody. It was quiet all night."
+  },
+  {
+   "id": "ines-where",
+   "characterId": "ines",
+   "text": "Where were you that night?",
+   "answer": "With my sister at the midwife's house. Her baby came at dawn."
+  },
+  {
+   "id": "ines-hear",
+   "characterId": "ines",
+   "text": "Did you hear anything from next door?",
+   "answer": "I was not home. I would not know."
+  },
+  {
+   "id": "ines-mona",
+   "characterId": "ines",
+   "text": "How are you with Mona?",
+   "answer": "We share a wall. We are not close, and we have never argued."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "mona",
+   "text": "Mona slashed her own silk, emptied her own drawer and accused Hatem"
+  },
+  {
+   "id": "hatem",
+   "text": "Hatem broke in and slashed the silk"
+  },
+  {
+   "id": "nabil",
+   "text": "Nabil let a thief in during his round"
+  },
+  {
+   "id": "ines",
+   "text": "Ines slashed the silk through the shared wall"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-door",
+   "text": "The splinters were pushed out from inside, a ferry stub puts Mona back on the market side at twenty to midnight though she said she stayed across the river, and her letter to the guild shows a reason to ruin Hatem."
+  },
+  {
+   "id": "r-feud",
+   "text": "Hatem had the open quarrel with Mona, so he is the likeliest."
+  },
+  {
+   "id": "r-watch",
+   "text": "The watchman was the only one nearby all night, so he must have let it happen."
+  },
+  {
+   "id": "r-wall",
+   "text": "The neighbor shares a wall and could have heard or done it."
+  }
+ ],
+ "solution": {
+  "verdictId": "mona",
+  "reasonId": "r-door",
+  "decisive": [
+   "e:door",
+   "e:ferry",
+   "q:mona-night"
+  ],
+  "contradictions": [
+   {
+    "id": "c-door",
+    "summary": "Mona says the door was forced from the street with a bar, but the carpenter finds the splinters and screws lying outside on the step, pushed out from within.",
+    "pairs": [
+     [
+      "q:mona-door",
+      "e:door"
+     ]
+    ]
+   },
+   {
+    "id": "c-night",
+    "summary": "Mona says she stayed across the river from nine until dawn, but her season-pass stub is clipped for the last crossing to the market side at twenty to midnight.",
+    "pairs": [
+     [
+      "q:mona-night",
+      "e:ferry"
+     ]
+    ]
+   }
+  ],
+  "truth": "Mona's orders were spoiling and the guild had not answered her letter. She crossed back on the last ferry at twenty to midnight, forced the door from inside so it looked like a break-in, slashed three of her own bolts, hid the four hundred pounds and was at the watch house at dawn before anyone else could speak. Hatem was at the vats with an inspector's signature every hour. Nabil's rounds are chalked and punched. Ines was at the midwife's all night.",
+  "missed": {
+   "e:door": "The carpenter finds the splinters outside the door, pushed out from within.",
+   "e:ferry": "A ferry stub puts Mona back on the market side at twenty to midnight.",
+   "q:mona-night": "Ask Mona where she spent the night; the ferry stub can answer her.",
+   "q:mona-door": "Ask Mona how the thief got in; the carpenter's note can answer her.",
+   "e:letter": "Mona had asked the guild to take away Hatem's licence a week before."
+  }
+ },
+ "proverb": {
+  "ar": "ضربني وبكى وسبقني واشتكى",
+  "en": "He struck me, wept, and lodged his claim ahead of mine.",
+  "note": "An Egyptian Arabic folk proverb. Ahram Online's 'Proverb of the day' (1 Oct 2015, drawn from Al-Ahram Center's 'Egyptian Proverbs', 1986) says it is used by someone defending himself against false accusations, and that it fits family squabbles and neighbourhood disputes. The Arabic Comprehensive Dictionary (arabicterminology.com) lists it under colloquial proverbs, glosses it as said of one who complains while being the aggressor, and notes that al-Ibshihi records an older version in al-Mustatraf. No other origin story is used.",
+  "sources": [
+   "https://english.ahram.org.eg/NewsContentP/32/151800/Folk/Proverb-of-the-day-He-is-the-first-to-hit-somebody.aspx",
+   "https://www.arabicterminology.com/content/%D8%B6%D9%8E%D8%B1%D9%8E%D8%A8%D9%92-%D9%88%D9%90%D8%A8%D9%8E%D9%83%D9%8E%D9%89-%D9%88%D9%90%D8%B3%D9%8E%D8%A8%D9%8E%D9%82%D9%92-%D9%88%D9%90%D8%A7%D8%B4%D9%92%D8%AA%D9%8E%D9%83%D9%8E%D9%89"
+  ]
+ },
+ "explanation": "The person who reaches the watch house first and names the villain is not always the victim. Here the accuser's own story fails against a door that was forced from the inside and a ferry stub that puts her back on the market side at night. The accused has an hourly signed alibi, which is why the quarrel alone could not convict him."
+}
