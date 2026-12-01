@@ -1,0 +1,107 @@
+:root {
+  --bg: #fdf8ef;
+  --panel: #ffffff;
+  --ink: #23272f;
+  --muted: #5c6470;
+  --line: #e6ddcb;
+  --accent: #0d6e5f;
+  --accent-ink: #ffffff;
+  --gold: #b8892d;
+  --danger: #b23b2e;
+  --good: #1d7a3a;
+  --seal: #8a5a00;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181d;
+    --panel: #1f232b;
+    --ink: #e8e6e1;
+    --muted: #a8b0bc;
+    --line: #333a45;
+    --accent: #2fae9b;
+    --accent-ink: #08212c;
+    --gold: #d9a94a;
+    --danger: #e06c5b;
+    --good: #4cc27e;
+    --seal: #e0a73f;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+#root { max-width: 640px; margin: 0 auto; padding: 16px 14px 32px; }
+h1 { font-size: 1.5rem; margin: 4px 0 2px; }
+h2 { font-size: 1.15rem; margin: 20px 0 8px; }
+p { margin: 6px 0; }
+.muted { color: var(--muted); font-size: 0.9rem; }
+.tag {
+  display: inline-block; font-size: 0.72rem; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold);
+  border-radius: 999px; padding: 2px 10px; margin-bottom: 6px;
+}
+.card {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: 14px; padding: 14px 16px; margin: 10px 0;
+}
+.evidence {
+  cursor: pointer; user-select: none; position: relative;
+  transition: transform 0.15s ease;
+}
+.evidence:hover { transform: translateY(-1px); }
+.evidence .ev-body { display: none; margin-top: 8px; }
+.evidence.open .ev-body { display: block; }
+.evidence .ev-hint { color: var(--muted); font-size: 0.8rem; }
+button {
+  font: inherit; cursor: pointer; border-radius: 12px;
+  border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+  padding: 10px 14px;
+}
+button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.option {
+  display: block; width: 100%; text-align: left; margin: 8px 0;
+  border-width: 2px; font-weight: 500;
+}
+.option[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--panel)); }
+.option.correct { border-color: var(--good); }
+.option.wrong { border-color: var(--danger); }
+.option:disabled { cursor: default; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.chip { border-radius: 999px; padding: 6px 14px; font-size: 0.9rem; }
+.chip[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--panel)); }
+.primary {
+  background: var(--accent); color: var(--accent-ink); border: none;
+  font-weight: 600; padding: 12px 18px; width: 100%; margin-top: 10px;
+}
+.primary:disabled { opacity: 0.5; cursor: not-allowed; }
+.stamp {
+  display: inline-block; font-weight: 800; letter-spacing: 0.08em;
+  border: 3px solid currentColor; border-radius: 8px; padding: 4px 14px;
+  transform: rotate(-4deg); margin: 8px 0;
+}
+.stamp.good { color: var(--good); }
+.stamp.bad { color: var(--danger); }
+.bar-row { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+.bar-label { flex: 0 0 44%; font-size: 0.85rem; overflow: hidden; text-overflow: ellipsis; }
+.bar-track { flex: 1; background: var(--line); border-radius: 6px; height: 14px; overflow: hidden; }
+.bar-fill { height: 100%; background: var(--accent); border-radius: 6px; transition: width 0.6s ease; }
+.bar-fill.answer { background: var(--gold); }
+.bar-pct { flex: 0 0 44px; text-align: right; font-size: 0.85rem; color: var(--muted); }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.gavel { display: inline-block; }
+@keyframes bang { 0% { transform: rotate(0);} 30% { transform: rotate(-28deg);} 60% { transform: rotate(6deg);} 100% { transform: rotate(0);} }
+.gavel.bang { animation: bang 0.7s ease; }
+@media (prefers-reduced-motion: reduce) {
+  .gavel.bang { animation: none; }
+  .bar-fill { transition: none; }
+  .evidence { transition: none; }
+}
+.arch-row { display: flex; justify-content: space-between; gap: 8px; width: 100%; text-align: left; margin: 6px 0; }
+.arch-row .d { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+.count { font-variant-numeric: tabular-nums; color: var(--gold); font-weight: 700; }
+.src { font-size: 0.8rem; color: var(--muted); margin: 2px 0; }
