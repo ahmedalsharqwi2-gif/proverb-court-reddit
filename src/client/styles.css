@@ -374,3 +374,17 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 @keyframes breathe { 0%,100% { transform: translateX(-50%) scale(1); } 50% { transform: translateX(-50%) scale(1.012); } }
 @media (prefers-reduced-motion: reduce) { .enc-char { animation: none; } }
 .enc-stage { height: 340px; }
+
+.desk { position: relative; padding: 14px 8px 10px; border-radius: 14px; border: 3px solid #5b3a1e; background: repeating-linear-gradient(95deg, #7a4f2a 0 14px, #70472a 14px 15px, #82552f 15px 30px); box-shadow: inset 0 0 40px rgba(0,0,0,.45); }
+.desk-grid { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 10px; z-index: 1; }
+.desk-strings { position: absolute; left: 0; top: 0; z-index: 2; pointer-events: none; overflow: visible; }
+.string { fill: none; stroke: #d62b2b; stroke-width: 3; stroke-linecap: round; filter: drop-shadow(0 2px 1px rgba(0,0,0,.5)); stroke-dasharray: 600; stroke-dashoffset: 600; animation: drawstring .7s ease-out forwards; }
+.note-pick.pin { position: relative; padding: 0; transform: rotate(var(--tilt)); background: none; border: 0; text-align: left; cursor: pointer; }
+.note-pick.pin::before { content: ''; position: absolute; left: 50%; top: -6px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ff8a8a, #b01818); box-shadow: 0 2px 3px rgba(0,0,0,.5); z-index: 3; }
+.note-pick.pin .note { background: #f6e7c1; color: #3d2a14; border: 0; border-radius: 4px; padding: 14px 10px 10px; min-height: 96px; box-shadow: 0 3px 8px rgba(0,0,0,.45); }
+.note-pick.pin .note p { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin: 4px 0 0; font-size: 12.5px; }
+.note-pick.pin .note strong, .note-pick.pin .note .note-who { color: #5b1230; font-size: 12px; }
+.note-pick.pin.sel .note { outline: 3px solid #f2b431; }
+@keyframes drawstring { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .string { animation: none; stroke-dashoffset: 0; } }
+.note-pick.pin .note { position: relative; } .note-pick.pin .badge { position: absolute; right: 6px; bottom: 6px; font-size: 10px; }

@@ -262,19 +262,28 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     if (!sess.notebook.length) { box.append(el('p', 'muted center', 'Nothing yet. Question someone or inspect an object.')); return box; }
     if (api.perk === 'investigator') { const by: Record<string, number> = {}; sess.notebook.forEach((e) => { by[e.who] = (by[e.who] ?? 0) + 1; }); box.append(el('p', 'perk', 'Investigator: ' + Object.entries(by).map(([k, v]) => `${k} ${v}`).join('  |  '))); }
     box.append(el('p', 'muted center', 'Spot a clash? Tap two entries that cannot both be true, then add the pair. You may cite up to two.'));
-    sess.notebook.forEach((e) => {
+    const desk = el('div', 'desk'); const grid = el('div', 'desk-grid'); desk.append(grid);
+    const svgNS = 'http://www.w3.org/2000/svg'; const strings = document.createElementNS(svgNS, 'svg'); strings.setAttribute('class', 'desk-strings'); strings.setAttribute('aria-hidden', 'true'); desk.append(strings);
+    sess.notebook.forEach((e, i) => {
       const c = entryCard(e); const sel = pickA === e.ref || clashes.some((p) => p.includes(e.ref));
-      const b = el('button', 'note-pick' + (sel ? ' sel' : '')); b.append(c);
-      b.setAttribute('aria-pressed', String(sel)); if (sel) c.prepend(el('span', 'badge', pickA === e.ref ? 'Picked' : 'In a clash'));
+      const b = el('button', 'note-pick pin' + (sel ? ' sel' : '')); b.dataset.ref = e.ref; b.style.setProperty('--tilt', `${((i * 37) % 7) - 3}deg`); b.append(c);
+      b.setAttribute('aria-pressed', String(sel)); b.setAttribute('aria-label', `${e.who}: ${e.label}`); if (sel) c.prepend(el('span', 'badge', pickA === e.ref ? 'Picked' : 'In a clash'));
       b.addEventListener('click', () => {
         if (pickA === null) pickA = e.ref;
         else if (pickA === e.ref) pickA = null;
-        else if (clashes.length < m.maxContradictions && !clashes.some((p) => p.includes(pickA!) && p.includes(e.ref))) { clashes.push([pickA, e.ref]); pickA = null; }
-        else { note = 'You can cite at most two clashes.'; pickA = null; }
+        else if (clashes.length < m.maxContradictions && !clashes.some((p) => p.includes(pickA!) && p.includes(e.ref))) { clashes.push([pickA, e.ref]); pickA = null; play('paper'); }
+        else { note = `You can cite at most ${m.maxContradictions} clashes.`; pickA = null; }
         render();
       });
-      box.append(b);
+      grid.append(b);
     });
+    box.append(desk);
+    const drawStrings = (): void => {
+      const r = desk.getBoundingClientRect(); strings.setAttribute('viewBox', `0 0 ${r.width} ${r.height}`); strings.setAttribute('width', String(r.width)); strings.setAttribute('height', String(r.height));
+      const pt = (ref: Ref): [number, number] | null => { const n = grid.querySelector(`[data-ref="${ref}"]`) as HTMLElement | null; if (!n) return null; const q = n.getBoundingClientRect(); return [q.left - r.left + q.width / 2, q.top - r.top + 10]; };
+      clashes.forEach(([x, y]) => { const A = pt(x), B = pt(y); if (!A || !B) return; const l = document.createElementNS(svgNS, 'path'); const midY = Math.max(A[1], B[1]) + 26; l.setAttribute('d', `M${A[0]} ${A[1]} Q${(A[0] + B[0]) / 2} ${midY} ${B[0]} ${B[1]}`); l.setAttribute('class', 'string'); strings.append(l); });
+    };
+    requestAnimationFrame(() => requestAnimationFrame(drawStrings));
     if (clashes.length) {
       const l = el('div', 'clash-list'); l.append(el('strong', null, `Clashes you will cite (${clashes.length}/${m.maxContradictions})`));
       clashes.forEach((p, i) => { const r = el('div', 'clash'); r.append(el('span', null, `${labelOf(p[0])}  vs  ${labelOf(p[1])}`)); const x = el('button', 'link', 'Remove'); x.addEventListener('click', () => { clashes.splice(i, 1); render(); }); r.append(x); l.append(r); });
