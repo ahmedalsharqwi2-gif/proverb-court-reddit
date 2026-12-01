@@ -1,5 +1,6 @@
 // Simulation (synthetic players on the local fake Redis, NOT real Reddit). Run against tools/devserver.ts.
 import { MYSTERIES } from '../src/server/mystery/registry.ts';
+import { proceduralCase } from '../src/server/mystery/procedural.ts';
 const B = 'http://localhost:8765';
 const call = async (u: string, path: string, body?: unknown) => {
   const r = await fetch(B + path, { method: body ? 'POST' : 'GET', headers: { 'x-dev-user': u, 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
@@ -13,7 +14,7 @@ for (const u of users) { const s = await call(u, '/api/personal/state'); first[u
 ok(new Set(Object.values(first)).size >= 2, 'players get different first cases: ' + JSON.stringify(first));
 // play: ann perfect, bo wrong on purpose, cy asks nothing and guesses
 const solve = async (u: string, mode: 'perfect' | 'wrong') => {
-  const st = (await call(u, '/api/personal/state')).j; const mc = MYSTERIES.find((m) => m.id === st.mystery.id)!;
+  const st = (await call(u, '/api/personal/state')).j; const mc = (MYSTERIES.find((m) => m.id === st.mystery.id) ?? proceduralCase(st.mystery.id))!;
   const refs = mc.solution.decisive;
   for (const r of refs) await call(u, r.startsWith('q:') ? '/api/personal/ask' : '/api/personal/inspect', { id: r.slice(2) });
   const wrong = mc.verdicts.find((v) => v.id !== mc.solution.verdictId)!.id;
