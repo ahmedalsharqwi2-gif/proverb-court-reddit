@@ -1,0 +1,240 @@
+{
+ "id": "mystery-098",
+ "title": "The Deposit in the Grain Office",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the port and the events are invented. Only the proverb is real folklore.",
+ "setting": "Marsa Zaytun, a made-up grain port with a brokerage office, a night gate and an old brass weighing scale",
+ "intro": "On Monday evening the buyer Aziza paid nine hundred pounds as a deposit into the strongbox at the Marsa Zaytun grain brokerage. On Tuesday morning the strongbox was empty. The lock was not forced. The owner wants to know who emptied it. Four people were close to the office that night. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "fathy",
+   "name": "Fathy",
+   "role": "The brokerage clerk",
+   "blurb": "Keeps the office ledger and the strongbox key. Was on duty a year ago when the office was last robbed."
+  },
+  {
+   "id": "aziza",
+   "name": "Aziza",
+   "role": "The grain buyer",
+   "blurb": "Paid the deposit on Monday evening and is staying at the port inn."
+  },
+  {
+   "id": "mahmoud",
+   "name": "Mahmoud",
+   "role": "The cart driver",
+   "blurb": "Brought Aziza's grain sacks to the port and sleeps in the stable by his horse."
+  },
+  {
+   "id": "rim",
+   "name": "Rim",
+   "role": "The bookkeeper",
+   "blurb": "Does the brokerage accounts by day and teaches a night class in bookkeeping."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "gate",
+   "title": "The night gate pass book",
+   "kind": "register",
+   "glance": "The page of the port's night gate for Monday evening.",
+   "detail": "The gate keeper stamped the brokerage clerk's badge, the only one issued to the office, in at ten past nine at night and out at twenty to ten. His note says the clerk said he had left his spectacles."
+  },
+  {
+   "id": "seal",
+   "title": "The strongbox lid seal",
+   "kind": "object",
+   "glance": "A strip of wax over the strongbox lid hinge.",
+   "detail": "The wax was cut and pressed again with the office's seal ring, which is kept on the clerk's chain and nowhere else. The fresh press is slightly crooked and overlaps the old one by half a finger. The lock itself is clean and unscratched."
+  },
+  {
+   "id": "old-report",
+   "title": "Last year's robbery report",
+   "kind": "document",
+   "glance": "A report from the previous year in the brokerage file.",
+   "detail": "Last year, one night, a week's takings were stolen from an unlocked cash drawer. The clerk on duty was told by the owner that he should have hidden the money and was docked a month's wages. The thief was never found."
+  },
+  {
+   "id": "inn",
+   "title": "The port inn's night book",
+   "kind": "register",
+   "glance": "The inn keeper's night book.",
+   "detail": "Aziza is signed in at seven on Monday, at dinner in the hall until half past nine with a table of grain traders, and her room key is hung on its hook after ten. Three traders signed beside her name."
+  },
+  {
+   "id": "stable",
+   "title": "The stable night log",
+   "kind": "register",
+   "glance": "The stable master's night log.",
+   "detail": "Mahmoud signed his horse in at six on Monday and his own sleeping place at seven. The stable master's boy slept beside him and signed at dawn that the cart driver never left."
+  },
+  {
+   "id": "class",
+   "title": "The night class register",
+   "kind": "register",
+   "glance": "The register of the bookkeeping evening class.",
+   "detail": "Twenty-two students signed the class register for Monday, which ran from seven to ten at the schoolhouse in the lower town. Rim taught the whole class and signed the register at the end."
+  }
+ ],
+ "questions": [
+  {
+   "id": "fathy-box",
+   "characterId": "fathy",
+   "text": "Did you open the strongbox after closing?",
+   "answer": "Never. I locked it at six with the seal on the hinge, put the key on my chain and went home. A thief must have got at it."
+  },
+  {
+   "id": "fathy-night",
+   "characterId": "fathy",
+   "text": "Where were you on Monday night?",
+   "answer": "At home from half past six, and I did not go back until seven the next morning."
+  },
+  {
+   "id": "fathy-last",
+   "characterId": "fathy",
+   "text": "Have you had trouble here before?",
+   "answer": "Last year the office lost a week's takings. I would never let that happen twice."
+  },
+  {
+   "id": "aziza-where",
+   "characterId": "aziza",
+   "text": "Where were you that evening?",
+   "answer": "At the inn, at dinner with other traders until half past nine, then asleep."
+  },
+  {
+   "id": "aziza-pay",
+   "characterId": "aziza",
+   "text": "How did you pay?",
+   "answer": "Nine hundred pounds in notes, handed to the clerk, who put them in the strongbox in my sight."
+  },
+  {
+   "id": "aziza-gain",
+   "characterId": "aziza",
+   "text": "What do you gain?",
+   "answer": "Nothing. I need the grain, and now I must pay again."
+  },
+  {
+   "id": "mahmoud-where",
+   "characterId": "mahmoud",
+   "text": "Where were you that night?",
+   "answer": "In the stable with my horse. The stable boy sleeps beside me."
+  },
+  {
+   "id": "mahmoud-box",
+   "characterId": "mahmoud",
+   "text": "Have you ever been in the office?",
+   "answer": "Only to deliver the weigh slip. Never past the front desk."
+  },
+  {
+   "id": "mahmoud-pay",
+   "characterId": "mahmoud",
+   "text": "Do you get paid from the strongbox?",
+   "answer": "On Fridays, from the clerk's hand."
+  },
+  {
+   "id": "rim-where",
+   "characterId": "rim",
+   "text": "Where were you that night?",
+   "answer": "Teaching my class from seven until ten. Twenty-two students sat in front of me."
+  },
+  {
+   "id": "rim-key",
+   "characterId": "rim",
+   "text": "Do you have a key to the strongbox?",
+   "answer": "No. The clerk keeps the key and the seal. I only see the books."
+  },
+  {
+   "id": "rim-seal",
+   "characterId": "rim",
+   "text": "Whose job is the seal?",
+   "answer": "The clerk presses it every evening. I have never touched the ring."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "fathy",
+   "text": "Fathy took the deposit out of the strongbox himself"
+  },
+  {
+   "id": "aziza",
+   "text": "Aziza took the deposit back"
+  },
+  {
+   "id": "mahmoud",
+   "text": "Mahmoud broke into the office for the deposit"
+  },
+  {
+   "id": "rim",
+   "text": "Rim took the deposit through her access to the books"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-seal",
+   "text": "The clerk says he never opened the box after closing and was home from half past six, but the gate book has his badge in at ten past nine and the wax seal was cut and pressed again with his ring."
+  },
+  {
+   "id": "r-buyer",
+   "text": "The buyer is the only one who profits from not paying twice."
+  },
+  {
+   "id": "r-driver",
+   "text": "The cart driver was nearest to the office and had the least to lose."
+  },
+  {
+   "id": "r-books",
+   "text": "The bookkeeper sees every number, so she is the one who knew what was in the box."
+  }
+ ],
+ "solution": {
+  "verdictId": "fathy",
+  "reasonId": "r-seal",
+  "decisive": [
+   "e:gate",
+   "e:seal",
+   "q:fathy-night"
+  ],
+  "contradictions": [
+   {
+    "id": "c-night",
+    "summary": "Fathy says he was home from half past six and did not return until seven next morning, but the gate keeper stamped his badge in at ten past nine at night and out at twenty to ten.",
+    "pairs": [
+     [
+      "q:fathy-night",
+      "e:gate"
+     ]
+    ]
+   },
+   {
+    "id": "c-box",
+    "summary": "Fathy says he never opened the strongbox after closing, but the wax seal over the lid was cut and pressed again with the seal ring that hangs on his chain alone, with the lock untouched.",
+    "pairs": [
+     [
+      "q:fathy-box",
+      "e:seal"
+     ]
+    ]
+   }
+  ],
+  "truth": "Fathy had been docked a month's wages last year for leaving money where a thief could reach it. That evening he watched nine hundred pounds go into a box in an office with a night gate and one old lock, and he could not rest. He went back at ten past nine, opened the box with his key, cut the seal and moved the notes to a hollow in the base of the old brass scale, meaning to bring them back before anyone noticed. Then he pressed the seal again, crookedly, and left. In the morning the box was found empty and he said nothing about the scale. Aziza was at dinner with three traders, Mahmoud slept beside the stable boy and Rim taught twenty-two students.",
+  "missed": {
+   "e:gate": "The night gate book has the clerk's badge in at ten past nine.",
+   "e:seal": "The wax seal was cut and pressed again with the clerk's ring.",
+   "q:fathy-night": "Ask the clerk where he was that night; the gate book can answer him.",
+   "q:fathy-box": "Ask the clerk whether he opened the box; the seal can answer him.",
+   "e:old-report": "Last year the clerk was docked a month's wages after a robbery."
+  }
+ },
+ "proverb": {
+  "ar": "اللي اتلسع من الشوربة ينفخ في الزبادي",
+  "en": "He who was scalded by the soup blows on the yoghurt.",
+  "note": "An Egyptian Arabic folk proverb. Ahram Online's 'Proverb of the day' (10 Mar 2015) gives the translation 'He who got his tongue burned on hot soup, blows into the yoghurt' and notes it is the Egyptian counterpart of 'once bitten twice shy'. Arabic Wikiquote's page of Egyptian proverbs (أمثال مصرية) lists it with the meaning that whoever's tongue has been scalded by hot soup is afraid even to eat cold yoghurt. Neither page gives an origin story and none is claimed here.",
+  "sources": [
+   "https://english.ahram.org.eg/NewsContent/32/98/124861/Heritage/Folk-Arts/Proverb-of-the-day-.aspx",
+   "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+  ]
+ },
+ "explanation": "Nobody stole anything in the usual sense. A man who had once been blamed for a loss became so afraid of another that he moved the money himself, and then could not say so. The solution rests on his own two claims, that he was home and that he never opened the box, against a gate stamp and a re-pressed seal. The other three each have a signed record of being elsewhere."
+}

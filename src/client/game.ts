@@ -1,4 +1,5 @@
 import './styles.css';
+import './share.css';
 import { openHub } from './mystery';
 import { CASES } from '../shared/content';
 import { caseForDay, utcMidnight, DAY_MS } from '../shared/rotation';

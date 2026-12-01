@@ -2,6 +2,7 @@
 import { ACHIEVEMENTS } from '../shared/progress';
 import { hootImg, portraitImg, portraitsFor, propImg } from './art';
 void 0;
+import { openShareCard } from './share';
 import { play, setMuted, isMuted, setAmbient, ambientOn, unlock } from './audio';
 import type {
   AskApi, HubApi, MysteryApi, MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, VerdictApi,
@@ -273,6 +274,9 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       if (c.top.length) { cm.append(el('h4', null, 'Top scores')); c.top.forEach((x, i) => cm.append(el('div', 'lb', `${i + 1}. u/${x.user}  ${x.score}`))); }
       root.append(cm);
     }
+    const shareBtn = el('button', 'ghost', 'Share result (no spoilers)');
+    shareBtn.addEventListener('click', () => { const n = Number(/(\d+)$/.exec(m.id)?.[1] ?? 0); openShareCard({ el, root, onExit: () => render() }, { mode: 'perk' in api ? 'personal' : 'ranked', caseNumber: n || 1, score: rv.breakdown.total, verdictCorrect: rv.verdictCorrect, questionsUsed: m.questionBudget - sess.questionsLeft, questionBudget: m.questionBudget }); });
+    root.append(shareBtn);
     const ex = el('button', 'cta', 'Back to the courthouse'); ex.addEventListener('click', onBack); const w = el('div', 'foot'); w.append(ex); root.append(w);
   }
 

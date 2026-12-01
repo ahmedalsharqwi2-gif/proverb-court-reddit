@@ -1,0 +1,240 @@
+{
+ "id": "mystery-099",
+ "title": "The Seed Fund of Tell Bashir",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Tell Bashir, a made-up farming village whose cooperative keeps a seed fund and a written rule for spending it",
+ "intro": "The Tell Bashir farming cooperative spent six hundred pounds of its seed fund on a lot of cotton seed that barely sprouted. The cooperative's written rule says seed may only be bought from a dealer on the guild's approved list, and every purchase needs the countersignature of the cooperative's agronomist. The purchase order carries both. Somebody got round the rule. Four people were involved. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "tamer",
+   "name": "Tamer",
+   "role": "The young treasurer",
+   "blurb": "Took over the fund in spring. Signs the withdrawals and the purchase orders."
+  },
+  {
+   "id": "wagdy",
+   "name": "Wagdy",
+   "role": "The cooperative's agronomist",
+   "blurb": "Has advised the village for thirty years. His countersignature is required on every seed order."
+  },
+  {
+   "id": "amal",
+   "name": "Amal",
+   "role": "The seed dealer",
+   "blurb": "Sold the cotton seed. Runs a stall at the weekly market."
+  },
+  {
+   "id": "nermin",
+   "name": "Nermin",
+   "role": "The cooperative secretary",
+   "blurb": "Keeps the minute book and the list of approved dealers."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "clinic",
+   "title": "The city clinic slip",
+   "kind": "receipt",
+   "glance": "A stamped slip from a clinic in the provincial city.",
+   "detail": "Wagdy was admitted for a day procedure on the third of the month, the day the purchase order is dated, and kept in the ward until the next morning. The clinic stamps the admission and the discharge. The city is three hours from the village."
+  },
+  {
+   "id": "guild-list",
+   "title": "The guild's approved dealer list",
+   "kind": "document",
+   "glance": "The current list of dealers approved by the cotton guild, kept in the cooperative's file.",
+   "detail": "Seven dealers are listed, with licence numbers. Amal's name is not among them. A note next to the list says dealers outside it sell seed without the guild's germination test."
+  },
+  {
+   "id": "invoice",
+   "title": "Amal's invoice",
+   "kind": "receipt",
+   "glance": "The invoice for the cotton seed lot.",
+   "detail": "The invoice says plainly in Amal's hand: 'untreated lot, not guild tested, no germination guarantee, sold as is, price reduced.' It was signed by the buyer on receipt."
+  },
+  {
+   "id": "minutes",
+   "title": "The cooperative's minute book",
+   "kind": "register",
+   "glance": "The minute book page for the spring meeting.",
+   "detail": "The meeting voted that seed be bought only from the approved list and only with the agronomist's countersignature, after the thirty years of advice they had relied on. Nermin recorded it and read the rule aloud. Everyone present, including the young treasurer, raised a hand."
+  },
+  {
+   "id": "bank",
+   "title": "The bank withdrawal slip",
+   "kind": "document",
+   "glance": "A withdrawal slip held by the bank.",
+   "detail": "Six hundred pounds withdrawn on the second of the month by the holder of the fund's passbook, in person, identity checked by the teller. The cooperative's secretary's name is not on any signature card for the fund."
+  },
+  {
+   "id": "test",
+   "title": "The agriculture office germination test",
+   "kind": "document",
+   "glance": "A one-page lab note.",
+   "detail": "A sample of the lot tested at the agriculture office: twelve in a hundred seeds sprouted. The office says a guild-tested lot would carry a certificate of at least eighty."
+  }
+ ],
+ "questions": [
+  {
+   "id": "tamer-sign",
+   "characterId": "tamer",
+   "text": "Did the agronomist countersign the order?",
+   "answer": "Yes, on the third, in front of me. I would not buy seed without his word. The order carries his name."
+  },
+  {
+   "id": "tamer-dealer",
+   "characterId": "tamer",
+   "text": "How did you choose the dealer?",
+   "answer": "From the guild's approved list. Of course. I followed the rule."
+  },
+  {
+   "id": "tamer-why",
+   "characterId": "tamer",
+   "text": "Why that lot?",
+   "answer": "It was cheap and the season was running out."
+  },
+  {
+   "id": "wagdy-sign",
+   "characterId": "wagdy",
+   "text": "Did you countersign the seed order?",
+   "answer": "I countersign what I see. I would remember a cotton order from an outside dealer."
+  },
+  {
+   "id": "wagdy-where",
+   "characterId": "wagdy",
+   "text": "Where were you on the third?",
+   "answer": "In the city, at a clinic. I was away until the next morning."
+  },
+  {
+   "id": "wagdy-rule",
+   "characterId": "wagdy",
+   "text": "Why the countersign rule?",
+   "answer": "Because young hands buy cheap and learn dear. I have watched it for thirty years."
+  },
+  {
+   "id": "amal-sale",
+   "characterId": "amal",
+   "text": "What did you sell?",
+   "answer": "A cotton seed lot, untreated, no guild test. I wrote that on the invoice."
+  },
+  {
+   "id": "amal-list",
+   "characterId": "amal",
+   "text": "Are you on the guild's list?",
+   "answer": "No. I am a market stall, not a guild dealer. I told the buyer so."
+  },
+  {
+   "id": "amal-who",
+   "characterId": "amal",
+   "text": "Who bought from you?",
+   "answer": "The cooperative's treasurer, in person, with cash from the bank."
+  },
+  {
+   "id": "nermin-rule",
+   "characterId": "nermin",
+   "text": "What is the rule?",
+   "answer": "Approved dealers only, and the agronomist's countersign. I read it aloud at the spring meeting."
+  },
+  {
+   "id": "nermin-list",
+   "characterId": "nermin",
+   "text": "Who keeps the list?",
+   "answer": "I do. It is in the cooperative's file and anyone can check it."
+  },
+  {
+   "id": "nermin-bank",
+   "characterId": "nermin",
+   "text": "Do you handle the fund's money?",
+   "answer": "No. The treasurer holds the passbook. I only keep the minutes."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "tamer",
+   "text": "Tamer broke the rule and signed the order with the agronomist's name"
+  },
+  {
+   "id": "wagdy",
+   "text": "Wagdy countersigned the order and approved the bad seed"
+  },
+  {
+   "id": "amal",
+   "text": "Amal sold the seed under false pretences"
+  },
+  {
+   "id": "nermin",
+   "text": "Nermin let the order through despite the rule"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-clinic",
+   "text": "The agronomist was in a city clinic on the day he supposedly countersigned, and the dealer was never on the guild's list, though the treasurer swore both that the countersignature was given and that he chose from the list."
+  },
+  {
+   "id": "r-agronomist",
+   "text": "The countersignature is the agronomist's, so the agronomist approved it."
+  },
+  {
+   "id": "r-dealer",
+   "text": "The dealer sold bad seed, so the dealer cheated the cooperative."
+  },
+  {
+   "id": "r-secretary",
+   "text": "The secretary keeps the list and the minutes, so she is responsible for the lapse."
+  }
+ ],
+ "solution": {
+  "verdictId": "tamer",
+  "reasonId": "r-clinic",
+  "decisive": [
+   "e:clinic",
+   "e:guild-list",
+   "q:tamer-sign"
+  ],
+  "contradictions": [
+   {
+    "id": "c-sign",
+    "summary": "Tamer says the agronomist countersigned the order on the third in front of him, but the city clinic's stamped slip has Wagdy admitted that day and kept until the next morning, three hours away.",
+    "pairs": [
+     [
+      "q:tamer-sign",
+      "e:clinic"
+     ]
+    ]
+   },
+   {
+    "id": "c-list",
+    "summary": "Tamer says he chose the dealer from the guild's approved list, but Amal is not on the list, and the guild notes that dealers outside it sell untested seed.",
+    "pairs": [
+     [
+      "q:tamer-dealer",
+      "e:guild-list"
+     ]
+    ]
+   }
+  ],
+  "truth": "Tamer was new and had no one to ask. The agronomist was at the clinic when the season's deadline loomed, and the treasurer found a stall dealer with a cheap lot. Rather than wait or ask for advice, he wrote the order himself, added the agronomist's name to the countersign line and paid in person at the bank. He told himself the seed was probably fine. Amal wrote on her invoice that the lot was untested and told him she was not on the list. Nermin read the rule aloud at the meeting and holds no signature card for the fund. Wagdy was in a clinic bed that day.",
+  "missed": {
+   "e:clinic": "The agronomist was in a city clinic on the day of the countersignature.",
+   "e:guild-list": "The dealer is not on the guild's approved list.",
+   "q:tamer-sign": "Ask the treasurer whether the agronomist countersigned; the clinic slip can answer him.",
+   "q:tamer-dealer": "Ask the treasurer how he chose the dealer; the guild's list can answer him.",
+   "e:invoice": "The dealer wrote on the invoice that the lot was untested."
+  }
+ },
+ "proverb": {
+  "ar": "اللي مالوش كبير يشتري له كبير",
+  "en": "He who has no senior should find himself one.",
+  "note": "An Egyptian Arabic folk proverb. Nahwalhadaf (series 'Ala ra'y al-mathal') calls it an Egyptian popular proverb that urges everyone to have someone more experienced as a reference for advice, assessment and decisions, and argues that experience earned over time cannot be replaced. Bab Masr (18 Dec 2018) records the saying as used for decades by people of Dishna in Qena governorate, quoting a 65-year-old worker who says it stresses having an adviser or guide. Arabic Wikiquote's list of Egyptian proverbs also carries it. No origin story is claimed.",
+  "sources": [
+   "https://www.nahwalhadaf.com/170/12748/%D8%A7%D9%84%D9%84%D9%8A-%D9%85%D8%A7%D9%84%D9%88%D8%B4-%D9%83%D8%A8%D9%8A%D8%B1-%D9%8A%D8%B4%D8%AA%D8%B1%D9%8A-%D9%84%D9%87-%D9%83%D8%A8%D9%8A%D8%B1--/",
+   "https://babmsr.com/%D9%85%D9%82%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%91%D9%8E%D9%90%D9%84%D9%8A-%D9%85%D9%84%D9%88%D8%B4-%D9%83%D8%A8%D9%8A%D8%B1-%D9%8A%D8%B4%D8%AA%D8%B1%D9%8A%D9%84/"
+  ]
+ },
+ "explanation": "The loss was not greed. A young treasurer with no one to ask used a signature he had no right to use, and said he had followed a rule he had skipped. The solution rests on two of his claims, the countersignature and the dealer list, against a clinic stamp and a licence list. Amal disclosed everything on her invoice, and the rule was plain in the minutes."
+}
