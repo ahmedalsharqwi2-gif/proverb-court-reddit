@@ -41,3 +41,27 @@ blocked on an external step; date = when the evidence was produced.
   printed Taymur collection; this is stated in each affected case's sources.
 - Weather-lore proverbs are folklore. The app says so in every explanation; it
   never presents a proverb as a verified forecast.
+
+## V4 "immersive adventure" status (updated 2026-12-02, local evidence only)
+
+Everything here was verified locally: unit tests (`npm run test:unit`, 55 pass / 0 fail at commit 7627fbc),
+`tsc --noEmit`, `vite build`, the synthetic multi-player simulation (`tools/sim-personal.ts`, fake Redis, not real
+Reddit) and headless-Chrome renders at 390x844 (mock mode). Nothing from V4 is deployed or tested on real Reddit.
+Version 0.0.4 is on r/proverb_verdict_dev only; r/DailyVerdict is still on 0.0.3.
+
+| V4 item | Status | Evidence / honest note |
+|---|---|---|
+| Illustrated city map as the hub, travel, locked districts under gates/fog, real progress | DONE locally | Map hub with "Today's case" pin, 0.75 s zoom travel, fogged districts read from personal progress (commit 4cdfda1, adbcdac). Renders in `/downloads/v3` (not committed). |
+| Vertical slice: shop scene, hotspots, hints, accessible list, witness encounters, notebook, verdict, unlock card | DONE locally for ONE case (mystery-001) | Only mystery-001 has a scene file (`art/scenes/mystery-001.json`) and large witness sprites. Every other case uses the list/grid view with portraits. |
+| Other scenes (marketplace, inn, harbor, archive, courtyard, workshop) | NOT BUILT | Muse backdrops (market, inn, harbor, court) are used only as case-intro banners (2830009), not as hotspot scenes. |
+| Personal world: per-player state, persistence, per-player generated cases | DONE locally | `src/shared/world.ts`, `src/server/routes/personal.ts`; `tools/sim-personal.ts` ALL PASSED: refresh keeps the same case, players get different first cases, no repeat of finished cases, no ranked XP leakage, reconnect returns an identical world. |
+| Generated cases: truth first, validated for solvability | DONE locally | 5 templates; `tools/test-procedural.ts` PASS (180 cases); the registry test checks every hand-written case for solvability, leaks and a 100-point optimal path. |
+| Branching story paths, recurring characters, persistent narrative consequences, side quests, courtroom customization | NOT BUILT | `PlayerWorld.flags` exists but nothing reads or writes it. Today two players differ in case order, difficulty tier, specialization perk and map progress, not in story. Do not describe it as branching. |
+| Two independent profiles with meaningfully different adventures | PARTIAL | Isolation and different case sequences are verified (synthetic). Story-level difference is not built (row above). Real-Reddit two-account test not done: needs a second Reddit login. |
+| Mobile corrections | PARTIAL, DONE locally | Header, sound button, chips, stepper, desk background, varied case backdrops, 112 px witness portraits (2830009). Not re-audited on a real phone. |
+| Environmental animation | PARTIAL | CSS only: Ken Burns on stage backdrops, lamp light pulse, fog drift, pin pulse, Hoot breathing/blink, gavel/stamp/door transitions. No moving curtains, birds, harbor water or market activity. |
+| Content: hand-written cases with sources | DONE locally, 113 cases | Provenance in `docs/provenance/`. Each proverb source was re-fetched; dead links were replaced (132, 133, 137, 138) or dropped (124 second source). Skipped as duplicates: 123/125 (Slovenian, Ukrainian), 130 first draft, 123 Georgian. |
+| First-time onboarding and info panels | DONE locally | 797b57e; seen-flag `dv-onboarded-v1`. |
+| Performance: first personal state call | DONE locally | 5.2 s to about 10 ms (1612ba3). Real Reddit latency not measured. |
+| Real-Reddit playtest of V4 | PENDING | No deploy authorized. |
+| Recorded gameplay video | PENDING | Handled by a separate harness agent. |
