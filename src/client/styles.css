@@ -429,3 +429,9 @@ details.info p { margin: 8px 0 0; }
 .onb .vdot.on { background: #f2b431; color: #3d0f22; }
 .onb .ghost { color: #6b1d3a; border: 2px solid #b9893a; background: transparent; margin-top: 10px; min-height: 44px; padding: 0 22px; border-radius: 22px; font-weight: 700; }
 .pin-gate { width: 46px; height: 46px; object-fit: contain; filter: drop-shadow(0 2px 3px rgba(0,0,0,.6)); }
+.case-stage { min-height: 230px; }
+.case-stage .mys-title h1 { font-size: 1.5rem; }
+.who-top { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; align-items: center; column-gap: 14px; }
+.who-top .avatar { grid-row: 1 / span 2; box-shadow: 0 0 0 3px #f2b431, 0 6px 14px rgba(0,0,0,.35); }
+.who-top .link { justify-self: start; grid-column: 2; }
+.who-top strong { font-size: 1.25rem; display: block; }

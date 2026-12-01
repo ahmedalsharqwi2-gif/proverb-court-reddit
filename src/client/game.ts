@@ -1,6 +1,6 @@
 import './styles.css';
 import './share.css';
-import { openHub } from './mystery';
+import { openHub, openMystery } from './mystery';
 import { CASES } from '../shared/content';
 import { caseForDay, utcMidnight, DAY_MS } from '../shared/rotation';
 import type {
@@ -596,7 +596,9 @@ function renderReveal(rv: Extract<RevealResponse, { status: 'ok' }>): void {
 function launchMystery(): void {
   st.mystery = true;
   root.innerHTML = '';
-  void openHub({ el, ico, judge, root, onExit: () => { st.mystery = false; render(); } });
+  const h = { el, ico, judge, root, onExit: () => { st.mystery = false; render(); } };
+  if (MOCK && PARAMS.has('peek')) { void openMystery(h, PARAMS.get('peek')!, () => { void openHub(h); }); return; } // local screenshots only
+  void openHub(h);
 }
 
 function render(): void {

@@ -87,7 +87,13 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     const hero = el('section', 'mys-hero');
     hero.append(hootSprite('hoot-welcome', 120));
     const t = el('div', 'mys-title'); t.append(el('small', null, m.subtitle), el('h1', null, m.title));
-    hero.append(t); root.append(hero);
+    hero.append(t);
+    if (m.id === 'mystery-001') root.append(hero);
+    else { // a varied backdrop per case, picked by id so it never changes between visits; no link to the answer
+      const bgs = ['bg-market', 'bg-inn', 'bg-harbor', 'bg-court'];
+      let hsh = 0; for (const ch of m.id) hsh = (hsh * 31 + ch.charCodeAt(0)) >>> 0;
+      const stage = el('section', 'mys-stage case-stage'); const bg = el('div', 'bg'); bg.style.backgroundImage = `url(art/scene/${bgs[hsh % bgs.length]}.webp)`; bg.style.backgroundPosition = 'center'; stage.append(bg, hero); root.append(stage);
+    }
     const card = el('section', 'mys-card'); card.append(el('p', 'fic', m.fiction), el('p', null, m.intro), el('p', 'muted', `Setting: ${m.setting}.`));
     root.append(card);
     const who = el('div', 'cast');
@@ -116,7 +122,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       box.append(el('p', 'muted center', 'Pick someone to question.'));
       const g = el('div', 'people-grid');
       m.characters.forEach((c) => {
-        const b = el('button', 'person'); b.append(avatar(c.id, 62), el('strong', null, c.name), el('small', null, c.role));
+        const b = el('button', 'person'); b.append(avatar(c.id, 78), el('strong', null, c.name), el('small', null, c.role));
         const asked = sess.notebook.filter((n) => n.ref.startsWith('q:') && m.questions.find((q) => 'q:' + q.id === n.ref)?.characterId === c.id).length;
         if (asked) b.append(el('span', 'badge', `${asked} asked`));
         if (api.perk === 'strategist') b.append(el('small', 'perk', `${m.questions.filter((q) => q.characterId === c.id).length - asked} left to ask`));
@@ -127,7 +133,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     loadScene();
     if (sceneData?.witnesses?.[who]) return encounter(sceneData);
     const c = m.characters.find((x) => x.id === who)!;
-    const top = el('div', 'who-top'); top.append(avatar(who, 54)); const d = el('div'); d.append(el('strong', null, c.name), el('small', null, c.role)); top.append(d);
+    const top = el('div', 'who-top'); top.append(avatar(who, 112)); const d = el('div'); d.append(el('strong', null, c.name), el('small', null, c.role)); top.append(d);
     const bk = el('button', 'link', 'All people'); bk.addEventListener('click', () => { who = ''; render(); }); top.append(bk); box.append(top);
     if (note) box.append(el('p', 'warn', note));
     m.questions.filter((q) => q.characterId === who).forEach((q) => {
@@ -298,7 +304,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     root.replaceChildren(head('Investigation'));
     const top = el('section', 'mys-bar'); top.append(el('strong', null, m.title), dots()); root.append(top);
     const guide = el('div', 'hoot-guide'); const gp = tab === 'people' ? 'hoot-thinking' : tab === 'evidence' ? 'hoot-examine' : 'hoot-notebook';
-    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (!(tab === 'evidence' && sceneMode) && !(tab === 'people' && who && sceneData?.witnesses?.[who])) root.append(guide);
+    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (!(tab === 'evidence' && sceneMode) && !(tab === 'people' && who)) root.append(guide);
     if (note && tab !== 'people') root.append(el('p', 'warn', note));
     root.append(tab === 'people' ? people() : tab === 'evidence' ? evidence() : notebook());
     root.append(nav());
