@@ -1,0 +1,241 @@
+{
+ "id": "mystery-135",
+ "title": "The Missing Ledger",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Sagastegi, a made-up Basque cider valley, where each house keeps its own book of prices and quarrels",
+ "intro": "The cider house's private price ledger vanished from its key box and turned up in the town factor's office, and now every grower in the valley is being squeezed on last season's prices. Four people stood between the house and the town. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "mikel",
+   "name": "Mikel",
+   "role": "The nephew",
+   "blurb": "Kept the cider house's accounts and quarreled with the elders over his share."
+  },
+  {
+   "id": "aitane",
+   "name": "Aitane",
+   "role": "The grandmother",
+   "blurb": "Head of the cider house; her word settles every dispute in the family."
+  },
+  {
+   "id": "gorka",
+   "name": "Gorka",
+   "role": "The town factor",
+   "blurb": "Buys cider from the valley and long wanted the house's book of prices."
+  },
+  {
+   "id": "leire",
+   "name": "Leire",
+   "role": "The scribe",
+   "blurb": "Writes letters for the village and keeps the message box."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ledger",
+   "title": "The price ledger",
+   "kind": "document",
+   "glance": "The house's book of prices, found in the factor's office.",
+   "detail": "Its cover is stained with cider-house tallow, and its last page of private prices was shown to the town buyers before any grower knew."
+  },
+  {
+   "id": "keybox",
+   "title": "The key box",
+   "kind": "object",
+   "glance": "The box where the ledger was kept.",
+   "detail": "The box was opened with its own key, not forced; the key hangs in the kitchen, where only the household eats."
+  },
+  {
+   "id": "letter",
+   "title": "The factor's letter",
+   "kind": "document",
+   "glance": "A letter from the factor.",
+   "detail": "Addressed to Mikel: the price he asked for the book is agreed, and his quarrel with the elders is the factor's gain."
+  },
+  {
+   "id": "messlog",
+   "title": "The message box",
+   "kind": "register",
+   "glance": "The scribe's message box.",
+   "detail": "Mikel sent two letters to town that month; no one else in the house sent any."
+  },
+  {
+   "id": "roadwatch",
+   "title": "The bridge toll book",
+   "kind": "register",
+   "glance": "The bridge toll book at the valley's edge.",
+   "detail": "No outsider crossed into the valley the night the ledger went, and Mikel's mule crossed out at dawn."
+  },
+  {
+   "id": "sitting",
+   "title": "The elders' sitting",
+   "kind": "document",
+   "glance": "The note of the family sitting.",
+   "detail": "The elders had set a day to settle Mikel's share, three days after the ledger went missing."
+  }
+ ],
+ "questions": [
+  {
+   "id": "mikel-letters",
+   "characterId": "mikel",
+   "text": "Did you write to the factor?",
+   "answer": "I write the house's letters, nothing more. Business with town is the elders' work, not mine."
+  },
+  {
+   "id": "mikel-night",
+   "characterId": "mikel",
+   "text": "Where were you the night the ledger went?",
+   "answer": "In my room. The house was asleep; the ledger kept its own watch, apparently."
+  },
+  {
+   "id": "mikel-quarrel",
+   "characterId": "mikel",
+   "text": "What is your quarrel with the elders?",
+   "answer": "A share long owed and long delayed. Families settle such things at their own table."
+  },
+  {
+   "id": "aitane-book",
+   "characterId": "aitane",
+   "text": "Where was the ledger kept?",
+   "answer": "In its box, in the kitchen, where my household eats. No stranger puts a hand there."
+  },
+  {
+   "id": "aitane-share",
+   "characterId": "aitane",
+   "text": "Did you mean to deny Mikel his share?",
+   "answer": "I called a sitting to settle it. A debt settled at the table stays off the road."
+  },
+  {
+   "id": "aitane-night",
+   "characterId": "aitane",
+   "text": "Did you move the ledger?",
+   "answer": "The book was my house's memory. I would as soon hide my own name."
+  },
+  {
+   "id": "gorka-book",
+   "characterId": "gorka",
+   "text": "How did the ledger reach your office?",
+   "answer": "By purchase, in writing. I do not steal what I can buy; the letter shows the price agreed."
+  },
+  {
+   "id": "gorka-want",
+   "characterId": "gorka",
+   "text": "Did you want the book?",
+   "answer": "Every factor wants his neighbors' prices. Wanting is trade; the letter is the trade."
+  },
+  {
+   "id": "gorka-night",
+   "characterId": "gorka",
+   "text": "Did you come to the valley that night?",
+   "answer": "My mule never left town. The toll book keeps the bridge, and the bridge saw no one of mine."
+  },
+  {
+   "id": "leire-box",
+   "characterId": "leire",
+   "text": "Who sent letters to town that month?",
+   "answer": "Mikel, twice. My box keeps every letter's day and hand, and his hand is on both."
+  },
+  {
+   "id": "leire-copy",
+   "characterId": "leire",
+   "text": "Did you copy the ledger?",
+   "answer": "I copy what is brought to me, in daylight, with a receipt. No book came to my table."
+  },
+  {
+   "id": "leire-mikel",
+   "characterId": "leire",
+   "text": "Did Mikel seem troubled?",
+   "answer": "A man with a grievance counts it daily. He asked twice what a factor pays for a house's secrets."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "mikel",
+   "text": "Mikel sold the house's ledger to the town factor"
+  },
+  {
+   "id": "aitane",
+   "text": "Aitane hid the ledger to deny Mikel his share"
+  },
+  {
+   "id": "gorka",
+   "text": "Gorka stole the ledger to squeeze the valley"
+  },
+  {
+   "id": "leire",
+   "text": "Leire carried the ledger to town for a fee"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-letter",
+   "text": "Mikel said his quarrel would be settled at the family table and that he wrote nothing to town, but the scribe's box shows two letters in his hand, and the factor's letter agrees a price for the book and calls the quarrel his gain."
+  },
+  {
+   "id": "r-grandmother",
+   "text": "She held the ledger and the sitting, so she must have hidden the book to deny him his share."
+  },
+  {
+   "id": "r-factor",
+   "text": "The ledger reached his office, so he must have stolen it to squeeze the valley."
+  },
+  {
+   "id": "r-scribe",
+   "text": "She keeps the message box, so she must have carried the ledger to town for a fee."
+  }
+ ],
+ "solution": {
+  "verdictId": "mikel",
+  "reasonId": "r-letter",
+  "decisive": [
+   "e:letter",
+   "e:messlog",
+   "q:mikel-letters"
+  ],
+  "contradictions": [
+   {
+    "id": "c-letters",
+    "summary": "Mikel says he wrote nothing to town, but the scribe's box shows two letters to town in his hand that month.",
+    "pairs": [
+     [
+      "q:mikel-letters",
+      "e:messlog"
+     ]
+    ]
+   },
+   {
+    "id": "c-table",
+    "summary": "Mikel says families settle such things at their own table, but the factor's letter agrees a price for the book and calls the quarrel his gain.",
+    "pairs": [
+     [
+      "q:mikel-quarrel",
+      "e:letter"
+     ]
+    ]
+   }
+  ],
+  "truth": "The house had a quarrel, and the quarrel had a price in town. Mikel kept the accounts, felt his share delayed, and carried the family's private book across the bridge at dawn, after two letters agreed the sale. The key box was opened with the kitchen key, not forced, because no outsider needed to force it. The elders had already set a day to settle his share, which is what Aitane's sitting proves she meant to do; Gorka's own letter shows a purchase, not a theft; and Leire's box, honestly kept, is what betrays the letters. The valley's hurt came from inside the house, carried out.",
+  "missed": {
+   "e:letter": "The factor's letter agrees a price for the book.",
+   "e:messlog": "Two letters to town in Mikel's hand.",
+   "q:mikel-letters": "Ask Mikel about letters; the scribe's box answers him.",
+   "q:mikel-quarrel": "Ask Mikel about the quarrel; the factor's letter answers him.",
+   "e:keybox": "The box was opened with the kitchen key, not forced.",
+   "e:roadwatch": "No outsider crossed in; Mikel's mule crossed out."
+  }
+ },
+ "proverb": {
+  "ar": "etxeko sua etxeko hautsez estali behar da",
+  "en": "The home's fire must be put out with the home's ashes.",
+  "note": "A Basque proverb. Jon Aske's collection of Basque proverbs at Buber's Basque Page gives the translation 'the home's fire must be put out with the home's ashes', and Language Hobo's collection lists the same saying with the same translation. Both read it as: a household's troubles should be settled within the household. No origin story is used.",
+  "sources": [
+   "https://www.buber.net/Basque/Euskara/proverb.php",
+   "https://languagehobo.com/basque/basque-proverbs-and-quotes-with-english-translations/"
+  ]
+ },
+ "explanation": "Every house has its smoke, and the old saying tells it to put its own fires out. Mikel took the family's quarrel and its private book to the town factor instead, and the whole valley paid the price. The sitting note shows the family was ready to settle at its own table; the letter and the message box show who chose the road instead. A grievance carried outside returns heavier than it left."
+}

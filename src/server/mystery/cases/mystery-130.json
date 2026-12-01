@@ -1,0 +1,241 @@
+{
+ "id": "mystery-130",
+ "title": "The Padded Register",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Sajdija, a made-up Maltese fishing village, where the co-op divides the season's money by the days each man went out",
+ "intro": "When the season's money was divided, Pawlu drew the second-largest share in the co-op, on more fishing days than any boat remembers. The work register says he fished. The sea says otherwise. Four people stood between the register and the money. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "pawlu",
+   "name": "Pawlu",
+   "role": "The boat hand",
+   "blurb": "Signed for more fishing days than any man in the co-op."
+  },
+  {
+   "id": "grezzju",
+   "name": "Grezzju",
+   "role": "The co-op elder",
+   "blurb": "Kept the work register and divided the season's money."
+  },
+  {
+   "id": "marija",
+   "name": "Marija",
+   "role": "The net mender",
+   "blurb": "Mended nets on the quay all season and saw every boat go out."
+  },
+  {
+   "id": "salvu",
+   "name": "Salvu",
+   "role": "The buyer",
+   "blurb": "Bought the co-op's catch and paid by the season's tally."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "register",
+   "title": "The work register",
+   "kind": "register",
+   "glance": "The co-op's work register.",
+   "detail": "Pawlu's mark stands on twenty-two days; twelve of those days the fleet stayed in for weather, and those marks sit in a different ink from the elder's daily hand."
+  },
+  {
+   "id": "weatherlog",
+   "title": "The harbor weather log",
+   "kind": "register",
+   "glance": "The harbor master's weather log.",
+   "detail": "Twelve days that season were closed by weather; the harbor chain was never opened, and no boat went out."
+  },
+  {
+   "id": "tally",
+   "title": "The buyer's tally",
+   "kind": "document",
+   "glance": "The buyer's tally of the season.",
+   "detail": "The catch was weighed and paid boat by boat; Pawlu's boat landed fish on ten days only."
+  },
+  {
+   "id": "mendingbook",
+   "title": "The mending book",
+   "kind": "register",
+   "glance": "Marija's book of net repairs.",
+   "detail": "On the closed days she mended Pawlu's nets ashore, signed day by day; his gear never went to sea on those dates."
+  },
+  {
+   "id": "sharelist",
+   "title": "The share list",
+   "kind": "document",
+   "glance": "The division of the season's money.",
+   "detail": "Shares were drawn by the register's days: Pawlu took a full share, the second largest in the co-op."
+  },
+  {
+   "id": "locker",
+   "title": "The blue pen",
+   "kind": "object",
+   "glance": "The co-op's blue pen.",
+   "detail": "The register's extra marks are in blue ink; the elder's own pot is black, and the co-op's blue pen is kept in Pawlu's locker."
+  }
+ ],
+ "questions": [
+  {
+   "id": "pawlu-days",
+   "characterId": "pawlu",
+   "text": "Did you fish every marked day?",
+   "answer": "Every one. Twenty-two days at sea, and the register says so."
+  },
+  {
+   "id": "pawlu-weather",
+   "characterId": "pawlu",
+   "text": "What of the closed days?",
+   "answer": "Weather talk. My boat went out when others stayed in; that is why my share is honest."
+  },
+  {
+   "id": "pawlu-ink",
+   "characterId": "pawlu",
+   "text": "Whose ink are the extra marks in?",
+   "answer": "The elder keeps the register. Ask him about his ink."
+  },
+  {
+   "id": "grezzju-register",
+   "characterId": "grezzju",
+   "text": "Who marks the register?",
+   "answer": "I do, each evening, in my own black ink. What is written in another hand, I did not write."
+  },
+  {
+   "id": "grezzju-division",
+   "characterId": "grezzju",
+   "text": "How was the money divided?",
+   "answer": "By the register's days, as the co-op has always done. I divide what the book shows."
+  },
+  {
+   "id": "grezzju-share",
+   "characterId": "grezzju",
+   "text": "Is Pawlu kin of yours?",
+   "answer": "His father was my friend, and the boy thinks that buys him days. It buys him nothing from me."
+  },
+  {
+   "id": "marija-quay",
+   "characterId": "marija",
+   "text": "Did you see Pawlu's boat go out?",
+   "answer": "Ten days, no more. On the closed days his nets were in my hands, drying on the quay."
+  },
+  {
+   "id": "marija-book",
+   "characterId": "marija",
+   "text": "Is your mending book exact?",
+   "answer": "Day by day, net by net. A mended net is signed for when it leaves my hands."
+  },
+  {
+   "id": "marija-grudge",
+   "characterId": "marija",
+   "text": "Do you grudge Pawlu his share?",
+   "answer": "I grudge no man his days at sea. I count nets, not shares."
+  },
+  {
+   "id": "salvu-tally",
+   "characterId": "salvu",
+   "text": "How did you pay the co-op?",
+   "answer": "By weight, boat by boat, day by day. My tally and the co-op's money match to the last coin."
+  },
+  {
+   "id": "salvu-boat",
+   "characterId": "salvu",
+   "text": "How often did Pawlu's boat land fish?",
+   "answer": "Ten days of the season. A buyer remembers a boat that lands and a boat that does not."
+  },
+  {
+   "id": "salvu-book",
+   "characterId": "salvu",
+   "text": "Did you see the register?",
+   "answer": "Not my business. I pay for fish, not for marks in a book."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "pawlu",
+   "text": "Pawlu forged fishing days in the register and drew pay for them"
+  },
+  {
+   "id": "grezzju",
+   "text": "Grezzju falsified the register to favor Pawlu"
+  },
+  {
+   "id": "marija",
+   "text": "Marija lied about the closed days to shrink Pawlu's share"
+  },
+  {
+   "id": "salvu",
+   "text": "Salvu underpaid the co-op and forged his tally"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-days",
+   "text": "Pawlu said he fished every marked day, but the weather log shows twelve of those days closed to every boat, and the extra marks sit in another ink, matching the blue pen in his own locker."
+  },
+  {
+   "id": "r-elder",
+   "text": "The elder kept the register, so he must have falsified it to favor the boy."
+  },
+  {
+   "id": "r-mender",
+   "text": "The net mender watched the quay, so she must have lied about the closed days to cut his share."
+  },
+  {
+   "id": "r-buyer",
+   "text": "The buyer paid the money, so he must have underpaid the co-op and forged his tally."
+  }
+ ],
+ "solution": {
+  "verdictId": "pawlu",
+  "reasonId": "r-days",
+  "decisive": [
+   "e:weatherlog",
+   "e:locker",
+   "q:pawlu-days"
+  ],
+  "contradictions": [
+   {
+    "id": "c-days",
+    "summary": "Pawlu says he fished every marked day, but the harbor weather log shows twelve of those days closed, with no boat out.",
+    "pairs": [
+     [
+      "q:pawlu-days",
+      "e:weatherlog"
+     ]
+    ]
+   },
+   {
+    "id": "c-ink",
+    "summary": "Pawlu says the elder keeps the register, but the extra marks are in blue ink, and the blue pen is kept in Pawlu's own locker.",
+    "pairs": [
+     [
+      "q:pawlu-ink",
+      "e:locker"
+     ]
+    ]
+   }
+  ],
+  "truth": "Pawlu wanted the pay of a season he did not sail. The weather log is plain: on twelve of his marked days the harbor chain stayed shut and no boat went out, and on those same days his nets were drying in Marija's hands. The extra marks in the register sit in blue ink, and the co-op's blue pen lives in Pawlu's locker. He forged the days and drew the second-largest share. Grezzju's own entries are in his black ink, Marija's mending book is the record that convicts, not lies, and Salvu's tally matches the landed fish, not the padded days.",
+  "missed": {
+   "e:weatherlog": "Twelve marked days were closed to every boat.",
+   "e:locker": "The extra marks match the blue pen in Pawlu's locker.",
+   "q:pawlu-days": "Ask Pawlu about his days; the weather log answers him.",
+   "q:pawlu-ink": "Ask Pawlu about the ink; his locker answers him.",
+   "e:tally": "Pawlu's boat landed fish on ten days only.",
+   "e:mendingbook": "His nets were ashore on the closed days."
+  }
+ },
+ "proverb": {
+  "ar": "min ma jaħdimx ma jiekolx",
+  "en": "He who does not work does not eat.",
+  "note": "A Maltese proverb. Malta Trip Planner's collection gives the literal 'he who doesn't work doesn't eat' with the meaning that rewards must be earned, and the Qwiel Maltin site enters the same saying (spelled 'min ma jaħdimx ma jikolx' there; the jiekolx/jikolx spelling varies between the two sources). No origin story is used.",
+  "sources": [
+   "https://maltatripplanner.com/stories/maltese-idioms-and-sayings",
+   "https://qawl.mt/xoghol-u-qghad/min-ma-jahdimx-ma-jikolx"
+  ]
+ },
+ "explanation": "The co-op's rule is the old one: the share follows the sailing. Pawlu tried to eat on days the sea kept every boat home, and the padding in the register gave him away, ink, pen and all. Grezzju's black hand, Marija's day-by-day mending book and Salvu's honest tally each clear their keepers. The lesson is as blunt as the saying: the table follows the work, never the other way."
+}

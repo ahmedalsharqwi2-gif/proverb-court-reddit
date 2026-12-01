@@ -1,0 +1,241 @@
+{
+ "id": "mystery-134",
+ "title": "The Night Fire",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Umuola, a made-up Igbo town, where two families share one farming plot by an old custom",
+ "intro": "The night before the plot registration, Ngozi's seed-yam barn burned to the ground, and with it her family's planting for the coming season. Four people stood close to that shared plot. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "chidi",
+   "name": "Chidi",
+   "role": "The yam farmer",
+   "blurb": "Farms the upper half of the shared plot and wanted the whole of it."
+  },
+  {
+   "id": "ngozi",
+   "name": "Ngozi",
+   "role": "The neighbor",
+   "blurb": "Farms the lower half of the plot by the old sharing custom."
+  },
+  {
+   "id": "obi",
+   "name": "Obi",
+   "role": "The market master",
+   "blurb": "Allots the festival stalls and keeps the plot book."
+  },
+  {
+   "id": "amara",
+   "name": "Amara",
+   "role": "The potter",
+   "blurb": "Trades beside both farms and keeps her kiln near the lower path."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "barn",
+   "title": "The burned barn",
+   "kind": "object",
+   "glance": "Ngozi's seed-yam barn.",
+   "detail": "The fire began at the door, against the wind, fed by a splash of palm oil; a barn left to itself does not burn so."
+  },
+  {
+   "id": "torch",
+   "title": "The torch wrap",
+   "kind": "object",
+   "glance": "A burned torch wrap found in the ditch.",
+   "detail": "A wrap of banana leaf, tied with blue twine of the kind Chidi twists his yam ropes from."
+  },
+  {
+   "id": "plotbook",
+   "title": "The plot book",
+   "kind": "register",
+   "glance": "The market master's plot book.",
+   "detail": "The old sharing stands written: upper half to Chidi's family, lower half to Ngozi's, while both families farm, signed by both elders."
+  },
+  {
+   "id": "watchlog",
+   "title": "The night watch log",
+   "kind": "register",
+   "glance": "The market watch's night log.",
+   "detail": "One lantern went down the lower path at midnight, and the watch boy heard a dog he knew, Chidi's, following it."
+  },
+  {
+   "id": "offer",
+   "title": "The offer note",
+   "kind": "document",
+   "glance": "A note kept by Ngozi.",
+   "detail": "A week before the fire, Chidi offered a small sum for the lower half of the plot, and the note bears her refusal."
+  },
+  {
+   "id": "granary",
+   "title": "The seed store",
+   "kind": "object",
+   "glance": "What the barn held.",
+   "detail": "The barn held Ngozi's seed yams for next season; her loss is a season's planting, not a season's food."
+  }
+ ],
+ "questions": [
+  {
+   "id": "chidi-night",
+   "characterId": "chidi",
+   "text": "Where were you the night of the fire?",
+   "answer": "Home and asleep. My wife will say the same."
+  },
+  {
+   "id": "chidi-offer",
+   "characterId": "chidi",
+   "text": "Did you want the lower half?",
+   "answer": "I have land enough. The upper half feeds my house."
+  },
+  {
+   "id": "chidi-twine",
+   "characterId": "chidi",
+   "text": "Is this your twine?",
+   "answer": "Every farmer in the valley twists blue twine. A rope does not carry a name."
+  },
+  {
+   "id": "ngozi-loss",
+   "characterId": "ngozi",
+   "text": "What did you lose in the fire?",
+   "answer": "My seed yams, a whole season's planting. Who would burn her own planting?"
+  },
+  {
+   "id": "ngozi-custom",
+   "characterId": "ngozi",
+   "text": "Is the sharing a fair one?",
+   "answer": "Fair and old. Our elders signed it, and I asked nothing but to farm my half."
+  },
+  {
+   "id": "ngozi-chidi",
+   "characterId": "ngozi",
+   "text": "Did Chidi want your half?",
+   "answer": "He offered coin for it a week before the fire, and I refused. The note is in my box."
+  },
+  {
+   "id": "obi-book",
+   "characterId": "obi",
+   "text": "What does the plot book say?",
+   "answer": "Upper half to Chidi's family, lower to Ngozi's, while both families farm. I allot stalls; I do not move boundaries."
+  },
+  {
+   "id": "obi-fee",
+   "characterId": "obi",
+   "text": "Do you profit from the plot?",
+   "answer": "A market master eats from stalls, not from farmers' quarrels. The book settles the plot; I keep the book."
+  },
+  {
+   "id": "obi-night",
+   "characterId": "obi",
+   "text": "Where were you that night?",
+   "answer": "Counting stall fees at the market house, with the watch boy passing my window each round."
+  },
+  {
+   "id": "amara-kiln",
+   "characterId": "amara",
+   "text": "Were you near the barn that night?",
+   "answer": "Banking my kiln on the upper path till dark, then home. My fire stays in clay."
+  },
+  {
+   "id": "amara-fire",
+   "characterId": "amara",
+   "text": "How did the fire begin?",
+   "answer": "Not by accident. A barn that burns from the door, against the wind, had help."
+  },
+  {
+   "id": "amara-path",
+   "characterId": "amara",
+   "text": "Did you hear anyone on the lower path?",
+   "answer": "I heard a dog I knew, after midnight, and said nothing. I mind clay, not lanterns."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "chidi",
+   "text": "Chidi burned the seed barn to drive Ngozi off the shared plot"
+  },
+  {
+   "id": "ngozi",
+   "text": "Ngozi burned her own barn to blame Chidi and keep the whole plot"
+  },
+  {
+   "id": "obi",
+   "text": "Obi set the fire to reassign the plot for a fee"
+  },
+  {
+   "id": "amara",
+   "text": "Amara set the fire to take the stall ground beside it"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-lantern",
+   "text": "Chidi said he was home asleep and wanted no more land, but the watch log puts a lantern and his own dog on the lower path at midnight, and Ngozi keeps his written offer for the lower half, refused a week before the fire."
+  },
+  {
+   "id": "r-neighbor",
+   "text": "It was her barn, so she must have burned it herself to blame him."
+  },
+  {
+   "id": "r-master",
+   "text": "He keeps the plot book, so he must have set the fire to reassign the land for a fee."
+  },
+  {
+   "id": "r-potter",
+   "text": "Her kiln stands near the path, so she must have set the fire to take the ground."
+  }
+ ],
+ "solution": {
+  "verdictId": "chidi",
+  "reasonId": "r-lantern",
+  "decisive": [
+   "e:watchlog",
+   "e:offer",
+   "q:chidi-offer"
+  ],
+  "contradictions": [
+   {
+    "id": "c-offer",
+    "summary": "Chidi says he has land enough, but Ngozi keeps his written offer for her half, refused a week before the fire.",
+    "pairs": [
+     [
+      "q:chidi-offer",
+      "e:offer"
+     ]
+    ]
+   },
+   {
+    "id": "c-night",
+    "summary": "Chidi says he was home asleep, but the watch log puts a lantern on the lower path at midnight, with his own dog following it.",
+    "pairs": [
+     [
+      "q:chidi-night",
+      "e:watchlog"
+     ]
+    ]
+   }
+  ],
+  "truth": "The old custom gave each family a perch on the same plot, and Chidi could not bear the sharing. He offered coin for the lower half, was refused, and took a torch down the lower path at midnight, his own dog at his heels. The fire began at the door, against the wind, fed with palm oil. Ngozi's loss is her planting, not her profit, which answers the suspicion that she burned her own barn; Obi's plot book keeps the old sharing honestly; and Amara's fire never left her kiln. The blue twine on the torch wrap is the same Chidi twists his yam ropes from.",
+  "missed": {
+   "e:watchlog": "A lantern on the lower path at midnight, and Chidi's dog following.",
+   "e:offer": "Chidi's written offer for the lower half, refused.",
+   "q:chidi-offer": "Ask Chidi about wanting land; the note answers him.",
+   "q:chidi-night": "Ask Chidi about his night; the watch log answers him.",
+   "e:torch": "The torch wrap is tied with Chidi's blue twine.",
+   "e:granary": "The barn held her next season's planting."
+  }
+ },
+ "proverb": {
+  "ar": "egbe bere, ugo bere; nke sị ibe ya ebela, nku kwaa ya",
+  "en": "Let the kite perch and let the eagle perch; may the wing of the one that denies the other break.",
+  "note": "An Igbo proverb. Asusu Oma's proverb collection gives the literal 'let the kite perch and let the eagle perch; may the wings of the one that denies the other break' with the meaning 'make room for others to live and prosper', and Proverbist gives the same saying and reading. No origin story is used.",
+  "sources": [
+   "https://asusuoma.com/proverbs/egbe-bere-ugo-bere",
+   "https://proverbist.com/proverbs/let-the-kite-perch-and-let-the-eagle-perch"
+  ]
+ },
+ "explanation": "Two families had room on one plot, signed and witnessed, and one man wanted the branch to himself. Chidi's refusal to share is the whole case: the offer, the refusal, the midnight lantern and the dog that followed it. The others stand clear in their own records, the neighbor by the size of her loss, the market master by his book, the potter by her kiln. The saying warns the wing that denies another its place; here, the torch answered for it."
+}
