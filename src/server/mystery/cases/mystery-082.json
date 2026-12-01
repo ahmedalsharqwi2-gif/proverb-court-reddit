@@ -1,0 +1,100 @@
+{
+  "id": "mystery-082",
+  "title": "The Miller's Outcry",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the mill and the events are invented. Only the proverb is real folklore.",
+  "setting": "A made-up grain mill serving the villages outside an old city",
+  "intro": "For a month the farmers have gone home from Hanna's mill with lighter flour than their grain should give. Yesterday the miller himself dragged his scale boy before the court, shouting about a thief, describing exactly where a thief would hide the grain, before anyone had searched anywhere. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "hanna", "name": "Hanna", "role": "The miller", "blurb": "Owns the mill, the measure box and its padlock. Accuses his own boy, loudly and in detail." },
+    { "id": "saftawi", "name": "Saftawi", "role": "The scale boy", "blurb": "The accused. Weighs the farmers' grain in and their flour out, under the miller's eye." },
+    { "id": "farmer", "name": "Uncle Rajeh", "role": "The farmers' spokesman", "blurb": "Speaks for the villages. Brought the month's short measures to the court in writing." },
+    { "id": "salman", "name": "Salman", "role": "The carter", "blurb": "Independent witness. Hauls grain and flour for every farmer on the road; knows every load." }
+  ],
+  "evidence": [
+    { "id": "box", "title": "The measure box", "kind": "object", "glance": "The mill's standard measure box, padlocked at night.",
+      "detail": "A loose board in its floor, worn smooth by weeks of use, with grain beneath it. The box is padlocked nightly by the miller alone; the boy has never held the key." },
+    { "id": "shed", "title": "The back shed sack", "kind": "object", "glance": "A half-full grain sack in the mill's back shed.",
+      "detail": "Mixed grains: wheat, barley, millet, a little of every village's load. Such a mix can only gather grain by grain, under a measure box, over weeks. No farmer's sack mixes like this." },
+    { "id": "weights", "title": "The hollowed weight", "kind": "object", "glance": "The mill's brass weights on their shelf.",
+      "detail": "One weight rings dull: its belly is hollowed and plugged with wax. Grain weighed against it reads heavy coming in; the same weight reads the flour light going out." },
+    { "id": "trail", "title": "The grain trail", "kind": "scene", "glance": "A faint scatter of grain behind the mill.",
+      "detail": "Stray grains along the floor seam from the measure box to the back shed, crushed into the dust by feet that sweep the front and never the back." },
+    { "id": "slate3", "title": "The farmers' month slate", "kind": "diary", "glance": "The villages' written record of the month's short measures.",
+      "detail": "Every farmer short by the same small fraction, every visit, all month: a steady, patient shaving, not a theft of occasion." },
+    { "id": "padlock", "title": "The mill's padlock and key", "kind": "object", "glance": "The measure box padlock and its single key.",
+      "detail": "One key, carried on the miller's sash, with the miller's own wax impression in his household seal. The boy's hands have never been near it; the farmers confirm the miller locks the box himself each night." }
+  ],
+  "questions": [
+    { "id": "hanna-accuse", "characterId": "hanna", "text": "You accuse your own boy. On what grounds?",
+      "answer": "Grounds, judge? A thief would lift the box's floor board and bleed the grain down to a sack in the back shed, and who stands nearer the box all day than the boy? Search the shed, judge, and see if a miller does not know his trade." },
+    { "id": "hanna-weights", "characterId": "hanna", "text": "Are your weights honest weights?",
+      "answer": "Honest as the market master's own, judge, checked and sealed. My weights, my box, my name: forty years of farmers do not eat at a dishonest mill." },
+    { "id": "hanna-lock", "characterId": "hanna", "text": "Who locks the measure box at night?",
+      "answer": "I do, judge, with my own hand and my own key, every night of my life. A miller's box is his honor; I trust no other hand with its lock." },
+    { "id": "saftawi-scale", "characterId": "saftawi", "text": "Describe your work at the mill.",
+      "answer": "I weigh in the grain and out the flour, judge, and call the numbers aloud so every farmer hears. The miller stands over the scale with me; nothing passes that he does not see first." },
+    { "id": "saftawi-key", "characterId": "saftawi", "text": "Have you ever held the box key?",
+      "answer": "Never, judge. He locks the box himself at night and unlocks it himself at dawn, and the farmers have watched him do it forty years. If the box bled, it bled behind its own lock." },
+    { "id": "saftawi-accuse", "characterId": "saftawi", "text": "When did he first accuse you?",
+      "answer": "In the market, judge, before the court was told, before the box was searched, with the hiding place already drawn in the air by his hands. I thought then: he knows this theft like a man knows his own bed." },
+    { "id": "farmer-short", "characterId": "farmer", "text": "What did the villages lose?",
+      "answer": "A small fraction every visit, judge, every farmer alike, all month. We wrote it down when grumbling stopped feeding us. A one-time thief takes a sack; this was a shaving, patient as a knife." },
+    { "id": "farmer-mix", "characterId": "farmer", "text": "What does the shed sack tell you?",
+      "answer": "Everything, judge. My wheat does not marry Uncle Hassan's barley in any honest sack. That mix is a measure box's leavings, grain by grain, week by week." },
+    { "id": "farmer-boy", "characterId": "farmer", "text": "Do the farmers believe the boy did it?",
+      "answer": "We believed who we were told to believe, judge, until we saw who described the hiding place before the searching started. The villages are slow, not blind." },
+    { "id": "salman-road", "characterId": "salman", "text": "You haul every load. Are the farmers' measures honest?",
+      "answer": "To the handful, judge; I weigh at both ends for my own fee's sake. The grain that leaves the villages is honest weight. Whatever shrinks, shrinks inside the mill's walls." },
+    { "id": "salman-night", "characterId": "salman", "text": "Who is at the mill at night?",
+      "answer": "The miller alone, judge, behind his own padlock. I have hauled early and hauled late for years; the boy goes home to his mother at dusk and the mill lamp burns late." },
+    { "id": "salman-outcry", "characterId": "salman", "text": "You heard the miller's market speech?",
+      "answer": "Half the market heard it, judge. He named the loose board and the back shed before any man had looked at either. A man that sure has stood where the grain falls." }
+  ],
+  "verdicts": [
+    { "id": "v-hanna", "text": "Hanna the miller shaved the measures himself and framed his boy" },
+    { "id": "v-saftawi", "text": "Saftawi the scale boy bled the box to the shed sack" },
+    { "id": "v-farmers", "text": "The farmers exaggerate a bad milling season into a theft" },
+    { "id": "v-carter", "text": "Salman the carter lightened the loads on the road" }
+  ],
+  "reasons": [
+    { "id": "r-know", "text": "He described the loose board and the shed before any search; the box is locked by his hand alone; the weight is hollowed; the sack's grain-mix is a measure box's leavings; the shaving is steady and month-long." },
+    { "id": "r-boy", "text": "The boy stands nearest the box all day; opportunity needs no lock." },
+    { "id": "r-season", "text": "A dry season grinds poor flour; hungry villages see theft in honest loss." },
+    { "id": "r-road", "text": "Loads pass through one pair of hands between the villages and the mill." }
+  ],
+  "solution": {
+    "verdictId": "v-hanna",
+    "reasonId": "r-know",
+    "decisive": ["e:box", "e:shed", "e:weights"],
+    "contradictions": [
+      { "id": "c-know", "summary": "The miller described the loose board and the back shed before anyone searched, and the box he alone locks holds the loose board he described, with the mixed sack exactly where he pointed.",
+        "pairs": [["q:hanna-accuse", "e:box"], ["q:hanna-accuse", "e:shed"]] },
+      { "id": "c-weights", "summary": "He swears his weights are honest and checked, yet one weight is hollowed and wax-plugged, and the month slate shows a steady fraction shaved from every farmer alike, which is a rigged scale's signature.",
+        "pairs": [["q:hanna-weights", "e:weights"], ["q:hanna-weights", "e:slate3"]] }
+    ],
+    "truth": "The outcry betrayed the crime. Before the court heard the case, before the box was searched, the miller drew the whole method in the market air: the loose board, the bleed of grain, the back shed sack. Then the evidence stood up where he pointed: the worn board under the box he alone locks, the mixed-grain sack that only a measure box can fill, the hollowed wax-plugged weight, and a month of identical shavings from every farmer alike. The boy never held the key; the carter weighed honest at both ends; the season shaved nothing. One granary, two dippers, until the court laid both measures on the table.",
+    "missed": {
+      "e:box": "The loose board lies under the box the miller alone locks. Inspect it.",
+      "e:shed": "The mixed-grain sack gathers only under a measure box, over weeks. Inspect it.",
+      "e:weights": "One weight is hollowed and plugged with wax. Inspect the weights.",
+      "q:hanna-accuse": "His unprompted description of the method is the case in one speech. Ask him.",
+      "q:hanna-weights": "His honest-weights oath is what the wax plug answers. Ask him.",
+      "e:slate3": "A steady fraction from every farmer all month: a rigged scale's signature. Inspect the slate.",
+      "e:padlock": "One key, on the miller's sash, locked by his hand nightly. Inspect it."
+    }
+  },
+  "proverb": {
+    "ar": "الكيل بمكيالين",
+    "en": "One granary, two dippers.",
+    "note": "Arabic folk proverb: measuring the same thing by two measures, one standard for taking and another for giving. Hanna's hollowed weight was the proverb cast in brass: it read the farmers' grain heavy coming in and their flour light going out, one granary with two dippers, until the court put both measures on the table.",
+    "sources": [
+      "Almaany Arabic dictionary, entry and meaning: https://www.almaany.com/ar/dict/ar-ar/%D8%A7%D9%84%D9%83%D9%8A%D9%84-%D8%A8%D9%85%D9%83%D9%A7%D9%8A%D8%A7%D9%84%D9%8A%D9%86/",
+      "Al-Eqtisadiah (Saudi press), on the expression: https://www.aleqt.com/2019/03/06/article_1554841.html"
+    ]
+  },
+  "explanation": "Guilty knowledge is the engine: the miller named the method and the hiding place before the search, and everything he named was found, behind a lock only he holds. The mixed sack, the hollowed weight and the steady month-long fraction finish the chain; the boy, the carter and the season are decoys. He weighed the farmers short all month by two measures, then threw the loudest accusation on the lane, and the throw gave him away."
+}
