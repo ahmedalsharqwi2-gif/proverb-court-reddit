@@ -1,0 +1,250 @@
+{
+  "id": "mystery-049",
+  "title": "The Money Box in the Big Drum",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The troupe and its people are invented. Only the proverb is real folklore.",
+  "setting": "The camp of Rais Sayed's travelling players, an invented troupe folding its tents at the season's last fair",
+  "intro": "Tonight the troupe splits the season's earnings, and the strongbox is empty. Rais Sayed opened it before the whole camp: lock sound, key in his sash, and nothing inside but a folded silk sash. All season the troupe carried Nour, the rich merchant's son whose father paid for him to sing lead, though Wadad's dancing is what fills the tents. Someone emptied the box between the last show and the split. You may ask six questions in all. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "raissayed",
+      "name": "Rais Sayed",
+      "role": "The troupe leader",
+      "blurb": "Keeps the box, the key and the books. Took the patron's money for the season and the patron's son with it."
+    },
+    {
+      "id": "nour",
+      "name": "Nour",
+      "role": "The patron's son",
+      "blurb": "Sings lead because his father funded the season. A voice like a friendly donkey, costumes like a prince."
+    },
+    {
+      "id": "wadad",
+      "name": "Wadad",
+      "role": "The star dancer",
+      "blurb": "The tent fills for her. Has bitten her tongue all season about who sings over her music."
+    },
+    {
+      "id": "khaltsaniyya",
+      "name": "Khalt Saniyya",
+      "role": "The wardrobe mistress",
+      "blurb": "Mends every costume and hears every tent wall. The camp's memory wears an apron."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "strongbox",
+      "title": "The empty strongbox",
+      "kind": "object",
+      "glance": "The troupe's iron box, open and bare.",
+      "detail": "Lock unforced, opened with its own key or a fine pick that left no scratch. Inside, where the coin bags sat, a folded silk sash in Nour's colors was left like a receipt."
+    },
+    {
+      "id": "bigdrum",
+      "title": "The big drum's false skin",
+      "kind": "object",
+      "glance": "The show drum on its cart.",
+      "detail": "The rear skin loosens on a hidden thong; the drum's belly holds a hollow sized exactly for the coin bags, smelling of the strongbox's camphor. The drum rode at the back of the last procession."
+    },
+    {
+      "id": "tailorsbill",
+      "title": "The Cairo tailor's bill",
+      "kind": "document",
+      "glance": "A dunning letter, twice folded.",
+      "detail": "A Cairo tailor duns Nour for three unpaid costumes and threatens the father's name in court. Last line: 'Your father's letter says the allowance is stopped.' Dated before the last fair."
+    },
+    {
+      "id": "propkey",
+      "title": "The prop master's key ring",
+      "kind": "object",
+      "glance": "A ring of small keys on a cord.",
+      "detail": "Nour's ring, as prop master for the last show, includes a wax-touched duplicate of the strongbox key: the wax still smells of Rais Sayed's pipe, meaning it was pressed to the true key in the leader's own tent."
+    },
+    {
+      "id": "ledgertotals",
+      "title": "The season ledger",
+      "kind": "document",
+      "glance": "Rais Sayed's book of takes and shares.",
+      "detail": "The takes match the steward's stubs; the box held forty-one dinars at the last show. The shares were computed, signed and ready. Whoever emptied it emptied a box everyone could price."
+    },
+    {
+      "id": "cartlatch",
+      "title": "The camp cart's broken latch",
+      "kind": "object",
+      "glance": "The baggage cart with a sprung latch.",
+      "detail": "The latch was broken from inside the cart, and the drum sat against that door all night. Someone rode hidden among the props with the drum between them and the camp."
+    }
+  ],
+  "questions": [
+    {
+      "id": "raissayed-box",
+      "characterId": "raissayed",
+      "text": "Tell the court about the strongbox and its key.",
+      "answer": "One key, on my sash, sleeping and waking, forty-one dinars at the last show and every share computed. I opened it before the whole camp so no man could say I fed myself first."
+    },
+    {
+      "id": "raissayed-nour",
+      "characterId": "raissayed",
+      "text": "Why take Nour as your lead singer?",
+      "answer": "His father paid for the season: tents, cart, grain for the horse. Art must eat before it sings. I told the troupe: endure the voice, spend the money, and God rewards the patient."
+    },
+    {
+      "id": "raissayed-split",
+      "characterId": "raissayed",
+      "text": "Who stood to lose most at tonight's split?",
+      "answer": "No one loses at a split; that is its beauty. Wadad earns the largest share, and she earned it with her ankles, not her father's purse, as she reminds my tents nightly."
+    },
+    {
+      "id": "nour-box",
+      "characterId": "nour",
+      "text": "Did you touch the strongbox tonight?",
+      "answer": "I am the lead singer, not a porter. The box is beneath my notice and my station both. My father could buy this camp twice before breakfast."
+    },
+    {
+      "id": "nour-money",
+      "characterId": "nour",
+      "text": "Do you have money troubles, Nour?",
+      "answer": "Troubles? My allowance is a river. Whoever says otherwise envies the river. I sing for love of art and the love of crowds, and both loves are returned richly."
+    },
+    {
+      "id": "nour-drum",
+      "characterId": "nour",
+      "text": "As prop master, where was the big drum tonight?",
+      "answer": "On the cart, where the drum lives. I checked the props before the procession, every piece, and the drum was skinned tight and ordinary. Drums are drums."
+    },
+    {
+      "id": "wadad-season",
+      "characterId": "wadad",
+      "text": "How was the season for you?",
+      "answer": "Full tents and a sore tongue from biting it. I dance, someone else sings over my music, and the shares are computed by a rais who calls that art's economy. Tonight I wanted only my share and a road out."
+    },
+    {
+      "id": "wadad-procession",
+      "characterId": "wadad",
+      "text": "What did you notice in the last procession?",
+      "answer": "The drum sounded wrong at the back, soft as a full stomach, and Nour walked beside the cart though lead singers walk in front. I marked it because his sash was missing, and Nour without his sash is like Friday without prayer."
+    },
+    {
+      "id": "wadad-camp",
+      "characterId": "wadad",
+      "text": "Who was near the cart after the show?",
+      "answer": "I went to my tent to dress for the split. Khalt Saniyya sees the camp better than any of us; tent walls are thin and her needle is slow."
+    },
+    {
+      "id": "khaltsaniyya-tents",
+      "characterId": "khaltsaniyya",
+      "text": "What did you hear between show and split?",
+      "answer": "The drum thong working, from the cart, long after the procession. Then the cart's inside latch give way, and a man breathing hard the way soft men breathe. I kept sewing; the night pays me nothing for my ears."
+    },
+    {
+      "id": "khaltsaniyya-sash",
+      "characterId": "khaltsaniyya",
+      "text": "Tell the court about Nour's silk sash.",
+      "answer": "I mended that sash twice; I know its stitches like my children. He wore it in the show and it was gone by the split. Now the court finds a folded sash where the money sat, and I know whose stitches those are."
+    },
+    {
+      "id": "khaltsaniyya-letter",
+      "characterId": "khaltsaniyya",
+      "text": "Did any letter trouble the camp lately?",
+      "answer": "A Cairo letter came for Nour before the last fair, and he burned it at my fire, poorly, and fished out the burnt bits after. A man who burns paper fears reading eyes."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "nour",
+      "text": "Nour emptied the box with a wax-pressed key and hid the coin bags in the big drum"
+    },
+    {
+      "id": "raissayed",
+      "text": "Rais Sayed robbed his own box to skip the split and blame the patron's son"
+    },
+    {
+      "id": "wadad",
+      "text": "Wadad took her share early, and everyone's, out of a season of swallowed insults"
+    },
+    {
+      "id": "outsider",
+      "text": "A fair thief picked the camp in the dark; none of the troupe is to blame"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "Nour's account is contradicted twice: he says the box was beneath his notice, yet his own sash lay folded inside it and his key ring carries a wax-pressed duplicate of its key; he says his allowance is a river, yet a Cairo tailor's dunning letter, half-burned in the camp fire, says the river ran dry."
+    },
+    {
+      "id": "r-drum",
+      "text": "The hiding place accuses: the drum's false skin, sized to the coin bags, rode beside a broken inside latch all night, and the wardrobe mistress heard its thong working after the procession."
+    },
+    {
+      "id": "r-leader",
+      "text": "The rais held the only key and the books; the hand that counts the money is the hand that knows its weight."
+    },
+    {
+      "id": "r-star",
+      "text": "The dancer was cheated all season in plain view; a season of insults is motive enough."
+    }
+  ],
+  "solution": {
+    "verdictId": "nour",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:propkey",
+      "e:tailorsbill",
+      "q:khaltsaniyya-sash"
+    ],
+    "contradictions": [
+      {
+        "id": "c-notice",
+        "summary": "Nour says the strongbox was beneath his notice and his station, yet his silk sash lay folded inside the emptied box and his prop master's ring carries a wax-pressed duplicate of its key.",
+        "pairs": [
+          [
+            "q:nour-box",
+            "e:strongbox"
+          ],
+          [
+            "q:nour-box",
+            "e:propkey"
+          ]
+        ]
+      },
+      {
+        "id": "c-river",
+        "summary": "Nour says his allowance is a river and money troubles are envy, but the tailor's dunning letter says the allowance is stopped, and he burned it badly in the wardrobe fire and fished out the pieces after.",
+        "pairs": [
+          [
+            "q:nour-money",
+            "e:tailorsbill"
+          ],
+          [
+            "q:nour-money",
+            "q:khaltsaniyya-letter"
+          ]
+        ]
+      }
+    ],
+    "truth": "The troupe took Nour for his father's money, and the father's letter stopped the money before the season closed. Left with a voice nobody bought and debts that threatened his name, Nour pressed the strongbox key in wax in the leader's tent, emptied the box between show and split, hid the coin bags in the big drum's false skin, and rode hidden in the baggage cart with them. He left his sash where the money sat, the one vain gesture of a vain man: a receipt in silk. The wax-scented key, the tailor's bill and the wardrobe mistress's ears and needle unwrap him. The camp married its art to his money; the money went, and the monkey stayed to face the court.",
+    "missed": {
+      "e:propkey": "A wax-pressed duplicate smelling of the rais's pipe puts a copied key in Nour's hand and the pressing inside the leader's tent.",
+      "e:tailorsbill": "The stopped allowance is the motive, dunned in writing and half-burned in the camp fire.",
+      "q:khaltsaniyya-sash": "Her needle knows the sash's stitches: the silk receipt in the box is Nour's, worn at the show and gone by the split.",
+      "q:nour-box": "His beneath-my-notice claim fails against his own sash folded inside the box and the copied key on his ring.",
+      "q:nour-money": "His river-of-money claim fails against the dunning letter and the burned pieces he fished from the fire.",
+      "e:strongbox": "Unforced lock, sound key, and a silk sash left like a receipt: an insider with a copied key and a vain signature.",
+      "q:khaltsaniyya-letter": "A letter burned poorly, then picked from the ashes: the act of a man hiding that his river ran dry."
+    }
+  },
+  "proverb": {
+    "ar": "يا واخدة القرد على ماله يروح المال ويبقى القرد على حاله",
+    "en": "You who took the monkey for his money: the money goes, and the monkey stays as he is.",
+    "note": "A famous Egyptian folk proverb about marrying, or hiring, for money: the money vanishes and what you chose for its price remains. The troupe took the voice for the purse; the purse emptied itself and the voice still sings lead.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+      "http://amy-arabicproverbs.blogspot.com/2011/04/blog-post_9326.html"
+    ]
+  },
+  "explanation": "The sash in the box and the wax-scented duplicate key put Nour's hands on the money; the tailor's bill and the burned letter explain why. The drum, the broken inside latch and the wardrobe mistress's ears show how. The money is in the drum, and the monkey is in the dock."
+}

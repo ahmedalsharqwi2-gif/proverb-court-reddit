@@ -1,0 +1,252 @@
+{
+  "id": "mystery-050",
+  "title": "The Master Who Vanished for Real",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The fairground and its people are invented. Only the proverb is real folklore.",
+  "setting": "Midan al-Ajaib, an invented fairground where the illusionist al-Hakim has closed every season for twenty years with his vanishing cabinet",
+  "intro": "The trick is famous: al-Hakim steps into the cabinet, the doors open, and he is gone. Tonight the doors opened on nothing, the crowd roared, and the master never came back for his bow. Worse, the troupe's savings chest is empty. His apprentice Ward waited seven patient years for the cabinet's secret and never got it. The manager says the trick simply ate its master. You may ask six questions in all. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "ward",
+      "name": "Ward",
+      "role": "The apprentice",
+      "blurb": "Seven years fetching smoke powder and sanding the cabinet, waiting for the secret. Knows every board of it except the one that matters."
+    },
+    {
+      "id": "bahlawan",
+      "name": "Bahlawan",
+      "role": "The troupe manager",
+      "blurb": "Counts the tickets, keeps the savings chest, and booked next season's stage before tonight's show."
+    },
+    {
+      "id": "sittihikma",
+      "name": "Sitti Hikma",
+      "role": "Al-Hakim's wife",
+      "blurb": "Sells the tickets from the front booth. Knows her husband's moods better than his mirrors."
+    },
+    {
+      "id": "felfel",
+      "name": "Felfel",
+      "role": "The stagehand",
+      "blurb": "Runs ropes and lamps under the stage. Small, quick, and invisible to everyone above the boards."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cabinet",
+      "title": "The vanishing cabinet",
+      "kind": "object",
+      "glance": "The great painted cabinet at center stage.",
+      "detail": "Its false bottom works on a trapdoor to the under-stage. Fresh scratches score the trap's bolts on the underside, the side a performer never touches: the trap was worked from below, by a hand unfamiliar with it."
+    },
+    {
+    "id": "emptychest",
+      "title": "The savings chest",
+      "kind": "object",
+      "glance": "The troupe's money chest, found empty in the manager's wagon.",
+      "detail": "Emptied and relocked, tucked under Bahlawan's own spare cloaks. The lock is sound; whoever emptied it used the manager's own key, which lives on the manager's belt."
+    },
+    {
+      "id": "wagonrope",
+      "title": "Rope fibers on the trap",
+      "kind": "object",
+      "glance": "Hemp fibers caught in the trapdoor's hinge.",
+      "detail": "Fresh hemp of the same coil as the props wagon's tie-downs, and blood on one fiber, dark and thin. Someone bound was pulled up or let down through this trap tonight."
+    },
+    {
+      "id": "propswagon",
+      "title": "The props wagon",
+      "kind": "place",
+      "glance": "The covered wagon at the fairground's edge.",
+      "detail": "Behind the false panels, bound and gagged but alive and furious: al-Hakim himself, wrists in the wagon's own hemp. He was taken through the trap mid-trick, while the crowd watched the doors."
+    },
+    {
+      "id": "rivalposter",
+      "title": "The rival fair's letter",
+      "kind": "document",
+      "glance": "A letter in Bahlawan's writing case.",
+      "detail": "The rival fair at Birket offers double for 'the vanishing act, whole, with its builder's silence', and names a date two nights after tonight. A buyer was waiting for the trick and its pieces."
+    },
+    {
+      "id": "boothledger",
+      "title": "The booth's ticket ledger",
+      "kind": "document",
+      "glance": "Sitti Hikma's ticket book.",
+      "detail": "Tonight sold out, the season's best. The savings chest should hold the season's whole take; the ledger prices the empty chest at sixty dinars and change."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ward-cabinet",
+      "characterId": "ward",
+      "text": "Tell the court what you know of the cabinet's secret.",
+      "answer": "Seven years I asked, and the master always said: patience, boy, the secret comes when your hands are worthy. I know every board and bolt above the stage. What the trap does below, he kept for himself."
+    },
+    {
+      "id": "ward-trap",
+      "characterId": "ward",
+      "text": "Who besides your master could work the trap?",
+      "answer": "From above, only him; he oiled it himself and let no hand near. From below, anyone small with a strong back, if they learned the bolt's order. I watched the doors from the wing; I never left it."
+    },
+    {
+      "id": "ward-patience",
+      "characterId": "ward",
+      "text": "Why stay seven years for a secret never given?",
+      "answer": "Because he promised, and a master's word is a boy's wages. People laugh: Ward the patient, Ward the waiter. Let them. A trick worth twenty years of crowds is worth seven years of sanding."
+    },
+    {
+      "id": "bahlawan-night",
+      "characterId": "bahlawan",
+      "text": "Where were you during the vanishing?",
+      "answer": "Front of house with the receipts, where a manager belongs, in a press of people who saw me count. The under-stage is Felfel's country; I have not bent under those boards since my back was young."
+    },
+    {
+      "id": "bahlawan-chest",
+      "characterId": "bahlawan",
+      "text": "Where is the season's money?",
+      "answer": "Banked, most of it, against next season's stage, and the chest rides empty in my wagon for the road. Every dinar is written in my book. A manager who cannot account is a thief; I can account."
+    },
+    {
+      "id": "bahlawan-letter",
+      "characterId": "bahlawan",
+      "text": "What is this offer from the Birket fair?",
+      "answer": "Business. Fairs court each other's acts as cats court kitchens. I received their letter and kept it, as I keep everything, in case the master ever priced his secret. Receiving is not selling."
+    },
+    {
+      "id": "sittihikma-husband",
+      "characterId": "sittihikma",
+      "text": "How was your husband tonight?",
+      "answer": "Light as a boy. He said after the show we would count the season and give Ward the first piece of the secret, that the boy had waited long enough. Twenty years I have read that man's face; tonight he was happy."
+    },
+    {
+      "id": "sittihikma-chest",
+      "characterId": "sittihikma",
+      "text": "Who handled the savings chest?",
+      "answer": "Bahlawan, always. My husband trusted numbers to him and tricks to no one. The chest left my booth full after the doors closed, and the next I hear, it rides empty in the manager's wagon."
+    },
+    {
+      "id": "sittihikma-ward",
+      "characterId": "sittihikma",
+      "text": "Could Ward have done this?",
+      "answer": "The boy loves the trick more than money and my husband more than the trick. If seven patient years were an act, the stage would have seen some crack in it by now. There was never a crack."
+    },
+    {
+      "id": "felfel-understage",
+      "characterId": "felfel",
+      "text": "What happened under the stage tonight?",
+      "answer": "The trap worked twice, and the master only works it once. First the show's pass, smooth as oil. Then, while the crowd roared at the empty doors, the bolts went again, rough, from below, and a weight went down that was not the master's step."
+    },
+    {
+      "id": "felfel-figure",
+      "characterId": "felfel",
+      "text": "Who was below when the trap worked the second time?",
+      "answer": "A big man by the bolt panel, breathing through his teeth, with the manager's green cloak bunched at his feet. I stayed small behind the lamp post, God forgive me, and said nothing till the court asked."
+    },
+    {
+      "id": "felfel-wagon",
+      "characterId": "felfel",
+      "text": "Where did the bound man go?",
+      "answer": "Out the under-stage hatch on a handcart, under sacking, while the crowd was still clapping for a bow that never came. The cart rolled toward the manager's wagon. I know wheels; those were his."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "ward",
+      "text": "Ward stole his master and the money to force the secret out after seven unpaid years"
+    },
+    {
+      "id": "bahlawan",
+      "text": "Bahlawan took al-Hakim through the trap, emptied the chest, and meant to sell the act to the rival fair"
+    },
+    {
+      "id": "felfel",
+      "text": "Felfel worked the trap for a stranger's coin and let the master be carried away"
+    },
+    {
+      "id": "voluntary",
+      "text": "Al-Hakim staged his own final vanishing and left with the season's money"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "Bahlawan's account is contradicted above and below the stage: he says he was front of house and never bends under the boards, yet Felfel watched the trap worked rough from below beside a green cloak; he says the money was banked and the chest rides empty for the road, yet the empty chest was hidden under his own spare cloaks."
+    },
+    {
+      "id": "r-sale",
+      "text": "The rival fair's letter prices the whole act and a builder's silence for two nights hence; the trap, the chest and the bound master are the pieces of that sale."
+    },
+    {
+      "id": "r-apprentice",
+      "text": "Seven years of waiting curdles anyone; the patient boy finally took what patience never bought."
+    },
+    {
+      "id": "r-stagehand",
+      "text": "The under-stage is Felfel's country and the trap worked from his country; the nearest small hand did it."
+    }
+  ],
+  "solution": {
+    "verdictId": "bahlawan",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:cabinet",
+      "e:propswagon",
+      "q:felfel-understage"
+    ],
+    "contradictions": [
+      {
+        "id": "c-frontofhouse",
+        "summary": "Bahlawan says he was front of house and has not bent under the boards in years, but the stagehand watched the trap worked a second, rough time from below beside the manager's green cloak, while the crowd applauded the empty doors.",
+        "pairs": [
+          [
+            "q:bahlawan-night",
+            "q:felfel-figure"
+          ],
+          [
+            "q:bahlawan-night",
+            "e:cabinet"
+          ]
+        ]
+      },
+      {
+        "id": "c-banked",
+        "summary": "Bahlawan says the money was banked and the chest rides empty for the road, yet the empty chest was found hidden under his spare cloaks, relocked with the key on his own belt, with the rival fair's purchase letter in his writing case.",
+        "pairs": [
+          [
+            "q:bahlawan-chest",
+            "e:emptychest"
+          ],
+          [
+            "q:bahlawan-letter",
+            "e:rivalposter"
+          ]
+        ]
+      }
+    ],
+    "truth": "Bahlawan sold what was never his. The rival fair's letter priced the vanishing act whole, with its builder silent, and tonight he collected: while the crowd roared at the empty doors, he worked the trap from below, took al-Hakim down the very trick that made the troupe, bound him in the props wagon, and emptied the savings chest into his own plans, hiding the chest under his cloaks as the night's first lie. The scratches on the underside bolts, the hemp and blood on the hinge, the master alive behind the false panels and the letter's date all count against his accounting. Ward's seven patient years are answered in full: the secret he waited for is the one fact that freed his master, that the trap was turned by a hand that never understood it.",
+    "missed": {
+      "e:cabinet": "Scratches on the underside bolts: the trap was worked from below by an unfamiliar hand, and the master never needed scratches.",
+      "e:propswagon": "Al-Hakim alive and bound behind the false panels ends the 'final vanishing' story; somebody collected the man, not just the money.",
+      "q:felfel-understage": "The trap worked twice, once rough: the under-stage's own witness heard the trick turned against its master.",
+      "q:bahlawan-night": "His front-of-house account fails against the second working of the trap and the green cloak below.",
+      "q:bahlawan-chest": "His banked-money account fails against the empty chest hidden under his own cloaks, relocked with his belt key.",
+      "q:bahlawan-letter": "His receiving-is-not-selling defense thins against the letter's date, two nights after the vanishing.",
+      "e:emptychest": "Hidden, not stored: an empty chest under the manager's cloaks is a manager's confession.",
+      "e:rivalposter": "The rival fair's offer prices the act and the builder's silence together: motive with a date on it.",
+      "q:felfel-figure": "A big man at the bolt panel with the manager's green cloak at his feet: the under-stage saw what the crowd could not."
+    }
+  },
+  "proverb": {
+    "ar": "اللي يصبر ينول",
+    "en": "Whoever waits patiently gets what he is owed.",
+    "note": "A living Egyptian folk proverb praising patience that is finally rewarded. Ward waited seven years for the cabinet's secret; his patient knowledge of every board is what proved the trap was turned by a stranger's hand, and patience got him back his master.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+      "https://www.masrtimes.com/622722"
+    ]
+  },
+  "explanation": "The underside scratches and the second, rough working of the trap prove the trick was turned from below; the green cloak, the hidden chest and the dated letter name the manager. The bound master behind the wagon's panels is the answer to every theory of a voluntary vanishing."
+}

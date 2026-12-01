@@ -1,0 +1,250 @@
+{
+  "id": "mystery-047",
+  "title": "The Judge of the Coffee Bench",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The fair and its people are invented. Only the proverb is real folklore.",
+  "setting": "Moulid al-Sitt Zaynab, an invented town fair where acrobats, storytellers and sweet-sellers crowd the square for one week a year",
+  "intro": "Barhouma the ropewalker is the draw of this year's moulid. On the second night his rope parted mid-walk and only a hay cart saved his neck. The rope was cut half through and his grip rosin swapped for grease. From his coffee bench, the retired acrobat Zaqzouq has judged every performer in the square for ten years, and he judged Barhouma loudest: a flash boy, no elder's craft. Somebody turned judgment into sabotage. You may ask six questions in all. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "barhouma",
+      "name": "Barhouma",
+      "role": "The ropewalker",
+      "blurb": "Young, celebrated, and alive by a hay cart's mercy. Walks again on Friday if the court clears his gear."
+    },
+    {
+      "id": "zaqzouq",
+      "name": "Zaqzouq",
+      "role": "The retired acrobat",
+      "blurb": "Ten years off the rope. Holds court from a coffee bench and grades every act in the square, aloud, always harshly."
+    },
+    {
+      "id": "ummradiya",
+      "name": "Umm Radiya",
+      "role": "The coffee-keeper",
+      "blurb": "Owns the bench, the kettle and the square's best ears. Zaqzouq's bench is hers."
+    },
+    {
+      "id": "selim",
+      "name": "Selim",
+      "role": "Barhouma's boy apprentice",
+      "blurb": "Carries the gear, chalks the rope posts, and worships his master. Saw something the night of the fall."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "rope",
+      "title": "The parted rope",
+      "kind": "object",
+      "glance": "Barhouma's walking rope, now in two pieces.",
+      "detail": "Cut half through with a fine blade hours before the show, then chalked over so the wound read as rope-bloom. The parting snapped the rest. A cutter who knew exactly how much a walker trusts."
+    },
+    {
+      "id": "rosintin",
+      "title": "The rosin tin",
+      "kind": "object",
+      "glance": "Barhouma's grip rosin in its tin.",
+      "detail": "The top finger's depth is tallow grease pressed over the rosin. Under the grease the rosin is sound. Whoever laid it knew a walker dips once, shallow, before stepping out."
+    },
+    {
+      "id": "benchknife",
+      "title": "The knife under the bench",
+      "kind": "object",
+      "glance": "A small fine knife, found by the coffee bench's leg.",
+      "detail": "A ropeworker's rigging knife, old and kept razor-fine, its handle wrapped in the faded red cord Zaqzouq's troupe used twenty years ago. A performer's tool, not a stranger's."
+    },
+    {
+      "id": "tallowpaper",
+      "title": "The tallow wrapper",
+      "kind": "object",
+      "glance": "A twist of greasy paper in the fire pit.",
+      "detail": "Butcher's tallow paper, stamped with the stall that closes at dusk, found in the fire pit behind the coffee bench the morning after the fall."
+    },
+    {
+      "id": "paybook",
+      "title": "The fair's pay book",
+      "kind": "document",
+      "glance": "The moulid steward's ledger of acts and coins.",
+      "detail": "Barhouma's walk earns triple any other act. Ten years ago the same book, same week, shows the square's top coin going to Zaqzouq's troupe."
+    },
+    {
+      "id": "chalkdust",
+      "title": "Chalk on a sleeve",
+      "kind": "object",
+      "glance": "White dust on an old blue sleeve.",
+      "detail": "Rope chalk of the same mix as the boy Selim's, ground into the cuff of Zaqzouq's blue coat, fresh. Zaqzouq has not chalked a rope in ten years."
+    }
+  ],
+  "questions": [
+    {
+      "id": "barhouma-fall",
+      "characterId": "barhouma",
+      "text": "Tell the court about the fall.",
+      "answer": "First dip in the tin, first step, and the rope gave like a cut cucumber. Twenty feet, and God sent the hay cart. My hands never slipped before that night, not once in nine years."
+    },
+    {
+      "id": "barhouma-gear",
+      "characterId": "barhouma",
+      "text": "Who could reach your gear before the show?",
+      "answer": "It hangs behind the coffee awning till dusk, where the whole square passes. My boy chalks the posts at maghrib. Anyone patient and unhurried could stand there a long minute."
+    },
+    {
+      "id": "barhouma-zaqzouq",
+      "characterId": "barhouma",
+      "text": "What is between you and Zaqzouq?",
+      "answer": "Nothing from my side. From his bench I am a flash boy with no craft, and he says it loud enough for the crowd. I never answered. The rope is my answer."
+    },
+    {
+      "id": "zaqzouq-judging",
+      "characterId": "zaqzouq",
+      "text": "Why do you judge every act in the square?",
+      "answer": "Because somebody must keep the standard, and the standard is a full-time trade. I walked ropes before that boy's father was born. My eyes work even if my knees retired."
+    },
+    {
+      "id": "zaqzouq-night",
+      "characterId": "zaqzouq",
+      "text": "Where were you before the second night's show?",
+      "answer": "On my bench, where I always am, drinking Umm Radiya's coffee and minding the square's business. Ask her. A bench-sitter has the best alibi in the world: everybody sees him sit."
+    },
+    {
+      "id": "zaqzouq-knife",
+      "characterId": "zaqzouq",
+      "text": "The court found a rigging knife by your bench. Is it yours?",
+      "answer": "Half the square carried such knives once. Red cord was common twenty years ago, as common as my name on the posters. I keep no tools now; a judge needs only his eyes."
+    },
+    {
+      "id": "ummradiya-bench",
+      "characterId": "ummradiya",
+      "text": "Was Zaqzouq on his bench before the show?",
+      "answer": "He sits all day, God strengthen him. But a man must relieve himself, and twice before maghrib that day the bench stood empty a long while, longer than any kettle takes."
+    },
+    {
+      "id": "ummradiya-fire",
+      "characterId": "ummradiya",
+      "text": "Who uses the fire pit behind your bench?",
+      "answer": "I do, for the kettle, and nobody else has cause. The morning after the fall I found butcher's paper in it, and I buy no tallow; my kettle wants nothing a butcher sells."
+    },
+    {
+      "id": "ummradiya-talk",
+      "characterId": "ummradiya",
+      "text": "What did Zaqzouq say about Barhouma that week?",
+      "answer": "That the square would learn the difference between walking and showing, and that some lessons cost a fall. I laughed then. I do not laugh now."
+    },
+    {
+      "id": "selim-chalk",
+      "characterId": "selim",
+      "text": "Tell the court about the chalking.",
+      "answer": "I chalk the posts at maghrib and I chalked the rope's bloom white, same as always. The cut hid under it. Only a man who knows rope would think to hide a wound in the bloom."
+    },
+    {
+      "id": "selim-figure",
+      "characterId": "selim",
+      "text": "Did you see anyone near the gear that day?",
+      "answer": "A man in a blue coat by the awning before maghrib, bent over his own sleeve like he was brushing dust. I thought nothing of it. Old men and coats, you know."
+    },
+    {
+      "id": "selim-master",
+      "characterId": "selim",
+      "text": "Will your master walk on Friday?",
+      "answer": "On a new rope, with me checking every fiber twice, and the tin in my own pocket. He says a walker who fears his rope should sell sweets. He is not afraid. I am afraid enough for both of us."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "zaqzouq",
+      "text": "Zaqzouq cut the rope and greased the rosin, turning ten years of judging into one night of sabotage"
+    },
+    {
+      "id": "selim",
+      "text": "Selim rigged the fall to make his own name when the master retired"
+    },
+    {
+      "id": "ummradiya",
+      "text": "Umm Radiya staged the scare to drum the fair's gossip and her coffee sales"
+    },
+    {
+      "id": "accident",
+      "text": "Old rope and a bad tin failed together; no hand is to blame"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "Zaqzouq's account is contradicted by the bench and the sleeve: he says he sat all day in view, yet the coffee-keeper watched his bench stand empty twice, and rope chalk he has not touched in ten years is ground fresh into his cuff beside a rigging knife wrapped in his old troupe's cord."
+    },
+    {
+      "id": "r-craft",
+      "text": "The work itself accuses: a cut hidden in the bloom and grease laid one shallow dip deep are a ropeworker's tricks, and the square has exactly one retired ropeworker."
+    },
+    {
+      "id": "r-boy",
+      "text": "The boy had the gear in his hands all day; the nearest hand is the likeliest."
+    },
+    {
+      "id": "r-chance",
+      "text": "Ropes part and tins go bad; the fair is superstitious and sees plots in accidents."
+    }
+  ],
+  "solution": {
+    "verdictId": "zaqzouq",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:rope",
+      "e:chalkdust",
+      "q:ummradiya-bench"
+    ],
+    "contradictions": [
+      {
+        "id": "c-bench",
+        "summary": "Zaqzouq says he sat on his bench all day in everyone's view, but the coffee-keeper watched the bench stand empty twice before maghrib, and butcher's tallow paper turned up in her fire pit that only he had cause to use.",
+        "pairs": [
+          [
+            "q:zaqzouq-night",
+            "q:ummradiya-bench"
+          ],
+          [
+            "q:zaqzouq-night",
+            "e:tallowpaper"
+          ]
+        ]
+      },
+      {
+        "id": "c-tools",
+        "summary": "Zaqzouq says he keeps no tools and has not touched rope in ten years, yet fresh rope chalk is ground into his blue cuff and a razor-kept rigging knife in his old troupe's red cord lay under his bench.",
+        "pairs": [
+          [
+            "q:zaqzouq-knife",
+            "e:chalkdust"
+          ],
+          [
+            "q:zaqzouq-knife",
+            "e:benchknife"
+          ]
+        ]
+      }
+    ],
+    "truth": "Ten years of judging from the coffee bench soured into one night's work. Zaqzouq left his bench twice before maghrib, cut Barhouma's rope half through and chalked the wound into the bloom, pressed butcher's tallow one shallow dip deep into the rosin, and burned the wrapper in the coffee-keeper's fire pit. Then he sat back down to judge the fall he had built. The fresh chalk on his cuff, the red-cord knife, the tallow paper and Umm Radiya's empty bench together retire his alibi. The idle man made himself judge of the square, and then he sentenced it.",
+    "missed": {
+      "e:rope": "A cut hidden in the chalked bloom is craftsman's work: the saboteur knew rope like a walker, and the square has one retired walker.",
+      "e:chalkdust": "Fresh rope chalk in the cuff of a man ten years off the rope is the day's work written on his sleeve.",
+      "q:ummradiya-bench": "The twice-empty bench breaks the best-alibi-in-the-world: everybody saw him sit, except when it mattered.",
+      "q:zaqzouq-night": "His all-day-on-the-bench claim fails against the coffee-keeper's eyes and the tallow paper in the fire.",
+      "q:zaqzouq-knife": "His no-tools claim fails against the red-cord knife and the chalk on his own cuff.",
+      "e:tallowpaper": "Tallow from the dusk-closing butcher, burned behind the bench, carried the grease to the rosin tin.",
+      "e:benchknife": "A rigging knife kept razor-fine in his old troupe's cord, under his bench: the tool of the trade he claims to have left."
+    }
+  },
+  "proverb": {
+    "ar": "الفاضي يعمل قاضي",
+    "en": "The idle man sets himself up as judge.",
+    "note": "A living Egyptian folk proverb: a man with no work of his own appoints himself judge of everyone else's. Zaqzouq's ten years on the bench are the proverb; the cut rope is where judging curdled into doing.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+      "https://foulaquote.com/proverbs/%D8%A7%D9%84%D9%81%D8%A7%D8%B6%D9%8A-%D9%8A%D8%B9%D9%85%D9%84-%D9%82%D8%A7%D8%B6%D9%8A"
+    ]
+  },
+  "explanation": "The craftsman's cut and the shallow grease point to a ropeworker; the empty bench, the burned tallow paper, the red-cord knife and the chalked cuff point to the only retired one in the square. Judgment was his idleness, and idleness finally found him work."
+}
