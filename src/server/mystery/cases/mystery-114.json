@@ -1,0 +1,240 @@
+{
+ "id": "mystery-114",
+ "title": "The Quiet Ledger",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Rim Khlong, a made-up canal-side town of silk weavers, whose guild keeps a prized spool of silver thread in a locked cabinet",
+ "intro": "The weavers' guild keeps one prized spool of silver thread for festival work, locked in a cabinet in the hall. This week the spool vanished, the lock untouched. Everyone points at the loud master weaver who begged for the thread. Four people stood near that cabinet. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "malee",
+   "name": "Malee",
+   "role": "The guild bookkeeper",
+   "blurb": "Keeps the guild's ledger and weighs out the thread."
+  },
+  {
+   "id": "chai",
+   "name": "Chai",
+   "role": "The loud master weaver",
+   "blurb": "Talks big about the silver thread; the whole guild knows it."
+  },
+  {
+   "id": "suda",
+   "name": "Suda",
+   "role": "The guild elder",
+   "blurb": "Keeps the cabinet key on her seal cord."
+  },
+  {
+   "id": "niran",
+   "name": "Niran",
+   "role": "The lock keeper",
+   "blurb": "Works the canal lock and logs every boat."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "cabinet",
+   "title": "The spool cabinet",
+   "kind": "object",
+   "glance": "A photograph of the open cabinet in the guild hall.",
+   "detail": "The lock is intact, one spool gone, and a smear of loom oil marks the empty hook. The other spools sit undisturbed."
+  },
+  {
+   "id": "ledger",
+   "title": "The thread ledger",
+   "kind": "document",
+   "glance": "The guild's thread ledger for the month.",
+   "detail": "In Malee's hand, the silver thread is weighed out three times, each line marked 'samples', with no samples returned."
+  },
+  {
+   "id": "locklog",
+   "title": "The lock keeper's log",
+   "kind": "register",
+   "glance": "The canal lock log for the evening.",
+   "detail": "One small boat passed at the second bell of the evening. The keeper noted: 'the bookkeeper, alone, one parcel'."
+  },
+  {
+   "id": "fair",
+   "title": "The festival program",
+   "kind": "document",
+   "glance": "The printed program of the weaving festival.",
+   "detail": "Chai performed the weaving show on the main stage from first bell to last, before the whole square."
+  },
+  {
+   "id": "keyhook",
+   "title": "The elder's key hook",
+   "kind": "object",
+   "glance": "A photograph of the elder's key on its hook.",
+   "detail": "The key hangs on her seal cord, the knot unbroken. The council house roll shows her present until late."
+  },
+  {
+   "id": "pawn",
+   "title": "The pawnbroker's slip",
+   "kind": "receipt",
+   "glance": "A pledge slip from the pawnbroker in the next town.",
+   "detail": "One spool of silver thread pledged for cash, the mark a small 'M'."
+  }
+ ],
+ "questions": [
+  {
+   "id": "malee-thread",
+   "characterId": "malee",
+   "text": "Do you handle the silver thread?",
+   "answer": "Only numbers in a ledger. I never touch the thread itself."
+  },
+  {
+   "id": "malee-evening",
+   "characterId": "malee",
+   "text": "Where were you that evening?",
+   "answer": "Home with my books. I went nowhere."
+  },
+  {
+   "id": "malee-pawn",
+   "characterId": "malee",
+   "text": "Do you know the pawnbroker in the next town?",
+   "answer": "I have never set foot in such a shop."
+  },
+  {
+   "id": "chai-evening",
+   "characterId": "chai",
+   "text": "Where were you that evening?",
+   "answer": "On the main stage, weaving for the crowd, first bell to last."
+  },
+  {
+   "id": "chai-spool",
+   "characterId": "chai",
+   "text": "Did you want the silver thread?",
+   "answer": "To weave with, yes. The whole guild knows I asked. I take nothing."
+  },
+  {
+   "id": "chai-lock",
+   "characterId": "chai",
+   "text": "Were you near the canal lock that evening?",
+   "answer": "The square is the other way. Ask ten thousand eyes."
+  },
+  {
+   "id": "suda-key",
+   "characterId": "suda",
+   "text": "Who holds the cabinet key?",
+   "answer": "I do, on my cord. It never left me."
+  },
+  {
+   "id": "suda-evening",
+   "characterId": "suda",
+   "text": "Where were you that evening?",
+   "answer": "At the council house until late. Forty members saw me."
+  },
+  {
+   "id": "suda-malee",
+   "characterId": "suda",
+   "text": "Did Malee have cause to weigh thread?",
+   "answer": "Samples only, with my nod. Three times this month, she wrote."
+  },
+  {
+   "id": "niran-log",
+   "characterId": "niran",
+   "text": "What does your log show?",
+   "answer": "Every boat, every bell. One boat at second bell: the bookkeeper, one parcel."
+  },
+  {
+   "id": "niran-face",
+   "characterId": "niran",
+   "text": "You are sure it was her?",
+   "answer": "She has crossed my lock a hundred times. I know her boat."
+  },
+  {
+   "id": "niran-cabinet",
+   "characterId": "niran",
+   "text": "Did you see the cabinet that day?",
+   "answer": "I never enter the guild hall."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "malee",
+   "text": "Malee took the silver thread spool and pawned it"
+  },
+  {
+   "id": "chai",
+   "text": "Chai stole the thread he openly wanted"
+  },
+  {
+   "id": "suda",
+   "text": "Suda took the spool from her own cabinet"
+  },
+  {
+   "id": "niran",
+   "text": "Niran let the thief through the lock for a cut"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-samples",
+   "text": "Malee said she never touched the thread and went nowhere that evening, but her own ledger shows silver thread weighed out three times, and the lock log shows her boat with a parcel at the second bell."
+  },
+  {
+   "id": "r-weaver",
+   "text": "The weaver wanted the thread loudly, so he must have taken it."
+  },
+  {
+   "id": "r-elder",
+   "text": "The elder alone held the key, so she must have opened the cabinet."
+  },
+  {
+   "id": "r-lock",
+   "text": "The lock keeper logged the boat, so he must have been in on it."
+  }
+ ],
+ "solution": {
+  "verdictId": "malee",
+  "reasonId": "r-samples",
+  "decisive": [
+   "e:ledger",
+   "e:locklog",
+   "q:malee-evening"
+  ],
+  "contradictions": [
+   {
+    "id": "c-thread",
+    "summary": "Malee says she never touches the thread, but the thread ledger, in her own hand, weighs the silver thread out three times as 'samples', with none returned.",
+    "pairs": [
+     [
+      "q:malee-thread",
+      "e:ledger"
+     ]
+    ]
+   },
+   {
+    "id": "c-evening",
+    "summary": "Malee says she stayed home and went nowhere, but the lock log records her boat, alone with one parcel, at the second bell of the evening.",
+    "pairs": [
+     [
+      "q:malee-evening",
+      "e:locklog"
+     ]
+    ]
+   }
+  ],
+  "truth": "Everyone watched the loud weaver on the main stage, and nobody watched the quiet bookkeeper. Malee had weighed silver thread out three times as 'samples', and that evening she carried the spool through the lock in a parcel and pledged it in the next town for cash. Her ledger betrayed her in her own hand, and the lock keeper's log betrayed her errand. Chai performed before the whole square, Suda's key never left its cord, and Niran wrote down exactly what passed his lock.",
+  "missed": {
+   "e:ledger": "The ledger, in Malee's hand, weighs the thread out three times as 'samples'.",
+   "e:locklog": "The lock log records her boat and parcel at the second bell.",
+   "q:malee-thread": "Ask Malee whether she handles thread; her ledger can answer her.",
+   "q:malee-evening": "Ask Malee where she was; the lock log can answer her.",
+   "e:pawn": "A pawnbroker's slip shows one spool of silver thread pledged, marked 'M'."
+  }
+ },
+ "proverb": {
+  "ar": "น้ำนิ่งไหลลึก",
+  "en": "Still water flows deep.",
+  "note": "A Thai proverb. The Royal Society dictionary entry via Sanook gives the sense: a person of quiet manner often has a deep mind. WordyGuru gives the same reading, from the observation that calm water runs deep. No origin story is used.",
+  "sources": [
+   "https://www.sanook.com/dictionary/dict/all/search/%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%99%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%84%E0%B8%AB%E0%B8%A5%E0%B8%A5%E0%B8%B6%E0%B8%81/",
+   "https://www.wordyguru.com/a/%E0%B8%84%E0%B8%B3%E0%B8%9E%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%A2/q/%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%99%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%84%E0%B8%AB%E0%B8%A5%E0%B8%A5%E0%B8%B6%E0%B8%81"
+  ]
+ },
+ "explanation": "The quiet one in the corner weighed the thread, wrote the lines, and knew the cabinet's habits better than anyone. While the square watched the loud weaver's show, the bookkeeper rowed one parcel through the lock and pawned it across the canal. Her own ledger and the lock keeper's log answered the questions she had already answered falsely. The weaver, the elder and the lock keeper each have records that clear them."
+}

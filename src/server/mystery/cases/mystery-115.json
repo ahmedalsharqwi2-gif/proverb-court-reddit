@@ -1,0 +1,240 @@
+{
+ "id": "mystery-115",
+ "title": "Three Sacks at the Festival",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the island and the events are invented. Only the proverb is real folklore.",
+ "setting": "Pulau Cengkih, a made-up clove-growing island, where the cooperative dries premium cloves in a shared warehouse beside the festival ground",
+ "intro": "At harvest festival, when every trader on the island crowds the warehouse road, three of the cooperative's dye-marked premium sacks went missing. The gate was locked every night. Four people stood near that warehouse. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "joko",
+   "name": "Joko",
+   "role": "The stallholder",
+   "blurb": "Keeps a spice stall at the festival and buys cloves for a city firm."
+  },
+  {
+   "id": "dewi",
+   "name": "Dewi",
+   "role": "The scales keeper",
+   "blurb": "Weighs every sack at the cooperative scale."
+  },
+  {
+   "id": "agus",
+   "name": "Agus",
+   "role": "The night watchman",
+   "blurb": "Watches the warehouse after dark."
+  },
+  {
+   "id": "sari",
+   "name": "Sari",
+   "role": "The warehouse clerk",
+   "blurb": "Keeps the sack tally and the dye marks."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "tally",
+   "title": "The sack tally",
+   "kind": "register",
+   "glance": "The cooperative's sack tally for the festival week.",
+   "detail": "Forty premium sacks came in, each dye-marked with the cooperative's red stamp. Three evenings later the count stands at thirty-seven, and the clerk's report is filed the same hour."
+  },
+  {
+   "id": "stall",
+   "title": "The photograph of the stall",
+   "kind": "photograph",
+   "glance": "A photograph of Joko's festival stall.",
+   "detail": "Premium cloves lie in open baskets, and beneath them a folded sack shows the cooperative's red stamp on its seam."
+  },
+  {
+   "id": "gate",
+   "title": "The warehouse gate log",
+   "kind": "register",
+   "glance": "The gate log for the festival week.",
+   "detail": "The warehouse was locked each evening by the watchman and opened each morning. No night entry is recorded at all."
+  },
+  {
+   "id": "scalesbook",
+   "title": "The scales book",
+   "kind": "register",
+   "glance": "The scales keeper's book for the three days.",
+   "detail": "Joko's purchases were weighed across three days, twenty sacks in all, on three weighing visits. His cart was logged leaving the yard loaded six times."
+  },
+  {
+   "id": "program",
+   "title": "The festival program",
+   "kind": "document",
+   "glance": "The printed festival program.",
+   "detail": "Dances and a market ran all three evenings. The whole island and every trader attended, and the warehouse road stayed busy until midnight."
+  },
+  {
+   "id": "slip",
+   "title": "The clerk's delivery slip",
+   "kind": "receipt",
+   "glance": "A delivery slip from the warehouse office.",
+   "detail": "Sari signed every premium sack into the warehouse herself on the first morning, forty sacks, each with its red stamp."
+  }
+ ],
+ "questions": [
+  {
+   "id": "joko-sacks",
+   "characterId": "joko",
+   "text": "Did you handle any cooperative sacks?",
+   "answer": "None. I buy loose cloves, weighed at the scale and paid for."
+  },
+  {
+   "id": "joko-cart",
+   "characterId": "joko",
+   "text": "How much did you buy at the scale?",
+   "answer": "Twenty sacks over three days, every one of them weighed."
+  },
+  {
+   "id": "joko-stamp",
+   "characterId": "joko",
+   "text": "Any cooperative marks among your stock?",
+   "answer": "None of mine. The red stamp is theirs alone."
+  },
+  {
+   "id": "dewi-scale",
+   "characterId": "dewi",
+   "text": "How does your scale book read?",
+   "answer": "Every sack weighed with its buyer. Joko weighed twenty across three days."
+  },
+  {
+   "id": "dewi-cart",
+   "characterId": "dewi",
+   "text": "Did anything odd pass your yard?",
+   "answer": "His cart left loaded six times. I weigh on three."
+  },
+  {
+   "id": "dewi-evenings",
+   "characterId": "dewi",
+   "text": "Were you there in the evenings?",
+   "answer": "Until the dances. The yard was full of carts and people."
+  },
+  {
+   "id": "agus-nights",
+   "characterId": "agus",
+   "text": "Any entry at night?",
+   "answer": "None. I lock the gate myself and open it at dawn."
+  },
+  {
+   "id": "agus-crowd",
+   "characterId": "agus",
+   "text": "And by day?",
+   "answer": "Carts in and out all day, the festival crowd everywhere."
+  },
+  {
+   "id": "agus-joko",
+   "characterId": "agus",
+   "text": "Was Joko near the warehouse?",
+   "answer": "His cart passed the door like fifty others."
+  },
+  {
+   "id": "sari-tally",
+   "characterId": "sari",
+   "text": "What does the tally show?",
+   "answer": "Forty premium sacks in, thirty-seven three evenings later. I reported it at once."
+  },
+  {
+   "id": "sari-marks",
+   "characterId": "sari",
+   "text": "Could a marked sack be sold?",
+   "answer": "Only if someone hoped no one would look under the baskets."
+  },
+  {
+   "id": "sari-report",
+   "characterId": "sari",
+   "text": "Who first knew of the loss?",
+   "answer": "I did, at tally. I told the headman the same hour."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "joko",
+   "text": "Joko took marked sacks from the warehouse under cover of the festival crowd"
+  },
+  {
+   "id": "dewi",
+   "text": "Dewi let sacks pass her scale unweighed for a cut"
+  },
+  {
+   "id": "agus",
+   "text": "Agus opened the warehouse at night"
+  },
+  {
+   "id": "sari",
+   "text": "Sari falsified the tally to cover a theft"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-stall",
+   "text": "Joko said he handled no cooperative sacks and bought only twenty weighed sacks, but a red-stamped sack lay folded under his stall baskets, and his cart left the yard loaded six times against three weighings."
+  },
+  {
+   "id": "r-scale",
+   "text": "The scales keeper weighed everything, so the missing sacks must have passed with her help."
+  },
+  {
+   "id": "r-watch",
+   "text": "The watchman held the gate at night, so the sacks must have gone out under his lamp."
+  },
+  {
+   "id": "r-tally",
+   "text": "The clerk kept the tally, so she must have cooked the count."
+  }
+ ],
+ "solution": {
+  "verdictId": "joko",
+  "reasonId": "r-stall",
+  "decisive": [
+   "e:stall",
+   "e:scalesbook",
+   "q:joko-cart"
+  ],
+  "contradictions": [
+   {
+    "id": "c-stall",
+    "summary": "Joko says he handled no cooperative sacks, but a folded sack bearing the cooperative's red stamp lay under the baskets at his own stall.",
+    "pairs": [
+     [
+      "q:joko-sacks",
+      "e:stall"
+     ]
+    ]
+   },
+   {
+    "id": "c-cart",
+    "summary": "Joko says he bought twenty sacks, every one weighed, but the scales book shows twenty weighed across three visits while his cart left the yard loaded six times.",
+    "pairs": [
+     [
+      "q:joko-cart",
+      "e:scalesbook"
+     ]
+    ]
+   }
+  ],
+  "truth": "The festival pulled every trader on the island onto the warehouse road, and in that crowd Joko worked his plan. He bought twenty sacks at the scale by day, then loaded three dye-marked cooperative sacks onto his cart among them, folding one stamped sack under his baskets to sell the lot as loose stock. The gate stayed locked all night, Dewi's book caught the cart mismatch, and Sari's tally caught the loss the same hour.",
+  "missed": {
+   "e:stall": "A red-stamped cooperative sack lay folded under Joko's baskets.",
+   "e:scalesbook": "Twenty sacks weighed on three visits; the cart left loaded six times.",
+   "q:joko-sacks": "Ask Joko about cooperative sacks; the photograph can answer him.",
+   "q:joko-cart": "Ask Joko how much he bought; the scales book can answer him.",
+   "e:gate": "The gate log shows no night entry at all."
+  }
+ },
+ "proverb": {
+  "ar": "ada gula ada semut",
+  "en": "Where there is sugar, there are ants.",
+  "note": "An Indonesian proverb. The KBBI dictionary portal gives the sense: where there is plenty, people gather. JagoKata gives the same reading: people come to the place that offers them something sweet. No origin story is used.",
+  "sources": [
+   "https://kbbi.portal.id/arti-ada-gula-ada-semut/",
+   "https://jagokata.com/peribahasa/arti-ada+gula+ada+semut.html"
+  ]
+ },
+ "explanation": "A festival full of buyers is a sweet spot, and it drew more than honest trade. Joko shopped the crowd for cover and folded three marked sacks into his honest load. His denial failed against the stamped sack under his baskets, and his count failed against the scales book. The scales keeper, the watchman and the clerk each have records that clear them."
+}

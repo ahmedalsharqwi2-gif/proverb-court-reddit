@@ -1,0 +1,240 @@
+{
+ "id": "mystery-120",
+ "title": "The Watered Sacks",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the mill and the events are invented. Only the proverb is real folklore.",
+ "setting": "Mlynek, a made-up river mill town, where the mill sells grain and flour to the valley under the widow's seal",
+ "intro": "A buyer sent back a whole batch of flour, sour and clumped, and traced it to one night's milling. Someone had watered the grain to stretch the weight. Four hands were near that mill. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "bogdan",
+   "name": "Bogdan",
+   "role": "The mill foreman",
+   "blurb": "Runs the mill in all things while the owner is away."
+  },
+  {
+   "id": "halina",
+   "name": "Halina",
+   "role": "The miller widow",
+   "blurb": "Owns the mill and was away nursing her sister."
+  },
+  {
+   "id": "piotr",
+   "name": "Piotr",
+   "role": "The wagon master",
+   "blurb": "Keeps the toll bridge and its book."
+  },
+  {
+   "id": "zofia",
+   "name": "Zofia",
+   "role": "The apprentice",
+   "blurb": "Banks the mill fire each dusk and learns the trade."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ledger",
+   "title": "The moisture ledger",
+   "kind": "document",
+   "glance": "The mill's moisture ledger for the spoiled week.",
+   "detail": "The spoiled night's lines bear the foreman's initials, with the moisture figures written low and even, in his hand."
+  },
+  {
+   "id": "tollbook",
+   "title": "The toll bridge book",
+   "kind": "register",
+   "glance": "The wagon master's toll book for the week.",
+   "detail": "The foreman's wagon crossed at the second hour of the night, the toll paid, the load noted heavy."
+  },
+  {
+   "id": "card",
+   "title": "The buyer's test card",
+   "kind": "object",
+   "glance": "The buyer's test card with samples pasted in.",
+   "detail": "Flour from the spoiled batch lies clumped and sour. Samples from the week before sit dry and sound."
+  },
+  {
+   "id": "trough",
+   "title": "The river trough",
+   "kind": "photograph",
+   "glance": "A photograph of the river's edge below the mill's side door.",
+   "detail": "Grain chaff floats at the waterline, and a drag path runs from the side door down the mud to the trough."
+  },
+  {
+   "id": "letter",
+   "title": "The sister's letter",
+   "kind": "document",
+   "glance": "A letter from the widow's sister in the city.",
+   "detail": "The letter thanks the widow for nursing her that whole week, dated and postmarked."
+  },
+  {
+   "id": "firebook",
+   "title": "The fire book",
+   "kind": "register",
+   "glance": "The mill's fire book.",
+   "detail": "The spoiled night's entry reads 'fire banked at dusk' in Zofia's round hand, and nothing after."
+  }
+ ],
+ "questions": [
+  {
+   "id": "bogdan-night",
+   "characterId": "bogdan",
+   "text": "Who ran the mill the night the batch spoiled?",
+   "answer": "The apprentice. Her lines, her figures. I was home."
+  },
+  {
+   "id": "bogdan-river",
+   "characterId": "bogdan",
+   "text": "Was your wagon near the river that night?",
+   "answer": "Nowhere near. It stood in the yard till morning."
+  },
+  {
+   "id": "bogdan-figures",
+   "characterId": "bogdan",
+   "text": "Who wrote the moisture figures?",
+   "answer": "Whoever ran the mill. I never touch the ledger at night."
+  },
+  {
+   "id": "halina-week",
+   "characterId": "halina",
+   "text": "Where were you that week?",
+   "answer": "Nursing my sister in the city. Her letter will tell you when."
+  },
+  {
+   "id": "halina-mill",
+   "characterId": "halina",
+   "text": "Who ran the mill for you?",
+   "answer": "The foreman, in all things. The trust was mine to give."
+  },
+  {
+   "id": "halina-batch",
+   "characterId": "halina",
+   "text": "Did you see the spoiled flour?",
+   "answer": "When the buyer sent it back. Sour, clumped, a ruin."
+  },
+  {
+   "id": "piotr-book",
+   "characterId": "piotr",
+   "text": "What does your toll book show?",
+   "answer": "Every wagon, every hour. The foreman's wagon crossed at the second hour, heavy."
+  },
+  {
+   "id": "piotr-sure",
+   "characterId": "piotr",
+   "text": "You are sure of the wagon?",
+   "answer": "I light the lamp for every crossing. I know his team."
+  },
+  {
+   "id": "piotr-load",
+   "characterId": "piotr",
+   "text": "What load did he carry?",
+   "answer": "Sacks, by the shape. He paid the toll and hurried."
+  },
+  {
+   "id": "zofia-night",
+   "characterId": "zofia",
+   "text": "Did you run the mill that night?",
+   "answer": "No. I banked the fire at dusk and went home."
+  },
+  {
+   "id": "zofia-initials",
+   "characterId": "zofia",
+   "text": "Are the spoiled night's lines yours?",
+   "answer": "No. The initials are the foreman's, and the hand is his."
+  },
+  {
+   "id": "zofia-trough",
+   "characterId": "zofia",
+   "text": "Did you see the river trough that week?",
+   "answer": "Only in the morning. Chaff in the water, mud dragged down."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "bogdan",
+   "text": "Bogdan watered the grain and wrote the moisture low"
+  },
+  {
+   "id": "halina",
+   "text": "Halina watered the grain to stretch the harvest"
+  },
+  {
+   "id": "piotr",
+   "text": "Piotr let the watered grain pass the bridge for a fee"
+  },
+  {
+   "id": "zofia",
+   "text": "Zofia ran the mill that night and hid it"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-ledger",
+   "text": "Bogdan said the apprentice ran the mill and his wagon never left the yard, but the spoiled night's lines bear his own initials and figures, and the toll book puts his wagon at the river, heavy, at the second hour."
+  },
+  {
+   "id": "r-widow",
+   "text": "The widow owned the mill, so she must have stretched the harvest herself."
+  },
+  {
+   "id": "r-toll",
+   "text": "The wagon master saw the wagon, so he must have let the load pass for a fee."
+  },
+  {
+   "id": "r-girl",
+   "text": "The apprentice banked the fire last, so she must have run the spoiled batch."
+  }
+ ],
+ "solution": {
+  "verdictId": "bogdan",
+  "reasonId": "r-ledger",
+  "decisive": [
+   "e:ledger",
+   "e:tollbook",
+   "q:bogdan-night"
+  ],
+  "contradictions": [
+   {
+    "id": "c-night",
+    "summary": "Bogdan says the apprentice ran the mill that night, but the spoiled night's lines bear his own initials and the moisture figures in his hand.",
+    "pairs": [
+     [
+      "q:bogdan-night",
+      "e:ledger"
+     ]
+    ]
+   },
+   {
+    "id": "c-river",
+    "summary": "Bogdan says his wagon never left the yard, but the toll book shows his wagon crossing at the second hour of the night, heavy.",
+    "pairs": [
+     [
+      "q:bogdan-river",
+      "e:tollbook"
+     ]
+    ]
+   }
+  ],
+  "truth": "Halina was a week away nursing her sister, and the mill ran on Bogdan's trust. That night he sent the apprentice home, hauled the grain to the river in his own wagon, watered it, and wrote the moisture low and even under his own initials. When the spoiled flour came back sour, the lines he had falsified were the very lines that named him. Piotr's toll book kept the hour honest, and Zofia's round hand appears nowhere past dusk.",
+  "missed": {
+   "e:ledger": "The spoiled night's lines bear the foreman's initials and figures.",
+   "e:tollbook": "The toll book shows his wagon crossing, heavy, at the second hour.",
+   "q:bogdan-night": "Ask Bogdan who ran the mill; the ledger can answer him.",
+   "q:bogdan-river": "Ask Bogdan about his wagon; the toll book can answer him.",
+   "e:trough": "Chaff floats at the waterline below the mill's side door."
+  }
+ },
+ "proverb": {
+  "ar": "jak sobie pościelisz, tak się wyśpisz",
+  "en": "As you make your bed, so you will sleep.",
+  "note": "A Polish proverb. The Polish Wiktionary gives the sense: we shape the quality of our own lot by what we do. SuperPoland gives the same reading: our actions decide what we lie down in. No origin story is used.",
+  "sources": [
+   "https://pl.wiktionary.org/wiki/jak_sobie_po%C5%9Bcielesz%2C_tak_si%C4%99_wy%C5%9Bpisz",
+   "https://superpoland.pl/najbardziej-znane-polskie-przyslowia-cz-1/"
+  ]
+ },
+ "explanation": "He wrote his own ledger and then had to lie in it. The figures he falsified to hide a night's watering were the same figures that named him when the flour came back sour. His initials answered one question, and the toll book answered the other. The widow, the wagon master and the apprentice each have records that clear them."
+}

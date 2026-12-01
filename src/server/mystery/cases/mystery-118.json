@@ -1,0 +1,240 @@
+{
+ "id": "mystery-118",
+ "title": "The First Crossing",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Seebrunn, a made-up lake town, where a young ferryman was making his first solo crossing with a newly granted license",
+ "intro": "The young ferryman's first solo crossing ended in disgrace: the rudder gave out at mid-lake and he rowed home on one oar before the whole shore. The rudder pin, checked sound a week before, was found sawn partway. Four hands were near that boat. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "otto",
+   "name": "Otto",
+   "role": "The rival boat owner",
+   "blurb": "Runs the older ferry and once offered to buy the new license."
+  },
+  {
+   "id": "franz",
+   "name": "Franz",
+   "role": "The novice ferryman",
+   "blurb": "Won the new license and was making his first solo crossing."
+  },
+  {
+   "id": "klara",
+   "name": "Klara",
+   "role": "The carpenter",
+   "blurb": "Checked the boat stem to stern the week before."
+  },
+  {
+   "id": "josef",
+   "name": "Josef",
+   "role": "The harbormaster",
+   "blurb": "Logs every boat and keeps the license file."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "pin",
+   "title": "The rudder pin",
+   "kind": "object",
+   "glance": "A photograph of the rudder pin, laid on the dock.",
+   "detail": "A clean saw cut runs three parts through the pin, the break fresh and the sawdust still pale. The pin was sound a week before."
+  },
+  {
+   "id": "sawregister",
+   "title": "The carpenter's tool register",
+   "kind": "register",
+   "glance": "The carpenter's register of lent tools.",
+   "detail": "Her fine saw went out once that week, to Otto, and came back with the blade dull."
+  },
+  {
+   "id": "kiosk",
+   "title": "The kiosk stamp book",
+   "kind": "receipt",
+   "glance": "The harbor kiosk's stamp book.",
+   "detail": "Otto bought coffee at the pier at the dawn bell on the morning of the first crossing, his stamp beside the entry."
+  },
+  {
+   "id": "license",
+   "title": "The license file",
+   "kind": "document",
+   "glance": "The harbormaster's license file.",
+   "detail": "The new license lets one boat work the crossing. In the file lies a standing offer from Otto to buy it, at half its worth."
+  },
+  {
+   "id": "watchlog",
+   "title": "The harbormaster's log",
+   "kind": "register",
+   "glance": "The harbormaster's log for the morning.",
+   "detail": "The novice's boat left at the dawn bell and limped back on one oar. No other boat went out, and no visitor was logged near the dock."
+  },
+  {
+   "id": "note",
+   "title": "The carpenter's note",
+   "kind": "document",
+   "glance": "Klara's inspection note from the week before.",
+   "detail": "Every plank and pin of the boat is listed sound, the rudder pin named in her hand, signed and dated."
+  }
+ ],
+ "questions": [
+  {
+   "id": "otto-nets",
+   "characterId": "otto",
+   "text": "Where were you at the dawn bell?",
+   "answer": "Home, mending my nets. I never came near the pier."
+  },
+  {
+   "id": "otto-saw",
+   "characterId": "otto",
+   "text": "Do you own a fine saw?",
+   "answer": "No. I am a boat owner, not a carpenter."
+  },
+  {
+   "id": "otto-license",
+   "characterId": "otto",
+   "text": "Did you want the boy's license?",
+   "answer": "I offered fair money for it once. He said no."
+  },
+  {
+   "id": "franz-crossing",
+   "characterId": "franz",
+   "text": "How did the first crossing go?",
+   "answer": "The rudder answered badly at mid-lake. I rowed her back on one oar."
+  },
+  {
+   "id": "franz-pin",
+   "characterId": "franz",
+   "text": "Had the pin given trouble before?",
+   "answer": "Never. The carpenter checked the boat the week before."
+  },
+  {
+   "id": "franz-offer",
+   "characterId": "franz",
+   "text": "Did anyone offer to buy your license?",
+   "answer": "The rival boat owner, at half its worth. I said no."
+  },
+  {
+   "id": "klara-check",
+   "characterId": "klara",
+   "text": "Did you check the boat?",
+   "answer": "Stem to stern, the week before. The pin was sound."
+  },
+  {
+   "id": "klara-saw",
+   "characterId": "klara",
+   "text": "Did you lend your fine saw?",
+   "answer": "Once that week, to the boat owner. It came back dull."
+  },
+  {
+   "id": "klara-dust",
+   "characterId": "klara",
+   "text": "What does the pin tell you?",
+   "answer": "A clean cut, partway, the dust still pale. Done not long before."
+  },
+  {
+   "id": "josef-log",
+   "characterId": "josef",
+   "text": "What does your log show?",
+   "answer": "The boy left at the dawn bell and came back on one oar. No other boat out."
+  },
+  {
+   "id": "josef-file",
+   "characterId": "josef",
+   "text": "What is in the license file?",
+   "answer": "His license, and one standing offer to buy it, at half its worth."
+  },
+  {
+   "id": "josef-where",
+   "characterId": "josef",
+   "text": "Were you at the pier that morning?",
+   "answer": "In the office, logging the dawn bell."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "otto",
+   "text": "Otto sawed the rudder pin to wreck the first crossing"
+  },
+  {
+   "id": "franz",
+   "text": "Franz faked the failure to hide his own poor seamanship"
+  },
+  {
+   "id": "klara",
+   "text": "Klara left the pin weak on purpose"
+  },
+  {
+   "id": "josef",
+   "text": "Josef staged the failure to scare off the novice"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-pier",
+   "text": "Otto said he was home mending nets and owned no fine saw, but the kiosk stamped his coffee at the pier at the dawn bell, and the carpenter's register shows her fine saw lent to him, returned dull."
+  },
+  {
+   "id": "r-boy",
+   "text": "The crossing was the boy's, so the failure must be his own doing."
+  },
+  {
+   "id": "r-carpenter",
+   "text": "The carpenter checked the boat last, so she must have left the pin weak."
+  },
+  {
+   "id": "r-harbor",
+   "text": "The harbormaster logged the morning, so he must have staged it."
+  }
+ ],
+ "solution": {
+  "verdictId": "otto",
+  "reasonId": "r-pier",
+  "decisive": [
+   "e:kiosk",
+   "e:sawregister",
+   "q:otto-nets"
+  ],
+  "contradictions": [
+   {
+    "id": "c-nets",
+    "summary": "Otto says he was home mending nets and never came near the pier, but the kiosk stamp book shows his coffee bought at the pier at the dawn bell.",
+    "pairs": [
+     [
+      "q:otto-nets",
+      "e:kiosk"
+     ]
+    ]
+   },
+   {
+    "id": "c-saw",
+    "summary": "Otto says he owns no fine saw and is no carpenter, but the carpenter's register shows her fine saw lent to him that week, returned dull.",
+    "pairs": [
+     [
+      "q:otto-saw",
+      "e:sawregister"
+     ]
+    ]
+   }
+  ],
+  "truth": "The novice's license was worth a ferry, and Otto wanted it at half its worth. He borrowed the carpenter's fine saw, came down to the pier at the dawn bell, and left the rudder pin cut three parts through, sure the boy's public failure would bring the license cheap. The kiosk stamp put him at the pier, and the register put the saw in his hands. Klara had checked the boat sound a week before, Josef's log told the morning straight, and Franz rowed a sabotaged boat home.",
+  "missed": {
+   "e:kiosk": "The kiosk stamp puts Otto at the pier at the dawn bell.",
+   "e:sawregister": "The carpenter's fine saw went out to Otto and came back dull.",
+   "q:otto-nets": "Ask Otto where he was; the kiosk book can answer him.",
+   "q:otto-saw": "Ask Otto about a saw; the tool register can answer him.",
+   "e:pin": "The pin was sawn three parts through, the dust still pale."
+  }
+ },
+ "proverb": {
+  "ar": "aller Anfang ist schwer",
+  "en": "Every beginning is hard.",
+  "note": "A German proverb. The DWDS dictionary gives the sense: starting something new is usually the hardest part, and it gets easier after. The German Wiktionary gives the same reading. No origin story is used.",
+  "sources": [
+   "https://www.dwds.de/wb/aller%20Anfang%20ist%20schwer",
+   "https://de.wiktionary.org/wiki/aller_Anfang_ist_schwer"
+  ]
+ },
+ "explanation": "A first crossing is never easy, and someone made sure of it. The pin was sawn before the dawn bell, by a hand that borrowed the right tool and bought coffee at the pier. Otto's nets and his missing saw both failed against the books that recorded him. The carpenter, the harbormaster and the novice each have records that clear them."
+}

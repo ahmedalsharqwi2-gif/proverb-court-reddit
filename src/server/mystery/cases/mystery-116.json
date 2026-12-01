@@ -1,0 +1,240 @@
+{
+ "id": "mystery-116",
+ "title": "The Blue Ink Line",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Kwaduma, a made-up highland village where a shared grazing register decides which families take cattle to the high pasture",
+ "intro": "The village grazing register decides which families take cattle to the high pasture each season. This season one family's line was struck out and a new name written over it, in blue ink over black. Four hands were near that register. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "sipho",
+   "name": "Sipho",
+   "role": "The register assistant",
+   "blurb": "Keeps the register key and writes the season's list."
+  },
+  {
+   "id": "nandi",
+   "name": "Nandi",
+   "role": "The erased family's daughter",
+   "blurb": "Her family's line was struck out of the grazing register."
+  },
+  {
+   "id": "thabo",
+   "name": "Thabo",
+   "role": "The herd master",
+   "blurb": "Counts every family's cattle on the high pasture."
+  },
+  {
+   "id": "zanele",
+   "name": "Zanele",
+   "role": "The council clerk",
+   "blurb": "Keeps the council minutes and stamps the complaints."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "register",
+   "title": "The grazing register",
+   "kind": "document",
+   "glance": "The village grazing register for the season.",
+   "detail": "One family's line is struck out, and a cousin's name written over it in blue ink. The rest of the page is black, and the blue strokes are fresh."
+  },
+  {
+   "id": "minutes",
+   "title": "The council minutes",
+   "kind": "document",
+   "glance": "The council minutes for the season's first sitting.",
+   "detail": "The grazing list is confirmed unchanged, signed by five elders. No order to alter any line appears anywhere in the book."
+  },
+  {
+   "id": "slip",
+   "title": "The shop slip",
+   "kind": "receipt",
+   "glance": "A slip from the general shop.",
+   "detail": "One bottle of blue writing ink, sold the week before the register changed, signed for by Sipho."
+  },
+  {
+   "id": "herdbook",
+   "title": "The herd master's book",
+   "kind": "register",
+   "glance": "The herd master's counting book.",
+   "detail": "The erased family's cattle are counted on the high pasture every season for nine years, each line in Thabo's hand."
+  },
+  {
+   "id": "complaint",
+   "title": "The stamped complaint",
+   "kind": "document",
+   "glance": "The clerk's copy of a complaint.",
+   "detail": "Nandi complained about her family's line the morning after the register changed, and the clerk's stamp is on the copy."
+  },
+  {
+   "id": "councilroll",
+   "title": "The council roll",
+   "kind": "register",
+   "glance": "The sitting roll of the village council.",
+   "detail": "All five elders attended the first sitting, and the clerk recorded the list as read. No sitting after that is recorded."
+  }
+ ],
+ "questions": [
+  {
+   "id": "sipho-order",
+   "characterId": "sipho",
+   "text": "Did the council order any change to the register?",
+   "answer": "Yes. The elders told me to update the list. I wrote what they said."
+  },
+  {
+   "id": "sipho-ink",
+   "characterId": "sipho",
+   "text": "Do you keep blue ink?",
+   "answer": "Black only. Blue fades. I never buy it."
+  },
+  {
+   "id": "sipho-cousins",
+   "characterId": "sipho",
+   "text": "Whose name took the erased family's place?",
+   "answer": "My cousins', as the elders wished. It is no favor to me."
+  },
+  {
+   "id": "nandi-claim",
+   "characterId": "nandi",
+   "text": "Has your family grazed the high pasture before?",
+   "answer": "Nine seasons running. The herd master's book counts our cattle."
+  },
+  {
+   "id": "nandi-complaint",
+   "characterId": "nandi",
+   "text": "What did you do when you saw the register?",
+   "answer": "I complained to the clerk the same morning. Her stamp is on my copy."
+  },
+  {
+   "id": "nandi-ink",
+   "characterId": "nandi",
+   "text": "Did you touch the register?",
+   "answer": "Never. The key stays with the assistant."
+  },
+  {
+   "id": "thabo-book",
+   "characterId": "thabo",
+   "text": "What does your herd book show?",
+   "answer": "Nine seasons of that family's cattle on the high pasture, counted by me."
+  },
+  {
+   "id": "thabo-change",
+   "characterId": "thabo",
+   "text": "Were you told of any change?",
+   "answer": "Nothing. The elders said the list stood as always."
+  },
+  {
+   "id": "thabo-cousins",
+   "characterId": "thabo",
+   "text": "Whose cattle went up after the change?",
+   "answer": "The cousins' herd, the same week."
+  },
+  {
+   "id": "zanele-minutes",
+   "characterId": "zanele",
+   "text": "What do the minutes say?",
+   "answer": "The list confirmed unchanged, five elders signed."
+  },
+  {
+   "id": "zanele-stamp",
+   "characterId": "zanele",
+   "text": "Did Nandi complain?",
+   "answer": "The same morning. I stamped her copy myself."
+  },
+  {
+   "id": "zanele-key",
+   "characterId": "zanele",
+   "text": "Who holds the register key?",
+   "answer": "The assistant. I keep the minutes, not the register."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "sipho",
+   "text": "Sipho struck out a family's line and wrote in his cousins"
+  },
+  {
+   "id": "nandi",
+   "text": "Nandi altered the register to enlarge her family's claim"
+  },
+  {
+   "id": "thabo",
+   "text": "Thabo rewrote the register to favor one herd"
+  },
+  {
+   "id": "zanele",
+   "text": "Zanele ordered the change and denied it"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-blue",
+   "text": "Sipho said the elders ordered the change and that he never buys blue ink, but the minutes confirm the list unchanged, and the altered line is written in the blue ink he had just signed for at the shop."
+  },
+  {
+   "id": "r-family",
+   "text": "The family stood to gain a place, so the daughter must have made room for her own."
+  },
+  {
+   "id": "r-herd",
+   "text": "The herd master counts the cattle, so he must have rewritten the list to suit one herd."
+  },
+  {
+   "id": "r-council",
+   "text": "The clerk kept the minutes, so the order must have come from her desk."
+  }
+ ],
+ "solution": {
+  "verdictId": "sipho",
+  "reasonId": "r-blue",
+  "decisive": [
+   "e:minutes",
+   "e:slip",
+   "q:sipho-order"
+  ],
+  "contradictions": [
+   {
+    "id": "c-order",
+    "summary": "Sipho says the elders ordered the change, but the council minutes confirm the grazing list unchanged, signed by five elders.",
+    "pairs": [
+     [
+      "q:sipho-order",
+      "e:minutes"
+     ]
+    ]
+   },
+   {
+    "id": "c-ink",
+    "summary": "Sipho says he never buys blue ink, but the shop slip shows a bottle of blue ink signed for by him the week before the register changed.",
+    "pairs": [
+     [
+      "q:sipho-ink",
+      "e:slip"
+     ]
+    ]
+   }
+  ],
+  "truth": "For nine seasons Nandi's family grazed the high pasture, and the herd master's book proves it. Sipho, keeper of the register key, bought a bottle of blue ink, struck out their line and wrote his cousins in its place, then said the elders had ordered it. The minutes say the list stood unchanged, and the blue line matches the ink he had just signed for. Nandi complained the same morning, Thabo's book counts nine honest seasons, and Zanele's minutes were never touched.",
+  "missed": {
+   "e:minutes": "The minutes confirm the grazing list unchanged, five elders signed.",
+   "e:slip": "The shop slip shows blue ink signed for by Sipho.",
+   "q:sipho-order": "Ask Sipho who ordered the change; the minutes can answer him.",
+   "q:sipho-ink": "Ask Sipho about blue ink; the shop slip can answer him.",
+   "e:register": "The altered line is written in blue ink over black."
+  }
+ },
+ "proverb": {
+  "ar": "umuntu ngumuntu ngabantu",
+  "en": "A person is a person through other people.",
+  "note": "A Zulu proverb. Wiktionary gives the sense: a person is a person by way of others; we become ourselves in relation to the community. Sasayings.co.za gives the same reading, used to stress interdependence and communal duty. No origin story is used.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/umuntu_ngumuntu_ngabantu",
+   "https://sasayings.co.za/proverb/umuntu-ngumuntu-ngabantu.html"
+  ]
+ },
+ "explanation": "A village holds a person up, and a forged line can cut one out. Sipho used the register meant to serve every family to lift his own cousins onto the pasture, then hid behind the elders. The minutes answered that claim, and the shop slip answered the ink. The daughter, the herd master and the clerk each have records that clear them."
+}

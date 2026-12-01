@@ -1,0 +1,240 @@
+{
+ "id": "mystery-112",
+ "title": "The Cup of Thin Tin",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Liopesi, a made-up hillside village of olive groves, where the growers' guild keeps a silver cup for the best first pressing",
+ "intro": "The guild's silver cup vanished from its case and a thin tin replica was left in its place. The keeper found the swap on polishing day. Four people stood near that cup. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "nikos",
+   "name": "Nikos",
+   "role": "The engraver's son",
+   "blurb": "Runs his late father's engraving shop on the square."
+  },
+  {
+   "id": "eleni",
+   "name": "Eleni",
+   "role": "The guild keeper",
+   "blurb": "Keeps the cup case and the display hall key."
+  },
+  {
+   "id": "stavros",
+   "name": "Stavros",
+   "role": "The rival grower",
+   "blurb": "Came second at the pressing contest three years running."
+  },
+  {
+   "id": "petros",
+   "name": "Petros",
+   "role": "The ferryman",
+   "blurb": "Rows the only boat to the mainland town."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "case",
+   "title": "The display case",
+   "kind": "object",
+   "glance": "A photograph of the display case in the guild hall.",
+   "detail": "The replica sits on the cushion, thin tin with fresh solder at the stem. The case lock is undamaged, the cushion unmarked, the glass clean."
+  },
+  {
+   "id": "replica",
+   "title": "The replica's band",
+   "kind": "object",
+   "glance": "A close photograph of the replica's engraved band.",
+   "detail": "The band reads 'BETS GROVE OF LIOPESI' in uneven letters, cut freehand, the same slip in every stroke."
+  },
+  {
+   "id": "sign",
+   "title": "The old workshop sign",
+   "kind": "photograph",
+   "glance": "A photograph of the hanging sign outside the engraving shop.",
+   "detail": "The sign reads 'BETS WORK, FAIR PRICES', lettered years ago. Scratched on the back: 'lettered by the son'."
+  },
+  {
+   "id": "register",
+   "title": "The hall register",
+   "kind": "register",
+   "glance": "The guild hall register for the week.",
+   "detail": "The case was opened once, for the Sunday viewing, with the keeper's key. Four visitors signed in; Nikos signed in last, at closing, and the keeper notes the case shut after him."
+  },
+  {
+   "id": "ferrylog",
+   "title": "The ferry log",
+   "kind": "register",
+   "glance": "The ferryman's log for the week.",
+   "detail": "Stavros crossed at dawn on the Sunday with his oil jars and returned at dusk, the mainland market stamped on his bill. No crossings ran after dark that week."
+  },
+  {
+   "id": "receipt",
+   "title": "The tin merchant's receipt",
+   "kind": "receipt",
+   "glance": "A receipt from the tin merchant on the mainland.",
+   "detail": "Two sheets of soft tin sold for cash one week before the swap was found, the buyer's initials a small N."
+  }
+ ],
+ "questions": [
+  {
+   "id": "nikos-letters",
+   "characterId": "nikos",
+   "text": "Do you engrave letters yourself?",
+   "answer": "Never. My father did the lettering. I polish metal and take repair work."
+  },
+  {
+   "id": "nikos-viewing",
+   "characterId": "nikos",
+   "text": "Were you at the Sunday viewing?",
+   "answer": "I signed in, looked a minute, and left before the rest."
+  },
+  {
+   "id": "nikos-tin",
+   "characterId": "nikos",
+   "text": "Do you keep soft tin in the shop?",
+   "answer": "Offcuts for repairs, nothing more."
+  },
+  {
+   "id": "eleni-key",
+   "characterId": "eleni",
+   "text": "Who holds the case key?",
+   "answer": "I do, always. The case opened once, for the Sunday viewing."
+  },
+  {
+   "id": "eleni-order",
+   "characterId": "eleni",
+   "text": "What happened at the viewing?",
+   "answer": "Four visitors signed in. The case was shut after the last of them."
+  },
+  {
+   "id": "eleni-cup",
+   "characterId": "eleni",
+   "text": "When did you notice the swap?",
+   "answer": "On polishing day, the next morning. The cup was light, the metal wrong."
+  },
+  {
+   "id": "stavros-where",
+   "characterId": "stavros",
+   "text": "Where were you on the Sunday?",
+   "answer": "At the mainland market with my oil, dawn to dusk. The ferry log shows it."
+  },
+  {
+   "id": "stavros-cup",
+   "characterId": "stavros",
+   "text": "Did you want the cup?",
+   "answer": "I wanted to win it, not lift it. Second three years, and I still come back."
+  },
+  {
+   "id": "stavros-replica",
+   "characterId": "stavros",
+   "text": "Did you ever order a replica?",
+   "answer": "No. A tin copy is worth nothing to me."
+  },
+  {
+   "id": "petros-log",
+   "characterId": "petros",
+   "text": "What does your ferry log show?",
+   "answer": "Every crossing, dawn to dusk, with names."
+  },
+  {
+   "id": "petros-nikos",
+   "characterId": "petros",
+   "text": "Did Nikos cross that week?",
+   "answer": "Not with me. Nobody crossed after dark."
+  },
+  {
+   "id": "petros-case",
+   "characterId": "petros",
+   "text": "Did you see the case that Sunday?",
+   "answer": "No. I was mending nets by the jetty."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "nikos",
+   "text": "Nikos made the replica and took the silver cup"
+  },
+  {
+   "id": "eleni",
+   "text": "Eleni sold the cup and showed a replica"
+  },
+  {
+   "id": "stavros",
+   "text": "Stavros stole the cup he could not win"
+  },
+  {
+   "id": "petros",
+   "text": "Petros carried the cup to a mainland buyer"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-replica",
+   "text": "Nikos said he never engraves letters and left the viewing early, but his own shop sign carries the same slip as the replica's band, and the register shows him last, at closing."
+  },
+  {
+   "id": "r-keeper",
+   "text": "The keeper alone held the key, so the swap must be hers."
+  },
+  {
+   "id": "r-rival",
+   "text": "The rival wanted the cup and came second three years, so he took it."
+  },
+  {
+   "id": "r-ferry",
+   "text": "Only the ferryman could move the cup off the island, so he carried it."
+  }
+ ],
+ "solution": {
+  "verdictId": "nikos",
+  "reasonId": "r-replica",
+  "decisive": [
+   "e:replica",
+   "e:sign",
+   "q:nikos-letters"
+  ],
+  "contradictions": [
+   {
+    "id": "c-letters",
+    "summary": "Nikos says he never engraves letters, but the shop sign, lettered by him and scratched so on its back, carries the same slip as the replica's band.",
+    "pairs": [
+     [
+      "q:nikos-letters",
+      "e:sign"
+     ]
+    ]
+   },
+   {
+    "id": "c-viewing",
+    "summary": "Nikos says he left the viewing early, but the register shows him signed in last, at closing, with the case shut after him.",
+    "pairs": [
+     [
+      "q:nikos-viewing",
+      "e:register"
+     ]
+    ]
+   }
+  ],
+  "truth": "The cup never left the village. Nikos signed in last at the Sunday viewing, lifted the silver cup when the case stood open, and left his tin copy in its place. He said he never engraves letters, yet the slip on the replica's band, 'BETS GROVE', matches the sign he lettered for his father's shop, and the tin merchant's receipt with his initials shows the metal bought a week before. Eleni's register kept honest order, Stavros spent the Sunday at the mainland market, and Petros rowed no one after dark.",
+  "missed": {
+   "e:replica": "The replica's band reads 'BETS GROVE', a freehand slip.",
+   "e:sign": "The shop sign, lettered by the son, reads 'BETS WORK'.",
+   "q:nikos-letters": "Ask Nikos whether he engraves letters; the sign can answer him.",
+   "q:nikos-viewing": "Ask Nikos when he left; the register can answer him.",
+   "e:receipt": "Soft tin was bought for cash, initialled N, a week before the swap."
+  }
+ },
+ "proverb": {
+  "ar": "το μήλο κάτω απ' τη μηλιά θα πέσει",
+  "en": "The apple falls right under the apple tree.",
+  "note": "A Greek proverb. Wiktionary gives the sense: like parent, like child. GreekPod101 gives the same reading: used when a child has inherited a skill or a habit from a parent. No origin story is used.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/%CF%84%CE%BF_%CE%BC%CE%AE%CE%BB%CE%BF_%CE%BA%CE%AC%CF%84%CF%89_%CE%B1%CF%80%27_%CF%84%CE%B7_%CE%BC%CE%B7%CE%BB%CE%B9%CE%AC_%CE%B8%CE%B1_%CF%80%CE%AD%CF%83%CE%B5%CE%B9",
+   "https://www.greekpod101.com/blog/2021/06/10/best-greek-proverbs/"
+  ]
+ },
+ "explanation": "The son took up the father's burin, and with it the father's old slip of the pen. The replica betrayed its maker in four letters, and the register betrayed its moment: the last visitor, the case shut after him. His denial of lettering failed against his own sign, and his early exit failed against the book. The keeper, the rival and the ferryman each have records that clear them."
+}

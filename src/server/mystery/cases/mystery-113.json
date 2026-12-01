@@ -1,0 +1,240 @@
+{
+ "id": "mystery-113",
+ "title": "The Scraped Honor Board",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Lang Nuoc, a made-up delta village where a fish-sauce house keeps its founder's recipe book and honor board in the hall",
+ "intro": "The sauce house's honor board was found scraped, the founder's line cut down to bare wood, and the recipe book's first page had been replaced. A city buyer had been asking after the recipe. Four people stood near that book. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "linh",
+   "name": "Linh",
+   "role": "The junior partner",
+   "blurb": "Joined the sauce house five years ago and handles the buyers."
+  },
+  {
+   "id": "bao",
+   "name": "Bao",
+   "role": "The founder's daughter",
+   "blurb": "Teaches at the village school; her late father started the house."
+  },
+  {
+   "id": "duc",
+   "name": "Duc",
+   "role": "The boatman",
+   "blurb": "Ferries jars and visitors up and down the canal."
+  },
+  {
+   "id": "trung",
+   "name": "Trung",
+   "role": "The city buyer",
+   "blurb": "Buys recipes and brands for a city food house."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "board",
+   "title": "The honor board",
+   "kind": "object",
+   "glance": "A photograph of the honor board in the hall.",
+   "detail": "The founder's line is scraped down to bare wood, with fresh shavings still lying in the groove. The lines above and below are untouched."
+  },
+  {
+   "id": "book",
+   "title": "The recipe book",
+   "kind": "document",
+   "glance": "The house's recipe book, kept in the hall.",
+   "detail": "The first page is newer paper in a different ink, and it carries no name. The second page begins 'second year of the house' in the founder's own hand."
+  },
+  {
+   "id": "roll",
+   "title": "The apprentice roll",
+   "kind": "register",
+   "glance": "The house's apprentice roll.",
+   "detail": "Linh's name is entered five years ago, signed in the founder's hand, three lines below Bao's own name."
+  },
+  {
+   "id": "messages",
+   "title": "The buyer's messages",
+   "kind": "document",
+   "glance": "A printout from the city buyer's office.",
+   "detail": "The messages arrange 'your family recipe, founder's page out' and note a deposit paid, signed off with Linh's shop seal."
+  },
+  {
+   "id": "class",
+   "title": "The school register",
+   "kind": "register",
+   "glance": "The village school register for that day.",
+   "detail": "Bao taught the morning class, with twenty pupils marked present, on the day the board was scraped."
+  },
+  {
+   "id": "manifest",
+   "title": "The ferry manifest",
+   "kind": "register",
+   "glance": "The boatman's manifest for the week.",
+   "detail": "Trung crossed once, met 'the partner' at the landing for an hour, and left with one sealed jar. No other cargo is noted."
+  }
+ ],
+ "questions": [
+  {
+   "id": "linh-recipe",
+   "characterId": "linh",
+   "text": "Whose recipe does the house use?",
+   "answer": "My family's. I brought it with me when I joined, five years back."
+  },
+  {
+   "id": "linh-buyer",
+   "characterId": "linh",
+   "text": "What did you sell the city buyer?",
+   "answer": "Jars of sauce. No recipe, no papers."
+  },
+  {
+   "id": "linh-founder",
+   "characterId": "linh",
+   "text": "Did you know the founder?",
+   "answer": "Of course. He signed me on himself."
+  },
+  {
+   "id": "bao-father",
+   "characterId": "bao",
+   "text": "Who started the house?",
+   "answer": "My father, thirty years ago. His name was on the board and the first page."
+  },
+  {
+   "id": "bao-morning",
+   "characterId": "bao",
+   "text": "Where were you that morning?",
+   "answer": "Teaching. Twenty pupils will tell you the same."
+  },
+  {
+   "id": "bao-linh",
+   "characterId": "bao",
+   "text": "Did Linh know the recipe's history?",
+   "answer": "He copied it from my father's book with his own hand."
+  },
+  {
+   "id": "duc-board",
+   "characterId": "duc",
+   "text": "Did you carry anyone to the hall that day?",
+   "answer": "Only the usual. The hall sits by the landing; I saw no scraping."
+  },
+  {
+   "id": "duc-buyer",
+   "characterId": "duc",
+   "text": "What did the city buyer carry off?",
+   "answer": "One sealed jar, logged on my manifest."
+  },
+  {
+   "id": "duc-linh",
+   "characterId": "duc",
+   "text": "Did Linh meet the buyer?",
+   "answer": "They talked an hour at my landing. I rowed them nowhere else."
+  },
+  {
+   "id": "trung-deal",
+   "characterId": "trung",
+   "text": "What did you buy?",
+   "answer": "A recipe and its story. I was told it was the partner's own family recipe."
+  },
+  {
+   "id": "trung-page",
+   "characterId": "trung",
+   "text": "Did you ask for any page removed?",
+   "answer": "My clerk wrote that line. I wanted a clean provenance, that is all."
+  },
+  {
+   "id": "trung-deposit",
+   "characterId": "trung",
+   "text": "Was money paid?",
+   "answer": "A deposit, against papers to follow."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "linh",
+   "text": "Linh scraped the founder's name and sold the recipe as his own"
+  },
+  {
+   "id": "bao",
+   "text": "Bao erased her own father's name for a price"
+  },
+  {
+   "id": "duc",
+   "text": "Duc carried the secret out on his boat"
+  },
+  {
+   "id": "trung",
+   "text": "Trung had the name removed to clean his purchase"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-page",
+   "text": "Linh said the recipe was his family's and that he sold only jars, but the apprentice roll puts him in the house five years ago, the book's first page is fresh paper, and the buyer's messages name the founder's page coming out."
+  },
+  {
+   "id": "r-daughter",
+   "text": "The daughter knew the board and the book best, so she must have cleared the name herself."
+  },
+  {
+   "id": "r-boatman",
+   "text": "The boatman ferried everyone, so he must have carried the secret out."
+  },
+  {
+   "id": "r-buyer",
+   "text": "The buyer wanted a clean story, so he must have had the name removed."
+  }
+ ],
+ "solution": {
+  "verdictId": "linh",
+  "reasonId": "r-page",
+  "decisive": [
+   "e:book",
+   "e:messages",
+   "q:linh-recipe"
+  ],
+  "contradictions": [
+   {
+    "id": "c-recipe",
+    "summary": "Linh says the recipe is his family's, brought when he joined, but the apprentice roll enters his name five years ago in the founder's own hand, and the book's first page is fresh paper while the second begins in the founder's hand.",
+    "pairs": [
+     [
+      "q:linh-recipe",
+      "e:roll"
+     ]
+    ]
+   },
+   {
+    "id": "c-sale",
+    "summary": "Linh says he sold the city buyer only jars of sauce, but the buyer's own messages read 'your family recipe, founder's page out', with a deposit paid.",
+    "pairs": [
+     [
+      "q:linh-buyer",
+      "e:messages"
+     ]
+    ]
+   }
+  ],
+  "truth": "Linh joined the house five years ago and copied the recipe from the founder's book. When Trung's food house offered money for a recipe with a family story, Linh scraped the founder's line from the honor board, replaced the book's first page, and sold the recipe as his own family's, taking a deposit through his shop seal. Bao was teaching her morning class, Duc only rowed his manifest, and Trung bought a story already packed for him.",
+  "missed": {
+   "e:book": "The first page is new paper; the second begins in the founder's hand.",
+   "e:messages": "The buyer's messages name the founder's page coming out, with a deposit.",
+   "q:linh-recipe": "Ask Linh whose recipe it is; the roll and the book can answer him.",
+   "q:linh-buyer": "Ask Linh what he sold; the buyer's messages can answer him.",
+   "e:roll": "The apprentice roll enters Linh five years ago, in the founder's hand."
+  }
+ },
+ "proverb": {
+  "ar": "ăn quả nhớ kẻ trồng cây",
+  "en": "When eating fruit, remember who planted the tree.",
+  "note": "A Vietnamese proverb. Wiktionary gives the literal sense: when eating fruit, remember who planted it, meaning be grateful to those who built or provided what you enjoy. VLS gives the same reading: the proverb calls people to gratitude. No origin story is used.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/%C4%83n_qu%E1%BA%A3_nh%E1%BB%9B_k%E1%BA%BB_tr%E1%BB%93ng_c%C3%A2y",
+   "https://vlstudies.com/learn-vietnamese-online-an-qua-nho-ke-trong-cay/"
+  ]
+ },
+ "explanation": "A recipe is a planted thing: someone tilled it first. Linh enjoyed what the founder had built and then cut the founder's name out of both the board and the book to sell the harvest as his own. His claim of a family recipe failed against the roll in the founder's hand, and his claim of selling only jars failed against the buyer's own messages. The daughter, the boatman and the buyer each have paper that clears them."
+}

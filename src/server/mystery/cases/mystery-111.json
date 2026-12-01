@@ -1,0 +1,240 @@
+{
+ "id": "mystery-111",
+ "title": "The Unsown Field",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Koh Marz, a made-up mountain village of terraced fields, where families borrow seed grain from a shared granary each spring",
+ "intro": "Last spring the farmer Dara borrowed two sacks of seed wheat from the village granary and swore to repay double at harvest. At harvest he reported his field lost to blight and repaid nothing. The granary keeper believes he never sowed the seed at all. Four people touched that grain. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "dara",
+   "name": "Dara",
+   "role": "The farmer",
+   "blurb": "Borrowed two sacks of seed wheat and reported his field lost to blight."
+  },
+  {
+   "id": "rostam",
+   "name": "Rostam",
+   "role": "The granary keeper",
+   "blurb": "Keeps the shared granary and its ledger."
+  },
+  {
+   "id": "shirin",
+   "name": "Shirin",
+   "role": "The market clerk",
+   "blurb": "Keeps the tally book at the weekly market in the valley."
+  },
+  {
+   "id": "parviz",
+   "name": "Parviz",
+   "role": "The plowman",
+   "blurb": "Owns the ox team and plows every field in the village for hire."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ledger",
+   "title": "The granary ledger",
+   "kind": "document",
+   "glance": "The granary ledger for spring, kept by Rostam.",
+   "detail": "Two sacks of seed wheat are signed out to Dara in the first week of spring, the column for repayment empty beside his name. Five other loans on the page show repayment in full."
+  },
+  {
+   "id": "tally",
+   "title": "The market tally book",
+   "kind": "register",
+   "glance": "The tally book of the weekly market in the valley.",
+   "detail": "In the second week of spring, a line records Dara selling two sacks of wheat, good grain, to a merchant from the town. His mark sits beside the line, and the price is fair for sound grain."
+  },
+  {
+   "id": "blight",
+   "title": "The headman's blight notice",
+   "kind": "document",
+   "glance": "The headman's seasonal notice, posted at the village gate.",
+   "detail": "No blight was reported anywhere in the valley that spring. The two fields beside Dara's gave full harvests, and the notice lists every loss by name."
+  },
+  {
+   "id": "furrows",
+   "title": "The photograph of the field",
+   "kind": "photograph",
+   "glance": "A photograph of Dara's field, taken in early summer.",
+   "detail": "The soil lies hard and unbroken, with no furrows anywhere. Winter weeds stand undisturbed across the whole plot."
+  },
+  {
+   "id": "plowbook",
+   "title": "The plowman's book",
+   "kind": "register",
+   "glance": "Parviz's plowing book for the season.",
+   "detail": "Every client and date of spring is listed, each line signed. There is no entry for Dara, and a margin note reads 'Dara says the field rests this year'."
+  },
+  {
+   "id": "slate",
+   "title": "The tea-house slate",
+   "kind": "document",
+   "glance": "The tea-house slate of debts, kept in chalk and copied into a book each week.",
+   "detail": "In the second week of spring Dara settled an old debt of silver with the merchant's agent, the same merchant who bought grain at the valley market."
+  }
+ ],
+ "questions": [
+  {
+   "id": "dara-sowed",
+   "characterId": "dara",
+   "text": "Did you sow the seed wheat?",
+   "answer": "Every grain, the first week of spring. The field failed me anyway."
+  },
+  {
+   "id": "dara-sold",
+   "characterId": "dara",
+   "text": "Did you sell any grain this spring?",
+   "answer": "None. I had nothing to sell."
+  },
+  {
+   "id": "dara-blight",
+   "characterId": "dara",
+   "text": "How did the blight take your field?",
+   "answer": "It came off the river mist. The whole valley saw it."
+  },
+  {
+   "id": "rostam-lent",
+   "characterId": "rostam",
+   "text": "What did Dara borrow?",
+   "answer": "Two sacks of seed wheat, signed out the first week of spring. Nothing came back."
+  },
+  {
+   "id": "rostam-seed",
+   "characterId": "rostam",
+   "text": "Was the grain sound?",
+   "answer": "Sound and dry. The same bin fed five other fields."
+  },
+  {
+   "id": "rostam-field",
+   "characterId": "rostam",
+   "text": "Did you see his field in summer?",
+   "answer": "From the ridge. Bare dirt, nothing more."
+  },
+  {
+   "id": "shirin-book",
+   "characterId": "shirin",
+   "text": "What does your tally book show?",
+   "answer": "Every sale at the weekly market, with the seller's mark."
+  },
+  {
+   "id": "shirin-dara",
+   "characterId": "shirin",
+   "text": "Did Dara sell at your market?",
+   "answer": "Two sacks of wheat to a town merchant, the second week of spring. His mark is on the line."
+  },
+  {
+   "id": "shirin-price",
+   "characterId": "shirin",
+   "text": "Was the price fair?",
+   "answer": "Fair for good grain. The merchant paid in silver."
+  },
+  {
+   "id": "parviz-plow",
+   "characterId": "parviz",
+   "text": "Did you plow Dara's field this spring?",
+   "answer": "No. He told me the field would rest this year."
+  },
+  {
+   "id": "parviz-book",
+   "characterId": "parviz",
+   "text": "Does your book agree?",
+   "answer": "Every client and date is in the book. His name is not."
+  },
+  {
+   "id": "parviz-field",
+   "characterId": "parviz",
+   "text": "How did the field look?",
+   "answer": "Hard and unbroken. No plow had touched it."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "dara",
+   "text": "Dara sold the seed grain and let the field lie unsown"
+  },
+  {
+   "id": "rostam",
+   "text": "Rostam never handed over the seed grain"
+  },
+  {
+   "id": "shirin",
+   "text": "Shirin wrote a false sale into the tally book"
+  },
+  {
+   "id": "parviz",
+   "text": "Parviz plowed the field badly and hid it"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-sold",
+   "text": "Dara said he sowed every grain and sold nothing, but the market tally shows him selling two sacks the second week of spring, and his field was never plowed at all."
+  },
+  {
+   "id": "r-keeper",
+   "text": "The granary keeper held the grain, so he must never have handed it over."
+  },
+  {
+   "id": "r-clerk",
+   "text": "The market clerk kept the tally, so the sale line must be her invention."
+  },
+  {
+   "id": "r-plowman",
+   "text": "The plowman worked every field, so a badly worked field is his doing."
+  }
+ ],
+ "solution": {
+  "verdictId": "dara",
+  "reasonId": "r-sold",
+  "decisive": [
+   "e:tally",
+   "e:furrows",
+   "q:dara-sold"
+  ],
+  "contradictions": [
+   {
+    "id": "c-sowed",
+    "summary": "Dara says he sowed every grain in the first week of spring, but the photograph of his field in early summer shows hard unbroken soil with no furrows.",
+    "pairs": [
+     [
+      "q:dara-sowed",
+      "e:furrows"
+     ]
+    ]
+   },
+   {
+    "id": "c-sold",
+    "summary": "Dara says he sold nothing this spring, but the market tally book shows his mark beside the sale of two sacks of wheat.",
+    "pairs": [
+     [
+      "q:dara-sold",
+      "e:tally"
+     ]
+    ]
+   }
+  ],
+  "truth": "Dara took the seed wheat in the first week of spring, carried it down to the valley market in the second week, and sold it to settle his slate at the tea-house. He never plowed and never sowed, and in autumn he reported a blight that the headman's notice shows never came. Rostam's ledger is sound, Shirin's tally line matches the merchant's silver on the slate, and Parviz's book shows every field worked but Dara's.",
+  "missed": {
+   "e:tally": "The market tally shows Dara selling two sacks of wheat, with his mark.",
+   "e:furrows": "The field photograph shows unbroken soil, no furrows.",
+   "q:dara-sold": "Ask Dara whether he sold grain; the tally can answer him.",
+   "q:dara-sowed": "Ask Dara whether he sowed; the field photograph can answer him.",
+   "e:plowbook": "The plowing book has no entry for Dara."
+  }
+ },
+ "proverb": {
+  "ar": "نابرده رنج گنج میسر نمی‌شود",
+  "en": "Treasure is not gained without enduring toil.",
+  "note": "A Persian proverb. Setare.com explains it as: no success comes without effort, and nothing is gained without enduring hardship. Magerta.ir gives the same reading: reaching any goal has a price, paid in patience and toil. No origin story is used.",
+  "sources": [
+   "https://setare.com/fa/news/41043/%d9%85%d8%b9%d9%86%db%8c-%d8%b6%d8%b1%d8%a8-%d8%a7%d9%84%d9%85%d8%ab%d9%84-%d9%86%d8%a7%d8%a8%d8%b1%d8%af%d9%87-%d8%b1%d9%86%d8%ac-%da%af%d9%86%d8%ac-%d9%85%db%8c%d8%b3%d8%b1-%d9%86%d9%85%db%8c-%d8%b4%d9%88%d8%af/",
+   "https://magerta.ir/culture/literature/naborde-ranj-ganj-moyasar-nemishavad-proverb/"
+  ]
+ },
+ "explanation": "He wanted the price of a harvest with none of the season's labor. The grain went to market in the second week of spring, the debt came off the slate, and the field lay bare all summer. His claim of sowing failed against the unbroken soil, and his claim of selling nothing failed against his own mark in the tally book. The keeper, the clerk and the plowman each have paper that clears them."
+}

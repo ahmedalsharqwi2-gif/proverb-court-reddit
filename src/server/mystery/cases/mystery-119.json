@@ -1,0 +1,240 @@
+{
+ "id": "mystery-119",
+ "title": "The Gate That Leaked",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Zeedorp, a made-up polder village, where one keeper minds the sluice gate that holds the tide off the bulb fields",
+ "intro": "One mild night the sluice gate leaked, the polder flooded, and a season of bulbs died in salt water. The keeper blamed the storm. The gate, it turns out, had carried a gap for weeks. Four hands were near that gate. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "bram",
+   "name": "Bram",
+   "role": "The sluice keeper",
+   "blurb": "Minds the gate and signs the evening rounds."
+  },
+  {
+   "id": "sander",
+   "name": "Sander",
+   "role": "The carpenter",
+   "blurb": "Offered to mend the gate a month before the flood."
+  },
+  {
+   "id": "fleur",
+   "name": "Fleur",
+   "role": "The schoolmistress",
+   "blurb": "Photographed her class by the sluice the day before the flood."
+  },
+  {
+   "id": "hendrik",
+   "name": "Hendrik",
+   "role": "The bulb farmer",
+   "blurb": "Lost a season of bulbs to the flood."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "cranklog",
+   "title": "The crank log",
+   "kind": "register",
+   "glance": "The sluice crank's counter log for the week.",
+   "detail": "The crank turns on a counter, and the counter shows no turn all week, though the keeper's rounds are signed for each evening."
+  },
+  {
+   "id": "photo",
+   "title": "The schoolmistress's photograph",
+   "kind": "photograph",
+   "glance": "A photograph of the school class at noon by the sluice.",
+   "detail": "Children toss pebbles at a gap in the gate, and a steady jet spouts from it. The negative strip beside it carries the same day's frames, in order."
+  },
+  {
+   "id": "weather",
+   "title": "The harbor weather log",
+   "kind": "document",
+   "glance": "The harbor weather log for the week.",
+   "detail": "The storm that week was mild, gusts only, with no surge on the tide gauge."
+  },
+  {
+   "id": "invoice",
+   "title": "The carpenter's invoice book",
+   "kind": "receipt",
+   "glance": "The carpenter's invoice book.",
+   "detail": "A new gate plank was offered to the keeper a month before the flood, refused, and the refusal is initialled B."
+  },
+  {
+   "id": "pump",
+   "title": "The pump record",
+   "kind": "register",
+   "glance": "The mill pump record for the flood days.",
+   "detail": "The pumps ran two days to clear the fields, and the salt took a season of bulbs across the polder."
+  },
+  {
+   "id": "notebook",
+   "title": "The schoolmistress's note book",
+   "kind": "document",
+   "glance": "A page from the schoolmistress's note book.",
+   "detail": "A copied note to the keeper, sent with a pupil the day before the flood, warning of the gap. No answer is recorded."
+  }
+ ],
+ "questions": [
+  {
+   "id": "bram-rounds",
+   "characterId": "bram",
+   "text": "Did you work the crank on your rounds?",
+   "answer": "Every evening, as the log should show. The gate was sound."
+  },
+  {
+   "id": "bram-gate",
+   "characterId": "bram",
+   "text": "When did you last look at the gate?",
+   "answer": "That morning. Tight as a drum."
+  },
+  {
+   "id": "bram-storm",
+   "characterId": "bram",
+   "text": "What flooded the fields?",
+   "answer": "The storm. No gate stands against such a tide."
+  },
+  {
+   "id": "sander-offer",
+   "characterId": "sander",
+   "text": "Did you offer to mend the gate?",
+   "answer": "A month before. New plank, fair price. The refusal is initialled."
+  },
+  {
+   "id": "sander-gap",
+   "characterId": "sander",
+   "text": "Was the gap new?",
+   "answer": "Weeks old. Any carpenter would have seen it."
+  },
+  {
+   "id": "sander-keeper",
+   "characterId": "sander",
+   "text": "Did the keeper call you after?",
+   "answer": "Only to clear his name. I mend gates, not stories."
+  },
+  {
+   "id": "fleur-photo",
+   "characterId": "fleur",
+   "text": "What does your photograph show?",
+   "answer": "My class at noon by the sluice, and a jet spouting from the gate."
+  },
+  {
+   "id": "fleur-day",
+   "characterId": "fleur",
+   "text": "Which day was that?",
+   "answer": "The day before the flood. The children threw pebbles at the gap."
+  },
+  {
+   "id": "fleur-keeper",
+   "characterId": "fleur",
+   "text": "Did you tell the keeper?",
+   "answer": "I sent a note with a pupil. It went unanswered."
+  },
+  {
+   "id": "hendrik-loss",
+   "characterId": "hendrik",
+   "text": "What did the flood cost you?",
+   "answer": "A season of bulbs. The salt took them all."
+  },
+  {
+   "id": "hendrik-tide",
+   "characterId": "hendrik",
+   "text": "Was the tide high that week?",
+   "answer": "Ordinary. I have seen worse in autumn."
+  },
+  {
+   "id": "hendrik-gate",
+   "characterId": "hendrik",
+   "text": "Did you complain about the gate?",
+   "answer": "Twice, to the keeper. He said it would hold."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "bram",
+   "text": "Bram skipped his rounds and let the sluice leak"
+  },
+  {
+   "id": "sander",
+   "text": "Sander left the gate weak to drum up work"
+  },
+  {
+   "id": "fleur",
+   "text": "Fleur faked the photograph to blame the keeper"
+  },
+  {
+   "id": "hendrik",
+   "text": "Hendrik let the fields flood for the insurance"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-crank",
+   "text": "Bram said he worked the crank every evening and the gate was sound, but the counter shows no turn all week, and a photograph the day before the flood shows a jet spouting from the gate."
+  },
+  {
+   "id": "r-carpenter",
+   "text": "The carpenter wanted the repair work, so he must have left the gate weak."
+  },
+  {
+   "id": "r-teacher",
+   "text": "The schoolmistress complained about the keeper, so she must have faked the photograph."
+  },
+  {
+   "id": "r-farmer",
+   "text": "The farmer's fields were insured, so he must have let the flood in."
+  }
+ ],
+ "solution": {
+  "verdictId": "bram",
+  "reasonId": "r-crank",
+  "decisive": [
+   "e:cranklog",
+   "e:photo",
+   "q:bram-rounds"
+  ],
+  "contradictions": [
+   {
+    "id": "c-rounds",
+    "summary": "Bram says he worked the crank every evening, but the crank counter shows no turn all week, though his rounds are signed.",
+    "pairs": [
+     [
+      "q:bram-rounds",
+      "e:cranklog"
+     ]
+    ]
+   },
+   {
+    "id": "c-gate",
+    "summary": "Bram says the gate was sound that morning, tight as a drum, but the photograph from noon the day before shows children tossing pebbles at a spouting gap.",
+    "pairs": [
+     [
+      "q:bram-gate",
+      "e:photo"
+     ]
+    ]
+   }
+  ],
+  "truth": "The storm was mild and the tide ordinary; the harbor log says so. Bram had let the small checks slide: the crank counter never turned all week, the gate carried a gap weeks old, and a refused repair lay initialled in the carpenter's book. When the polder flooded, he blamed the sky. Sander had offered the mend and been refused, Fleur had photographed the leak and sent a note, and Hendrik lost a season of bulbs to the salt.",
+  "missed": {
+   "e:cranklog": "The crank counter shows no turn all week, though the rounds are signed.",
+   "e:photo": "The photograph shows a spouting gap the day before the flood.",
+   "q:bram-rounds": "Ask Bram about his rounds; the crank counter can answer him.",
+   "q:bram-gate": "Ask Bram about the gate; the photograph can answer him.",
+   "e:weather": "The harbor log shows a mild storm, no surge."
+  }
+ },
+ "proverb": {
+  "ar": "wie het kleine niet eert, is het grote niet weerd",
+  "en": "Whoever does not honor the small is not worthy of the great.",
+  "note": "A Dutch proverb. The ANW dictionary gives the sense: whoever cannot value small things and is not content with them deserves no greater ones. Wiktionary gives the same reading. No origin story is used.",
+  "sources": [
+   "https://anw.ivdnt.org/article/wie%20het%20kleine%20niet%20eert%2C%20is%20het%20grote%20niet%20weerd",
+   "https://en.wiktionary.org/wiki/wie_het_kleine_niet_eert%2C_is_het_grote_niet_weerd"
+  ]
+ },
+ "explanation": "A gate is a small thing until it fails, and a whole polder hangs on it. Bram signed his rounds and skipped them, and the gap he would not look at flooded a season's work. His evenings failed against the crank counter, and his sound gate failed against a photograph. The carpenter, the schoolmistress and the farmer each have records that clear them."
+}
