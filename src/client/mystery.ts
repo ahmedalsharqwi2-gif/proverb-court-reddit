@@ -507,7 +507,7 @@ export async function openHub(h: H): Promise<void> {
       if (!isOpen) { const fg = new Image(); fg.src = `art/city/fog_${id}.webp`; fg.alt = ''; fg.className = 'map-fog'; fg.setAttribute('aria-hidden', 'true'); cframe.append(fg); }
       const b = el('button', 'map-pin' + (isOpen ? '' : ' locked') + (id === 'spice_lane' ? ' today' : '')); b.style.left = `${Math.max(24, Math.min(76, rg.center[0]))}%`; b.style.top = `${rg.center[1]}%`;
       b.setAttribute('aria-label', id === 'spice_lane' ? 'Spice Lane: travel to today\'s case' : isOpen ? NAMES[id] ?? id : `Locked district ${NAMES[id] ?? id}`);
-      b.innerHTML = `<span class="pin-dot">${id === 'spice_lane' ? ico('search', 16) : isOpen ? ico('check', 16) : '&#128274;&#xFE0E;'}</span><span class="pin-name">${id === 'spice_lane' ? "Today's case" : NAMES[id] ?? id}</span>`;
+      b.innerHTML = `${!isOpen ? '<img class="pin-gate" src="art/city/gate.webp" alt="" aria-hidden="true">' : `<span class="pin-dot">${id === 'spice_lane' ? ico('search', 16) : ico('check', 16)}</span>`}<span class="pin-name">${id === 'spice_lane' ? "Today's case" : NAMES[id] ?? id}</span>`;
       b.addEventListener('click', () => {
         play('paper');
         if (id === 'spice_lane') {

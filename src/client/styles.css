@@ -428,3 +428,4 @@ details.info p { margin: 8px 0 0; }
 .onb .vdot { color: #6b1d3a; border-color: #b9893a; }
 .onb .vdot.on { background: #f2b431; color: #3d0f22; }
 .onb .ghost { color: #6b1d3a; border: 2px solid #b9893a; background: transparent; margin-top: 10px; min-height: 44px; padding: 0 22px; border-radius: 22px; font-weight: 700; }
+.pin-gate { width: 46px; height: 46px; object-fit: contain; filter: drop-shadow(0 2px 3px rgba(0,0,0,.6)); }
