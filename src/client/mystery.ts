@@ -147,6 +147,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   }
 
   let sceneMode = true;
+  let vstep = 1;
   type SceneData = { background: string; alt: string; spots: Array<{ id: string; x: number; y: number; sprite?: string }>; witnesses?: Record<string, string> };
   let sceneData: SceneData | null | undefined;
   const loadScene = (): void => { if (sceneData !== undefined) return; sceneData = null; void fetch(`art/scenes/${m.id}.json`).then((r) => (r.ok ? r.json() : null)).then((sc: SceneData | null) => { sceneData = sc; if (sc?.witnesses && who) render(); }).catch(() => { /* grid fallback */ }); };
@@ -301,7 +302,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     if (note && tab !== 'people') root.append(el('p', 'warn', note));
     root.append(tab === 'people' ? people() : tab === 'evidence' ? evidence() : notebook());
     root.append(nav());
-    const go = el('button', 'cta', 'Build my verdict'); go.addEventListener('click', () => { phase = 'verdict'; render(); window.scrollTo({ top: 0 }); });
+    const go = el('button', 'cta', 'Build my verdict'); go.addEventListener('click', () => { phase = 'verdict'; vstep = 1; render(); window.scrollTo({ top: 0 }); });
     const wrap = el('div', 'foot'); wrap.append(go); root.append(wrap);
   }
 
@@ -314,22 +315,24 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       items.forEach((it) => { const b = el('button', 'opt' + (cur === it.id ? ' picked' : '')); b.setAttribute('aria-pressed', String(cur === it.id)); b.innerHTML = `<span class="opt-mark">${cur === it.id ? ico('check', 18) : ''}</span>`; b.append(el('span', 'opt-text', it.text)); b.addEventListener('click', () => { set(it.id); render(); }); s.append(b); });
       root.append(s);
     };
-    choice('1. Who did it?', m.verdicts, verdictId, (v) => { verdictId = v; });
-    choice('2. What carries your verdict?', m.reasons, reasonId, (v) => { reasonId = v; });
-    const s = el('section', 'mys-card'); s.append(el('h3', null, `3. Cite up to ${m.maxSupport} things you found`));
+    const prog = el('div', 'vprog'); [1, 2, 3].forEach((n) => prog.append(el('span', 'vdot' + (n === vstep ? ' on' : n < vstep ? ' done' : ''), String(n)))); prog.append(el('small', null, vstep === 1 ? 'Who did it?' : vstep === 2 ? 'What carries your verdict?' : 'Cite your evidence')); root.append(prog);
+    if (vstep === 1) choice('Who did it?', m.verdicts, verdictId, (v) => { verdictId = v; });
+    if (vstep === 2) choice('What carries your verdict?', m.reasons, reasonId, (v) => { reasonId = v; });
+    const s = el('section', 'mys-card'); if (vstep === 3) s.append(el('h3', null, `Cite up to ${m.maxSupport} things you found`));
     const dk = el('div', 'desk'); const gd = el('div', 'desk-grid'); dk.append(gd);
     sess.notebook.forEach((e, i) => {
       const on = support.has(e.ref); const b = el('button', 'note-pick pin' + (on ? ' sel' : '')); b.style.setProperty('--tilt', `${((i * 37) % 7) - 3}deg`); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', `${e.who}: ${e.label}`);
       const c = entryCard(e); if (on) c.prepend(el('span', 'badge', 'Cited')); b.append(c);
       b.addEventListener('click', () => { if (on) support.delete(e.ref); else if (support.size < m.maxSupport) support.add(e.ref); render(); }); gd.append(b);
     });
-    if (sess.notebook.length) s.append(dk);
-    if (!sess.notebook.length) s.append(el('p', 'muted', 'Your notebook is empty. Go back and investigate.'));
-    root.append(s);
+    if (sess.notebook.length && vstep === 3) s.append(dk);
+    if (!sess.notebook.length && vstep === 3) s.append(el('p', 'muted', 'Your notebook is empty. Go back and investigate.'));
+    if (vstep === 3) root.append(s);
     if (note) root.append(el('p', 'warn', note));
     const row = el('div', 'foot');
-    const back = el('button', 'ghost', 'Back to the case'); back.addEventListener('click', () => { phase = 'board'; render(); });
-    const go = el('button', 'cta', 'Deliver verdict'); go.disabled = !verdictId || !reasonId;
+    const back = el('button', 'ghost', vstep === 1 ? 'Back to the case' : 'Previous step'); back.addEventListener('click', () => { if (vstep === 1) phase = 'board'; else vstep -= 1; render(); window.scrollTo({ top: 0 }); });
+    const go = el('button', 'cta', vstep < 3 ? 'Next' : 'Deliver verdict'); go.disabled = (vstep === 1 && !verdictId) || (vstep === 2 && !reasonId) || (vstep === 3 && (!verdictId || !reasonId));
+    if (vstep < 3) { go.addEventListener('click', () => { vstep += 1; render(); window.scrollTo({ top: 0 }); }); row.append(go, back); root.append(row); return; }
     go.addEventListener('click', async () => {
       go.disabled = true;
       const r = await post<VerdictApi>(api.verdict, { verdictId, reasonId, support: [...support], contradictions: clashes });
@@ -383,6 +386,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   }
 
   function render(): void {
+    root.classList.toggle('verdict-bg', phase === 'verdict');
     if (phase === 'intro') intro(); else if (phase === 'board') board(); else if (phase === 'verdict') verdict(); else result();
   }
   render();
