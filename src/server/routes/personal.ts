@@ -7,7 +7,7 @@ import { ask, deliver, inspect, newSession, toPublic } from '../mystery/engine';
 import type { MysteryCase } from '../mystery/engine';
 import { applyDelivery, emptyProfile } from '../../shared/progress';
 import type { Profile } from '../../shared/progress';
-import { migrateWorld, pickNext, seedFor, SPECIALIZATIONS, TIER_RULES, tierFor } from '../../shared/world';
+import { mapOf, migrateWorld, pickNext, seedFor, SPECIALIZATIONS, TIER_RULES, tierFor } from '../../shared/world';
 import type { PlayerWorld, SpecId } from '../../shared/world';
 import type { MysteryReveal, MysterySession, VerdictRequest } from '../../shared/mystery-types';
 
@@ -67,6 +67,7 @@ async function state(u: string, w: PlayerWorld) {
     world: {
       spec: w.spec, specs: SPECIALIZATIONS, tier: cur?.tier ?? w.tier, tierRule: TIER_RULES[cur?.tier ?? w.tier],
       finished: w.history.length, poolSize: POOL(u).length, exhausted: !cur && w.history.length >= POOL(u).length,
+      map: mapOf(w.history, w.spec).map((d) => ({ ...d, cases: d.cases.map((id) => caseOf(id)?.title ?? id) })),
       history: w.history.map((h) => ({ id: h.id, title: caseOf(h.id)?.title ?? h.id, score: h.score, tier: h.tier })),
     },
     ...(mc && cur ? { mystery: toPublic(tuned(mc, cur.tier)), session, ...(reveal ? { reveal } : {}) } : {}),

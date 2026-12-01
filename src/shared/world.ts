@@ -4,10 +4,10 @@
  */
 export const WORLD_VERSION = 1;
 export const SPECIALIZATIONS = [
-  { id: 'investigator', name: 'Investigator', perk: 'Practice only: the notebook marks which witness a clue came from.' },
-  { id: 'judge', name: 'Judge', perk: 'Practice only: a one-line reminder of what the verdict must explain.' },
-  { id: 'explorer', name: 'Explorer', perk: 'Practice only: unlock side cases one step earlier on the map.' },
-  { id: 'strategist', name: 'Strategist', perk: 'Practice only: a running count of questions left per witness.' },
+  { id: 'investigator', name: 'Investigator', perk: 'Practice only: the notebook shows how many clues you hold from each witness.' },
+  { id: 'judge', name: 'Judge', perk: 'Practice only: the verdict screen shows a checklist of what a verdict must contain.' },
+  { id: 'explorer', name: 'Explorer', perk: 'Practice only: map districts open one solved case earlier.' },
+  { id: 'strategist', name: 'Strategist', perk: 'Practice only: shows questions left for each witness.' },
 ] as const;
 export type SpecId = (typeof SPECIALIZATIONS)[number]['id'];
 
@@ -72,4 +72,24 @@ export function pickNext(user: string, w: PlayerWorld, pool: string[]): string |
   const left = pool.filter((id) => !done.has(id));
   if (!left.length) return null;
   return left[hash32(`${user}|next|${w.history.length}`) % left.length]!;
+}
+
+/** Old City map: districts open as personal cases are finished. A game map, not a claim about where a proverb comes from. */
+export const DISTRICTS = [
+  { id: 'bazaar', name: 'The Bazaar', unlockAt: 0, blurb: 'Spice stalls, scales and quarrels over weights.' },
+  { id: 'harbor', name: 'Harbor Steps', unlockAt: 2, blurb: 'Ferries, ropes and cargo that goes missing.' },
+  { id: 'scribes', name: "Scribes' Row", unlockAt: 4, blurb: 'Ink, ledgers and letters that say too much.' },
+  { id: 'coffee', name: 'Coffee House Square', unlockAt: 6, blurb: 'Where every rumour is served warm.' },
+  { id: 'citadel', name: 'Citadel Gate', unlockAt: 8, blurb: 'Keys, locks and a very old door.' },
+  { id: 'night', name: 'Night Market', unlockAt: 10, blurb: 'Lamps after dark, and alibis to match.' },
+] as const;
+export type DistrictView = { id: string; name: string; blurb: string; unlockAt: number; open: boolean; cases: string[] };
+/** Pure: the same history always gives the same map. Each finished case belongs to a district that was open when it was finished. */
+export function mapOf(history: Array<{ id: string }>, spec: SpecId | null): DistrictView[] {
+  const early = spec === 'explorer' ? 1 : 0;
+  const openAt = (n: number) => DISTRICTS.filter((d) => Math.max(0, d.unlockAt - early) <= n);
+  const placed: Record<string, string[]> = {};
+  history.forEach((h, i) => { const o = openAt(i); const d = o[hash32(h.id) % o.length]!; (placed[d.id] ??= []).push(h.id); });
+  const n = history.length; const isOpen = openAt(n);
+  return DISTRICTS.map((d) => ({ id: d.id, name: d.name, blurb: d.blurb, unlockAt: Math.max(0, d.unlockAt - early), open: isOpen.some((x) => x.id === d.id), cases: placed[d.id] ?? [] }));
 }

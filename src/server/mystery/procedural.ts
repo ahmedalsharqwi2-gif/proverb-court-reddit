@@ -45,3 +45,6 @@ export function proceduralCase(id: string): MysteryCase | undefined {
   return c ?? undefined;
 }
 export const proverbPoolSize = () => proverbPool().length;
+
+/** Resolve any case id (hand-written or generated). Read-only helper for other modules. */
+export const caseById = (id: string): MysteryCase | undefined => MYSTERIES.find((m) => m.id === id) ?? proceduralCase(id);

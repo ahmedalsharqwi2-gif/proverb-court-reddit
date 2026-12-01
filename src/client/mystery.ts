@@ -35,9 +35,9 @@ async function post<T>(path: string, body: unknown): Promise<T> {
   return (await r.json()) as T;
 }
 
-type Api = { get: string; ask: string; inspect: string; verdict: string };
+export type Api = { get: string; ask: string; inspect: string; verdict: string; perk?: string | null };
 const rankedApi = (id: string): Api => ({ get: `/api/mystery/${id}`, ask: `/api/mystery/${id}/ask`, inspect: `/api/mystery/${id}/inspect`, verdict: `/api/mystery/${id}/verdict` });
-const personalApi: Api = { get: '/api/personal/state', ask: '/api/personal/ask', inspect: '/api/personal/inspect', verdict: '/api/personal/verdict' };
+const personalApi = (perk: string | null): Api => ({ perk, get: '/api/personal/state', ask: '/api/personal/ask', inspect: '/api/personal/inspect', verdict: '/api/personal/verdict' });
 
 export async function openMystery(h: H, id: string, onBack: () => void, api: Api = rankedApi(id)): Promise<void> {
   const { el, ico, root } = h;
@@ -116,6 +116,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
         const b = el('button', 'person'); b.append(avatar(c.id, 62), el('strong', null, c.name), el('small', null, c.role));
         const asked = sess.notebook.filter((n) => n.ref.startsWith('q:') && m.questions.find((q) => 'q:' + q.id === n.ref)?.characterId === c.id).length;
         if (asked) b.append(el('span', 'badge', `${asked} asked`));
+        if (api.perk === 'strategist') b.append(el('small', 'perk', `${m.questions.filter((q) => q.characterId === c.id).length - asked} left to ask`));
         b.addEventListener('click', () => { who = c.id; render(); }); g.append(b);
       });
       box.append(g); return box;
@@ -167,6 +168,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   function notebook(): HTMLElement {
     const box = el('div');
     if (!sess.notebook.length) { box.append(el('p', 'muted center', 'Nothing yet. Question someone or inspect an object.')); return box; }
+    if (api.perk === 'investigator') { const by: Record<string, number> = {}; sess.notebook.forEach((e) => { by[e.who] = (by[e.who] ?? 0) + 1; }); box.append(el('p', 'perk', 'Investigator: ' + Object.entries(by).map(([k, v]) => `${k} ${v}`).join('  |  '))); }
     box.append(el('p', 'muted center', 'Spot a clash? Tap two entries that cannot both be true, then add the pair. You may cite up to two.'));
     sess.notebook.forEach((e) => {
       const c = entryCard(e); const sel = pickA === e.ref || clashes.some((p) => p.includes(e.ref));
@@ -193,6 +195,8 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   function board(): void {
     root.replaceChildren(head('Investigation'));
     const top = el('section', 'mys-bar'); top.append(el('strong', null, m.title), dots()); root.append(top);
+    const guide = el('div', 'hoot-guide'); const gp = tab === 'people' ? 'hoot-thinking' : tab === 'evidence' ? 'hoot-examine' : 'hoot-writing';
+    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); root.append(guide);
     if (note && tab !== 'people') root.append(el('p', 'warn', note));
     root.append(tab === 'people' ? people() : tab === 'evidence' ? evidence() : notebook());
     root.append(nav());
@@ -202,6 +206,8 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
 
   function verdict(): void {
     root.replaceChildren(head('Your verdict'));
+    const vg = el('div', 'hoot-guide'); vg.append(hootSprite('hoot-gavel', 72), el('p', null, 'Order in the court. Choose carefully: you may cite up to ' + m.maxSupport + ' supports and ' + m.maxContradictions + ' clashes.')); root.append(vg);
+    if (api.perk === 'judge') root.append(el('p', 'perk', 'Judge checklist: 1 a verdict, 2 the reason that explains it, 3 the evidence that supports it, 4 any clash you can prove.'));
     const choice = (title: string, items: Array<{ id: string; text: string }>, cur: string, set: (v: string) => void) => {
       const s = el('section', 'mys-card'); s.append(el('h3', null, title));
       items.forEach((it) => { const b = el('button', 'opt' + (cur === it.id ? ' picked' : '')); b.setAttribute('aria-pressed', String(cur === it.id)); b.innerHTML = `<span class="opt-mark">${cur === it.id ? ico('check', 18) : ''}</span>`; b.append(el('span', 'opt-text', it.text)); b.addEventListener('click', () => { set(it.id); render(); }); s.append(b); });
@@ -331,28 +337,56 @@ export async function openHub(h: H): Promise<void> {
   paintA(); amb.addEventListener('click', () => { unlock(); setAmbient(!ambientOn()); paintA(); }); snd.append(amb); root.append(snd);
 }
 
+type DistrictV = { id: string; name: string; blurb: string; unlockAt: number; open: boolean; cases: string[] };
 type PersonalState = {
-  status: 'ok'; world: { spec: string | null; specs: ReadonlyArray<{ id: string; name: string; perk: string }>; tier: string; tierRule: { blurb: string }; finished: number; poolSize: number; exhausted: boolean; history: Array<{ id: string; title: string; score: number | null; tier: string }> };
+  status: 'ok'; world: { spec: string | null; specs: ReadonlyArray<{ id: string; name: string; perk: string }>; tier: string; tierRule: { blurb: string }; finished: number; poolSize: number; exhausted: boolean; map: DistrictV[]; history: Array<{ id: string; title: string; score: number | null; tier: string }> };
   mystery?: { id: string; title: string }; session?: { done: boolean };
 } | { status: 'error'; message: string };
 
+const TIER_LABEL: Record<string, string> = { gentle: 'Gentle', standard: 'Standard', sharp: 'Sharp' };
+const SPEC_ICON: Record<string, string> = { investigator: 'search', judge: 'scales', explorer: 'scroll', strategist: 'books' };
+
 /** Personal adventure: your own case order and tier. Never ranked, never on the shared boards. */
 export async function openPersonal(h: H, onBack: () => void): Promise<void> {
-  const { el, root } = h;
+  const { el, ico, root } = h;
   root.replaceChildren(el('p', 'muted center', 'Opening your case file...'));
   const res = (await (await fetch('/api/personal/state')).json()) as PersonalState;
   if (res.status !== 'ok') { root.replaceChildren(el('p', 'muted center', res.message), (() => { const b = el('button', 'ghost', 'Back'); b.addEventListener('click', onBack); return b; })()); return; }
   const w = res.world;
+  const again = () => { void openPersonal(h, onBack); };
   const bar = el('header', 'topbar'); bar.append(el('div', 'logo', 'Your Adventure'), soundButton(h)); const back = el('button', 'back-btn', 'Back'); back.addEventListener('click', onBack); bar.append(back);
   root.replaceChildren(bar);
-  const intro = el('section', 'mys-card'); intro.append(el('h3', null, 'A case just for you'), el('p', 'muted', 'Your own order of cases, never repeated. Practice mode: results here do not count on the daily or weekly boards.')); root.append(intro);
-  const sp = el('section', 'mys-card'); sp.append(el('h3', null, w.spec ? 'Your specialization' : 'Choose a specialization'), el('p', 'muted', 'Only changes practice mode. Ranked daily and duels are identical for everyone.'));
-  w.specs.forEach((x) => { const b = el('button', 'row-btn'); b.append(el('span', null, `${x.name}: ${x.perk}`), el('b', null, w.spec === x.id ? 'Chosen' : 'Choose')); b.addEventListener('click', async () => { await post('/api/personal/spec', { spec: x.id }); void openPersonal(h, onBack); }); sp.append(b); }); root.append(sp);
+  // stage: courtroom, Hoot, and the player card
+  const stage = el('section', 'mys-stage'); stage.append(el('div', 'bg')); const hero = el('div', 'mys-hero');
+  hero.append(hootSprite(w.history.length ? 'hoot-hero' : 'hoot-welcome', 120));
+  const t = el('div', 'mys-title'); t.append(el('small', null, w.spec ? `${w.spec[0]!.toUpperCase()}${w.spec.slice(1)}  |  ${TIER_LABEL[w.tier] ?? w.tier} tier` : 'Practice mode'), el('h1', null, w.history.length ? `${w.history.length} case${w.history.length === 1 ? '' : 's'} solved` : 'Your case file is open'));
+  hero.append(t); stage.append(hero); root.append(stage);
+  const scored = w.history.filter((x) => x.score !== null); const avg = scored.length ? Math.round(scored.reduce((a, x) => a + (x.score ?? 0), 0) / scored.length) : null;
+  const prof = el('section', 'mys-card stats');
+  [['Cases', String(w.finished)], ['Average', avg === null ? '-' : `${avg}/100`], ['Districts', `${w.map.filter((d) => d.open).length}/${w.map.length}`]].forEach(([k, v]) => { const c = el('div', 'stat'); c.append(el('b', null, v!), el('small', null, k!)); prof.append(c); });
+  root.append(prof, el('p', 'muted center', 'Practice mode. Results here never touch the daily, weekly or ranked boards.'));
   if (res.mystery) {
-    const cur = el('section', 'mys-card today'); cur.append(el('small', null, `Case ${w.finished + 1} of your adventure  |  ${w.tier} tier`), el('h3', null, res.mystery.title), el('p', 'muted', w.tierRule.blurb));
-    const go = el('button', 'cta', res.session?.done ? 'See my ruling' : 'Enter your case'); go.addEventListener('click', () => { unlock(); play('doors'); void openMystery(h, res.mystery!.id, () => { void openPersonal(h, onBack); }, personalApi); }); cur.append(go);
-    if (res.session?.done) { const nx = el('button', 'ghost', 'Next case'); nx.addEventListener('click', async () => { await post('/api/personal/next', {}); void openPersonal(h, onBack); }); cur.append(nx); }
+    const cur = el('section', 'mys-card today'); cur.append(el('small', null, `Case ${w.finished + 1} of your adventure`), el('h3', null, res.mystery.title), el('p', 'muted', w.tierRule.blurb));
+    const go = el('button', 'cta', res.session?.done ? 'See my ruling' : 'Enter your case'); go.addEventListener('click', () => { unlock(); play('doors'); void openMystery(h, res.mystery!.id, again, personalApi(w.spec)); }); cur.append(go);
+    if (res.session?.done) { const nx = el('button', 'ghost', 'Next case'); nx.addEventListener('click', async () => { await post('/api/personal/next', {}); again(); }); cur.append(nx); }
     root.append(cur);
   } else root.append(el('p', 'muted center', w.exhausted ? 'You have solved every case in the current pool. New cases are added over time.' : 'No case available.'));
-  if (w.history.length) { const hi = el('section', 'mys-card'); hi.append(el('h3', null, 'Your case file')); w.history.forEach((x) => hi.append(el('div', 'lb', `${x.title}  ${x.score ?? '-'}/100  (${x.tier})`))); root.append(hi); }
+  const mp = el('button', 'row-btn'); mp.append(el('span', null, 'Old City map'), el('b', null, `${w.map.filter((d) => d.open).length} open`)); mp.addEventListener('click', () => { play('paper'); mapScreen(); }); root.append(mp);
+  const sp = el('section', 'mys-card'); sp.append(el('h3', null, w.spec ? 'Your specialization' : 'Choose a specialization'), el('p', 'muted', 'Changes practice mode only. Ranked daily and duels are identical for everyone.'));
+  w.specs.forEach((x) => { const b = el('button', 'row-btn spec' + (w.spec === x.id ? ' on' : '')); const l = el('span'); l.innerHTML = `${ico(SPEC_ICON[x.id] ?? 'scales', 20)} <strong>${x.name}</strong><small>${x.perk.replace('Practice only: ', '')}</small>`; b.append(l, el('b', null, w.spec === x.id ? 'Chosen' : 'Choose')); b.addEventListener('click', async () => { await post('/api/personal/spec', { spec: x.id }); again(); }); sp.append(b); });
+  root.append(sp);
+  if (w.history.length) { const hi = el('section', 'mys-card'); hi.append(el('h3', null, 'Your case file')); w.history.forEach((x) => hi.append(el('div', 'lb', `${x.title}  ${x.score ?? '-'}/100  (${TIER_LABEL[x.tier] ?? x.tier})`))); root.append(hi); }
+
+  function mapScreen(): void {
+    const b2 = el('header', 'topbar'); b2.append(el('div', 'logo', 'Old City map'), soundButton(h)); const bk = el('button', 'back-btn', 'Back'); bk.addEventListener('click', again); b2.append(bk);
+    root.replaceChildren(b2, el('p', 'muted center', 'Districts open as you finish cases. A game map for practice mode, not a claim about where any proverb comes from.'));
+    const grid = el('div', 'map-grid');
+    w.map.forEach((d) => {
+      const c = el('article', 'district' + (d.open ? '' : ' locked')); c.append(el('strong', null, d.open ? d.name : 'Locked district'));
+      c.append(el('small', null, d.open ? d.blurb : `Opens after ${d.unlockAt} solved case${d.unlockAt === 1 ? '' : 's'}`));
+      if (d.open) c.append(el('em', null, d.cases.length ? d.cases.join(', ') : 'No case solved here yet'));
+      grid.append(c);
+    });
+    root.append(grid);
+  }
 }

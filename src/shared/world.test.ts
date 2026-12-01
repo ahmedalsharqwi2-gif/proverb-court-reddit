@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { emptyWorld, hash32, migrateWorld, pickNext, seedFor, tierFor, WORLD_VERSION } from './world.ts';
+import { emptyWorld, hash32, migrateWorld, pickNext, seedFor, tierFor, WORLD_VERSION, mapOf } from './world.ts';
 import type { CaseRecord } from './world.ts';
 
 const pool = Array.from({ length: 12 }, (_, i) => `c${i}`);
@@ -37,4 +37,14 @@ test('migration keeps progress and survives garbage', () => {
   const m = migrateWorld(old);
   assert.equal(m.v, WORLD_VERSION); assert.equal(m.spec, 'judge'); assert.equal(m.history.length, 1); assert.equal(m.flags.helpedKarim, true);
   assert.deepEqual(migrateWorld('nope'), emptyWorld()); assert.equal(migrateWorld({ spec: 'wizard' }).spec, null);
+});
+
+test('map: districts open with progress, explorer one earlier, deterministic, every case placed once', () => {
+  const h = (n: number) => Array.from({ length: n }, (_, i) => ({ id: `c${i}` }));
+  const m0 = mapOf(h(0), null); assert.deepEqual(m0.filter((d) => d.open).map((d) => d.id), ['bazaar']);
+  assert.equal(mapOf(h(2), null).filter((d) => d.open).length, 2);
+  assert.equal(mapOf(h(3), 'explorer').filter((d) => d.open).length, 3); assert.equal(mapOf(h(3), null).filter((d) => d.open).length, 2);
+  const m = mapOf(h(9), null); assert.equal(m.reduce((a, d) => a + d.cases.length, 0), 9);
+  assert.deepEqual(m, mapOf(h(9), null));
+  m.forEach((d) => d.cases.length && assert.ok(d.open));
 });
