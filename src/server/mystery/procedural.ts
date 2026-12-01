@@ -22,14 +22,12 @@ export const PROCEDURAL_PER_TEMPLATE = 12;
 
 function h32(s: string): string { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
 
-/** Ids for one player: seeds are namespaced by a hash of the player so two players get different generated cases. */
+/** Ids for one player: seeds are namespaced by a hash of the player so two players get different generated cases.
+ * Nominal ids only (no generation here: that cost seconds on the first call). A rare seed that a template rejects is
+ * skipped when it is picked: callers check proceduralCase(id) and re-pick. */
 export function proceduralIds(user: string): string[] {
   const k = h32(user); const ids: string[] = [];
-  // Some templates reject many seeds: keep walking seeds until each template has PER_TEMPLATE cases that really generate.
-  for (const t of TEMPLATE_IDS) {
-    let got = 0;
-    for (let i = 0; i < 400 && got < PROCEDURAL_PER_TEMPLATE; i++) { const id = `gen:${t}:${k}-${i}`; if (proceduralCase(id)) { ids.push(id); got++; } }
-  }
+  for (const t of TEMPLATE_IDS) for (let i = 0; i < PROCEDURAL_PER_TEMPLATE; i++) ids.push(`gen:${t}:${k}-${i}`);
   return ids;
 }
 const cache = new Map<string, MysteryCase | null>();

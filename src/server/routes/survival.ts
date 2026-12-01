@@ -34,9 +34,15 @@ async function load(u: string): Promise<SurvivalState> {
 const save = (u: string, s: SurvivalState) => redis.set(kState(u), JSON.stringify(s));
 const pool = (u: string) => [...MYSTERIES.map((m) => m.id), ...proceduralIds(u)];
 
+function advanceValid(u: string, s: SurvivalState): SurvivalState {
+  let p = pool(u); let n = advance(u, s, p);
+  for (let t = 0; t < 8 && n.cur && !caseById(n.cur.id); t++) { const bad = n.cur.id; p = p.filter((x) => x !== bad); n = advance(u, s, p); } // skip a seed its template rejected
+  return n;
+}
+
 async function ensure(u: string, s: SurvivalState): Promise<SurvivalState> {
   if (s.cur || s.over) return s;
-  const n = advance(u, s, pool(u));
+  const n = advanceValid(u, s);
   await save(u, n);
   return n;
 }
@@ -125,7 +131,7 @@ survival.post('/next', async (c) => {
   const u = await user(); if (u === 'anonymous') return needLogin(c);
   const s = await load(u);
   if (s.cur && !s.cur.done) return c.json(await view(u, s));
-  const n = advance(u, s, pool(u));
+  const n = advanceValid(u, s);
   await save(u, n);
   return c.json(await view(u, n));
 });

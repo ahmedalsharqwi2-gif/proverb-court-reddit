@@ -43,8 +43,9 @@ const caseOf = (id: string) => MYSTERIES.find((m) => m.id === id) ?? proceduralC
 /** Make sure the player has a persisted current case (assigned once, stable across refresh). */
 async function ensureCurrent(u: string, w: PlayerWorld): Promise<PlayerWorld> {
   if (w.current) return w;
-  const id = pickNext(u, w, POOL(u));
-  if (!id) return w;
+  let pool = POOL(u); let id = pickNext(u, w, pool);
+  for (let t = 0; id && !caseOf(id) && t < 8; t++) { pool = pool.filter((x) => x !== id); id = pickNext(u, w, pool); } // skip a seed its template rejected
+  if (!id || !caseOf(id)) return w;
   const tier = w.tierLocked ? w.tier : tierFor(w.history);
   const next: PlayerWorld = { ...w, tier, current: { id, seed: seedFor(u, id, w.history.length), tier, score: null, verdictCorrect: null, at: '' } };
   await saveWorld(u, next);
