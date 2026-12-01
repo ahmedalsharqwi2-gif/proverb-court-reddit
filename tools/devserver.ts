@@ -5,8 +5,9 @@ import { extname, join } from 'node:path';
 import { getRequestListener } from '@hono/node-server';
 import { Hono } from 'hono';
 import { mystery } from '../src/server/routes/mystery.ts';
+import { personal } from '../src/server/routes/personal.ts';
 import { setUser, reset } from './fake-devvit.ts';
-const app = new Hono(); app.route('/api/mystery', mystery);
+const app = new Hono(); app.route('/api/mystery', mystery); app.route('/api/personal', personal);
 const handler = getRequestListener(app.fetch);
 const types: Record<string, string> = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.map': 'application/json', '.ogg': 'audio/ogg', '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.svg': 'image/svg+xml' };
 createServer((req, res) => {

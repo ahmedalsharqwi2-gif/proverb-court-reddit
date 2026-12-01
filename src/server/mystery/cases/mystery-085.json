@@ -1,0 +1,100 @@
+{
+  "id": "mystery-085",
+  "title": "The Smashed Lamp",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the guild and the lamp are invented. Only the proverb is real folklore.",
+  "setting": "The metalworkers' guild hall, a made-up guild in an old city",
+  "intro": "The guild took a proud commission: the great brass lamp for the mosque gate, delivered tomorrow. Tonight the lamp lies smashed in Khalaf's workshop, and Khalaf swears thieves broke in through the shutters to destroy the guild's name. The guild elder called this court instead of calling off the delivery. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "nur", "name": "Master Nur", "role": "The guild elder", "blurb": "Signed the commission and staked the guild's name on tomorrow's delivery." },
+    { "id": "khalaf", "name": "Khalaf", "role": "The lamp maker", "blurb": "Took the commission. Reports a night break-in and a smashed lamp on the eve of delivery." },
+    { "id": "hassouna", "name": "Hassouna", "role": "The dismissed apprentice", "blurb": "The accused. Sent packing in anger a week ago; seen near the workshop lane after dark." },
+    { "id": "zuheir", "name": "Zuheir", "role": "The night watchman", "blurb": "Independent witness. Walks the guild lane from dusk to dawn with his lantern and his dog." }
+  ],
+  "evidence": [
+    { "id": "crack", "title": "The old crack", "kind": "object", "glance": "The lamp's largest shard, one seam dull under the wreck shine.",
+      "detail": "Under the fresh smash lies an old casting crack, cooled long ago, patched with wax and blacking to pass a glance. The lamp was a failure before it was a wreck." },
+    { "id": "shutters", "title": "The workshop shutters", "kind": "scene", "glance": "Shutters pried open at the workshop window.",
+      "detail": "Pried from inside: the pry marks bite outward, and the splintered wood falls into the workshop, not out into the lane. The break-in was staged from within." },
+    { "id": "fee", "title": "The fee ledger", "kind": "diary", "glance": "The guild's ledger of the commission's fee.",
+      "detail": "The full fee drawn by the lamp maker alone; nothing entered for the hammer-teams. A guild casting of this size is paid to teams; this one was paid to one name." },
+    { "id": "hammer", "title": "The hammer by the shards", "kind": "object", "glance": "A heavy shop hammer lying among the shards.",
+      "detail": "The lamp's own dressing hammer, hung on its peg every night of the making, now in the wreckage with brass bright on its face. The wrecking tool came off the workshop's own wall." },
+    { "id": "watch", "title": "The watchman's round book", "kind": "diary", "glance": "The night watchman's chalk marks for the guild lane.",
+      "detail": "Every hour marked, all night: no stranger in the lane, no ladder, no light but the workshop's own lamp burning late. The dog, the book notes, was quiet." },
+    { "id": "dismissal", "title": "The dismissal note", "kind": "document", "glance": "The apprentice's dismissal, written a week ago.",
+      "detail": "Dismissed in anger for a spoiled fitting, with his tools kept against his wage. A grudge with a date on it, and the reason suspicion found him first." }
+  ],
+  "questions": [
+    { "id": "nur-commission", "characterId": "nur", "text": "Tell me about the commission.",
+      "answer": "The mosque gate lamp, judge, the guild's proudest work in a decade, delivery tomorrow. I staked our name on it. Tonight the maker reports thieves and wreckage, and I smell smoke of a different kind." },
+    { "id": "nur-teams", "characterId": "nur", "text": "Who worked the casting?",
+      "answer": "On paper, the guild's hammer-teams, judge, as a great casting requires. In fact the maker dismissed the teams a week back and kept the whole fee; the ledger is my shame as much as his." },
+    { "id": "nur-lamp", "characterId": "nur", "text": "Had you seen the lamp whole?",
+      "answer": "At a distance, judge, behind his shoulder, polished bright. He kept the workshop shuttered this last week, which I mistook for pride. A sound casting shows itself; a patched one hides." },
+    { "id": "khalaf-break", "characterId": "khalaf", "text": "Tell the court about the break-in.",
+      "answer": "I came at dawn, judge, to shutters pried and my lamp in shards, the work of a season destroyed by envious hands on the eve of its glory. The court should hunt the lane, not my workshop." },
+    { "id": "khalaf-team", "characterId": "khalaf", "text": "Your teams cast the lamp sound?",
+      "answer": "My team and I, judge, cast it sound and proved it with the tone test; a cracked bell does not ring and my lamp rang like a prayer. Whatever the shards show now, the smash made it." },
+    { "id": "khalaf-boy", "characterId": "khalaf", "text": "Who do you suspect?",
+      "answer": "The boy I dismissed, judge, who was seen in the lane after dark with his grudge and his tools taken. A spoiled apprentice knows exactly where a master's heart is hung." },
+    { "id": "hassouna-lane", "characterId": "hassouna", "text": "Why were you in the lane after dark?",
+      "answer": "For my tools, judge. He kept them against my wage, and a craftsman's tools are his hands. I came to beg them back and was sent off with curses, in the watchman's full sight." },
+    { "id": "hassouna-dismissal", "characterId": "hassouna", "text": "You were dismissed for a spoiled fitting?",
+      "answer": "A fitting spoiled because the casting under it was bad metal, judge, and I said so at the bench. That is the grudge: I saw the flaw a week before the court did, and it cost me my place." },
+    { "id": "hassouna-lamp", "characterId": "hassouna", "text": "Could one man cast that lamp?",
+      "answer": "Not soundly, judge; it takes a team at the pour, all hands together. Alone, a man pours slow, and a slow pour cools wrong, and a wrong-cooled seam cracks. Ask any founder on the row." },
+    { "id": "zuheir-rounds", "characterId": "zuheir", "text": "What did your rounds see that night?",
+      "answer": "Every hour marked, judge: no stranger, no ladder, no light but the workshop lamp burning late. My dog sleeps through cats but not through shutters; the dog was quiet all night." },
+    { "id": "zuheir-boy", "characterId": "zuheir", "text": "You saw the dismissed apprentice?",
+      "answer": "Two nights before, judge, begging his tools at the door, sent off in my sight. On the wreck night the lane was empty of him and everyone. One lamp burned late; that is the whole of my news." },
+    { "id": "zuheir-shutters", "characterId": "zuheir", "text": "You know those shutters?",
+      "answer": "I rattle them nightly, judge, checking. That night they sat tight at every round. They were pried before dawn and the wood fell inward; I have seen real break-ins. This one was grown indoors." }
+  ],
+  "verdicts": [
+    { "id": "v-khalaf", "text": "Khalaf's solo casting cracked; he smashed the lamp himself and staged the break-in" },
+    { "id": "v-hassouna", "text": "Hassouna the dismissed apprentice took his revenge on the lamp" },
+    { "id": "v-rival", "text": "A rival guild's men wrecked the lamp to shame the commission" },
+    { "id": "v-nur", "text": "Master Nur staged the wreck to void a commission the guild could not deliver" }
+  ],
+  "reasons": [
+    { "id": "r-crack", "text": "An old wax-patched casting crack under the fresh smash, shutters pried from inside, the shop's own hammer in the wreckage, a quiet watchman and a quieter dog, and a full fee drawn by one name with the teams dismissed." },
+    { "id": "r-grudge", "text": "A dismissed apprentice, tools withheld, seen in the lane after dark: revenge with a date on it." },
+    { "id": "r-rival", "text": "A rival guild gains by the wreck; shutters are pried by whoever profits." },
+    { "id": "r-elder", "text": "An elder unable to deliver voids the commission in wreckage rather than in shame." }
+  ],
+  "solution": {
+    "verdictId": "v-khalaf",
+    "reasonId": "r-crack",
+    "decisive": ["e:crack", "e:shutters", "e:fee"],
+    "contradictions": [
+      { "id": "c-break", "summary": "The maker reports thieves through the shutters, but the pry marks bite outward and the splinters fell into the workshop, the watchman's book shows an empty lane all night, and the wrecking hammer came off the workshop's own peg.",
+        "pairs": [["q:khalaf-break", "e:shutters"], ["q:khalaf-break", "e:watch"]] },
+      { "id": "c-sound", "summary": "He swears the casting rang sound, but an old wax-patched crack lies under the fresh smash, the dismissed apprentice was punished for naming the bad metal, and the fee ledger shows the team work was never done or paid.",
+        "pairs": [["q:khalaf-team", "e:crack"], ["q:khalaf-team", "e:fee"]] }
+    ],
+    "truth": "The lamp failed at the pour, not at the shutters. One man drew the whole fee, dismissed the teams a casting of that size requires, poured slow and alone, and hid the cooling crack under wax and blacking. When delivery morning came closer than the shame could be held, the lamp was smashed with its own dressing hammer and a break-in was grown indoors: shutters pried from within, splinters falling into the shop, while the watchman's book and his dog recorded an empty lane. The dismissed apprentice's grudge was real and innocent; his crime was seeing the flaw first and saying so at the bench.",
+    "missed": {
+      "e:crack": "An old wax-patched casting crack lies under the fresh smash. Inspect the shard.",
+      "e:shutters": "Pry marks bite outward; the break-in was grown indoors. Inspect the shutters.",
+      "e:fee": "The full fee was drawn by one name; the teams were never paid. Inspect the ledger.",
+      "q:khalaf-break": "His thieves story is what the inward splinters and the watch book answer. Ask him.",
+      "q:khalaf-team": "His sound-casting oath is what the old crack answers. Ask him.",
+      "e:watch": "The watchman's book shows an empty lane and a quiet dog all night. Inspect it.",
+      "e:hammer": "The wrecking hammer came off the workshop's own peg. Inspect it."
+    }
+  },
+  "proverb": {
+    "ar": "إيد لوحدها ما تصفقش",
+    "en": "A single palm cannot applaud.",
+    "note": "Egyptian proverb: some work takes more than one pair of hands, and pride that refuses help fails loudly. Khalaf kept the whole fee and the whole pour to himself; the casting cracked the way the proverb said it would, and the wreck was his one-man applause.",
+    "sources": [
+      "El Watan News, on the proverb's story: https://www.elwatannews.com/news/details/787487",
+      "Al Jazeera, on its meaning: https://www.aljazeera.net/blogs/2021/10/5/"
+    ]
+  },
+  "explanation": "The physics convicts first: outward-biting pry marks, inward splinters, an old patched crack under new wreckage, the shop's own hammer. The fee ledger and the dismissed teams supply the why; the watchman and his dog bury the intruder; the apprentice's grudge is dated, genuine and innocent."
+}

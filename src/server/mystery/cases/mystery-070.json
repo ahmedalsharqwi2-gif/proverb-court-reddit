@@ -1,0 +1,240 @@
+{
+  "id": "mystery-070",
+  "title": "The Relabelled Jars of Haj Mansour",
+  "setting": "Haj Mansour's herb shop in the old spice market of a made-up city",
+  "intro": "Three customers fell ill after drinking chamomile and mint tea from Haj Mansour's shop. The market inspector found the jars neatly labelled and the stock looking clean. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "mansour",
+      "name": "Haj Mansour",
+      "role": "The herbalist",
+      "blurb": "Owns the shop and signs every delivery."
+    },
+    {
+      "id": "reem",
+      "name": "Reem",
+      "role": "His apprentice",
+      "blurb": "Weighs and bags herbs."
+    },
+    {
+      "id": "lotfy",
+      "name": "Lotfy",
+      "role": "The market inspector",
+      "blurb": "Checks herb shops for spoiled stock."
+    },
+    {
+      "id": "yehia",
+      "name": "Umm Yehia",
+      "role": "A customer",
+      "blurb": "Bought the chamomile that made her son ill."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "labels",
+      "title": "The jar labels",
+      "kind": "object",
+      "glance": "New paper labels on old jars.",
+      "detail": "Each label is pasted over an older one. The paste is still tacky. Under the new label of the chamomile jar, the old label reads \"mint\". The chamomile inside is damp and has a grey bloom."
+    },
+    {
+      "id": "slip",
+      "title": "A delivery slip",
+      "kind": "receipt",
+      "glance": "A signed slip from a grower.",
+      "detail": "\"One sack of chamomile, damp from the flood boat, accepted by the herbalist at his own risk, at half price.\" Signed with the herbalist's shop stamp."
+    },
+    {
+      "id": "inspect",
+      "title": "The inspector's notes",
+      "kind": "diary",
+      "glance": "A list of last month's visits.",
+      "detail": "Mansour's jars were clean and labelled as of the third visit. The inspector does not open jars or lift labels."
+    },
+    {
+      "id": "ledger",
+      "title": "The sales ledger",
+      "kind": "diary",
+      "glance": "A page in the apprentice's hand.",
+      "detail": "Chamomile sold: forty bags this month at the usual price, from a stock bought at half price."
+    },
+    {
+      "id": "store",
+      "title": "The back store",
+      "kind": "scene",
+      "glance": "A cool room at the back.",
+      "detail": "A stack of empty damp sacks by the wall, ready to be taken out with the rubbish. Three grey mould spots on the plaster."
+    },
+    {
+      "id": "sign",
+      "title": "The shop sign",
+      "kind": "letter",
+      "glance": "A painted board.",
+      "detail": "\"Only the freshest herbs. Never a mouldy leaf.\" Painted last year."
+    }
+  ],
+  "questions": [
+    {
+      "id": "mansour-labels",
+      "characterId": "mansour",
+      "text": "Are your labels original?",
+      "answer": "Every jar carries my own hand-lettered label, as it has for twenty years. I change none."
+    },
+    {
+      "id": "mansour-buy",
+      "characterId": "mansour",
+      "text": "What did you buy this month?",
+      "answer": "Nothing out of the ordinary. Mint and thyme from my usual grower. No new chamomile."
+    },
+    {
+      "id": "mansour-name",
+      "characterId": "mansour",
+      "text": "Do you stand behind your herbs?",
+      "answer": "With my name. It is on the sign."
+    },
+    {
+      "id": "reem-paste",
+      "characterId": "reem",
+      "text": "What did you do last month?",
+      "answer": "One evening I was sent to the back with a pot of paste and a roll of new labels and told to cover the old ones on the chamomile and the mint jars. I was told to say nothing."
+    },
+    {
+      "id": "reem-sack",
+      "characterId": "reem",
+      "text": "What came in?",
+      "answer": "A wet sack that smelled sour, which was emptied into the jars, with the old stock mixed in. I thought it was wrong."
+    },
+    {
+      "id": "reem-sold",
+      "characterId": "reem",
+      "text": "What did you sell?",
+      "answer": "Chamomile, mostly. It sold fast at the usual price."
+    },
+    {
+      "id": "lotfy-check",
+      "characterId": "lotfy",
+      "text": "How do you inspect?",
+      "answer": "I look at labels, jars and the floor. I do not open jars or lift labels. That is the guild rule."
+    },
+    {
+      "id": "lotfy-visit",
+      "characterId": "lotfy",
+      "text": "What did you find?",
+      "answer": "A tidy shop and well-labelled jars."
+    },
+    {
+      "id": "lotfy-ill",
+      "characterId": "lotfy",
+      "text": "Who reported the illness?",
+      "answer": "Three customers. The common thread is the chamomile."
+    },
+    {
+      "id": "yehia-buy",
+      "characterId": "yehia",
+      "text": "What did you buy?",
+      "answer": "A bag of chamomile from the shop, for my son's stomach. It smelled sour but I trusted the sign."
+    },
+    {
+      "id": "yehia-when",
+      "characterId": "yehia",
+      "text": "When did you buy it?",
+      "answer": "Last Thursday. He was ill by midnight."
+    },
+    {
+      "id": "yehia-shop",
+      "characterId": "yehia",
+      "text": "Did you see anything in the shop?",
+      "answer": "A girl behind the counter pasting something at the back. It looked ordinary."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "mansour",
+      "text": "Haj Mansour relabelled spoiled herbs"
+    },
+    {
+      "id": "reem",
+      "text": "Reem relabelled spoiled herbs on her own"
+    },
+    {
+      "id": "lotfy",
+      "text": "Lotfy hid the spoiled herbs"
+    },
+    {
+      "id": "grower",
+      "text": "The grower sent bad herbs by mistake"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claims of original labels and no new chamomile are contradicted by his apprentice and by the signed slip for damp chamomile."
+    },
+    {
+      "id": "r-sign",
+      "text": "His sign promises fresh herbs, so he is honest."
+    },
+    {
+      "id": "r-grower",
+      "text": "The herbs came from a grower, so the grower is to blame."
+    },
+    {
+      "id": "r-inspect",
+      "text": "The inspector passed the shop, so the stock was clean."
+    }
+  ],
+  "solution": {
+    "verdictId": "mansour",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:mansour-labels",
+      "q:reem-paste",
+      "e:slip"
+    ],
+    "contradictions": [
+      {
+        "id": "c-labels",
+        "summary": "Mansour says every jar carries his original label, but Reem was sent to paste new labels over the old ones on the chamomile and mint jars, and the paste is still tacky.",
+        "pairs": [
+          [
+            "q:mansour-labels",
+            "q:reem-paste"
+          ]
+        ]
+      },
+      {
+        "id": "c-buy",
+        "summary": "Mansour says he bought no new chamomile, but a slip signed with his stamp accepts a sack of flood-damp chamomile at half price.",
+        "pairs": [
+          [
+            "q:mansour-buy",
+            "e:slip"
+          ]
+        ]
+      }
+    ],
+    "truth": "Mansour bought flood-damp chamomile at half price, mixed it into the jars and pasted fresh labels over the old ones so that the jars would look as clean as the sign promised. The inspector does not lift labels and the grower sent exactly what the slip says. Reem pasted as she was told and said so, and Umm Yehia's son fell ill from what was in the jar.",
+    "missed": {
+      "q:mansour-labels": "Mansour's claim about the labels is what his apprentice contradicts.",
+      "q:reem-paste": "Reem works the shop after hours. Ask her what she was told to do.",
+      "e:slip": "A signed slip records a purchase that Mansour denies.",
+      "q:mansour-buy": "Asking Mansour what he bought sets his answer against the signed slip."
+    }
+  },
+  "proverb": {
+    "ar": "إش تعمل الماشطة في الوش العكر",
+    "en": "What can the beautician do for a gloomy face?",
+    "note": "An Egyptian proverb. Arabic Wikiquote glosses it: what can a beautician change if the face she tends is ugly, said of efforts to change the surface when the real thing shows through. Also given in Ahram Online's Proverb of the Day (27 May 2015), citing Ahmed Taymour Pasha, Egyptian Proverbs (Al-Ahram Center, 1986), and in the dictionary Al-Mu'jam al-'Arabi al-Jami', which notes that the older Al-Mustatraf of al-Abshihi has a variant of it. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+      "https://english.ahram.org.eg/News/131268.aspx",
+      "https://www.arabicterminology.com/content/%D8%A5%D9%90%D9%8A%D8%B4%D9%92-%D8%AA%D9%90%D8%B9%D9%92%D9%85%D9%90%D9%84%D9%90-%D8%A7%D9%84%D9%92%D9%85%D9%8E%D8%A7%D8%B4%D9%92%D8%B7%D9%8E%D9%87%D9%92-%D9%81%D9%90%D9%8A-%D8%A7%D9%84%D9%92%D9%88%D9%90%D8%B4%D9%91%D9%90-%D8%A7%D9%84%D9%92%D8%B9%D9%90%D9%83%D9%90%D8%B1%D9%92"
+    ]
+  },
+  "explanation": "New labels cannot fix the thing under them. Mansour swore every label was original and that he bought no new chamomile, but his apprentice pasted the fresh labels and a slip signed with his stamp recorded the damp sack. The inspector looked at labels and the grower sent only what the slip says.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

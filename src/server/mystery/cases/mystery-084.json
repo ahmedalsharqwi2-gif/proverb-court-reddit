@@ -1,0 +1,100 @@
+{
+  "id": "mystery-084",
+  "title": "The Missing Note",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the debt and the events are invented. Only the proverb is real folklore.",
+  "setting": "A made-up lane of lenders and shopkeepers in an old city",
+  "intro": "Old Marzuq died owing his friend Faris a documented debt, and Marzuq's son Shibl has refused it: no witnesses, he says, no debt. This week the IOU itself vanished from Faris's strongbox, and with it the court's patience. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "faris", "name": "Faris", "role": "The lender", "blurb": "The victim. Lent his friend the sum against an unwitnessed note, and now the note is gone from his strongbox." },
+    { "id": "shibl", "name": "Shibl", "role": "The borrower's son", "blurb": "Refused the debt as a gift between friends. Stands to inherit free and clear if the note stays missing." },
+    { "id": "anbar", "name": "Anbar", "role": "The lender's clerk", "blurb": "The accused. Owes his own employer a small sum; had the run of the shop and its keys on errands." },
+    { "id": "qassem", "name": "Qassem", "role": "The mosque beadle", "blurb": "Independent witness. Watches the key hooks at prayer time, where the lane's men hang their keys." }
+  ],
+  "evidence": [
+    { "id": "strongbox", "title": "The strongbox", "kind": "object", "glance": "Faris's iron strongbox, unforced.",
+      "detail": "Opened with a key, not forced: the lock is sound, the hasp clean. The lender's key hangs at the mosque hooks during prayers, with every man's on the lane. A copied key is a half-hour's work for a smith with a wax blank." },
+    { "id": "ledger2", "title": "The dead man's ledger", "kind": "diary", "glance": "Old Marzuq's shop ledger, from his own chest.",
+      "detail": "In the dead man's own hand, the loan recorded to the coin and the day, with the note: against Faris's paper, repayable. The son who denied the debt never knew his father's ledger wrote it down." },
+    { "id": "niche", "title": "The wall niche", "kind": "scene", "glance": "A lamp niche in the borrower's house wall.",
+      "detail": "Behind the loose niche brick: the missing IOU, folded small, smelling of lamp smoke. The house is the son's now, and the lamp above the niche burns nightly." },
+    { "id": "lampblack", "title": "Lamp-black on the box lip", "kind": "object", "glance": "A sooty smear on the strongbox's inner lip.",
+      "detail": "Fresh lamp-black: the box was opened by night lamplight, not shop daylight. The clerk does his errands by day; night work is another hand." },
+    { "id": "wax", "title": "The smith's wax blank", "kind": "object", "glance": "A spent wax blank at the key smith's stall.",
+      "detail": "The smith recalls a wax pressing brought by a young man of the borrower's house, one key, paid in silver, no questions, as the lane's trade runs. The blank matches the lender's key cut." },
+    { "id": "debtslate", "title": "The clerk's debt slate", "kind": "diary", "glance": "The shop slate of what the clerk owes his employer.",
+      "detail": "A small sum, honestly entered, being paid down weekly. A motive the size of a button, and the reason the lender's suspicion found his clerk so quickly." }
+  ],
+  "questions": [
+    { "id": "faris-loan", "characterId": "faris", "text": "Tell me about the loan.",
+      "answer": "Forty years of friendship, judge, and one paper between us, his hand, no witnesses, because between us a hand was enough. He died owing it, his son calls it a gift, and now the paper itself is gone from my box." },
+    { "id": "faris-box", "characterId": "faris", "text": "Who could open your strongbox?",
+      "answer": "My key alone, judge, on my sash by day and at the mosque hooks at prayer, as every man on the lane does. I accused my own clerk in my grief; the court may teach me better." },
+    { "id": "faris-clerk", "characterId": "faris", "text": "Why did you suspect the clerk?",
+      "answer": "He owes me a small sum and runs my errands with the keys, judge. Fear makes a poor magistrate. His slate is honest and his paydown steady; I owe the boy an apology either way." },
+    { "id": "shibl-debt", "characterId": "shibl", "text": "Why do you refuse the debt?",
+      "answer": "Because there is none, judge. Two old men helped each other for forty years and called it friendship; now a paper with no witnesses makes my father a debtor in his grave. I never entered the lender's house, and the debt itself is a story." },
+    { "id": "shibl-box", "characterId": "shibl", "text": "The strongbox was opened by night.",
+      "answer": "Then a stranger opened it, judge, or the lender staged it to give his story teeth. I inherit honestly or not at all; I do not need to steal what no court can make me pay." },
+    { "id": "shibl-ledger", "characterId": "shibl", "text": "Your father's ledger records the loan.",
+      "answer": "My father recorded the weather and the price of nails, judge; his books were his hobby. A line in a dead man's diary is not a debt. Where is the paper? That is the court's question." },
+    { "id": "anbar-keys", "characterId": "anbar", "text": "You carry the shop keys on errands?",
+      "answer": "To the smith and back, judge, in daylight, with the shop watching. I owe my employer a small sum and I pay it weekly; the slate is there. Debts I pay; papers I do not steal." },
+    { "id": "anbar-night", "characterId": "anbar", "text": "Where are you at night?",
+      "answer": "At my mother's, judge, in the weavers' lane, where her cough keeps us both awake and half the neighbors can swear to my lamp. I have never seen the strongbox by lamplight in my life." },
+    { "id": "anbar-wax", "characterId": "anbar", "text": "Did you ever press a key in wax?",
+      "answer": "Never, judge. Ask the smith whose hand brought him the blank; he knows my face from the shop errands and he will tell you it was not mine." },
+    { "id": "qassem-hooks", "characterId": "qassem", "text": "What happens at the key hooks at prayer?",
+      "answer": "Every man hangs his keys and prays, judge, thirty years so. This month a young man of the borrower's house lingered at the hooks while others prayed, and I marked it, because beads and keys are both my business." },
+    { "id": "qassem-key", "characterId": "qassem", "text": "Could a key be pressed in wax at the hooks?",
+      "answer": "In the time of two prostrations, judge, if the hand is practiced. I watch the hooks since; the lingerer has not returned, having, I suppose, what he came for." },
+    { "id": "qassem-house", "characterId": "qassem", "text": "You know the borrower's house?",
+      "answer": "I buried the father, judge, God have mercy on him, a man who paid his debts down to the salt. Whatever the son says, the old man did not die intending to cheat a friend." }
+  ],
+  "verdicts": [
+    { "id": "v-shibl", "text": "Shibl stole the note with a copied key and hid it in his wall niche" },
+    { "id": "v-anbar", "text": "Anbar the clerk took the note to trade it against his own debt" },
+    { "id": "v-faris", "text": "Faris hid his own note to make the court enforce an unwitnessed debt" },
+    { "id": "v-stranger", "text": "A stranger thief took the only paper in the box by chance" }
+  ],
+  "reasons": [
+    { "id": "r-niche", "text": "An unforced box opened by lamplight, a wax key-pressing brought to the smith by a young man of the borrower's house, a lingerer at the prayer hooks, and the note itself behind the loose brick of the son's lamp niche, while the dead father's own ledger records the loan." },
+    { "id": "r-clerk", "text": "A clerk in debt with the keys on his errands is a thief the shop already pays for." },
+    { "id": "r-lender", "text": "A hidden note manufactures outrage; the court enforces what it pities." },
+    { "id": "r-stranger", "text": "A box opened and one paper taken: chance is a strange thief's whole toolkit." }
+  ],
+  "solution": {
+    "verdictId": "v-shibl",
+    "reasonId": "r-niche",
+    "decisive": ["e:niche", "e:ledger2", "e:strongbox"],
+    "contradictions": [
+      { "id": "c-debt", "summary": "The son swears the debt is a story and he never entered the lender's house, but his father's own ledger records the loan to the coin, and the missing note lies behind the loose brick of his own lamp niche.",
+        "pairs": [["q:shibl-debt", "e:ledger2"], ["q:shibl-debt", "e:niche"]] },
+      { "id": "c-box", "summary": "He blames a stranger or a staging, but the box was opened by a copied key at night, the smith took a wax pressing from a young man of his house, and the beadle marked a lingerer at the prayer hooks.",
+        "pairs": [["q:shibl-box", "e:strongbox"], ["q:shibl-box", "e:wax"]] }
+    ],
+    "truth": "The debt was real twice over, which is why stealing one paper could not kill it. The dead man's own ledger records the loan to the coin and the day. The strongbox was opened not by force but by a copied key: a wax pressing at the prayer hooks, a smith's blank paid in silver, a night opening that left lamp-black on the inner lip. And the note itself lies behind the loose brick of the son's own lamp niche, smelling of his nightly smoke. The clerk's button-sized debt and daylight errands answer the first accusation; the lender's grief answers the second. Lending between friends was only a loss when the friendship's heir made it one.",
+    "missed": {
+      "e:niche": "The missing note lies behind the loose brick of the son's lamp niche. Inspect it.",
+      "e:ledger2": "The dead father's ledger records the loan to the coin and the day. Inspect it.",
+      "e:strongbox": "Unforced, opened by key, with lamp-black on the inner lip. Inspect the box.",
+      "q:shibl-debt": "His no-debt story is what his father's ledger answers. Ask him.",
+      "q:shibl-box": "His stranger-thief theory is what the copied key and wax blank answer. Ask him.",
+      "e:wax": "The smith's wax blank came from a young man of the borrower's house. Inspect it.",
+      "q:qassem-hooks": "Ask the beadle about the lingerer at the prayer hooks."
+    }
+  },
+  "proverb": {
+    "ar": "السلف تلف والرد خسارة",
+    "en": "Lending is ruin, and repaying a loss.",
+    "note": "A cynical Arabic proverb recorded in the dictionaries: lend and you lose the money; get repaid and you lose the friend. Faris and Marzuq disproved it for forty years; the son spent one week proving the cynics right.",
+    "sources": [
+      "Arabic terminology dictionary, entry on the saying: https://www.arabicterminology.com/content/%D8%A7%D9%90%D9%84%D8%B3%D9%91%D9%8E%D9%84%D9%8E%D9%81%D9%92-%D8%AA%D9%8E%D9%84%D9%8E%D9%81%D9%92",
+      "Al-Bayan (UAE press), on the saying: https://www.albayan.ae/supplements/ramadan/fadfada/2013-07-23-1.1927661"
+    ]
+  },
+  "explanation": "Ledger plus niche convict: the debt existed in the father's own hand and the stolen note hides in the son's own wall. The copied-key chain (hooks, wax blank, lamp-black) buries the stranger and the staging theories, and the clerk's honest paydown slate clears him."
+}

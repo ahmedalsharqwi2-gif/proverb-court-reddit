@@ -1,0 +1,100 @@
+{
+  "id": "mystery-083",
+  "title": "Bread and Salt at the Stork Inn",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the inn and the events are invented. Only the proverb is real folklore.",
+  "setting": "The Stork Inn, a made-up travelers' inn by the river stairs of an old city",
+  "intro": "The merchant Ayyash stands in the court with an empty money belt and a full accusation: his belt, he says, was full when he lay down at the Stork Inn, and only the innkeeper's second key could have opened his room. The innkeeper, who fed him on credit the night he arrived, says nothing at all. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "karam", "name": "Master Karam", "role": "The innkeeper", "blurb": "The accused. Holds the inn's second key on his sash; fed the merchant on credit the night he arrived." },
+    { "id": "ayyash", "name": "Ayyash", "role": "The merchant", "blurb": "The accuser. Says his belt was full at bedtime and empty at dawn; owes his partners for a season's trade." },
+    { "id": "durra", "name": "Durra", "role": "The inn's serving woman", "blurb": "Carried the merchant's water and supper; keeps the inn's room slate with the keeper." },
+    { "id": "nawar", "name": "Nawar", "role": "The ferryman", "blurb": "Independent witness. Rows the night ferry by the port dice-house; logs every crossing." }
+  ],
+  "evidence": [
+    { "id": "belt", "title": "The money belt", "kind": "object", "glance": "An empty leather money belt.",
+      "detail": "Found, when the court ordered the baggage searched, sewn into the secret lining of the merchant's own saddle-bag, not taken from the room at all. It has been empty long enough for its leather to relax." },
+    { "id": "dice", "title": "The dice-house tally", "kind": "diary", "glance": "The port dice-house slate of the night's stakes.",
+      "detail": "Stakes and losses in the merchant's name, dated the night before the alleged theft, summing to within a coin of the amount he claims was stolen." },
+    { "id": "ferry", "title": "The ferry log", "kind": "diary", "glance": "The night ferry's crossing log.",
+      "detail": "One crossing at sunset on the night in question, port side to inn side: a trader with a saddle-bag. The dice-house sits at the port landing; the merchant was on the wrong side of the river to have a full belt at bedtime." },
+    { "id": "key", "title": "The inn's second key", "kind": "object", "glance": "The innkeeper's second key on his sash.",
+      "detail": "Pressed nightly into the keeper's own wax seal as the inn's custom is; the seal unbroken all week. The second key opened nothing that night." },
+    { "id": "credit", "title": "The credit slate", "kind": "diary", "glance": "The inn's slate of what guests owe.",
+      "detail": "The merchant's supper and lodging carried on credit from his first night, bread and salt set before a man whose purse was already light, marked without a word said." },
+    { "id": "room", "title": "The merchant's room", "kind": "scene", "glance": "A small upper room, shutters latched.",
+      "detail": "Shutters latched from inside, dust undisturbed on the sill, door hinges quiet. No one entered that room at night; nothing in it was disturbed." }
+  ],
+  "questions": [
+    { "id": "karam-key", "characterId": "karam", "text": "They say only your second key opened his room.",
+      "answer": "My key sleeps in wax, judge, as the court can see, and has slept so all week. I keep the inn's honor the way I keep the key: sealed nightly, broken never." },
+    { "id": "karam-credit", "characterId": "karam", "text": "You fed him on credit?",
+      "answer": "He arrived dusty and light-pursed, judge, and a guest is a guest before he is a payer. Bread and salt went up with his water. I did not count it a loss until he counted me a thief." },
+    { "id": "karam-night", "characterId": "karam", "text": "What did you see that night?",
+      "answer": "A tired man at his supper, judge, early to his room, and a quiet house. The first noise was the morning's accusation." },
+    { "id": "ayyash-belt", "characterId": "ayyash", "text": "Tell the court about the belt.",
+      "answer": "Full at bedtime, judge, my season's trade in it, and empty at dawn. I lay down a merchant and rose a beggar, in a locked room under an innkeeper's roof. The court can weigh my word against his key." },
+    { "id": "ayyash-key", "characterId": "ayyash", "text": "Who but the keeper could enter?",
+      "answer": "No one, judge; the shutters were latched, the door was locked, and his is the only second key in the house. I name him because the walls leave me no one else to name." },
+    { "id": "ayyash-port", "characterId": "ayyash", "text": "Where were you the night before?",
+      "answer": "At the port on trade, judge, dull meetings with duller men. I keep no company with dice; my ledger is my gamble. Ask my partners what my word is worth." },
+    { "id": "durra-slate", "characterId": "durra", "text": "What does the room slate show?",
+      "answer": "Water at dusk, supper at nightfall, lamp out early, judge. A quiet guest in a quiet room. I have served twenty years; rooms that are robbed in the night do not stay quiet." },
+    { "id": "durra-credit", "characterId": "durra", "text": "You saw the credit slate marked?",
+      "answer": "I marked it myself, judge, at the keeper's word: the guest eats, the slate waits. We carry honest travelers every week. This is the first who carried us." },
+    { "id": "durra-morning", "characterId": "durra", "text": "Describe the morning of the accusation.",
+      "answer": "He came down shouting before his coffee, judge, belt in hand, and never once looked in his own baggage while the keeper's house was searched to the rafters. I remember thinking a robbed man looks everywhere." },
+    { "id": "nawar-log", "characterId": "nawar", "text": "What does your crossing log show?",
+      "answer": "One crossing at sunset that night, judge, a trader with a saddle-bag, port side to inn side. I row the night ferry; I know my passengers by their baggage more than their faces." },
+    { "id": "nawar-dice", "characterId": "nawar", "text": "What sits at the port landing?",
+      "answer": "The dice-house, judge, and its lamps burn later than mine. That evening I rowed home men lighter than they came. The dice-house keeps a slate; it keeps it better than its customers keep their silver." },
+    { "id": "nawar-belt", "characterId": "nawar", "text": "Can you say the merchant gamed that night?",
+      "answer": "I say what my log says, judge: he crossed from the port side at sunset, and men do not wait on the port bank at night for their health. The tally slate can say the rest." }
+  ],
+  "verdicts": [
+    { "id": "v-ayyash", "text": "Ayyash lost his silver at the dice-house and staged the theft at the inn" },
+    { "id": "v-karam", "text": "Karam the innkeeper opened the room with his second key" },
+    { "id": "v-servant", "text": "Durra the serving woman took the belt on her water rounds" },
+    { "id": "v-thief", "text": "A night thief entered and left without trace" }
+  ],
+  "reasons": [
+    { "id": "r-dice", "text": "The dice-house tally dates his losses to the night before, the ferry log puts him at the port landing that evening, and the empty belt was sewn in his own saddle-bag's lining, relaxed from long emptiness." },
+    { "id": "r-keeper", "text": "One second key exists and one man holds it; a locked room under his roof is his doing." },
+    { "id": "r-servant", "text": "The serving woman passed the room twice nightly; opportunity wears an apron." },
+    { "id": "r-thief", "text": "Thieves leave no trace when they are good; a good thief is invisible by definition." }
+  ],
+  "solution": {
+    "verdictId": "v-ayyash",
+    "reasonId": "r-dice",
+    "decisive": ["e:dice", "e:ferry", "e:belt"],
+    "contradictions": [
+      { "id": "c-full", "summary": "The merchant swears the belt was full at bedtime, but the dice-house tally records losses to nearly that sum the night before, and the ferry log crossed him from the port landing at sunset.",
+        "pairs": [["q:ayyash-belt", "e:dice"], ["q:ayyash-belt", "e:ferry"]] },
+      { "id": "c-key", "summary": "He says only the keeper's key could open his room, but that key slept unbroken in its wax seal, the room was never entered, and the empty belt lay in his own saddle-bag's lining all along.",
+        "pairs": [["q:ayyash-key", "e:key"], ["q:ayyash-key", "e:belt"]] }
+    ],
+    "truth": "The theft happened, but at the dice-house, and the thief was the accuser. The tally slate records the merchant's stakes and losses to within a coin of the claimed sum, the night before the alleged theft; the ferry log crosses him, saddle-bag and all, from the port landing at sunset; and the empty belt, relaxed from long emptiness, was sewn into his own baggage while the innkeeper's key slept unbroken in its wax. The inn fed him on credit, bread and salt, and was paid in accusation. The serving woman's quiet rooms and the undisturbed shutters close the rest.",
+    "missed": {
+      "e:dice": "The dice-house tally dates his losses to the night before, at nearly the claimed sum. Inspect it.",
+      "e:ferry": "The ferry log crossed him from the port landing at sunset. Inspect it.",
+      "e:belt": "The empty belt lay sewn in his own saddle-bag's lining, long relaxed. Inspect it.",
+      "q:ayyash-belt": "His full-at-bedtime oath is what the tally answers. Ask him.",
+      "q:ayyash-key": "His only-the-keeper's-key logic is what the wax seal answers. Ask him.",
+      "e:key": "The second key slept unbroken in its wax seal. Inspect it.",
+      "e:room": "Shutters latched from inside, dust undisturbed: no one entered. Inspect the room."
+    }
+  },
+  "proverb": {
+    "ar": "بيننا عيش وملح",
+    "en": "A shared table binds.",
+    "note": "Arabic proverb: shared bread and salt create a bond that forbids betrayal. The innkeeper set both before a light-pursed stranger on credit; the stranger repaid the table with a false charge. The court restores the bond the accuser broke.",
+    "sources": [
+      "Al-Jazirah (Saudi press), on the proverb: https://www.al-jazirah.com/2020/20200417/cm19.htm",
+      "Al-Eqtisadiah (Saudi press), on the bread-and-salt bond: https://www.aleqt.com/2019/08/23/article_1662066.html"
+    ]
+  },
+  "explanation": "The accuser is the culprit: tally plus ferry log fix his losses to the night before; the belt in his own lining and the sealed key bury the theft story; the credit slate supplies the moral. The keeper, the servant and the invisible thief are decoys."
+}

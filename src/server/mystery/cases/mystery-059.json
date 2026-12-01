@@ -1,0 +1,239 @@
+{
+  "id": "mystery-059",
+  "title": "The Changed Letter of Ain Zahra",
+  "setting": "The post house and lanes of Ain Zahra, a made-up river town",
+  "intro": "Mona the carpet merchant sent a sealed letter to Hajj Ibrahim ordering a payment of forty coins. The Hajj's household paid four hundred. The letter now shows a different sum. Four people handled it. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "mona",
+      "name": "Mona",
+      "role": "The carpet merchant",
+      "blurb": "Wrote the letter and sealed it with her own ring."
+    },
+    {
+      "id": "rashad",
+      "name": "Rashad",
+      "role": "The courier",
+      "blurb": "Carries letters between the post house and the lanes."
+    },
+    {
+      "id": "ibrahim",
+      "name": "Hajj Ibrahim",
+      "role": "The recipient",
+      "blurb": "Orders carpets for his guest house."
+    },
+    {
+      "id": "layla",
+      "name": "Layla",
+      "role": "The Hajj's housekeeper",
+      "blurb": "Runs the household and pays the bills."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "letter",
+      "title": "The letter",
+      "kind": "letter",
+      "glance": "A folded sheet with a broken seal.",
+      "detail": "The sum reads 400. The final 0 was added in brown-black ink, darker than the rest of the page. The seal has been warmed and pressed back with the edge of a coin."
+    },
+    {
+      "id": "copy",
+      "title": "Mona's copybook",
+      "kind": "diary",
+      "glance": "A ledger of Mona's letters.",
+      "detail": "Her copy says: \"pay forty coins for the large blue carpet.\" Dated Tuesday."
+    },
+    {
+      "id": "kitchen",
+      "title": "The Hajj's kitchen shelf",
+      "kind": "scene",
+      "glance": "A shelf above the cooking pots.",
+      "detail": "A stoppered pot of brown-black iron-gall ink and a reed pen stand beside the spice jars. A smear of the same ink is on the shelf edge."
+    },
+    {
+      "id": "postbook",
+      "title": "The post house book",
+      "kind": "diary",
+      "glance": "A ledger of letters carried.",
+      "detail": "Rashad collected the letter at ten on Wednesday and delivered it at noon. The Hajj was recorded as away at the grain market until sundown."
+    },
+    {
+      "id": "coin",
+      "title": "The payment list",
+      "kind": "letter",
+      "glance": "A page in the household accounts.",
+      "detail": "Four hundred coins were handed to the carpet-seller's runner on Wednesday afternoon. The runner signed for three hundred and sixty. The Hajj was told the bill was 400."
+    },
+    {
+      "id": "seal",
+      "title": "Mona's signet ring",
+      "kind": "object",
+      "glance": "A small silver ring.",
+      "detail": "The ring leaves a six-pointed star. The impression on the broken seal is smudged, and a thin arc of a coin edge crosses it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "mona-sum",
+      "characterId": "mona",
+      "text": "What did the letter order?",
+      "answer": "Forty coins for the large blue carpet, written in my own hand and sealed with my ring."
+    },
+    {
+      "id": "mona-seal",
+      "characterId": "mona",
+      "text": "Who could have opened it?",
+      "answer": "Anyone who held it. A seal can be warmed and pressed back by a patient hand."
+    },
+    {
+      "id": "mona-enemy",
+      "characterId": "mona",
+      "text": "Do you have enemies?",
+      "answer": "None that I know of. I sell carpets and I keep my accounts."
+    },
+    {
+      "id": "rashad-wait",
+      "characterId": "rashad",
+      "text": "How did you deliver the letter?",
+      "answer": "At noon at the kitchen door, sealed as I took it. The person who answered the door took it inside and kept me waiting at the gate a long while \"for an answer\". The master of the house was out all day. It came back with the letter and a coin for my trouble."
+    },
+    {
+      "id": "rashad-seal",
+      "characterId": "rashad",
+      "text": "Was the seal whole?",
+      "answer": "Whole when I handed it over. I did not see it again."
+    },
+    {
+      "id": "rashad-route",
+      "characterId": "rashad",
+      "text": "What was your route?",
+      "answer": "Post house, then the lanes, then the Hajj's kitchen gate. I do not stop on the way."
+    },
+    {
+      "id": "ibrahim-away",
+      "characterId": "ibrahim",
+      "text": "Where were you on Wednesday?",
+      "answer": "At the grain market until sundown. I read the bill that evening, as my household presented it."
+    },
+    {
+      "id": "ibrahim-bill",
+      "characterId": "ibrahim",
+      "text": "Did you check the sum?",
+      "answer": "I trusted what I was shown. The letter said 400, so I paid 400."
+    },
+    {
+      "id": "ibrahim-letter",
+      "characterId": "ibrahim",
+      "text": "Do you read your own letters?",
+      "answer": "When I am home. Wednesday I was not."
+    },
+    {
+      "id": "layla-sealed",
+      "characterId": "layla",
+      "text": "What did you do with the letter?",
+      "answer": "It came sealed. I laid it on the master's desk, unopened, and told the courier no answer was needed. I never touched the seal."
+    },
+    {
+      "id": "layla-ink",
+      "characterId": "layla",
+      "text": "Is there ink in the kitchen?",
+      "answer": "None. We do not write in the kitchen. The master keeps his ink in the study."
+    },
+    {
+      "id": "layla-pay",
+      "characterId": "layla",
+      "text": "Who paid the carpet-seller's runner?",
+      "answer": "I did, from the household purse, on the master's instruction as written in the letter."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "layla",
+      "text": "Layla changed the letter"
+    },
+    {
+      "id": "rashad",
+      "text": "Rashad changed the letter"
+    },
+    {
+      "id": "mona",
+      "text": "Mona wrote the wrong sum herself"
+    },
+    {
+      "id": "ibrahim",
+      "text": "Hajj Ibrahim changed it to cheat the seller"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "Her account of the letter is contradicted by the courier's account and by the ink on her own kitchen shelf."
+    },
+    {
+      "id": "r-paid",
+      "text": "She paid the bill, so she gained from it."
+    },
+    {
+      "id": "r-seal",
+      "text": "The broken seal proves the courier opened it."
+    },
+    {
+      "id": "r-away",
+      "text": "The master was away, so the household is guilty."
+    }
+  ],
+  "solution": {
+    "verdictId": "layla",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:rashad-wait",
+      "q:layla-sealed",
+      "e:kitchen"
+    ],
+    "contradictions": [
+      {
+        "id": "c-desk",
+        "summary": "Layla says she put the letter unopened on the master's desk, but Rashad says she took it inside and kept him waiting a long while, with the master out all day.",
+        "pairs": [
+          [
+            "q:layla-sealed",
+            "q:rashad-wait"
+          ]
+        ]
+      },
+      {
+        "id": "c-ink",
+        "summary": "Layla says there is no ink in the kitchen, but her kitchen shelf holds a pot of the same brown-black ink and a reed pen.",
+        "pairs": [
+          [
+            "q:layla-ink",
+            "e:kitchen"
+          ]
+        ]
+      }
+    ],
+    "truth": "With the Hajj away, Layla took the letter into the kitchen, warmed the seal, added a 0 in the household's ink and pressed the seal back with a coin. She paid four hundred to the runner and kept the forty-coin gap and the runner's short count for herself. Rashad delivered a sealed letter and waited at the gate. Mona's copybook proves what she wrote, and the Hajj read only what he was shown.",
+    "missed": {
+      "q:layla-sealed": "Layla's account of what she did with the letter is what the courier's wait contradicts.",
+      "q:rashad-wait": "Rashad stood at the gate while the letter was inside. Ask him how he delivered it.",
+      "e:kitchen": "Check the kitchen shelf for what the housekeeper says is not there.",
+      "q:layla-ink": "Asking Layla about ink sets her answer against her own kitchen shelf."
+    }
+  },
+  "proverb": {
+    "ar": "ياميه من تحت تبن",
+    "en": "Water beneath the straw.",
+    "note": "An Egyptian proverb, listed on the Arabic Wikiquote page of Egyptian proverbs without a gloss. The Riyadh Dictionary of the King Salman Academy lists the form 'ماء من تحت تبن' and explains it as a figure for a deceptive, cunning person who looks harmless while hiding harm, as water hides under a heap of straw. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+      "https://dictionary.ksaa.gov.sa/result/%D9%85%D9%8E%D8%A7%D8%A1%20%D9%85%D9%90%D9%86%D9%92%20%D8%AA%D9%8E%D8%AD%D9%92%D8%AA%D9%90%20%D8%AA%D8%A8%D9%86"
+    ]
+  },
+  "explanation": "The household looked calm and the water was moving underneath. Layla said the letter went unopened to the desk and that the kitchen has no ink, while the courier waited at the gate for a long time and the kitchen shelf held the matching ink. The broken seal alone could have pointed at the courier, the master or the merchant; the waiting time and the ink pointed at one person.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

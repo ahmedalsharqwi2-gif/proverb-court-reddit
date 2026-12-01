@@ -1,0 +1,100 @@
+{
+  "id": "mystery-081",
+  "title": "The Fallen Loaves",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the oven and the events are invented. Only the proverb is real folklore.",
+  "setting": "A made-up communal bread oven on a lane of an old city",
+  "intro": "Every family on the lane brings its dough to Master Ayoub's oven. This week the loaves came out fallen: pale, dense, small. The lane seized on its favorite story: the new assistant is skimming dough. The baker says something else entirely, and nobody is listening to the baker. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "ayoub", "name": "Master Ayoub", "role": "The baker", "blurb": "Owns the oven and the diagnosis nobody wants: the oven is cold. His bread, his name, his living." },
+    { "id": "rizq", "name": "Rizq", "role": "The new assistant", "blurb": "The accused. Weighs every family's dough in and out on the oven's beam scale." },
+    { "id": "fahhad", "name": "Fahhad", "role": "The fuel contractor", "blurb": "Supplies the oven's firewood on contract. Bills for seasoned oak." },
+    { "id": "tahira", "name": "Sitt Tahira", "role": "The dough-bringer", "blurb": "Independent witness. Weighed her own dough at home, in and out, as her mother taught her." }
+  ],
+  "evidence": [
+    { "id": "loaves", "title": "The fallen loaves", "kind": "object", "glance": "A tray of the week's loaves: pale, dense, small.",
+      "detail": "Skimmed dough bakes small but well: brown, light, risen. These loaves are full weight but pale and dense, fallen in a cold oven. The fault is heat, not dough." },
+    { "id": "tally", "title": "The beam-scale tally", "kind": "diary", "glance": "The assistant's in-and-out weight slate.",
+      "detail": "Every family's dough weighed in and every baked batch weighed out, initials beside each. The columns agree to the crust. Nothing was skimmed at the scale." },
+    { "id": "stack", "title": "The wood stack", "kind": "scene", "glance": "The oven's wood yard, logs stacked high.",
+      "detail": "A show layer of seasoned oak on top; beneath it, green sycamore, freshly cut, hissing wet. Green wood smolders; it does not fire an oven." },
+    { "id": "bill", "title": "The fuel bill", "kind": "document", "glance": "The contractor's bill to the baker.",
+      "detail": "Charged at full seasoned-oak price for the same weeks the green sycamore went into the stack. The difference between oak and green wood is the theft." },
+    { "id": "ash", "title": "The oven's ash", "kind": "scene", "glance": "The ash pit behind the oven.",
+      "detail": "Sycamore ash and half-charred green bark, weeks deep, under a thin dust of oak ash from the first days. The oven has been running cold for weeks." },
+    { "id": "crust", "title": "Sitt Tahira's loaf record", "kind": "diary", "glance": "A housewife's careful notes on her own loaves.",
+      "detail": "Her dough weighed at home and again at the oven: identical. Her loaf came home fallen and full-weight. Her notes bury the skimming story." }
+  ],
+  "questions": [
+    { "id": "ayoub-oven", "characterId": "ayoub", "text": "What is wrong with your bread?",
+      "answer": "Nothing, judge, and that is what I have shouted all week: my dough work is sound, my scale is honest, my oven is cold. Bread falls from cold fire, and cold fire comes from wet wood. The bread was handed to its baker, and the baker was not heard." },
+    { "id": "ayoub-wood", "characterId": "ayoub", "text": "Did you complain of the wood?",
+      "answer": "To the contractor, judge, twice, and was answered with injured pride. I am a baker; I can name a wood by its smoke, and my oven has been smoking sycamore for weeks." },
+    { "id": "ayoub-boy", "characterId": "ayoub", "text": "And your assistant?",
+      "answer": "Weighed every batch in my sight, judge. The lane needed a villain and chose the newest face. A cold oven is a duller story than a thief, and twice as true." },
+    { "id": "rizq-scale", "characterId": "rizq", "text": "Tell me about the scale.",
+      "answer": "Beam and brass, judge, every dough in and every batch out, each family's initials beside its weight. Sitt Tahira weighs at home; her slate and mine have never quarreled." },
+    { "id": "rizq-accused", "characterId": "rizq", "text": "Why does the lane point at you?",
+      "answer": "I am new, judge, and I sleep little and speak less. A loaf falls and the lane wants a hand to blame, not a fire to blame. Hands are easier to seize than firewood." },
+    { "id": "rizq-night", "characterId": "rizq", "text": "Where do you sleep?",
+      "answer": "In the flour loft, judge, above the dough troughs, where a skimming thief would sleep. It is also where the master can hear me turn at night, and he will tell you I turn honestly." },
+    { "id": "fahhad-wood", "characterId": "fahhad", "text": "What wood did you deliver?",
+      "answer": "Seasoned oak, judge, as billed, as always. My contract is oak, my price is oak, my word is oak. If the oven smokes, let the baker clean his flue before he blackens my name." },
+    { "id": "fahhad-stack", "characterId": "fahhad", "text": "Why is the stack green underneath?",
+      "answer": "Wood settles, judge; the top dries in the sun. Every stack looks green below to a man hunting green. I am a contractor, not a gardener." },
+    { "id": "fahhad-price", "characterId": "fahhad", "text": "The bill charges oak prices.",
+      "answer": "The bill charges the contract, judge. Oak was contracted and oak was delivered; the price follows the paper, and the paper is clean." },
+    { "id": "tahira-dough", "characterId": "tahira", "text": "You weighed your own dough?",
+      "answer": "In and out, judge, as my mother taught me, forty years of Tuesdays. My dough never lost a grain at that oven, and my loaf still came home fallen. It was not the boy's hand; it was the fire's temper." },
+    { "id": "tahira-smoke", "characterId": "tahira", "text": "What did you notice in the lane?",
+      "answer": "The smoke changed, judge. Oak smoke is thin and sweet; these weeks the oven breathed thick white, like a wet blanket. Every washing woman on the lane could tell you the same." },
+    { "id": "tahira-lane", "characterId": "tahira", "text": "Why did the lane seize on the assistant?",
+      "answer": "Because a stranger is an easy answer, judge, and because the baker's own diagnosis accused a man the lane drinks coffee with. We chose the comfortable story over the true one." }
+  ],
+  "verdicts": [
+    { "id": "v-fahhad", "text": "Fahhad the fuel contractor delivered green wood at oak prices and ruined the bake" },
+    { "id": "v-rizq", "text": "Rizq the assistant skimmed the lane's dough" },
+    { "id": "v-ayoub", "text": "Ayoub the baker baked badly and blamed his wood to save his name" },
+    { "id": "v-flour", "text": "The week's flour was bad; no one is at fault" }
+  ],
+  "reasons": [
+    { "id": "r-heat", "text": "Fallen loaves at full weight mean cold fire, not skimmed dough; the stack is green sycamore under a show layer of oak, the ash pit agrees, and the bill charged oak prices the whole time." },
+    { "id": "r-skim", "text": "A new assistant, a scale, and small loaves: the lane's arithmetic needed no tally." },
+    { "id": "r-baker", "text": "A baker whose bread fails invents a wood story before the lane invents worse." },
+    { "id": "r-flour", "text": "One bad flour lot explains a bad week with no villain at all." }
+  ],
+  "solution": {
+    "verdictId": "v-fahhad",
+    "reasonId": "r-heat",
+    "decisive": ["e:stack", "e:loaves", "q:ayoub-oven"],
+    "contradictions": [
+      { "id": "c-scale", "summary": "The lane's skimming story dies at the scale: the in-and-out tally agrees to the crust, the housewife's home weights agree with it, and the fallen loaves are full weight, which is cold-oven damage, not skimming.",
+        "pairs": [["q:rizq-scale", "e:tally"], ["q:rizq-scale", "e:loaves"]] },
+      { "id": "c-wood", "summary": "The contractor swears he delivered oak as billed, but the stack is green sycamore under a show layer and the ash pit is weeks deep in sycamore, while his bill charged oak prices throughout.",
+        "pairs": [["q:fahhad-wood", "e:stack"], ["q:fahhad-wood", "e:bill"]] }
+    ],
+    "truth": "The lane had its expert and refused to hear him. The baker named the fault on the first morning: a cold oven. The fallen loaves are full weight, which no skimming produces; the tally and the housewife's home weights close every scale-door on the assistant. The wood yard tells the rest: green sycamore stacked under a show layer of oak, ash to match, and a bill that charged oak prices for the weeks the oven smoked wet. The theft was never dough; it was the difference between oak and green wood, paid weekly and burned cold.",
+    "missed": {
+      "e:stack": "Green sycamore hides under the show layer of oak. Inspect the stack.",
+      "e:loaves": "Fallen loaves at full weight mean cold fire, not skimmed dough. Inspect them.",
+      "q:ayoub-oven": "Ask the baker: he named the cold oven on the first morning, and nobody listened.",
+      "q:fahhad-wood": "His oak-as-billed oath is what the stack answers. Ask him.",
+      "q:rizq-scale": "Ask the assistant about the scale; his tally is the first burial of the skimming story.",
+      "e:tally": "The in-and-out weights agree to the crust. Inspect the tally.",
+      "e:bill": "Oak prices were charged for the green-wood weeks. Inspect the bill."
+    }
+  },
+  "proverb": {
+    "ar": "أعط الخبز للخباز ولو أكل نصه",
+    "en": "Leave the matter to its expert, whatever his fee.",
+    "note": "Classic proverb used across the Arab world: every matter belongs to its expert, even at a price. The lane had its expert on the first morning and chose a stranger to blame instead; the baker's cold-oven diagnosis was the whole case.",
+    "sources": [
+      "An-Nahar (Lebanese press), on the proverb's story: https://www.annahar.com/arabic/article/1033711",
+      "Al-Rai (Kuwaiti press), on its meaning: https://www.alraimedia.com/article/839619/"
+    ]
+  },
+  "explanation": "The decisive physics is simple: skimming shrinks loaves but bakes them well; a cold oven fells them at full weight. Tally plus home weights clear the assistant; stack plus ash plus bill convict the fuel contractor; the baker's ignored diagnosis is the moral."
+}

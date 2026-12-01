@@ -1,0 +1,239 @@
+{
+  "id": "mystery-052",
+  "title": "The Honey Jars of Mwamba Valley",
+  "setting": "The harvest fair in Mwamba Valley, a made-up farming valley",
+  "intro": "Twelve jars of dark forest honey, the favourite for this year's prize, sat locked in a cart overnight. At dawn the cart was shut and locked, and the jars were gone. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "mosi",
+      "name": "Mosi",
+      "role": "The beekeeper",
+      "blurb": "Owns the honey and the cart. Proud of his harvest."
+    },
+    {
+      "id": "rehema",
+      "name": "Rehema",
+      "role": "Grain seller",
+      "blurb": "Her stall stands beside Mosi's. Trades grain for honey each year."
+    },
+    {
+      "id": "juma",
+      "name": "Juma",
+      "role": "The cart-maker",
+      "blurb": "Built Mosi's cart and fitted its lock two weeks ago."
+    },
+    {
+      "id": "baraka",
+      "name": "Baraka",
+      "role": "Donkey keeper",
+      "blurb": "Sleeps beside his donkey field at the edge of the fair."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "hasp",
+      "title": "The cart lock",
+      "kind": "object",
+      "glance": "A brass lock and an iron hasp.",
+      "detail": "No scratches and no pry marks. The lock still works. The hasp was unscrewed from under the brass caps that hide its four screws, then put back. The lock was never forced."
+    },
+    {
+      "id": "trail",
+      "title": "Drips behind the cart",
+      "kind": "scene",
+      "glance": "Dark spots in the dust of the back lane.",
+      "detail": "Honey drips run down the back lane to a place where a barrow stood, then on toward the river road. The barrow left a narrow wheel track with a bent rim."
+    },
+    {
+      "id": "sign",
+      "title": "The stall sign",
+      "kind": "letter",
+      "glance": "A painted board above the stall.",
+      "detail": "It reads: \"Twelve jars of the finest forest honey, locked in this cart tonight.\" Painted two weeks ago, in Mosi's own hand."
+    },
+    {
+      "id": "yard",
+      "title": "A barrow by the cart shed",
+      "kind": "object",
+      "glance": "A barrow with a narrow iron wheel.",
+      "detail": "The rim of the wheel is bent. The handle is sticky with honey. Anyone in the lane may borrow this barrow."
+    },
+    {
+      "id": "gatebook",
+      "title": "The fair gate book",
+      "kind": "diary",
+      "glance": "Names written at the gate.",
+      "detail": "Everyone who came through the gate after dusk signed: Mosi, Rehema, Baraka. The back lane has no gate and no book."
+    },
+    {
+      "id": "sack",
+      "title": "A sack of grain",
+      "kind": "object",
+      "glance": "A sack beside Rehema's stall.",
+      "detail": "One corner has a dark, dry honey stain, weeks old. Rehema swaps grain for Mosi's honey every year."
+    }
+  ],
+  "questions": [
+    {
+      "id": "mosi-night",
+      "characterId": "mosi",
+      "text": "When did you last see the jars?",
+      "answer": "At sunset. I counted twelve, locked the cart myself and kept the key on my belt all night."
+    },
+    {
+      "id": "mosi-sign",
+      "characterId": "mosi",
+      "text": "Did you tell people about the honey?",
+      "answer": "I am proud of it. The sign has hung there two weeks and the whole valley has read it."
+    },
+    {
+      "id": "mosi-rival",
+      "characterId": "mosi",
+      "text": "Do you have enemies?",
+      "answer": "Rehema grumbles that my honey takes the prize every year. That is all I know of."
+    },
+    {
+      "id": "rehema-night",
+      "characterId": "rehema",
+      "text": "Where were you that night?",
+      "answer": "At my stall stacking sacks until midnight, then asleep at my sister's hut near the gate. The gate book shows my name."
+    },
+    {
+      "id": "rehema-prize",
+      "characterId": "rehema",
+      "text": "Do you want the prize?",
+      "answer": "Of course. It would double my trade. I would win it fairly or not at all."
+    },
+    {
+      "id": "rehema-sack",
+      "characterId": "rehema",
+      "text": "Why is there honey on your sack?",
+      "answer": "Old stain. I trade grain for Mosi's honey every year."
+    },
+    {
+      "id": "juma-away",
+      "characterId": "juma",
+      "text": "Where were you that night?",
+      "answer": "At my sister's house in the hill village, half a day's walk from here. I have not been down in the valley since I fitted Mosi's lock two weeks ago."
+    },
+    {
+      "id": "juma-lock",
+      "characterId": "juma",
+      "text": "How might a thief open that cart?",
+      "answer": "Prised off with a bar, surely. A lock like that cannot be opened any other way, and the hasp must be scratched deep."
+    },
+    {
+      "id": "juma-barrow",
+      "characterId": "juma",
+      "text": "Who uses the barrow by the shed?",
+      "answer": "Anyone in the lane may borrow it. I do not keep count."
+    },
+    {
+      "id": "baraka-night",
+      "characterId": "baraka",
+      "text": "What did you hear in the night?",
+      "answer": "Not much. The donkeys were restless a little after midnight."
+    },
+    {
+      "id": "baraka-lantern",
+      "characterId": "baraka",
+      "text": "Did anything wake you?",
+      "answer": "Near the third hour after midnight a lantern went down the back lane past my field, with someone pushing a barrow with a squeaking wheel. The person wore a leather apron hung with tool loops, and the lantern caught its brass rivets. I never saw a face."
+    },
+    {
+      "id": "baraka-gate",
+      "characterId": "baraka",
+      "text": "Did you go through the gate that night?",
+      "answer": "At dusk, yes, and I signed the book. I did not leave my field after that."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "juma",
+      "text": "Juma, the cart-maker, took the honey"
+    },
+    {
+      "id": "rehema",
+      "text": "Rehema, the grain seller, took the honey"
+    },
+    {
+      "id": "baraka",
+      "text": "Baraka, the donkey keeper, took the honey"
+    },
+    {
+      "id": "mosi",
+      "text": "Mosi hid his own honey to stir up the fair"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claim of being far away is contradicted by a witness, and the lock shows a maker's hand, not a thief's bar."
+    },
+    {
+      "id": "r-barrow",
+      "text": "His barrow carried the jars."
+    },
+    {
+      "id": "r-prize",
+      "text": "They wanted the prize."
+    },
+    {
+      "id": "r-boast",
+      "text": "The boasting sign proves the owner arranged it."
+    }
+  ],
+  "solution": {
+    "verdictId": "juma",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:juma-away",
+      "q:baraka-lantern",
+      "e:hasp"
+    ],
+    "contradictions": [
+      {
+        "id": "c-away",
+        "summary": "Juma says he was in the hill village and never came down to the valley, but Baraka saw a person in a tool-loop apron pushing a squeaking barrow down the back lane in the night.",
+        "pairs": [
+          [
+            "q:juma-away",
+            "q:baraka-lantern"
+          ]
+        ]
+      },
+      {
+        "id": "c-lock",
+        "summary": "Juma says the cart must have been prised open and the hasp scratched, but the hasp shows no scratches: it was unscrewed from under its brass caps and put back.",
+        "pairs": [
+          [
+            "q:juma-lock",
+            "e:hasp"
+          ]
+        ]
+      }
+    ],
+    "truth": "Juma walked down to the valley in the night, lifted the hasp off the cart he had built by taking out the screws under its brass caps, and wheeled the jars away on a barrow anyone could borrow. He then described a thief with a bar, which his own lock disproved. Rehema was at the gate and Baraka stayed in his field. Mosi had every reason to keep his honey for the prize.",
+    "missed": {
+      "q:juma-away": "Juma's own account of where he was is what the lantern sighting contradicts.",
+      "q:baraka-lantern": "Baraka is the only person who saw the back lane in the night. Ask him what woke him.",
+      "e:hasp": "The hasp shows how the cart was opened. Look at it closely.",
+      "q:juma-lock": "Asking Juma how a thief would open the cart sets his answer against the hasp itself."
+    }
+  },
+  "proverb": {
+    "ar": "يموت الزمار وصوابعه بتلعب",
+    "en": "The piper dies and his fingers are still playing.",
+    "note": "An Egyptian proverb about a habit or skill that stays with a person to the end. Arabic Wikiquote glosses it: the piper may die but his fingers cannot stop playing. The dictionary Al-Mu'jam al-'Arabi al-Jami' gives the sense: whoever grew up on a thing grows old on it. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+      "https://www.arabicterminology.com/content/%D9%8A%D9%8F%D9%85%D9%8F%D9%88%D8%AA%D9%90-%D8%A7%D9%84%D8%B2%D9%91%D9%8E%D9%85%D9%91%D9%8E%D8%A7%D8%B1%D9%92-%D9%88%D9%90%D8%B5%D9%92%D8%A8%D9%8E%D8%A7%D8%B9%D9%8F%D9%87%D9%92-%D9%8A%D9%90%D9%84%D9%92%D8%B9%D9%8E%D8%A8%D9%92"
+    ]
+  },
+  "explanation": "The cart-maker's fingers knew the lock and kept playing. Juma said he was far away and that the cart was forced. A witness put a tool-apron figure on the back lane, and the hasp showed no force at all, only a maker's knowledge of where the screws hide. The prize was only a motive, and the barrow was open to anyone.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}
