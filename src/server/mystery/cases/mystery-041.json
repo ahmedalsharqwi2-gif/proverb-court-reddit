@@ -1,0 +1,99 @@
+{
+  "id": "mystery-041",
+  "title": "The Witness Who Would Not Speak",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the lane and the events are invented. Only the proverb is real folklore.",
+  "setting": "Zuqaq al-Banafsig, a made-up lane of small shops behind the cloth market",
+  "intro": "The shopkeeper Rustom is dead. His apprentice Safta says Rustom promised him the little dye shop before two witnesses, in this court's own custom of the spoken gift. Rustom's brother Shakir, who inherits by blood, says no promise was ever made. One of the two witnesses, the porter Aziz, will only shrug. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "safta", "name": "Safta", "role": "The apprentice", "blurb": "Worked the dye shop seven years. Says the shop was promised to him." },
+    { "id": "shakir", "name": "Shakir", "role": "The brother", "blurb": "Inherits by blood. Says his brother never gave the shop away." },
+    { "id": "aziz", "name": "Aziz", "role": "The porter", "blurb": "One of the two witnesses. Answers every question with a shrug." },
+    { "id": "widad", "name": "Widad", "role": "The seed seller", "blurb": "The second witness. Old, poor, and afraid of something." }
+  ],
+  "evidence": [
+    { "id": "wagebook", "title": "The shop wage book", "kind": "diary", "glance": "The dye shop's account book.",
+      "detail": "Safta's wages stop two years before Rustom's death, replaced by the line 'for the boy, against the shop' in Rustom's hand. A promised shop explains unpaid work; nothing else does." },
+    { "id": "deed", "title": "The shop deed", "kind": "letter", "glance": "The shop's old deed.",
+      "detail": "The deed is in Rustom's name, untouched. A spoken gift stands in this court's custom when two witnesses heard it; the deed alone cannot settle the promise." },
+    { "id": "debtpaper", "title": "The money broker's paper", "kind": "receipt", "glance": "A broker's settlement slip.",
+      "detail": "Aziz owed the cloth market broker ninety dirhams, a crushing sum for a porter. The debt was settled in full one week after Rustom's death, paid through a third hand the broker would not name." },
+    { "id": "chit", "title": "A torn chit in Shakir's purse", "kind": "receipt", "glance": "A torn paper scrap found on Shakir.",
+      "detail": "The scrap reads in Shakir's hand: 'A. - 90 - settled - silence keeps shops.' The court matched the hand to Shakir's own market chits." },
+    { "id": "coffeehouse", "title": "The coffee keeper's memory", "kind": "scene", "glance": "The corner coffee house by the lane.",
+      "detail": "The coffee keeper recalls the night of the promise: Rustom stood by the brazier and said the words aloud, and Aziz repeated them at the same table afterward, laughing that the boy was made." },
+    { "id": "key41", "title": "The shop key on a cord", "kind": "object", "glance": "The dye shop's key.",
+      "detail": "Rustom gave Safta the shop key two years back, and the dye vats' keys besides. Brothers do not hand a porter's helper the keys of an inheritance unless a gift was spoken." }
+  ],
+  "questions": [
+    { "id": "safta-promise", "characterId": "safta", "text": "Tell the court about the promise.",
+      "answer": "Two years ago, in the coffee house, before Aziz and Widad, he said: the shop is yours when I am gone, for your seven years. I wept. He gave me the keys that night and stopped my wages against the shop." },
+    { "id": "safta-work", "characterId": "safta", "text": "You worked two years without wages. Why?",
+      "answer": "Because the shop was to be mine. The wage book says it in his own hand. A man does not dye cloth two years for nothing unless a promise feeds him." },
+    { "id": "safta-fear", "characterId": "safta", "text": "Why do your witnesses stay silent?",
+      "answer": "Ask them, judge. Widad is old and poor, and Aziz owes half the market. Silence is cheap to buy when a man is drowning." },
+    { "id": "shakir-promise", "characterId": "shakir", "text": "Did your brother promise the shop away?",
+      "answer": "Never. I was his brother and his confidant; he told me everything. This boy filled his ears with sweetness. Blood inherits, not sweet talk." },
+    { "id": "shakir-money", "characterId": "shakir", "text": "Did you pay anyone's debts lately?",
+      "answer": "My money is my own affair. I give charity, as any man of means should. If the court wants my accounts, let it bring a law that says I must open them." },
+    { "id": "shakir-keys", "characterId": "shakir", "text": "Why did your brother give the boy the keys?",
+      "answer": "A convenience for opening early, nothing more. Keys are for locking doors, not for giving shops. Half the market holds another man's key." },
+    { "id": "aziz-night", "characterId": "aziz", "text": "Were you at the coffee house the night of the promise?",
+      "answer": "I drink coffee every night, judge. I hear many things. Who remembers talk two years old? I carry loads, not words." },
+    { "id": "aziz-debt", "characterId": "aziz", "text": "Your broker's debt was settled last month. By whom?",
+      "answer": "God provides. A relative, a friend, what does it matter? A debt settled is a debt settled. I know nothing of shops and promises." },
+    { "id": "aziz-words", "characterId": "aziz", "text": "Did you repeat the promise that night, laughing?",
+      "answer": "I laugh at many things. Laughter is not testimony. I will not swear to what I do not remember, and I remember nothing." },
+    { "id": "widad-night", "characterId": "widad", "text": "You are the second witness. What did you hear?",
+      "answer": "I am an old woman, judge, and my ears ring. But that night my ears were clear: Rustom stood by the brazier and gave the boy the shop, and I heard it, and I will say it though it costs me." },
+    { "id": "widad-fear", "characterId": "widad", "text": "Why did you hesitate to speak?",
+      "answer": "Because my seed stall stands in the cloth market, and the cloth market is a small world, and some men carry grudges the way porters carry bales. But I am too old to carry a lie." },
+    { "id": "widad-aziz", "characterId": "widad", "text": "What of Aziz, the other witness?",
+      "answer": "Aziz heard what I heard and repeated it laughing, that same night, at the same table. What has quieted him since, God knows, but the coffee house remembers even when porters forget." }
+  ],
+  "verdicts": [
+    { "id": "shakir", "text": "Shakir bought Aziz's silence to bury the spoken promise" },
+    { "id": "safta", "text": "Safta invented the promise to take the shop" },
+    { "id": "aziz", "text": "Aziz lies now, and there was never a promise" },
+    { "id": "unclear", "text": "Nothing can be proven; the shop goes to blood" }
+  ],
+  "reasons": [
+    { "id": "r-contradicted", "text": "The silence itself is contradicted: Aziz 'remembers nothing,' yet he repeated the promise that very night, and his crushing debt was settled through a hidden hand after the death." },
+    { "id": "r-motive", "text": "Shakir had the motive: a spoken gift halves his blood inheritance." },
+    { "id": "r-invention", "text": "A hopeful apprentice could invent a generous promise." },
+    { "id": "r-memory", "text": "Two-year-old coffee-house talk is no foundation for a shop." }
+  ],
+  "solution": {
+    "verdictId": "shakir",
+    "reasonId": "r-contradicted",
+    "decisive": ["e:debtpaper", "e:chit", "q:aziz-debt"],
+    "contradictions": [
+      { "id": "c-memory", "summary": "Aziz claims he remembers nothing of that night, but the coffee keeper and Widad both heard him repeat the promise at the table, laughing that the boy was made.",
+        "pairs": [["q:aziz-night", "q:widad-aziz"], ["q:aziz-words", "q:widad-aziz"]] },
+      { "id": "c-debt", "summary": "Aziz says God provides and knows nothing of promises, but his ninety-dirham debt was settled through a hidden hand a week after the death, and a chit in Shakir's hand reads 'A. - 90 - settled - silence keeps shops.'",
+        "pairs": [["q:aziz-debt", "e:debtpaper"], ["q:shakir-money", "e:chit"]] }
+    ],
+    "truth": "Rustom spoke the gift before two witnesses, gave the keys, and stopped the boy's wages against the shop, as his own wage book shows. When he died, Shakir faced a halved inheritance and bought the louder witness: Aziz's debt was settled through a third hand, and Shakir's own chit records it. Widad's account, the coffee keeper's memory and the stopped wages stand. The promise was real, and the silence was purchased.",
+    "missed": {
+      "e:debtpaper": "Aziz's debt was settled in full a week after the death, through a hand the broker would not name. Follow the money.",
+      "e:chit": "The chit in Shakir's own hand ties the 90, the settling and the silence together. It is the purchase receipt of a witness.",
+      "q:aziz-debt": "Ask Aziz who settled his debt. 'God provides' melts against the broker's paper and the chit.",
+      "q:aziz-night": "His shrug about the coffee house meets two people who heard him repeat the promise that night.",
+      "q:aziz-words": "Confront the repeated promise; his 'laughter is not testimony' is the sound of a bought witness.",
+      "q:widad-aziz": "Widad names what Aziz heard and repeated. Her account carries the second witness's weight.",
+      "q:shakir-money": "Ask Shakir about paid debts; the chit in his purse answers for him."
+    }
+  },
+  "proverb": {
+    "ar": "إن كان الكلام من فضة فالصمت من ذهب",
+    "en": "If speech is silver, silence is golden.",
+    "note": "A famous proverb on the worth of silence, treated at length on Arabic Wikipedia: its modern form appears in the ninth century and later in Thomas Carlyle. Here silence was not golden but bought, and the court priced it at ninety dirhams.",
+    "sources": [
+      "https://ar.wikipedia.org/wiki/%D8%A5%D9%86_%D9%83%D8%A7%D9%86_%D8%A7%D9%84%D9%83%D9%84%D8%A7%D9%85_%D9%85%D9%86_%D9%81%D8%B6%D8%A9_%D9%81%D8%A7%D9%84%D8%B5%D9%85%D8%AA_%D9%85%D9%86_%D8%B0%D9%87%D8%A8"
+    ]
+  },
+  "explanation": "The promise is proved by the wage book, the keys, the second witness and the coffee house; the silence is explained by the settled debt and the chit in Shakir's hand. A shrug is not testimony, but a paid debt is a loud one."
+}

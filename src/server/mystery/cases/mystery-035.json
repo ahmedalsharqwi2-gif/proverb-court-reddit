@@ -1,0 +1,249 @@
+{
+  "id": "mystery-035",
+  "title": "The Borrowed Boat",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the creek and the events are invented. Only the proverb is real folklore.",
+  "setting": "Marsa al-Samak, a made-up fishing village with a tidal creek behind the cliffs",
+  "intro": "Old Salim lent his fishing boat to his cousin Naji for one night of night-fishing. The boat came back holed above the waterline, and Naji says a sudden squall drove him onto the harbor rocks. The boat is Salim's whole living. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "salim",
+      "name": "Salim",
+      "role": "The boat's owner",
+      "blurb": "A fisherman. Lent the boat to family and now cannot work."
+    },
+    {
+      "id": "naji",
+      "name": "Naji",
+      "role": "The cousin",
+      "blurb": "Borrowed the boat for one night. Says a squall wrecked his luck."
+    },
+    {
+      "id": "lamis",
+      "name": "Lamis",
+      "role": "The light keeper",
+      "blurb": "Tends the beacon on the point. Writes the night log."
+    },
+    {
+      "id": "ghattas",
+      "name": "Ghattas",
+      "role": "The diver",
+      "blurb": "Salvages wrecks and repairs hulls. Knows every rock in the bay."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "hole",
+      "title": "The hole in the hull",
+      "kind": "scene",
+      "glance": "A stove-in plank above the waterline.",
+      "detail": "The hole is punched from outside by something square-ended, like a mooring post or a hidden marker stake, not rounded like any rock. Green paint is ground into the wound."
+    },
+    {
+      "id": "log",
+      "title": "The beacon night log",
+      "kind": "diary",
+      "glance": "The light keeper's ruled log.",
+      "detail": "Lamis's log for that night: 'Calm sea, light wind offshore, three boats out, all home by the fourth watch.' No squall is recorded that night or the nights around it."
+    },
+    {
+      "id": "bilge",
+      "title": "The bilge scrapings",
+      "kind": "object",
+      "glance": "A jar of grey crystals from the bilge.",
+      "detail": "The crystals are coarse bay salt, caked thick, weeks of it. The creek behind the cliffs is where untaxed salt is landed. No honest night-fishing fills a bilge with salt."
+    },
+    {
+      "id": "paint",
+      "title": "The creek beacon stake",
+      "kind": "object",
+      "glance": "A green-painted stake from the tidal creek.",
+      "detail": "The smugglers' creek is marked by green-painted stakes. The green paint in the boat's wound matches the stake paint exactly, batch and color."
+    },
+    {
+      "id": "nets",
+      "title": "Salim's nets",
+      "kind": "object",
+      "glance": "Folded nets left aboard.",
+      "detail": "The nets are dry and folded as Salim left them, never cast. A man out all night to fish does not come home with dry nets."
+    },
+    {
+      "id": "tide",
+      "title": "The tide tables",
+      "kind": "map",
+      "glance": "A chalked tide board from the harbor master's office.",
+      "detail": "The tide that night was high at the second watch, the only hour the creek is passable. Whoever used the creek knew the tables as well as any fisherman."
+    }
+  ],
+  "questions": [
+    {
+      "id": "salim-loan",
+      "characterId": "salim",
+      "text": "Why did you lend your boat?",
+      "answer": "Naji is my sister's son and asked for one night of fishing to feed his house. Family asks, family gives. Now my planks are stove in and my family eats bread and tea."
+    },
+    {
+      "id": "salim-condition",
+      "characterId": "salim",
+      "text": "What state was the boat in when you lent it?",
+      "answer": "Sound as a nut. I caulked her myself the week before. Ask the diver, he worked her keel last month and told me she had ten years left."
+    },
+    {
+      "id": "salim-nets",
+      "characterId": "salim",
+      "text": "What did you find aboard when she came back?",
+      "answer": "My nets dry and folded as I left them, salt in the bilge, and a hole above the waterline. Fishing? The fish slept safe that night."
+    },
+    {
+      "id": "naji-night",
+      "characterId": "naji",
+      "text": "Tell the court about that night.",
+      "answer": "I went out to the deep water after dusk. A squall came from nowhere, black and sudden, and drove me onto the harbor rocks before I could ship my oars. I bailed till dawn to bring her home."
+    },
+    {
+      "id": "naji-catch",
+      "characterId": "naji",
+      "text": "What did you catch?",
+      "answer": "Nothing. The squall scattered the fish and my luck with them. It happens to every fisherman. Even the light keeper saw the weather turn, if you ask her."
+    },
+    {
+      "id": "naji-creek",
+      "characterId": "naji",
+      "text": "Have you ever been into the creek behind the cliffs?",
+      "answer": "Never. That water is for smugglers and fools, and I am neither. I keep to the open bay where a man can see his way."
+    },
+    {
+      "id": "lamis-night",
+      "characterId": "lamis",
+      "text": "What weather did that night bring?",
+      "answer": "Calm. I write the sea down every watch: light offshore wind, clear sky. Three boats out, three home. My lamp saw no squall because there was none to see."
+    },
+    {
+      "id": "lamis-boats",
+      "characterId": "lamis",
+      "text": "Did you see Naji's boat?",
+      "answer": "I saw a boat of her build cross the bar at dusk, and after the second watch I saw her light come up the cliff side, not the sea side. I marked it odd, then her lamp went dark."
+    },
+    {
+      "id": "lamis-duty",
+      "characterId": "lamis",
+      "text": "Could you be mistaken about the weather?",
+      "answer": "My living is the sky. If I write squall and ships come home dry, I lose my lamp and my bread. I write what the sea does, not what men wish."
+    },
+    {
+      "id": "ghattas-hull",
+      "characterId": "ghattas",
+      "text": "Read the hull for the court.",
+      "answer": "Square-ended blow, outside in, green paint in the wound. There is no square rock in this bay and no green one either. That hole is a stake's work, and the only green stakes I know stand in the creek."
+    },
+    {
+      "id": "ghattas-rocks",
+      "characterId": "ghattas",
+      "text": "Could the harbor rocks have done it?",
+      "answer": "The harbor rocks are round as sheep and sit below the waterline at any fishing tide. A rock hole would be lower and grazed, not punched square above the waterline."
+    },
+    {
+      "id": "ghattas-salt",
+      "characterId": "ghattas",
+      "text": "What of the salt in the bilge?",
+      "answer": "Weeks of it, caked. That boat has carried salt many nights, or lain in salt water with her seams open. Either way, she was not chasing fish."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "naji",
+      "text": "Naji used the boat to run salt and holed her in the creek"
+    },
+    {
+      "id": "squall",
+      "text": "A squall drove the boat onto the harbor rocks as Naji says"
+    },
+    {
+      "id": "salim",
+      "text": "Salim holed his own boat to shame his cousin"
+    },
+    {
+      "id": "ghattas",
+      "text": "Ghattas staged the damage to win the repair work"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His own account is contradicted: the night was calm, his borrowed nets were never cast, and the hull carries green stake paint from the smugglers' creek."
+    },
+    {
+      "id": "r-motive",
+      "text": "He had a motive: untaxed salt pays better than fish and asks only a borrowed boat."
+    },
+    {
+      "id": "r-storm",
+      "text": "Storms rise suddenly; the sea keeps no calendar."
+    },
+    {
+      "id": "r-owner",
+      "text": "The owner gains a new hull by blaming family."
+    }
+  ],
+  "solution": {
+    "verdictId": "naji",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:paint",
+      "e:log",
+      "q:naji-night"
+    ],
+    "contradictions": [
+      {
+        "id": "c-squall",
+        "summary": "Naji blames a sudden squall, but the light keeper's log records a calm night with three boats home, and she saw his light on the cliff side after the second watch.",
+        "pairs": [
+          [
+            "q:naji-night",
+            "e:log"
+          ],
+          [
+            "q:naji-night",
+            "q:lamis-boats"
+          ]
+        ]
+      },
+      {
+        "id": "c-rocks",
+        "summary": "Naji says the harbor rocks holed the boat, but the wound is square-ended and holds green paint matching the smugglers' creek stakes, and no square or green rock exists in the bay.",
+        "pairs": [
+          [
+            "q:naji-creek",
+            "e:paint"
+          ],
+          [
+            "q:naji-night",
+            "e:hole"
+          ]
+        ]
+      }
+    ],
+    "truth": "Naji took the borrowed boat up the tidal creek at high water to land untaxed salt, as the caked bilge and the high-tide window show, and punched her onto a green marker stake in the dark. The calm log, the dry nets and the cliff-side light break the squall story; the paint in the wound names the creek. Salim's nets and Ghattas's honest reading of the hull stand against any staging.",
+    "missed": {
+      "e:paint": "The green paint in the wound matches the creek stakes. It names the place the hole was made.",
+      "e:log": "The beacon log shows a calm night. It is the sky's own answer to the squall story.",
+      "q:naji-night": "Naji's squall account is what the log and the light keeper's sighting break. Ask him for his night.",
+      "q:naji-creek": "Naji denies ever entering the creek; the stake paint answers him. Ask him about the creek.",
+      "q:lamis-boats": "Lamis saw the boat's light on the cliff side after the second watch, which is the creek's side, not the deep water's.",
+      "e:hole": "The square, paint-bearing wound reads as a stake, not a rock. Ghattas can read it too."
+    }
+  },
+  "proverb": {
+    "ar": "حاجتي معايا مش أسلفها وأضيعها",
+    "en": "My thing stays with me; I will not lend it and lose it.",
+    "note": "An Egyptian folk proverb listed in the Egyptian Wikipedia collection of Egyptian proverbs and indexed in the Hindawi colloquial proverbs compilation. Salim lent his boat to family and nearly lost it, the very picture of the saying.",
+    "sources": [
+      "https://arz.wikipedia.org/wiki/%D9%84%D9%8A%D8%B3%D8%AA%D8%A9_%D8%A7%D9%84%D8%A7%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%87",
+      "https://www.safahat.org/books/75241938/5/"
+    ]
+  },
+  "explanation": "Test the story, not the face. The squall dies against the calm log, the dry nets and the cliff-side light; and the green paint in a square wound names the creek, not the harbor rocks. Lending to family is no crime and borrowing is no alibi: the sea kept the true log."
+}

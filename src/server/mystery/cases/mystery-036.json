@@ -1,0 +1,249 @@
+{
+  "id": "mystery-036",
+  "title": "The Ox That Stayed",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+  "setting": "Kafr al-Ward, a made-up farming village on a slow green river",
+  "intro": "Hamdan lent his plough ox to his neighbor Thawr for one week of ploughing. The week became a month, and now Thawr refuses to give the ox back, saying it is payment for an old debt. An ox is half a farm. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "hamdan",
+      "name": "Hamdan",
+      "role": "The owner",
+      "blurb": "A farmer. Lent the ox in good faith and needs it for his own sowing."
+    },
+    {
+      "id": "thawr",
+      "name": "Thawr",
+      "role": "The borrower",
+      "blurb": "Keeps the ox in his own byre. Claims an old grain debt."
+    },
+    {
+      "id": "sabah",
+      "name": "Sabah",
+      "role": "The grain keeper",
+      "blurb": "Runs the village granary. Weighed every sack that came and went."
+    },
+    {
+      "id": "mukhtar",
+      "name": "Mukhtar Amin",
+      "role": "The village headman",
+      "blurb": "Keeps the village book where loans and debts are written down."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "note",
+      "title": "The debt note",
+      "kind": "letter",
+      "glance": "A folded paper Thawr produced at the hearing.",
+      "detail": "The note says Hamdan borrowed thirty dirhams of seed grain two winters ago, signed with Hamdan's mark. But the paper is new mill-paper, unyellowed, and the ink is fresh blue-black; the village book's old entries are brown with age."
+    },
+    {
+      "id": "villagebook",
+      "title": "The village book",
+      "kind": "diary",
+      "glance": "The headman's leather-bound book.",
+      "detail": "Every loan and debt in the village is entered here, dated, with both marks. There is no entry of any debt between Hamdan and Thawr, that winter or any other. Thawr's own past loans to others are written here."
+    },
+    {
+      "id": "granary",
+      "title": "The granary tally",
+      "kind": "receipt",
+      "glance": "The granary's weight tallies.",
+      "detail": "Sabah's tally for that winter shows Hamdan bought and paid for his own seed grain, in full, before sowing. No grain left the granary for Hamdan on credit from anyone."
+    },
+    {
+      "id": "byre",
+      "title": "Thawr's byre",
+      "kind": "scene",
+      "glance": "A byre behind Thawr's house.",
+      "detail": "The ox is fed and fat, its hooves freshly trimmed, its yoke freshly oiled. Thawr's field is fully ploughed and sown, finished in half the usual time."
+    },
+    {
+      "id": "brand",
+      "title": "The ox's brand",
+      "kind": "object",
+      "glance": "A crescent brand on the ox's shoulder.",
+      "detail": "The crescent brand is Hamdan's family mark, registered in the village book three generations back. Livestock in the village change hands only before witnesses, and the sale is entered."
+    },
+    {
+      "id": "fieldmap",
+      "title": "The field strips map",
+      "kind": "map",
+      "glance": "A surveyor's strip map of the village fields.",
+      "detail": "Hamdan's field lies half-ploughed, the sowing season slipping past. Every day's delay costs him a share of the harvest. He gains nothing by lending an ox and leaving his own field bare."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hamdan-loan",
+      "characterId": "hamdan",
+      "text": "Tell the court how you lent the ox.",
+      "answer": "Thawr's own ox died at ploughing time and he asked to borrow mine for a week. Before witnesses at the coffee house I said yes, one week, for neighborliness. He has kept it a month."
+    },
+    {
+      "id": "hamdan-debt",
+      "characterId": "hamdan",
+      "text": "Did you ever owe Thawr anything?",
+      "answer": "Never a grain. I bought my seed that winter from the granary and paid on the spot. Sabah weighed it herself. Let the tally speak."
+    },
+    {
+      "id": "hamdan-harm",
+      "characterId": "hamdan",
+      "text": "What has this cost you?",
+      "answer": "My field is half-ploughed and the season is going. A man does not lend his ox to ruin his own harvest, whatever a paper says."
+    },
+    {
+      "id": "thawr-debt",
+      "characterId": "thawr",
+      "text": "Why do you keep the ox?",
+      "answer": "Hamdan owes me thirty dirhams of seed grain from two winters past. He would not pay, so I keep the ox until he does. I have a note with his mark."
+    },
+    {
+      "id": "thawr-note",
+      "characterId": "thawr",
+      "text": "Why was this debt never written in the village book?",
+      "answer": "It was a private matter between neighbors. I trusted his mark. Not every kindness goes in the headman's book."
+    },
+    {
+      "id": "thawr-witness",
+      "characterId": "thawr",
+      "text": "Who witnessed this loan of grain?",
+      "answer": "Old Sayyid, who is dead now, God rest him. It was just us two and the sacks. Dead men carry tales far, as they say."
+    },
+    {
+      "id": "sabah-grain",
+      "characterId": "sabah",
+      "text": "What do your tallies say of that winter?",
+      "answer": "Hamdan took his seed grain from the granary and paid full weight in silver, before sowing. I weigh every sack in this village. No grain went to him on any man's credit."
+    },
+    {
+      "id": "sabah-thawr",
+      "characterId": "sabah",
+      "text": "Did Thawr hold spare grain that winter?",
+      "answer": "Thawr bought only his own seed, and complained of the price. A man with thirty dirhams of grain to lend does not haggle over his own measure."
+    },
+    {
+      "id": "sabah-paper",
+      "characterId": "sabah",
+      "text": "You saw the debt note. What did you notice?",
+      "answer": "New paper, new ink. My tallies from that winter are brown as toast. Paper tells its age to anyone who handles it daily."
+    },
+    {
+      "id": "mukhtar-book",
+      "characterId": "mukhtar",
+      "text": "What does the village book record?",
+      "answer": "Every debt and loan in the village, marked by both parties. There is no debt between these two men, ever. Thawr lends often, and every one of his loans is entered, in his own hand sometimes."
+    },
+    {
+      "id": "mukhtar-custom",
+      "characterId": "mukhtar",
+      "text": "What is the custom for debts and livestock?",
+      "answer": "Debts are written, livestock changes hands before witnesses, and both go in the book. A debt kept secret for two winters and remembered at ploughing time is a strange kind of debt."
+    },
+    {
+      "id": "mukhtar-timing",
+      "characterId": "mukhtar",
+      "text": "When did Thawr first speak of this debt?",
+      "answer": "The day I came to take the ox home for Hamdan, and not one breath before. Two winters of silence, then a debt on the very day of returning."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "thawr",
+      "text": "Thawr invented the debt to keep the borrowed ox"
+    },
+    {
+      "id": "hamdan",
+      "text": "Hamdan truly owes the grain and must pay"
+    },
+    {
+      "id": "mistake",
+      "text": "An honest misunderstanding between neighbors"
+    },
+    {
+      "id": "sabah",
+      "text": "The granary tally was falsified against Thawr"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His own account is contradicted: a man who enters every loan in the village book kept this one secret for two winters, and his fresh note is answered by the granary's paid tally."
+    },
+    {
+      "id": "r-motive",
+      "text": "He had a motive: his own ox died at ploughing time, and a kept ox is worth more than an old debt."
+    },
+    {
+      "id": "r-debt",
+      "text": "A signed note is proof enough of a debt."
+    },
+    {
+      "id": "r-tally",
+      "text": "The grain tallies could have been rewritten to shame him."
+    }
+  ],
+  "solution": {
+    "verdictId": "thawr",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:villagebook",
+      "e:granary",
+      "q:thawr-note"
+    ],
+    "contradictions": [
+      {
+        "id": "c-book",
+        "summary": "Thawr says the grain debt was real but private, yet the village book holds every one of his other loans and no debt between these two men, and he first named the debt only when the ox was to be returned.",
+        "pairs": [
+          [
+            "q:thawr-note",
+            "e:villagebook"
+          ],
+          [
+            "q:thawr-note",
+            "q:mukhtar-book"
+          ]
+        ]
+      },
+      {
+        "id": "c-grain",
+        "summary": "Thawr says he lent Hamdan seed grain two winters ago, but the granary tally shows Hamdan bought and paid for his own seed that winter, and Thawr had no spare grain to lend.",
+        "pairs": [
+          [
+            "q:thawr-debt",
+            "e:granary"
+          ],
+          [
+            "q:thawr-debt",
+            "q:sabah-thawr"
+          ]
+        ]
+      }
+    ],
+    "truth": "Thawr lost his own ox at ploughing time, borrowed Hamdan's, and chose to keep it. He wrote a fresh note and dated it two winters back, but the village book he has always used holds no such debt, the granary tally shows Hamdan paid for his own seed, and the note's paper and ink are new. The named witness is conveniently dead, and the debt was first remembered on the day of returning the ox. Possession is not payment.",
+    "missed": {
+      "e:villagebook": "The village book holds all of Thawr's other loans but not this one. Ask why this debt was never written.",
+      "e:granary": "The granary tally shows Hamdan bought and paid for his own seed that winter. It answers the grain loan directly.",
+      "q:thawr-note": "Ask Thawr why the debt is not in the village book. His 'private matter' answer is what the book and his own habits break.",
+      "q:thawr-debt": "Thawr's account of the loan is set against the granary tally. Ask him why he keeps the ox.",
+      "q:mukhtar-book": "The headman confirms the book's custom: every loan is entered. Thawr's habit of entering his loans matters.",
+      "q:sabah-thawr": "Sabah knows Thawr had no spare grain that winter. It supports the tally against the loan story."
+    }
+  },
+  "proverb": {
+    "ar": "الحق ما بيموتش",
+    "en": "The truth never dies.",
+    "note": "A widely used Egyptian folk saying, attested in Egyptian heritage writing (Masr 7ena, gocp.gov.eg) and in the Egyptian press (al-Masry al-Youm). A two-year-old invented debt dies the moment the village book and the granary tally speak.",
+    "sources": [
+      "https://www.gocp.gov.eg/masr7na/articles.aspx?ArticleID=67245",
+      "https://www.almasryalyoum.com/news/details/3439840"
+    ]
+  },
+  "explanation": "The note looks like proof until its age, its missing book entry and the paid granary tally are set beside it. Keeping a borrowed thing feels like strength, but the case turns on records: the book Thawr always used, and the debt he mentioned only when asked to return the ox."
+}

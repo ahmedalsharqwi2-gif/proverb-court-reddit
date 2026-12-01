@@ -1,0 +1,249 @@
+{
+  "id": "mystery-040",
+  "title": "The Handshake at the Coffee House",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the market and the events are invented. Only the proverb is real folklore.",
+  "setting": "Suq al-Tuffah, a made-up fruit market with a famous old coffee house",
+  "intro": "Rizq and Shehata traded one season together and made a fortune in early figs. Now Shehata says there was never a partnership: Rizq was a hired porter, nothing more. Rizq says they shook on halves before witnesses at the coffee house. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "rizq",
+      "name": "Rizq",
+      "role": "The claimant",
+      "blurb": "Says he was a half partner. Wants his half of the season's profit."
+    },
+    {
+      "id": "shehata",
+      "name": "Shehata",
+      "role": "The stall owner",
+      "blurb": "Kept the stall and the money. Says Rizq was a wage porter."
+    },
+    {
+      "id": "marzuqa2",
+      "name": "Marzuqa",
+      "role": "The coffee keeper",
+      "blurb": "Owns the coffee house where the two men talked that evening."
+    },
+    {
+      "id": "fattouh",
+      "name": "Fattouh",
+      "role": "The market scribe",
+      "blurb": "Writes letters and notes for the traders. Was at the coffee house that night."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ledger40",
+      "title": "Shehata's season ledger",
+      "kind": "diary",
+      "glance": "The stall's account book.",
+      "detail": "The ledger records no wages paid to Rizq all season, though every other porter's wage is entered weekly. Twice it records 'advance to R.' against 'the season's account,' the same words used for Shehata's own drawings."
+    },
+    {
+      "id": "napkin",
+      "title": "The coffee-house note",
+      "kind": "letter",
+      "glance": "A stained paper napkin in the scribe's satchel.",
+      "detail": "Fattouh's note, written that evening at their request: 'R. and Sh., partners in the early figs, half and half, profit and loss alike,' dated, with both their marks made before him."
+    },
+    {
+      "id": "basket",
+      "title": "The split basket",
+      "kind": "object",
+      "glance": "A carrying basket with a painted half-mark.",
+      "detail": "Rizq's basket bears the painted mark the partners used: a basket split in half, half in each color. Porters carry plain baskets; the stall's porters that season carried none that is marked."
+    },
+    {
+      "id": "credit",
+      "title": "The olive oil seller's slate",
+      "kind": "receipt",
+      "glance": "A supplier's credit slate.",
+      "detail": "The oil seller supplied the venture on credit 'to the two partners' and was repaid from the season's profit. His slate names both men as the buyers who came together."
+    },
+    {
+      "id": "stall",
+      "title": "The stall rent paper",
+      "kind": "receipt",
+      "glance": "The stall's rent receipt.",
+      "detail": "The stall is rented in Shehata's name alone, as it has been for years. It proves he owned the stall; it says nothing about who owned the season's trade."
+    },
+    {
+      "id": "wagesheet",
+      "title": "The market wage sheet",
+      "kind": "receipt",
+      "glance": "The porters' guild wage sheet.",
+      "detail": "The guild sheet lists every registered porter in the market that season. Rizq's name is not on it. Porters are registered; partners are not."
+    }
+  ],
+  "questions": [
+    {
+      "id": "rizq-deal",
+      "characterId": "rizq",
+      "text": "Tell the court about the partnership.",
+      "answer": "In the coffee house before the season we shook on halves: his stall and name, my savings and my back, profit and loss alike. Fattouh wrote it on a napkin and we both marked it. Then the figs came early and the money grew teeth."
+    },
+    {
+      "id": "rizq-work",
+      "characterId": "rizq",
+      "text": "What work did you do in the venture?",
+      "answer": "I bought with him, I carried, I minded the stall when he rode to the groves, and I put my savings in the first credit. Ask the oil seller who stood together at his shop."
+    },
+    {
+      "id": "rizq-money",
+      "characterId": "rizq",
+      "text": "Did you draw money during the season?",
+      "answer": "Twice, small advances against the season's account, same as he drew. It is in his own ledger. A porter draws wages every week; I drew none, because I was no porter."
+    },
+    {
+      "id": "shehata-deal",
+      "characterId": "shehata",
+      "text": "Was there ever a partnership?",
+      "answer": "Never. I hired Rizq to carry baskets, as I hire porters every season. A porter with a big mouth is still a porter. There was no talk of halves, no evening at the coffee house, nothing."
+    },
+    {
+      "id": "shehata-wages",
+      "characterId": "shehata",
+      "text": "Show the court the wages you paid him.",
+      "answer": "Porters take coin on the day, hand to hand. I do not write down every handful of small coins. The ledger keeps the real trade, not copper for carriers."
+    },
+    {
+      "id": "shehata-coffee",
+      "characterId": "shehata",
+      "text": "Were you at the coffee house that evening before the season?",
+      "answer": "I do not sit in coffee houses. I was home with my accounts that evening, and every evening. Coffee-house talk is wind; my stall is stone."
+    },
+    {
+      "id": "marzuqa2-evening",
+      "characterId": "marzuqa2",
+      "text": "Do you remember that evening?",
+      "answer": "As I remember my own name. The two of them at my corner table, laughing, shaking hands so hard the cups rattled, and Fattouh writing something on a napkin for them. Shehata drinks my coffee every season, whatever he says now."
+    },
+    {
+      "id": "marzuqa2-habit",
+      "characterId": "marzuqa2",
+      "text": "Is Shehata truly never in your coffee house?",
+      "answer": "He has a named cushion, judge. The corner one. Twenty years he has sat on it. If he does not sit in coffee houses, my cushion has grown a ghost."
+    },
+    {
+      "id": "marzuqa2-talk",
+      "characterId": "marzuqa2",
+      "text": "What did they speak of that night?",
+      "answer": "Figs, and halves. I heard 'half and half, profit and loss' clear as the prayer call. Coffee keepers hear everything and repeat nothing, till a court asks."
+    },
+    {
+      "id": "fattouh-note",
+      "characterId": "fattouh",
+      "text": "Tell the court about the napkin note.",
+      "answer": "They called me to their table and asked me to write their agreement: partners in the early figs, half and half, profit and loss alike. They made their marks before me. I kept the napkin because I keep everything I write."
+    },
+    {
+      "id": "fattouh-marks",
+      "characterId": "fattouh",
+      "text": "Are the marks theirs?",
+      "answer": "I watched both hands make them. I have written a hundred letters for Shehata; I know his mark the way a shepherd knows his sheep."
+    },
+    {
+      "id": "fattouh-why",
+      "characterId": "fattouh",
+      "text": "Why would two partners need a napkin?",
+      "answer": "Because the coffee house is the poor man's notary. Half the market's deals begin on my napkins, and half of those end in honor. This one met a profitable season instead."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "shehata",
+      "text": "Shehata denies a real partnership to keep the whole profit"
+    },
+    {
+      "id": "rizq",
+      "text": "Rizq is a porter inventing a partnership after the profit"
+    },
+    {
+      "id": "fattouh",
+      "text": "Fattouh forged the napkin note for a cut"
+    },
+    {
+      "id": "misunderstanding",
+      "text": "Two honest men remember one evening differently"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His own account is contradicted: he was never at the coffee house, yet the coffee keeper and his named cushion say otherwise; Rizq was a wage porter, yet the ledger holds no wages and shows partner's advances."
+    },
+    {
+      "id": "r-motive",
+      "text": "He had a motive: the season's profit was large, and a porter's lie would double his half."
+    },
+    {
+      "id": "r-porter",
+      "text": "Carrying baskets is porter's work, and a wage is not a share."
+    },
+    {
+      "id": "r-forgery",
+      "text": "A napkin and a mark are easily made after the fact."
+    }
+  ],
+  "solution": {
+    "verdictId": "shehata",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:napkin",
+      "e:ledger40",
+      "q:shehata-coffee"
+    ],
+    "contradictions": [
+      {
+        "id": "c-coffee",
+        "summary": "Shehata swears he does not sit in coffee houses and was home that evening, but the coffee keeper names his twenty-year cushion and remembers the handshake, and the scribe wrote the note at his table.",
+        "pairs": [
+          [
+            "q:shehata-coffee",
+            "q:marzuqa2-habit"
+          ],
+          [
+            "q:shehata-coffee",
+            "e:napkin"
+          ]
+        ]
+      },
+      {
+        "id": "c-wages",
+        "summary": "Shehata says Rizq was a wage porter, but his own ledger records no wages to Rizq all season while entering every other porter's, and shows advances drawn against the season's account.",
+        "pairs": [
+          [
+            "q:shehata-wages",
+            "e:ledger40"
+          ],
+          [
+            "q:shehata-deal",
+            "e:ledger40"
+          ]
+        ]
+      }
+    ],
+    "truth": "There was a partnership, shaken on before the coffee keeper and written by the scribe on a napkin both men marked. Shehata's own ledger convicts him twice: no wages for Rizq among all the other porters, and advances drawn as a partner draws. The guild sheet shows Rizq was never a registered porter, and the supplier's slate names them both as buyers. The profit made Shehata's memory convenient; the papers kept the truer one.",
+    "missed": {
+      "e:napkin": "The scribe's dated napkin, marked by both men, records halves, profit and loss alike. Ask the witnesses about it.",
+      "e:ledger40": "Shehata's ledger: no wages to Rizq, partner-style advances to 'R.' His own book answers his porter story.",
+      "q:shehata-coffee": "Ask Shehata about the coffee house. His 'never there' falls against the coffee keeper and the napkin.",
+      "q:shehata-wages": "Ask to see the wages; the absence in his own ledger is the loudest line in the case.",
+      "q:shehata-deal": "His flat 'never a partnership' is the claim the ledger and napkin test.",
+      "q:marzuqa2-habit": "Marzuqa's named cushion destroys the claim that Shehata avoids coffee houses."
+    }
+  },
+  "proverb": {
+    "ar": "الراجل بكلمته",
+    "en": "A man is held by his word.",
+    "note": "An Egyptian folk saying about being bound by one's word, listed in Egyptian proverb collections (ProArab: 'a bull is held by its horns, a man by his word') and used in the Egyptian press (al-Masry al-Youm). Shehata shook on halves and marked the note; his word holds him still.",
+    "sources": [
+      "https://proarab.com/%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D8%B9%D9%86-%D8%A7%D9%84%D8%B1%D8%AC%D9%88%D9%84%D8%A9/",
+      "https://www.almasryalyoum.com/news/details/3423276"
+    ]
+  },
+  "explanation": "A spoken deal lives in the paper it leaves behind: the napkin, the ledger's missing wages and partner's advances, the supplier's slate and the guild sheet. Test the convenient memory against the season's own records, and the partnership stands written in four hands."
+}

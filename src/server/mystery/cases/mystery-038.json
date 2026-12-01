@@ -1,0 +1,250 @@
+{
+  "id": "mystery-038",
+  "title": "The Gift Mare",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+  "setting": "Bab al-Safa, a made-up market town on the caravan road",
+  "intro": "Faris the clerk helped the merchant Ghanim win a hard case, and Ghanim gifted him a fine grey mare before the whole market. Next morning the mare in Faris's stable is a worn-out nag of the same color. A gift turned to insult. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "faris",
+      "name": "Faris",
+      "role": "The clerk",
+      "blurb": "Received the mare publicly. Found a nag in her place at dawn."
+    },
+    {
+      "id": "ghanim",
+      "name": "Ghanim",
+      "role": "The merchant",
+      "blurb": "Made the gift with great show. Says the stable was robbed."
+    },
+    {
+      "id": "barhoum",
+      "name": "Barhoum",
+      "role": "The caravanserai keeper",
+      "blurb": "Keeps a string of hire horses. One of his greys is back in its stall."
+    },
+    {
+      "id": "salem",
+      "name": "Salem",
+      "role": "The stable boy",
+      "blurb": "Sleeps over Faris's stable yard. Heard hooves in the night."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "brand",
+      "title": "The nag's shoulder",
+      "kind": "object",
+      "glance": "An old brand under the grey hair.",
+      "detail": "The nag carries the caravanserai's ring brand, worn but clear. The gifted mare carried the same ring brand, fresh-shaved and visible during the gift parade, as the market crowd saw."
+    },
+    {
+      "id": "shoes",
+      "title": "The dropped horseshoe",
+      "kind": "object",
+      "glance": "A new horseshoe in the stable straw.",
+      "detail": "A new shoe, stamped with the town farrier's mark, dropped in the straw. Barhoum's string was reshod last week; the nag wears old shoes. The gifted mare was freshly shod."
+    },
+    {
+      "id": "ledger38",
+      "title": "The caravanserai hire book",
+      "kind": "diary",
+      "glance": "Barhoum's hire ledger.",
+      "detail": "Barhoum's book lists his grey mare hired out the day before the gift, to 'a merchant, name unwritten, paid double, returned before dawn.' The hire is in Barhoum's own hand."
+    },
+    {
+      "id": "feast",
+      "title": "The feast seating cloth",
+      "kind": "scene",
+      "glance": "The embroidered cloth from the feast.",
+      "detail": "The wedding feast that night seated every guest by name. Ghanim's cushion shows his cup spilled once early and never refilled, and the singers noted his cushion empty through the late songs."
+    },
+    {
+      "id": "mud",
+      "title": "The stable yard mud",
+      "kind": "scene",
+      "glance": "Hoofprints in the yard.",
+      "detail": "Two sets of hoofprints crossed the yard after midnight: a fresh-shod mare led in, an old-shod nag led out. Both tracks turn toward the caravanserai, not the town gate."
+    },
+    {
+      "id": "casefile",
+      "title": "The court case file",
+      "kind": "letter",
+      "glance": "The file of Ghanim's old case.",
+      "detail": "Faris's honest copying saved Ghanim a large sum in the old case. A gift of gratitude was proper. The file also shows Ghanim's purse was emptied by the case's costs."
+    }
+  ],
+  "questions": [
+    {
+      "id": "faris-gift",
+      "characterId": "faris",
+      "text": "Tell the court about the gift.",
+      "answer": "Before half the market Ghanim led out a grey mare, fresh-shod and proud, and said gratitude should wear silver. I walked her home myself and gave her grain. At dawn there was a nag in her stall."
+    },
+    {
+      "id": "faris-night",
+      "characterId": "faris",
+      "text": "Did you hear anything in the night?",
+      "answer": "I slept at my mother-in-law's after the feast, a fool's luck. Salem watched the yard. I wronged no one and named no one. I want my mare or the truth of her."
+    },
+    {
+      "id": "faris-enemy",
+      "characterId": "faris",
+      "text": "Who would shame you so?",
+      "answer": "I keep books, not enemies. But a swapped horse is not a stolen horse: a thief takes the mare and leaves nothing. Someone wanted the mare back and the gift remembered."
+    },
+    {
+      "id": "ghanim-mare",
+      "characterId": "ghanim",
+      "text": "Where did the mare come from?",
+      "answer": "My own estate, raised from a foal, mine to give. I gifted her openly because I do things openly. Her loss from Faris's stable grieves me as much as him."
+    },
+    {
+      "id": "ghanim-night",
+      "characterId": "ghanim",
+      "text": "Where were you during the night of the swap?",
+      "answer": "At the wedding feast from first song to last, in the place of honor. A hundred guests saw me. Then home on my own mule, and to bed."
+    },
+    {
+      "id": "ghanim-brand",
+      "characterId": "ghanim",
+      "text": "Both mares carry the caravanserai's ring brand. Explain.",
+      "answer": "A common mark. Half the greys on the caravan road pass through Barhoum's yard and carry his ring. I bought mine from him years ago, fair and witnessed."
+    },
+    {
+      "id": "barhoum-hire",
+      "characterId": "barhoum",
+      "text": "Tell the court about your grey mare.",
+      "answer": "My grey was hired the day before the gift, paid double by a merchant too grand to write his name, and returned before dawn, sweated and lame in the off fore. I care for horses, not faces."
+    },
+    {
+      "id": "barhoum-brand",
+      "characterId": "barhoum",
+      "text": "Whose brand is the ring?",
+      "answer": "Mine, on every horse in my string, and I sell so rarely I remember each sale. I never sold Ghanim any mare, that year or any year. I would remember his money."
+    },
+    {
+      "id": "barhoum-shoes",
+      "characterId": "barhoum",
+      "text": "When was your grey last shod?",
+      "answer": "Last week, all four, by the town farrier, his stamp on each shoe. The nag in Faris's stable wears old shoes that are none of my farrier's work."
+    },
+    {
+      "id": "salem-night",
+      "characterId": "salem",
+      "text": "What did you hear that night?",
+      "answer": "Hooves after midnight, two horses, and a man's low whistle I knew from the feast, where the same man whistled at the dancers. I was half asleep and feared to look. Shame on me, but I know that whistle."
+    },
+    {
+      "id": "salem-whistle",
+      "characterId": "salem",
+      "text": "Whose whistle was it?",
+      "answer": "I heard it clear at the feast when the dancers passed, from the place of honor. One whistle, tune of the boatmen's song. Ask the guests who whistled at the dancers."
+    },
+    {
+      "id": "salem-dogs",
+      "characterId": "salem",
+      "text": "Did the yard dogs bark?",
+      "answer": "Not once. They bark at strangers and sleep through friends. Whoever crossed that yard, the dogs knew his smell."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "ghanim",
+      "text": "Ghanim hired the mare, gifted her, and swapped her back"
+    },
+    {
+      "id": "barhoum",
+      "text": "Barhoum stole back his own mare for spite"
+    },
+    {
+      "id": "salem",
+      "text": "Salem, the stable boy, sold the mare in the night"
+    },
+    {
+      "id": "thief",
+      "text": "A horse thief took the mare and left the nag"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His own account is contradicted: he claims he raised the mare, but her hirer's book and brand say otherwise, and his place at the feast stood empty through the late songs."
+    },
+    {
+      "id": "r-motive",
+      "text": "He had a motive: the old case emptied his purse, and a hired mare makes a grand gift cheap."
+    },
+    {
+      "id": "r-keeper",
+      "text": "The keeper wanted his horse back and took her."
+    },
+    {
+      "id": "r-boy",
+      "text": "The boy who slept in the yard had the easiest hand."
+    }
+  ],
+  "solution": {
+    "verdictId": "ghanim",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:ledger38",
+      "q:ghanim-mare",
+      "e:feast"
+    ],
+    "contradictions": [
+      {
+        "id": "c-raised",
+        "summary": "Ghanim says he raised the mare from a foal at his estate, but the caravanserai's hire book records the same grey hired out the day before the gift and returned before dawn, and Barhoum never sold him any mare.",
+        "pairs": [
+          [
+            "q:ghanim-mare",
+            "e:ledger38"
+          ],
+          [
+            "q:ghanim-brand",
+            "q:barhoum-brand"
+          ]
+        ]
+      },
+      {
+        "id": "c-feast",
+        "summary": "Ghanim says he sat at the feast from first song to last, but his cushion stood empty through the late songs, and hoofprints crossed the stable yard after midnight toward the caravanserai.",
+        "pairs": [
+          [
+            "q:ghanim-night",
+            "e:feast"
+          ],
+          [
+            "q:ghanim-night",
+            "e:mud"
+          ]
+        ]
+      }
+    ],
+    "truth": "The case emptied Ghanim's purse, so he hired Barhoum's grey mare for a night of glory, gifted her before the market, and led her home after midnight to swap her for the nag, meaning to return her before dawn. The hire book, the brand, the fresh shoes and the empty cushion break his account. Barhoum's book damns himself if he lies, and Salem slept; no thief leaves a nag behind. The dogs knew their visitor.",
+    "missed": {
+      "e:ledger38": "The hire book records the grey hired the day before the gift and returned before dawn. It names the mare's true stable.",
+      "q:ghanim-mare": "Ask Ghanim where the mare came from. His 'raised from a foal' is what the hire book breaks.",
+      "e:feast": "The empty cushion through the late songs contradicts the all-night feast claim.",
+      "q:ghanim-night": "Ask Ghanim where he was that night; set the feast seating cloth against his answer.",
+      "q:ghanim-brand": "His 'common mark' answer meets Barhoum's testimony that he never sold Ghanim a mare.",
+      "q:barhoum-brand": "Barhoum confirms the ring is his and that no sale to Ghanim ever happened.",
+      "e:mud": "The midnight hoofprints toward the caravanserai support the swap and its direction."
+    }
+  },
+  "proverb": {
+    "ar": "إن الهدايا على مقدار مهديها",
+    "en": "Gifts are measured by their giver.",
+    "note": "A classical Arabic proverb recorded in Zahrat al-Akam fi al-Amthal wa al-Hikam (via al-Maktaba al-Shamela) and discussed in the Saudi al-Jazirah heritage column. A gift should match the giver's true measure; a hired mare paraded as a grand gift betrayed the giver instead.",
+    "sources": [
+      "https://shamela.ws/book/7414/128",
+      "http://www.al-jazirah.com/2000/20001227/rv1.htm"
+    ]
+  },
+  "explanation": "The gift was real; the owning was not. The hire book, the ring brand and the farrier's shoes place the mare in Barhoum's string, and the empty cushion and midnight hoofprints place Ghanim on the road. Gratitude is no crime and pride is no proof: the swapped horses tell it."
+}
