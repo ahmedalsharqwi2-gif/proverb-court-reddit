@@ -217,7 +217,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
         stage.append(b);
       });
       const left = sc.spots.filter((sp) => !found(sp.id)).length;
-      const hint = el('button', 'hint-btn', left ? `Hint (${left} left to find)` : 'All objects found'); hint.disabled = !left;
+      const hint = el('button', 'hint-btn'); hint.append(hootSprite('hoot-hint', 34), el('span', null, left ? `Hint (${left} left)` : 'All objects found')); hint.disabled = !left;
       hint.addEventListener('click', () => { const nx = sc.spots.find((sp) => !found(sp.id)); const t = nx && stage.querySelector(`.hot[data-id="${nx.id}"]`); if (t) { t.classList.add('pulse'); setTimeout(() => t.classList.remove('pulse'), 2400); } });
       stage.append(hint);
     });
@@ -296,7 +296,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   function board(): void {
     root.replaceChildren(head('Investigation'));
     const top = el('section', 'mys-bar'); top.append(el('strong', null, m.title), dots()); root.append(top);
-    const guide = el('div', 'hoot-guide'); const gp = tab === 'people' ? 'hoot-thinking' : tab === 'evidence' ? 'hoot-examine' : 'hoot-writing';
+    const guide = el('div', 'hoot-guide'); const gp = tab === 'people' ? 'hoot-thinking' : tab === 'evidence' ? 'hoot-examine' : 'hoot-notebook';
     guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (!(tab === 'evidence' && sceneMode) && !(tab === 'people' && who && sceneData?.witnesses?.[who])) root.append(guide);
     if (note && tab !== 'people') root.append(el('p', 'warn', note));
     root.append(tab === 'people' ? people() : tab === 'evidence' ? evidence() : notebook());
@@ -317,11 +317,13 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     choice('1. Who did it?', m.verdicts, verdictId, (v) => { verdictId = v; });
     choice('2. What carries your verdict?', m.reasons, reasonId, (v) => { reasonId = v; });
     const s = el('section', 'mys-card'); s.append(el('h3', null, `3. Cite up to ${m.maxSupport} things you found`));
-    sess.notebook.forEach((e) => {
-      const on = support.has(e.ref); const b = el('button', 'opt' + (on ? ' picked' : '')); b.setAttribute('aria-pressed', String(on));
-      b.innerHTML = `<span class="opt-mark">${on ? ico('check', 18) : ''}</span>`; b.append(el('span', 'opt-text', `${e.who}: ${e.label}`));
-      b.addEventListener('click', () => { if (on) support.delete(e.ref); else if (support.size < m.maxSupport) support.add(e.ref); render(); }); s.append(b);
+    const dk = el('div', 'desk'); const gd = el('div', 'desk-grid'); dk.append(gd);
+    sess.notebook.forEach((e, i) => {
+      const on = support.has(e.ref); const b = el('button', 'note-pick pin' + (on ? ' sel' : '')); b.style.setProperty('--tilt', `${((i * 37) % 7) - 3}deg`); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', `${e.who}: ${e.label}`);
+      const c = entryCard(e); if (on) c.prepend(el('span', 'badge', 'Cited')); b.append(c);
+      b.addEventListener('click', () => { if (on) support.delete(e.ref); else if (support.size < m.maxSupport) support.add(e.ref); render(); }); gd.append(b);
     });
+    if (sess.notebook.length) s.append(dk);
     if (!sess.notebook.length) s.append(el('p', 'muted', 'Your notebook is empty. Go back and investigate.'));
     root.append(s);
     if (note) root.append(el('p', 'warn', note));
