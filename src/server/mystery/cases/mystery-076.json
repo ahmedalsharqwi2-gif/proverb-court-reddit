@@ -1,0 +1,99 @@
+{
+  "id": "mystery-076",
+  "title": "The Crimson Secret",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the dye-houses and the formula are invented. Only the proverb is real folklore.",
+  "setting": "Two made-up dye-houses on the dyers' lane of an old city",
+  "intro": "Master Zafaran's crimson is famous: one formula, one book, one sealed chest. This week his estranged son brought a crimson to market that matches it thread for thread. The father swears his secret was stolen and wants his son ruined. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "zafaran", "name": "Master Zafaran", "role": "The master dyer", "blurb": "The accuser. Owns the famous crimson and the quarrel that drove his son out years ago." },
+    { "id": "basil", "name": "Basil", "role": "The son", "blurb": "The accused. Runs his own small dye-house across the lane; his crimson is what the market is talking about." },
+    { "id": "wasif", "name": "Wasif", "role": "The father's apprentice", "blurb": "Quarreled with the master over wages and was seen once at the son's house. The father's second accusation." },
+    { "id": "hilmi", "name": "Master Hilmi", "role": "The neutral dyer", "blurb": "Independent witness. The dyers' lane asked him to compare the two crimsons." }
+  ],
+  "evidence": [
+    { "id": "book", "title": "The formula book", "kind": "document", "glance": "A worn book in a wax-sealed chest in the master's room.",
+      "detail": "The chest's wax seal is unbroken and the dust on the lid is a season deep. Nobody has opened the formula chest this year." },
+    { "id": "pits", "title": "The son's waste pits", "kind": "scene", "glance": "Stained earth pits behind the son's dye-house.",
+      "detail": "Layer on layer of failed dye: rust, orange, brown, near-crimson, months deep. A record of long trial, not a shortcut. The oldest layers predate any contact with the father's house." },
+    { "id": "root", "title": "The madder baskets", "kind": "object", "glance": "Baskets of madder root in the son's store.",
+      "detail": "Root from a single garden plot, the soil still on it: his late mother's garden, which he has tended since her death. His supply never passed through the father's stores." },
+    { "id": "recipes", "title": "The two processes", "kind": "diary", "glance": "Master Hilmi's comparison notes on both crimsons.",
+      "detail": "Same color, different roads: the father's crimson is set with iron mordant and a short steep; the son's uses alum and a long steep with garden madder. A copied formula does not change its own mordant." },
+    { "id": "slate", "title": "The apprentice's wage slate", "kind": "diary", "glance": "The master's tally of the apprentice's wages.",
+      "detail": "Docked three times this season for spoiled vats. A grievance, and a reason the master's eye rests on him." },
+    { "id": "visit", "title": "The lane gate register", "kind": "diary", "glance": "The gatekeeper's register of who visited whom.",
+      "detail": "One entry: the apprentice at the son's door, an hour, last month, carrying a tray. A wedding invitation visit, the gatekeeper noted, as the whole lane was invited." }
+  ],
+  "questions": [
+    { "id": "zafaran-book", "characterId": "zafaran", "text": "Where does the crimson's secret live?",
+      "answer": "In my book, judge, in my sealed chest, nowhere else on earth. My son's crimson is my crimson; there is no other way he could have it." },
+    { "id": "zafaran-apprentice", "characterId": "zafaran", "text": "How did the secret cross the lane, then?",
+      "answer": "My apprentice, judge. He reads, he sulks over wages, and he was seen at my son's door. A bought boy carries a bought secret." },
+    { "id": "zafaran-quarrel", "characterId": "zafaran", "text": "Why did your son leave your house?",
+      "answer": "Pride, judge, his and mine, a quarrel over the craft's future that neither of us would bend. I have not spoken to him since, but blood does not need speech to betray." },
+    { "id": "basil-crimson", "characterId": "basil", "text": "How did you come by your crimson?",
+      "answer": "By my mother's garden and two years of spoiled cloth, judge. The pits behind my house hold every failure. I dye with alum, my father dyes with iron; the market sees one color and the vat sees two crafts." },
+    { "id": "basil-father", "characterId": "basil", "text": "Did you ever see your father's book?",
+      "answer": "When I was a boy at his knee, judge, before the quarrel. What I took from that house I took in my bones, not in my bag: patience, and a love of the red." },
+    { "id": "basil-market", "characterId": "basil", "text": "Why bring your crimson to market now?",
+      "answer": "Because it was ready, judge, and because a dye-house eats. I did not come to shame my father; I came to sell cloth." },
+    { "id": "wasif-visit", "characterId": "wasif", "text": "Why were you seen at the son's house?",
+      "answer": "His wedding invitation, judge, with a tray of sweets, as half the lane received. One hour, in the gatekeeper's sight. I am a poor apprentice, not a courier of kings' secrets." },
+    { "id": "wasif-wages", "characterId": "wasif", "text": "Is it true you quarrel over wages?",
+      "answer": "He docks me for vats the dye spoiled itself, judge, and I say so to his face. A man who complains in daylight does not sell in the dark." },
+    { "id": "wasif-book", "characterId": "wasif", "text": "Have you ever read the formula book?",
+      "answer": "Never, judge. The chest stays in the master's own room, sealed. What would I read it with? The master keeps the key on his person like a second heart." },
+    { "id": "hilmi-compare", "characterId": "hilmi", "text": "You compared the two crimsons?",
+      "answer": "Thread by thread, judge. The color is a twin; the making is not. One is iron and short steep, one is alum and long. I told the lane: a copied recipe keeps its mordant." },
+    { "id": "hilmi-craft", "characterId": "hilmi", "text": "Could a son match a father's color honestly?",
+      "answer": "I have seen it twice in forty years, judge. Dye runs in families like a voice does. The boy grew up stirring his father's vats; his hands knew the road before his feet did." },
+    { "id": "hilmi-pits", "characterId": "hilmi", "text": "What do the son's waste pits tell you?",
+      "answer": "Two years of honest failure, judge, layered like a cake. A thief's yard has no failures in it; a thief arrives at the color on the first try." }
+  ],
+  "verdicts": [
+    { "id": "v-none", "text": "No formula was stolen; the son matched the crimson by his own craft" },
+    { "id": "v-basil", "text": "Basil stole his father's formula before or after the quarrel" },
+    { "id": "v-wasif", "text": "Wasif the apprentice carried the secret to the son" },
+    { "id": "v-zafaran", "text": "Zafaran invented the theft to ruin a rival who happens to be his son" }
+  ],
+  "reasons": [
+    { "id": "r-craft", "text": "The chest is sealed under a season of dust, the two crimsons are made by different mordants, and the son's waste pits hold two years of failed trials that no thief needs." },
+    { "id": "r-son", "text": "Only the son knew the color as a boy; knowledge carried out is theft carried out." },
+    { "id": "r-apprentice", "text": "The apprentice had the grievance, the literacy and the visit; a bought boy carries a bought secret." },
+    { "id": "r-father", "text": "A father watching his market slip invents a theft to burn a rival." }
+  ],
+  "solution": {
+    "verdictId": "v-none",
+    "reasonId": "r-craft",
+    "decisive": ["e:book", "e:recipes", "e:pits"],
+    "contradictions": [
+      { "id": "c-book", "summary": "The father swears the secret lives only in his book, but the chest's seal is unbroken under a season of dust, and the two crimsons are made by different mordants and steeps.",
+        "pairs": [["q:zafaran-book", "e:book"], ["q:zafaran-book", "e:recipes"]] },
+      { "id": "c-carrier", "summary": "He swears the apprentice carried the secret last month, but the son's waste pits hold two years of trials that predate the visit, and the visit itself was a wedding invitation in the gatekeeper's sight.",
+        "pairs": [["q:zafaran-apprentice", "e:pits"], ["q:zafaran-apprentice", "q:wasif-visit"]] }
+    ],
+    "truth": "There was no thief, only a family quarrel wearing a theft's coat. The sealed chest and its dust say the book never moved. The comparison notes say the same color was reached by a different road: alum for iron, long steep for short. The waste pits say two years of failures, which is what honest craft looks like from behind. The apprentice's one visit was a wedding tray, and his grievance was daylight noise. What the father mistook for a stolen formula was an inherited hand: the boy learned the red at his father's vats before the quarrel, and earned it again in his own yard.",
+    "missed": {
+      "e:book": "The formula chest's seal is unbroken under a season of dust. Inspect it.",
+      "e:recipes": "The two crimsons are made by different mordants; a copy keeps its mordant. Inspect the notes.",
+      "e:pits": "Two years of failed trials are layered in the son's waste pits. Inspect them.",
+      "q:zafaran-book": "His only-in-my-book claim is what the seal and the mordants answer. Ask him.",
+      "q:zafaran-apprentice": "His carrier theory is what the pits' age and the wedding tray answer. Ask him.",
+      "q:wasif-visit": "Ask the apprentice about the visit: one hour, a wedding tray, in the gatekeeper's sight."
+    }
+  },
+  "proverb": {
+    "ar": "ابن الوز عوام",
+    "en": "A gosling paddles; ask its goose.",
+    "note": "Egyptian proverb: skill and character pass from parent to child; the goose's chick swims untaught. Zafaran looked at his son's crimson and saw a thief; the lane looked at it and saw his own hands, one generation on.",
+    "sources": [
+      "Cairo governorate portal, Egyptian proverbs with stories: https://cairo.gov.eg/ar/culture/cultural-variety/egyptian-proverbs/",
+      "Akhbar El-Yom, on the proverb's story: https://akhbarelyom.com/news/newdetails/3252529/1/"
+    ]
+  },
+  "explanation": "A no-theft case: the accusation dissolves. Sealed chest, season of dust, different mordants, two years of layered failures, a wedding tray, and a neutral master dyer's testimony all say the same thing: craft was inherited, not stolen. The apprentice's grievance and visit are the decoys; the father's certainty is the engine of the case."
+}

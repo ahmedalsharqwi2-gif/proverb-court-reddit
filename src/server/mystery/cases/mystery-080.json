@@ -1,0 +1,100 @@
+{
+  "id": "mystery-080",
+  "title": "The Silver Anklet",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the bathhouse and the events are invented. Only the proverb is real folklore.",
+  "setting": "A made-up neighborhood bathhouse in an old city",
+  "intro": "The bride Nafisa bathed at the women's hour and dressed to find her silver anklet, her mother-in-law's gift, gone from the clothing room. She said nothing for three days, because she had been told not to wear it out, until the tinker came down the lane selling a small silver bell. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "nafisa", "name": "Nafisa", "role": "The bride", "blurb": "The victim. Lost the anklet at the bath and kept silent out of dread of her mother-in-law." },
+    { "id": "aziza", "name": "Aziza", "role": "The clothing-room attendant", "blurb": "The accused. Alone held the clothing room that hour, or so the bathhouse says." },
+    { "id": "qamar", "name": "Qamar", "role": "The fuel girl", "blurb": "Carries wood and kindling to the furnaces. Passed through the bathhouse that hour on her rounds." },
+    { "id": "hikma", "name": "Sitt Hikma", "role": "The bathhouse keeper", "blurb": "Independent witness. Keeps the book, the keys, and the peace of the women's hour." }
+  ],
+  "evidence": [
+    { "id": "link", "title": "A silver link in the kindling", "kind": "object", "glance": "A small bright twist of silver in the kindling pile.",
+      "detail": "A chain-link of fine worked silver, matching the anklet's chain, snapped open and shut again. It fell where kindling is stacked, far from the clothing pegs." },
+    { "id": "bell", "title": "The tinker's bell", "kind": "object", "glance": "A small silver bell on the tinker's tray.",
+      "detail": "One of the anklet's bells, sold to the tinker the morning after the bath, rubbed bright with polish before the sale. The tinker paid a girl's asking price, no questions, as lane trade goes." },
+    { "id": "apron", "title": "The fuel girl's apron", "kind": "object", "glance": "A coarse apron hung by the wood store.",
+      "detail": "A black-bright smear on the pocket corner: silver polish, fresh. Wood carriers handle bark and ash, not polish." },
+    { "id": "hatch", "title": "The fuel hatch", "kind": "scene", "glance": "A low hatch between the clothing room and the wood store.",
+      "detail": "The clothing room's second door, latched from the wood-store side. Whoever tends the furnaces passes within reach of the clothing pegs without crossing the attendant's mat." },
+    { "id": "book", "title": "The bathhouse book", "kind": "diary", "glance": "The keeper's book of the women's hour.",
+      "detail": "That hour's comings and goings, in the keeper's hand: bathers, the attendant at her mat, and the fuel girl twice through on her rounds, once at the very half-hour the bathers were in the hot room." },
+    { "id": "box2", "title": "The attendant's box", "kind": "object", "glance": "Aziza's small chest, searched by the keeper.",
+      "detail": "Clean: her savings in a knotted cloth, counted and witnessed, every coin accounted by her wages. Whatever happened to the anklet, it did not settle here." }
+  ],
+  "questions": [
+    { "id": "nafisa-loss", "characterId": "nafisa", "text": "Tell me about the anklet and the silence.",
+      "answer": "My mother-in-law's gift, judge, with little bells, given with a warning not to wear it abroad. I wore it to the bath, and lost it, and chewed my fear three days rather than confess. The tinker's bell ended my silence." },
+    { "id": "nafisa-hour", "characterId": "nafisa", "text": "Walk me through that hour.",
+      "answer": "I hung my clothes and the anklet on a peg, judge, bathed at the hot room with the others, and dressed to find the peg lighter by one gift. The room was still, the attendant dozing, the hour near its end." },
+    { "id": "nafisa-bell", "characterId": "nafisa", "text": "How do you know the tinker's bell is yours?",
+      "answer": "By its twin that still hangs on my anklet's chain at home, judge, and by the little flower the smith punched inside. My mother-in-law's anklets were made a pair; I still have mine." },
+    { "id": "aziza-mat", "characterId": "aziza", "text": "You alone held the clothing room?",
+      "answer": "At my mat by the door, judge, as always, and I dozed at the hot hour as even good attendants do. They searched my box and found my wages and my honesty. The room has a second mouth, judge, and I have said so for years." },
+    { "id": "aziza-hatch", "characterId": "aziza", "text": "The second mouth being?",
+      "answer": "The fuel hatch, judge, to the wood store, latched from their side. The wood passes within an arm of the pegs. I asked the keeper for a bolt on my side long ago; bolts cost copper." },
+    { "id": "aziza-search", "characterId": "aziza", "text": "You were searched?",
+      "answer": "Box, bundle and bedding, judge, before witnesses, and clean. Twenty years at that mat, and the first loss ever laid at it came through a door I do not control." },
+    { "id": "qamar-wood", "characterId": "qamar", "text": "What is your work at the bathhouse?",
+      "answer": "Wood and kindling, judge, store to furnace, all the hours. I carry fuel, I sweep ash, I go home sooty. I never touch the fine things; the clothing room is not my place and its pegs are none of my road." },
+    { "id": "qamar-rounds", "characterId": "qamar", "text": "How many times did you pass that hour?",
+      "answer": "My rounds are my rounds, judge, twice an hour as the fires ask. The keeper's book writes them; my arms were full of kindling both times, ask anyone." },
+    { "id": "qamar-bell", "characterId": "qamar", "text": "Do you know the tinker's silver bell?",
+      "answer": "Tinkers sell a thousand bright things, judge. Am I to know every bell in the lane? I buy salt and lentils; bells are for brides." },
+    { "id": "hikma-room", "characterId": "hikma", "text": "Who held the clothing room that hour?",
+      "answer": "The attendant alone, judge, or so I said when the loss was cried, and I seized her box before witnesses. My book keeps the truth better: bathers, the attendant at her mat, and the fuel girl twice through." },
+    { "id": "hikma-hatch", "characterId": "hikma", "text": "Tell me about the fuel hatch.",
+      "answer": "A low door to the wood store, judge, latched from the store side since my mother's day. The attendant begged me a bolt for it once and I begrudged the copper. That begrudging stands in my book now, in my own hand." },
+    { "id": "hikma-bell", "characterId": "hikma", "text": "What did the tinker say?",
+      "answer": "That he bought a small silver bell the morning after, judge, from a girl whose price was low and whose tongue was lower. Lane trade asks no names; my book and my kindling pile ask them for him." }
+  ],
+  "verdicts": [
+    { "id": "v-qamar", "text": "Qamar the fuel girl slipped the anklet through the fuel hatch on her rounds" },
+    { "id": "v-aziza", "text": "Aziza the attendant took it from the peg while the bathers soaked" },
+    { "id": "v-bather", "text": "One of the bathers palmed it from the next peg" },
+    { "id": "v-nafisa", "text": "Nafisa sold the bell herself and cried loss to quiet her mother-in-law" }
+  ],
+  "reasons": [
+    { "id": "r-hatch", "text": "A second door latched from the wood side, the keeper's book putting the fuel girl at the pegs in the empty half-hour, a snapped link in her kindling, polish on her apron, and the bell sold the next morning." },
+    { "id": "r-attendant", "text": "The dozing attendant alone held the room; the first loss in twenty years needs no second door." },
+    { "id": "r-bather", "text": "Pegs hang side by side; a neighbor's hand is quicker than any hatch." },
+    { "id": "r-bride", "text": "A bride who fears her mother-in-law sells a bell and invents a theft to explain a lighter chain." }
+  ],
+  "solution": {
+    "verdictId": "v-qamar",
+    "reasonId": "r-hatch",
+    "decisive": ["e:bell", "e:link", "e:hatch"],
+    "contradictions": [
+      { "id": "c-room", "summary": "The bathhouse first said the attendant alone held the room, but the fuel hatch opens within an arm of the pegs, and the keeper's own book puts the fuel girl there in the empty half-hour.",
+        "pairs": [["q:hikma-room", "e:hatch"], ["q:hikma-room", "e:book"]] },
+      { "id": "c-wood", "summary": "The fuel girl says her road never touches the fine things, but a snapped silver link lies in her kindling, polish stains her apron, and the bell was sold the morning after.",
+        "pairs": [["q:qamar-wood", "e:link"], ["q:qamar-wood", "e:bell"]] }
+    ],
+    "truth": "The clothing room had two mouths and the court heard about the wrong one first. The keeper's book puts the fuel girl within an arm of the pegs while the bathers soaked; the snapped silver link lies in her kindling; her apron pocket carries fresh polish; and the bell was sold to the tinker the morning after, at a girl's price. The attendant's twenty clean years and witnessed box answer the first accusation; the bathers were in the hot room together; and the bride's three days of silence were dread, not design, which is how a small theft grows teeth.",
+    "missed": {
+      "e:bell": "The tinker bought the anklet's bell the morning after, from a girl. Inspect it.",
+      "e:link": "A snapped silver link lies in the kindling pile. Inspect it.",
+      "e:hatch": "The clothing room's second door latches from the wood-store side. Inspect it.",
+      "q:hikma-room": "Her attendant-alone account is what her own book and the hatch answer. Ask her.",
+      "q:qamar-wood": "Her never-touch-the-fine-things claim is what the link and the bell answer. Ask her.",
+      "e:book": "The keeper's book puts the fuel girl at the pegs in the empty half-hour. Inspect it.",
+      "e:apron": "Fresh silver polish stains the fuel girl's apron pocket. Inspect it."
+    }
+  },
+  "proverb": {
+    "ar": "اللي اختشوا ماتوا",
+    "en": "The bashful ones perished.",
+    "note": "Egyptian proverb, told of a bathhouse fire where some women stayed inside out of modesty and died: bashfulness can cost you everything. Nafisa's three silent days nearly cost her the anklet and Aziza her good name; speaking early is what keeps small losses small.",
+    "sources": [
+      "Cairo governorate portal, Egyptian proverbs with stories: https://cairo.gov.eg/ar/culture/cultural-variety/egyptian-proverbs/",
+      "El Watan News, on the proverb's origin: https://www.elwatannews.com/news/details/3372799"
+    ]
+  },
+  "explanation": "Hatch, book, link, polish and bell chain the theft to the fuel girl's rounds. The attendant is cleared by her witnessed clean box and twenty-year record; the bathers by their common alibi in the hot room; the bride by the twin bell and the smith's flower on her chain at home."
+}

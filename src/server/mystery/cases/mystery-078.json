@@ -1,0 +1,100 @@
+{
+  "id": "mystery-078",
+  "title": "The Oil Jars and the Gale",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the river and the cargo are invented. Only the proverb is real heritage.",
+  "setting": "A made-up river reach between an old city and the olive villages above it",
+  "intro": "The boatman Masoud brought the merchant Qasim's oil downriver through a night of storm and delivered half a cargo: the rest, he says, the river took off the rocks at the bend. But a riverside oil-press is suddenly rich in marked jars. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "qasim", "name": "Qasim", "role": "The oil merchant", "blurb": "The victim. His marked jars left the pressing villages full and arrived half-count and broken." },
+    { "id": "masoud", "name": "Masoud", "role": "The boatman", "blurb": "Carried the cargo. Tells a storm story of rocks at the bend and jars lost to the river." },
+    { "id": "nafea", "name": "Nafea", "role": "The deckhand", "blurb": "The accused. Young, unpaid this season, and seen trading words with the oil-press men." },
+    { "id": "badr", "name": "Badr", "role": "The oil-press owner", "blurb": "Independent witness. Runs the riverside press and keeps a tally of every jar it receives." }
+  ],
+  "evidence": [
+    { "id": "jars", "title": "The broken jars", "kind": "object", "glance": "Smashed jar sherds in the boat's hold.",
+      "detail": "The breaks are hammer blows from outside the stacks: cargo crushed by shifting in a storm breaks at contact points, not in the middle of each jar's belly. Someone broke these jars one by one." },
+    { "id": "press", "title": "Marked jars at the press", "kind": "scene", "glance": "A stack of oil jars at the riverside press.",
+      "detail": "Qasim's own potter's mark, a full stack, oil already pressed and sold. These jars never saw the bend; they came off a boat at this landing." },
+    { "id": "tally", "title": "The press tally", "kind": "diary", "glance": "The press owner's receiving book.",
+      "detail": "Jars received the evening before the storm night, paid for in coin, delivered by boat after dark. The storm story requires the cargo to be whole that evening." },
+    { "id": "gale", "title": "The river that night", "kind": "scene", "glance": "The bend where the jars were said to be lost.",
+      "detail": "That night the gale came down from the north: any boat losing steerage at the bend grounds on the sand spit inside it. The rocks Masoud named sit on the far side, unreachable on that heading." },
+    { "id": "rope", "title": "The anchor rope", "kind": "object", "glance": "The boat's anchor rope, ending in a clean fringe.",
+      "detail": "Cut, not chafed: the fibers are sliced straight across. A storm parts a rope strand by strand; a knife parts it in one pass." },
+    { "id": "pay", "title": "The deckhand's pay chit", "kind": "document", "glance": "A pay chit, unsigned, in the deckhand's bundle.",
+      "detail": "A season's wages owed and unpaid. A grievance, and the reason the boatman's finger found the boy so quickly." }
+  ],
+  "questions": [
+    { "id": "qasim-cargo", "characterId": "qasim", "text": "Describe the cargo and the loss.",
+      "answer": "Forty jars, my potter's mark, oil enough for a quarter's trade, judge. Twenty arrived, ten of those broken in the hold. The boatman tells me the river drank the rest at the bend." },
+    { "id": "qasim-mark", "characterId": "qasim", "text": "Are the jars at the press yours?",
+      "answer": "My mark does not lie, judge. I had them fetched and counted: my jars, my oil, pressed and sold by strangers while I mourned a shipwreck." },
+    { "id": "qasim-freight", "characterId": "qasim", "text": "What was the freight agreement?",
+      "answer": "Payment on safe delivery, judge, the old way. A lost cargo pays no freight; a sold cargo pays the seller. Judge which loss a boatman could afford." },
+    { "id": "masoud-storm", "characterId": "masoud", "text": "Tell the court your storm story.",
+      "answer": "A night out of the pit, judge. The gale took the steerage at the bend, we struck the rocks, and the jars went into the river while we saved our skins. The river is my witness, and it does not attend courts." },
+    { "id": "masoud-village", "characterId": "masoud", "text": "Did you stop at the press village?",
+      "answer": "We passed it whole, judge, every jar standing, the evening before the storm. I would swear it on anything holy; the cargo was complete when the village lights fell behind us." },
+    { "id": "masoud-boy", "characterId": "masoud", "text": "Why do you point at your deckhand?",
+      "answer": "He was seen talking with the press men when we watered, judge, and a season's pay I owe him gives him reason. Boys sell what is not theirs for what is." },
+    { "id": "nafea-press", "characterId": "nafea", "text": "What passed between you and the press men?",
+      "answer": "Words about work, judge. I asked if their landing takes winter hands, because this boat owes me a season and I am tired of being owed. The press owner will tell you the same." },
+    { "id": "nafea-night", "characterId": "nafea", "text": "What happened on the storm night?",
+      "answer": "We anchored above the bend before dark, judge, on the boatman's order, which no boatman does in a coming gale, and in the morning half the cargo was gone and the anchor rope cut. I rowed the rest of the way in silence, being eighteen and afraid." },
+    { "id": "nafea-jars", "characterId": "nafea", "text": "Who broke the jars in the hold?",
+      "answer": "Not the river, judge. I stacked them; a storm breaks a stack at its edges. These were broken in their bellies, one by one, like a man making a scene of a crime." },
+    { "id": "badr-tally", "characterId": "badr", "text": "What does your tally record?",
+      "answer": "Jars received the evening before the storm, judge, my own hand: a boat after dark, coin on the barrel, no names asked, as the landing trade goes. Had I known them for stolen I would not have my press in ashes now." },
+    { "id": "badr-boy", "characterId": "badr", "text": "Did the deckhand sell you the oil?",
+      "answer": "The boy, judge? He asked me for winter work at the watering, in daylight, with his boatman's leave. The night boat that brought the jars was poled by a grown man, alone." },
+    { "id": "badr-river", "characterId": "badr", "text": "You know the bend. Could the river take jars there?",
+      "answer": "On a south gale the bend gives you the sand spit, judge, soft as a bed; boats ground and wait. The rocks sit across the channel where that heading can never put you. I have fished that bend forty years." }
+  ],
+  "verdicts": [
+    { "id": "v-masoud", "text": "Masoud sold half the cargo at the press, cut his own anchor, and staged the wreck" },
+    { "id": "v-nafea", "text": "Nafea the deckhand sold the jars for his unpaid wages" },
+    { "id": "v-storm", "text": "The storm truly took the jars at the bend; the press jars are another cargo" },
+    { "id": "v-qasim", "text": "Qasim staged the loss to dodge the freight and press a false claim" }
+  ],
+  "reasons": [
+    { "id": "r-tally", "text": "Marked jars at the press, a tally dated the evening before the storm, hammer-broken bellies, a sliced anchor rope, and a bend where a north gale grounds boats on sand, not on the named rocks." },
+    { "id": "r-boy", "text": "An unpaid deckhand seen at the press had both motive and moment." },
+    { "id": "r-river", "text": "Rivers take cargo in storms; the press stack is coincidence and the tally a coincidence twice." },
+    { "id": "r-merchant", "text": "A merchant who cries loss collects twice: sympathy from the court and freight from the boatman." }
+  ],
+  "solution": {
+    "verdictId": "v-masoud",
+    "reasonId": "r-tally",
+    "decisive": ["e:press", "e:tally", "e:rope"],
+    "contradictions": [
+      { "id": "c-storm", "summary": "The boatman's storm story puts the loss on the rocks at the bend, but a north gale grounds boats on the sand spit, and his anchor rope is sliced straight, not storm-parted.",
+        "pairs": [["q:masoud-storm", "e:gale"], ["q:masoud-storm", "e:rope"]] },
+      { "id": "c-village", "summary": "He swears the cargo passed the press village whole, but the press holds his marked jars and its tally dates their delivery to the evening before the storm, boated in after dark.",
+        "pairs": [["q:masoud-village", "e:press"], ["q:masoud-village", "e:tally"]] }
+    ],
+    "truth": "The river took nothing; the boatman sold it. The marked jars stand at the press, received by boat after dark, the evening before the storm, while the cargo was supposed to be riding whole past the village lights. What remained was dressed as a wreck: jars hammered in their bellies one by one, an anchor rope sliced straight, and a storm story hung on rocks that a north gale cannot reach. The deckhand's crime was being owed a season's pay and asking the press about winter work in daylight.",
+    "missed": {
+      "e:press": "Qasim's marked jars stand at the press, oil already sold. Inspect them.",
+      "e:tally": "The press tally dates the delivery to the evening before the storm. Inspect it.",
+      "e:rope": "The anchor rope is sliced straight, not storm-parted. Inspect it.",
+      "q:masoud-storm": "His rocks story is what the north gale and the sand spit answer. Ask him.",
+      "q:masoud-village": "His passed-it-whole oath is what the press stack answers. Ask him.",
+      "e:gale": "The bend's geography: a north gale grounds boats on the spit, not the rocks. Inspect it.",
+      "e:jars": "The hold jars were hammered one by one in their bellies. Inspect them."
+    }
+  },
+  "proverb": {
+    "ar": "تجري الرياح بما لا تشتهي السفن",
+    "en": "The gales run counter to what sailors desire.",
+    "note": "A famous verse that became an Arabic proverb: events refuse to follow our plans. Masoud planned his wreck around a storm, and the storm itself refused to cooperate: it blew from the wrong quarter, grounded his story on the sand spit, and left the press tally to tell the truth.",
+    "sources": [
+      "Al-Eqtisadiah (Saudi press), on the verse and proverb: https://www.aleqt.com/2019/05/01/article_1591206.html",
+      "Al-Jarida (Kuwaiti press), on its meaning: https://www.aljarida.com/article/76909"
+    ]
+  },
+  "explanation": "Press stack plus dated tally fix the sale before the storm; hammered bellies and a sliced rope fix the staging; the bend's geography fixes the lie. The deckhand's unpaid wages and daylight job talk are the decoys, and the merchant's freight agreement clears him: a lost cargo pays him nothing."
+}

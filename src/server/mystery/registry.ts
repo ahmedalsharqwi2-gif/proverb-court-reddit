@@ -25,9 +25,14 @@ import m057 from './cases/mystery-057.json' with { type: 'json' };
 import m058 from './cases/mystery-058.json' with { type: 'json' };
 import m060 from './cases/mystery-060.json' with { type: 'json' };
 import m017 from './cases/mystery-017.json' with { type: 'json' };
+import m076 from './cases/mystery-076.json' with { type: 'json' };
+import m077 from './cases/mystery-077.json' with { type: 'json' };
+import m078 from './cases/mystery-078.json' with { type: 'json' };
+import m079 from './cases/mystery-079.json' with { type: 'json' };
+import m080 from './cases/mystery-080.json' with { type: 'json' };
 
 /** Order is the daily rotation order. Append only: reordering changes which case is "today". */
-export const MYSTERIES: MysteryCase[] = [MERCHANT_CHEST, m2 as unknown as MysteryCase, m3 as unknown as MysteryCase, m4 as unknown as MysteryCase, m5 as unknown as MysteryCase, m6 as unknown as MysteryCase, m7 as unknown as MysteryCase, m8 as unknown as MysteryCase, m9 as unknown as MysteryCase, m10 as unknown as MysteryCase, m012 as unknown as MysteryCase, m014 as unknown as MysteryCase, m015 as unknown as MysteryCase, m016 as unknown as MysteryCase, m071 as unknown as MysteryCase, m072 as unknown as MysteryCase, m073 as unknown as MysteryCase, m075 as unknown as MysteryCase, m051 as unknown as MysteryCase, m053 as unknown as MysteryCase, m054 as unknown as MysteryCase, m055 as unknown as MysteryCase, m057 as unknown as MysteryCase, m058 as unknown as MysteryCase, m060 as unknown as MysteryCase, m017 as unknown as MysteryCase];
+export const MYSTERIES: MysteryCase[] = [MERCHANT_CHEST, m2 as unknown as MysteryCase, m3 as unknown as MysteryCase, m4 as unknown as MysteryCase, m5 as unknown as MysteryCase, m6 as unknown as MysteryCase, m7 as unknown as MysteryCase, m8 as unknown as MysteryCase, m9 as unknown as MysteryCase, m10 as unknown as MysteryCase, m012 as unknown as MysteryCase, m014 as unknown as MysteryCase, m015 as unknown as MysteryCase, m016 as unknown as MysteryCase, m071 as unknown as MysteryCase, m072 as unknown as MysteryCase, m073 as unknown as MysteryCase, m075 as unknown as MysteryCase, m051 as unknown as MysteryCase, m053 as unknown as MysteryCase, m054 as unknown as MysteryCase, m055 as unknown as MysteryCase, m057 as unknown as MysteryCase, m058 as unknown as MysteryCase, m060 as unknown as MysteryCase, m017 as unknown as MysteryCase, m076 as unknown as MysteryCase, m077 as unknown as MysteryCase, m078 as unknown as MysteryCase, m079 as unknown as MysteryCase, m080 as unknown as MysteryCase];
 
 export const MYSTERY_EPOCH_MS = Date.UTC(2026, 11, 1); // first rotation day: 2026-12-01 (UTC)
 export function mysteryIndexForDay(nowMs: number, n = MYSTERIES.length): number {

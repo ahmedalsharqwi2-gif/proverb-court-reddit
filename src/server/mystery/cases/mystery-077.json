@@ -1,0 +1,101 @@
+{
+  "id": "mystery-077",
+  "title": "The Loom Fund",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the co-op and the events are invented. Only the proverb is real folklore.",
+  "setting": "A made-up weavers' co-op loom-house in an old city",
+  "intro": "The weavers' co-op keeps a fund box for the big loom's repair, and the box has come up short the week the carpenter is due. The new apprentice, who sleeps in the loom-house, is seized at once. The treasurer, who married off his daughter last week, weeps over the box. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "radi", "name": "Radi", "role": "The weaver who found it", "blurb": "Counted the box for the carpenter's bill and raised the alarm. Sits next in line for the treasurer's seat." },
+    { "id": "darwish", "name": "Darwish", "role": "The treasurer", "blurb": "Holds one of the two keys. Married off his daughter last week with a feast the lane still talks about." },
+    { "id": "selim", "name": "Selim", "role": "The new apprentice", "blurb": "The accused. Sleeps in the loom-house since he joined, a stranger with no one to vouch for him." },
+    { "id": "shaaban", "name": "Master Shaaban", "role": "The co-op elder", "blurb": "Independent witness. Holds the second key; has kept the co-op's peace for thirty years." }
+  ],
+  "evidence": [
+    { "id": "box", "title": "The fund box", "kind": "object", "glance": "An iron-bound box, unforced, under the elder's loom.",
+      "detail": "Lock untouched, hasp unscratched. It was opened with a key, by one of the two key-holders, and locked again after." },
+    { "id": "ledger", "title": "The fund ledger", "kind": "diary", "glance": "The co-op's tally book of what the box should hold.",
+      "detail": "Entries in the treasurer's hand. The last entry is squeezed into the margin, the sum adjusted downward in fresher ink, as if the book was made to agree with a lighter box." },
+    { "id": "wedding", "title": "The cook's wedding bill", "kind": "document", "glance": "A bill from the lane's cook for a wedding feast.",
+      "detail": "Three sheep, rice for sixty, a singer till dawn: the treasurer's daughter's wedding, and the total is a year of a treasurer's wage." },
+    { "id": "note", "title": "The note under the warp", "kind": "document", "glance": "A folded scrap tucked under the treasurer's loom warp.",
+      "detail": "In the treasurer's own hand: the shortfall sum, written as a vow to repay after the wedding, signed with his mark. An IOU to the box." },
+    { "id": "mat", "title": "The apprentice's sleeping mat", "kind": "scene", "glance": "A rolled mat by the loom-house door.",
+      "detail": "The apprentice sleeps by the door, far from the elder's loom where the box sits. The door log shows he joined the co-op after the fund was last counted full." },
+    { "id": "purse", "title": "A purse in the treasurer's chest", "kind": "object", "glance": "A tied purse in the treasurer's home chest.",
+      "detail": "Coin set aside, nearly the shortfall: the repayment he was gathering. The wedding gifts were still coming in; he meant to put it all back." }
+  ],
+  "questions": [
+    { "id": "radi-alarm", "characterId": "radi", "text": "How did you find the shortage?",
+      "answer": "The carpenter named his price for the big loom, judge, and I counted the box with the elder. Light by nearly a third. I shouted before I thought, and the lane seized the boy." },
+    { "id": "radi-seat", "characterId": "radi", "text": "You stand next for the treasurer's seat?",
+      "answer": "By seniority, judge, if it falls empty, and pray it never falls this way. I wove beside the man twenty years; his shame is not my ladder." },
+    { "id": "radi-keys", "characterId": "radi", "text": "Who holds the box keys?",
+      "answer": "Two only, judge: the treasurer and the elder, on their persons. The rest of us see the box opened twice a year, at the countings, with witnesses." },
+    { "id": "darwish-wedding", "characterId": "darwish", "text": "Tell me about your daughter's wedding.",
+      "answer": "A father marries his daughter once, judge. The lane ate, the singer sang, and God sees the heart that wanted her day splendid. My wage is my wage; the feast is a father's affair." },
+    { "id": "darwish-box", "characterId": "darwish", "text": "When did you last open the box?",
+      "answer": "At the spring counting, judge, with the elder and the witnesses, and not since. My key has not left my sash; ask the elder whether his has left him." },
+    { "id": "darwish-boy", "characterId": "darwish", "text": "Why is the apprentice seized?",
+      "answer": "He sleeps where the box sleeps, judge, a stranger boy with no name behind him. The lane does what fright does; I wept for the fund and let them." },
+    { "id": "selim-sleep", "characterId": "selim", "text": "Where do you sleep, and since when?",
+      "answer": "By the door, judge, since the month began, when Master Shaaban took me in from the road. The box was counted full the week before I ever saw this lane; the elder wrote the log himself." },
+    { "id": "selim-box", "characterId": "selim", "text": "Did you know where the box was kept?",
+      "answer": "Under the elder's loom, judge, everyone knows, and everyone knows it is never opened but at countings. What would a stranger do with a locked box and no key?" },
+    { "id": "selim-lane", "characterId": "selim", "text": "How has the lane treated you?",
+      "answer": "Kindly till the counting, judge, and with ropes after. I weave well; that is all my defense and it is not enough." },
+    { "id": "shaaban-keys", "characterId": "shaaban", "text": "Where has your key been?",
+      "answer": "On my person, judge, thirty years, in the bathhouse and out of it. And the treasurer's on his. If the box was opened, it was opened by one of two men, and I know which one was not me." },
+    { "id": "shaaban-log", "characterId": "shaaban", "text": "What does the door log say?",
+      "answer": "The boy joined after the spring counting, judge; I wrote it myself the day I took him from the road. The fund was full and witnessed before his shadow crossed the door." },
+    { "id": "shaaban-treasurer", "characterId": "shaaban", "text": "Speak of the treasurer.",
+      "answer": "An honest man all his life, judge, until a father's heart outspent a treasurer's hand. I have watched men borrow from a box as from a brother; the sin is small only if the return is sure." }
+  ],
+  "verdicts": [
+    { "id": "v-darwish", "text": "Darwish the treasurer borrowed from the fund for the wedding and meant to repay" },
+    { "id": "v-selim", "text": "Selim the apprentice took the coin from the box at night" },
+    { "id": "v-radi", "text": "Radi staged a shortage to bring down the treasurer and take his seat" },
+    { "id": "v-shaaban", "text": "Master Shaaban the elder dipped into the box for his own needs" }
+  ],
+  "reasons": [
+    { "id": "r-iou", "text": "An unforced box opened by a key-holder, a ledger adjusted in fresher ink, a feast beyond a year's wage, an IOU to the box in the treasurer's own hand, and a repayment purse already gathered." },
+    { "id": "r-boy", "text": "The stranger sleeps where the box sleeps; fear needs no better proof than that." },
+    { "id": "r-seat", "text": "The next in line gains the seat by the treasurer's fall; a staged shortage costs only a shout." },
+    { "id": "r-elder", "text": "One of two keys opened the box, and the elder's thirty years are no armor against need." }
+  ],
+  "solution": {
+    "verdictId": "v-darwish",
+    "reasonId": "r-iou",
+    "decisive": ["e:note", "e:box", "e:wedding"],
+    "contradictions": [
+      { "id": "c-key", "summary": "The treasurer swears he has not opened the box since the spring counting, but the box was opened by a key, the ledger's last entry was adjusted in fresher ink, and a feast beyond his wage was cooked last week.",
+        "pairs": [["q:darwish-box", "e:box"], ["q:darwish-box", "e:ledger"]] },
+      { "id": "c-boy", "summary": "The lane seized the apprentice because he sleeps near the box, but the door log shows he joined after the fund was last counted full, and his mat is by the door, far from the box.",
+        "pairs": [["q:darwish-boy", "q:shaaban-log"], ["q:darwish-boy", "e:mat"]] }
+    ],
+    "truth": "The box was never robbed; it was borrowed from, by the hand that fed it. The lock is unforced because a key opened it. The ledger's margin tells of a book made to agree with a lighter box. The cook's bill tells what a year's wage bought in a week. Under the treasurer's own warp lies the whole story in his own hand: the sum, the vow, the mark. The repayment purse shows the heart of it, a father's pride outrunning a treasurer's means, with every intent to put it back. The stranger boy slept by the door of a fund that was light before he ever crossed it.",
+    "missed": {
+      "e:note": "The IOU to the box in the treasurer's own hand lies under his loom's warp. Inspect it.",
+      "e:box": "The unforced lock means a key-holder opened it. Inspect the box.",
+      "e:wedding": "The cook's bill prices the feast at a year of the treasurer's wage. Inspect it.",
+      "q:darwish-box": "His not-since-spring claim is what the fresh ledger ink answers. Ask him.",
+      "q:darwish-boy": "His stranger-boy logic is what the door log answers. Ask him.",
+      "e:ledger": "The last entry was squeezed and adjusted in fresher ink. Inspect the ledger.",
+      "q:shaaban-log": "Ask the elder about the door log: the boy joined after the fund was counted full.",
+      "e:mat": "The apprentice's mat is by the door, far from the box, and he joined after the count. Inspect it."
+    }
+  },
+  "proverb": {
+    "ar": "على قد لحافك مد رجليك",
+    "en": "Stretch your legs no farther than your coverlet.",
+    "note": "Egyptian proverb, recorded by the Egyptian Language Academy: live within your means; the quilt that cannot cover the feet teaches its owner. Darwish's feast was a fine quilt woven of someone else's wool, and the co-op's cold feet are what the court is asked to warm.",
+    "sources": [
+      "Al-Masry Al-Youm, Egyptian Language Academy on the proverb: https://www.almasryalyoum.com/news/details/1740480",
+      "Dar El Hilal, folk proverbs series on it: https://darelhilal.com/News/2863295.aspx"
+    ]
+  },
+  "explanation": "Key-opened box, adjusted ledger, feast bill, IOU and repayment purse build the chain: borrowing with intent to repay, not theft. The elder's person-worn key and the door log bury the key-holder doubt and the apprentice theory; Radi's seniority motive floats without a single physical thread."
+}

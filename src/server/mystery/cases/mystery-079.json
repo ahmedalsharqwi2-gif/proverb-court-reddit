@@ -1,0 +1,100 @@
+{
+  "id": "mystery-079",
+  "title": "The Lucky Basket",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the creek and the weirs are invented. Only the proverb is real folklore.",
+  "setting": "A made-up fishing creek beside an old river city",
+  "intro": "Everyone on the creek knows Saad's luck: his basket goes to market full every dawn while his neighbors' go thin. This week Faddal's sunken weir came up empty three mornings running, and he has stopped believing in luck. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "faddal", "name": "Faddal", "role": "The weir keeper", "blurb": "The accuser. His reed weir fed his family for years; three empty mornings made him count instead of pray." },
+    { "id": "saad", "name": "Saad", "role": "The lucky one", "blurb": "Sells a full basket every dawn. Says the creek loves him and the neighbors envy him." },
+    { "id": "qadri", "name": "Qadri", "role": "The old net-mender", "blurb": "The accused's teacher. Taught half the creek its splices; the neighbors mutter he taught one man too well." },
+    { "id": "awni", "name": "Awni", "role": "The harbor toll keeper", "blurb": "Independent witness. Logs every skiff that passes the creek mouth, day or night." }
+  ],
+  "evidence": [
+    { "id": "basket", "title": "The full basket", "kind": "object", "glance": "Saad's market basket, heavy and wet.",
+      "detail": "Eels and deep-pool barbel among the catch. A cast net skims the shallows; it cannot hold an eel and it cannot reach the pool fish. These were lifted from a trap." },
+    { "id": "weir", "title": "Faddal's weir", "kind": "scene", "glance": "A sunken reed weir in the creek's narrows.",
+      "detail": "The gate lifted and re-tied, three mornings running. The re-tied rope end carries a neat mender's splice, the kind a professional hand leaves." },
+    { "id": "nets", "title": "Saad's own nets", "kind": "object", "glance": "Cast nets hung in Saad's shed.",
+      "detail": "Dry to the smell, holed and unpatched. No one has thrown these nets this season. His gear could not have taken what his basket carries." },
+    { "id": "toll", "title": "The toll slate", "kind": "diary", "glance": "The harbor toll slate at the creek mouth.",
+      "detail": "One small skiff out before the dawn call and back at first light, three mornings running. The toll keeper logs the hull, not the man: a small skiff with a stern patch." },
+    { "id": "skiff", "title": "The patched skiff", "kind": "object", "glance": "A small skiff at Saad's mooring, patched at the stern.",
+      "detail": "The hull the toll slate logged. Trap-weed clings to its thwart, the reed kind that grows on sunken weirs, not on open banks." },
+    { "id": "market", "title": "The market slate", "kind": "diary", "glance": "The fish market's tally of sellers.",
+      "detail": "Saad's basket recorded full every dawn of the same three weeks his neighbors' thinned. The luck is exactly as old as the empty weirs." }
+  ],
+  "questions": [
+    { "id": "faddal-weir", "characterId": "faddal", "text": "Tell me about your weir.",
+      "answer": "Reed and stake, judge, in the narrows, my grandfather's spot. It fed us till this week: three mornings empty, and the gate re-tied neater than I tie it myself." },
+    { "id": "faddal-luck", "characterId": "faddal", "text": "You accuse Saad of what, exactly?",
+      "answer": "Of lifting my weir before the dawn call, judge, and selling my pool as his luck. I have no witness but arithmetic: his basket swells as mine empties." },
+    { "id": "faddal-mender", "characterId": "faddal", "text": "Why is old Qadri's name in this?",
+      "answer": "The splice on my gate is a mender's splice, judge, and Qadri taught the creek its knots. I do not accuse him; I say his schooling outlived his eyes." },
+    { "id": "saad-luck", "characterId": "saad", "text": "How do you explain your full baskets?",
+      "answer": "The creek loves an early man, judge. I am on the water before the dawn call while my neighbors snore, and the market slate proves the result. Envy calls it luck; I call it rising early." },
+    { "id": "saad-sleep", "characterId": "saad", "text": "Where are you before the dawn call?",
+      "answer": "Asleep in my house till the call, judge, like every man on the creek, then out to my nets. Ask my wife, ask my doorstep neighbors." },
+    { "id": "saad-eels", "characterId": "saad", "text": "Eels, with a cast net?",
+      "answer": "The creek gives what it gives, judge. A net takes what swims into it; I am a fisherman, not a philosopher of eels." },
+    { "id": "qadri-splice", "characterId": "qadri", "text": "Is the splice on the weir gate your teaching?",
+      "answer": "My teaching, judge, as the baker's bread is his teaching in every house that bakes. I taught twenty men that splice, one of them sitting in this court, twenty years ago. Knots do not name their tiers." },
+    { "id": "qadri-nets", "characterId": "qadri", "text": "When did you last mend Saad's nets?",
+      "answer": "Not this season, judge, though they hang holed in his shed. I thought it laziness. A man who sells full baskets from holed nets is not lazy; he is busy elsewhere." },
+    { "id": "qadri-reek", "characterId": "qadri", "text": "You defend him or accuse him?",
+      "answer": "Neither, judge; I mend nets. But I will say this: a fisherman's luck lives in his gear, and his gear hangs dry." },
+    { "id": "awni-slate", "characterId": "awni", "text": "What does your toll slate show?",
+      "answer": "One skiff out before the dawn call and back at first light, three mornings running, judge. I log hulls, not faces: a small skiff, patched at the stern. The creek has one such." },
+    { "id": "awni-nights", "characterId": "awni", "text": "Is night fishing forbidden?",
+      "answer": "Not forbidden, judge, only tolled and logged. Honest night men pay and wave. This skiff slipped the toll, which is its own small confession." },
+    { "id": "awni-hull", "characterId": "awni", "text": "You are sure of the hull?",
+      "answer": "Forty years I read hulls like faces, judge. A stern patch shows in the dawn gray. I logged it; the court can moor it beside the lucky man's own skiff and look." }
+  ],
+  "verdicts": [
+    { "id": "v-saad", "text": "Saad lifted Faddal's weir before dawn and sold the take as his luck" },
+    { "id": "v-qadri", "text": "Qadri the net-mender lifted the weir and fenced the take through Saad" },
+    { "id": "v-luck", "text": "No crime: Saad's luck is real and the weir failed on its own" },
+    { "id": "v-faddal", "text": "Faddal empties his own weir early and cries theft to shame a rival" }
+  ],
+  "reasons": [
+    { "id": "r-gear", "text": "Eels and pool fish a cast net cannot take, his own nets holed and dry, a toll slate logging his patched skiff out before the dawn call, and his luck exactly as old as the empty weirs." },
+    { "id": "r-mender", "text": "The mender's splice on the gate points at the hand that taught the creek its knots." },
+    { "id": "r-reek", "text": "Full baskets need no explanation; weirs fail, and neighbors count wrong when they count angry." },
+    { "id": "r-rival", "text": "A keeper who sells his own dawn take early and cries theft buries a rival and keeps the price." }
+  ],
+  "solution": {
+    "verdictId": "v-saad",
+    "reasonId": "r-gear",
+    "decisive": ["e:basket", "e:toll", "e:nets"],
+    "contradictions": [
+      { "id": "c-luck", "summary": "Saad says his baskets are the creek's love for an early man, but his basket holds eels and pool fish no cast net can take, and his own nets hang holed and dry.",
+        "pairs": [["q:saad-luck", "e:basket"], ["q:saad-luck", "e:nets"]] },
+      { "id": "c-sleep", "summary": "He says he sleeps till the dawn call like every man, but the toll slate logs a small stern-patched skiff out before the call three mornings running, and trap-weed clings to his thwart.",
+        "pairs": [["q:saad-sleep", "e:toll"], ["q:saad-sleep", "e:skiff"]] }
+    ],
+    "truth": "Luck had a hull and a toll record. The basket held eels and pool fish that a cast net cannot take; his own nets hung holed and dry all season; the harbor slate logged one small stern-patched skiff slipping the toll before the dawn call on exactly the mornings Faddal's weir came up empty, re-tied with a professional splice. The old mender taught twenty men that knot; only one man's gear was dry, one man's skiff was out, and one man's luck was precisely as old as his neighbor's losses.",
+    "missed": {
+      "e:basket": "Eels and pool fish a cast net cannot take are in his basket. Inspect it.",
+      "e:toll": "The toll slate logs a stern-patched skiff out before the dawn call. Inspect it.",
+      "e:nets": "His own nets hang holed and dry. Inspect them.",
+      "q:saad-luck": "His early-man claim is what the basket's eels answer. Ask him.",
+      "q:saad-sleep": "His asleep-till-the-call claim is what the toll slate answers. Ask him.",
+      "e:skiff": "Trap-weed on the thwart of the stern-patched skiff. Inspect it.",
+      "e:weir": "The weir gate was lifted and re-tied with a mender's splice. Inspect it."
+    }
+  },
+  "proverb": {
+    "ar": "ارميه البحر يطلع في بقه سمكة",
+    "en": "Flung into the waves, he surfaces with his prize in his teeth.",
+    "note": "Egyptian colloquial proverb about the born lucky: throw them in the sea and they come up holding a prize. The whole creek mistook Saad for that man, until the toll slate showed his luck kept a schedule and his gear kept dry.",
+    "sources": [
+      "Al-Masry Al-Youm Lite, ten proverbs and their origins: https://lite.almasryalyoum.com/main/290857/",
+      "Amthal Arabia portal, entry on the proverb: https://amthalarabia.com/%D8%A7%D9%84%D9%85%D8%AB%D9%84/%D8%A5%D8%B0%D8%A7-%D8%B1%D9%85%D9%8A%D8%AA%D9%87-%D8%A8%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A8%D9%8A%D8%B7%D9%84%D8%B9-%D9%88%D8%A8%D8%AA%D9%85%D9%91%D9%87-%D8%B3%D9%85%D9%83%D8%A9/"
+    ]
+  },
+  "explanation": "The case against luck is arithmetic: impossible basket contents, dry holed gear, a tolled and logged skiff, trap-weed, and a three-week correlation between one man's luck and his neighbor's empty weir. The mender's splice is the decoy: knots do not name their tiers, and twenty men tie that knot."
+}
