@@ -321,14 +321,16 @@ function stageEvidence(): void {
   const grid = el('div', 'ev-grid');
   const next = bigButton('Choose a saying', () => go('pick'));
   cd.evidence.forEach((ev, i) => {
-    const card = el('button', 'flip' + (st.seen.has(i) ? ' flipped' : ''));
+    const card = el('div', 'flip' + (st.seen.has(i) ? ' flipped' : ''));
+    card.setAttribute('role', 'button'); card.tabIndex = 0;
     card.setAttribute('aria-pressed', st.seen.has(i) ? 'true' : 'false');
     card.setAttribute('aria-label', `Evidence: ${ev.title}`);
     const front = el('span', 'face front');
     front.append((() => { const ic = el('span', 'ev-icon'); ic.innerHTML = ico(evIcon(ev.title, i), 56); return ic; })(), el('strong', null, ev.title), el('small', null, 'Tap to flip'));
     const back = el('span', 'face back');
     back.append(el('strong', null, ev.title), el('span', null, ev.text));
-    card.append(front, back);
+    const inner = el('div', 'flip-in'); inner.append(front, back); card.append(inner);
+    card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); card.click(); } });
     card.style.setProperty('--d', `${i * 90}ms`);
     card.addEventListener('click', () => {
       card.classList.toggle('flipped');
