@@ -371,22 +371,27 @@ export async function openPersonal(h: H, onBack: () => void): Promise<void> {
     if (res.session?.done) { const nx = el('button', 'ghost', 'Next case'); nx.addEventListener('click', async () => { await post('/api/personal/next', {}); again(); }); cur.append(nx); }
     root.append(cur);
   } else root.append(el('p', 'muted center', w.exhausted ? 'You have solved every case in the current pool. New cases are added over time.' : 'No case available.'));
-  const mp = el('button', 'row-btn'); mp.append(el('span', null, 'Old City map'), el('b', null, `${w.map.filter((d) => d.open).length} open`)); mp.addEventListener('click', () => { play('paper'); mapScreen(); }); root.append(mp);
+  const mp = el('button', 'row-btn'); mp.append(el('span', null, 'Map of regions'), el('b', null, `${w.map.filter((d) => d.open).length} open`)); mp.addEventListener('click', () => { play('paper'); mapScreen(); }); root.append(mp);
   const sp = el('section', 'mys-card'); sp.append(el('h3', null, w.spec ? 'Your specialization' : 'Choose a specialization'), el('p', 'muted', 'Changes practice mode only. Ranked daily and duels are identical for everyone.'));
   w.specs.forEach((x) => { const b = el('button', 'row-btn spec' + (w.spec === x.id ? ' on' : '')); const l = el('span'); l.innerHTML = `${ico(SPEC_ICON[x.id] ?? 'scales', 20)} <strong>${x.name}</strong><small>${x.perk.replace('Practice only: ', '')}</small>`; b.append(l, el('b', null, w.spec === x.id ? 'Chosen' : 'Choose')); b.addEventListener('click', async () => { await post('/api/personal/spec', { spec: x.id }); again(); }); sp.append(b); });
   root.append(sp);
   if (w.history.length) { const hi = el('section', 'mys-card'); hi.append(el('h3', null, 'Your case file')); w.history.forEach((x) => hi.append(el('div', 'lb', `${x.title}  ${x.score ?? '-'}/100  (${TIER_LABEL[x.tier] ?? x.tier})`))); root.append(hi); }
 
   function mapScreen(): void {
-    const b2 = el('header', 'topbar'); b2.append(el('div', 'logo', 'Old City map'), soundButton(h)); const bk = el('button', 'back-btn', 'Back'); bk.addEventListener('click', again); b2.append(bk);
-    root.replaceChildren(b2, el('p', 'muted center', 'Districts open as you finish cases. A game map for practice mode, not a claim about where any proverb comes from.'));
-    const grid = el('div', 'map-grid');
-    w.map.forEach((d) => {
-      const c = el('article', 'district' + (d.open ? '' : ' locked')); c.append(el('strong', null, d.open ? d.name : 'Locked district'));
-      c.append(el('small', null, d.open ? d.blurb : `Opens after ${d.unlockAt} solved case${d.unlockAt === 1 ? '' : 's'}`));
-      if (d.open) c.append(el('em', null, d.cases.length ? d.cases.join(', ') : 'No case solved here yet'));
-      grid.append(c);
+    const b2 = el('header', 'topbar'); b2.append(el('div', 'logo', 'Map'), soundButton(h)); const bk = el('button', 'back-btn', 'Back'); bk.addEventListener('click', again); b2.append(bk);
+    root.replaceChildren(b2, el('p', 'muted center', 'Regions open as you finish cases. A game map for practice mode, not a claim about where any proverb comes from.'));
+    const frame = el('div', 'map-frame'); const img = new Image(); img.src = 'art/map/world_map.webp'; img.alt = 'Illustrated map of six regions'; img.className = 'map-bg'; frame.append(img);
+    const info = el('section', 'mys-card map-info'); info.append(el('p', 'muted', 'Tap a region.'));
+    void fetch('art/map/layout.json').then((r) => r.json()).then((lay: { regions: Array<{ id: string; center_pct: { x: number; y: number }; icon: string; icon_locked: string }> }) => {
+      lay.regions.forEach((rg) => {
+        const d = w.map.find((x) => x.id === rg.id); if (!d) return;
+        const b = el('button', 'map-pin' + (d.open ? '' : ' locked')); b.style.left = `${rg.center_pct.x}%`; b.style.top = `${rg.center_pct.y}%`;
+        b.setAttribute('aria-label', d.open ? d.name : `Locked region, opens after ${d.unlockAt} solved cases`);
+        const ic = new Image(); ic.src = `art/map/${(d.open ? rg.icon : rg.icon_locked).replace('.png', '.webp')}`; ic.alt = ''; b.append(ic);
+        b.addEventListener('click', () => { play('paper'); info.replaceChildren(el('h3', null, d.open ? d.name : 'Locked region'), el('p', 'muted', d.open ? d.blurb : `Opens after ${d.unlockAt} solved case${d.unlockAt === 1 ? '' : 's'}.`), ...(d.open ? [el('p', null, d.cases.length ? `Solved here: ${d.cases.join(', ')}` : 'No case solved here yet.')] : [])); });
+        frame.append(b);
+      });
     });
-    root.append(grid);
+    root.append(frame, info);
   }
 }

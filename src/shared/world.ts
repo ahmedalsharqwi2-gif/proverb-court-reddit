@@ -76,12 +76,12 @@ export function pickNext(user: string, w: PlayerWorld, pool: string[]): string |
 
 /** Old City map: districts open as personal cases are finished. A game map, not a claim about where a proverb comes from. */
 export const DISTRICTS = [
-  { id: 'bazaar', name: 'The Bazaar', unlockAt: 0, blurb: 'Spice stalls, scales and quarrels over weights.' },
-  { id: 'harbor', name: 'Harbor Steps', unlockAt: 2, blurb: 'Ferries, ropes and cargo that goes missing.' },
-  { id: 'scribes', name: "Scribes' Row", unlockAt: 4, blurb: 'Ink, ledgers and letters that say too much.' },
-  { id: 'coffee', name: 'Coffee House Square', unlockAt: 6, blurb: 'Where every rumour is served warm.' },
-  { id: 'citadel', name: 'Citadel Gate', unlockAt: 8, blurb: 'Keys, locks and a very old door.' },
-  { id: 'night', name: 'Night Market', unlockAt: 10, blurb: 'Lamps after dark, and alibis to match.' },
+  { id: 'spice_lane', name: 'Spice Lane', unlockAt: 0, blurb: 'Spice stalls, scales and quarrels over weights.' },
+  { id: 'harbor', name: 'Harbor', unlockAt: 2, blurb: 'Ferries, ropes and cargo that goes missing.' },
+  { id: 'weavers_quarter', name: "Weavers' Quarter", unlockAt: 4, blurb: 'Threads, ledgers and letters that say too much.' },
+  { id: 'mill_village', name: 'Mill Village', unlockAt: 6, blurb: 'Grain, debts and a neighbour who knows everything.' },
+  { id: 'caravan_road', name: 'Caravan Road', unlockAt: 8, blurb: 'Travellers, tolls and stories that grow on the way.' },
+  { id: 'festival_fairground', name: 'Festival Fairground', unlockAt: 10, blurb: 'Lamps, crowds and alibis to match.' },
 ] as const;
 export type DistrictView = { id: string; name: string; blurb: string; unlockAt: number; open: boolean; cases: string[] };
 /** Pure: the same history always gives the same map. Each finished case belongs to a district that was open when it was finished. */

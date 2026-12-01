@@ -41,7 +41,7 @@ test('migration keeps progress and survives garbage', () => {
 
 test('map: districts open with progress, explorer one earlier, deterministic, every case placed once', () => {
   const h = (n: number) => Array.from({ length: n }, (_, i) => ({ id: `c${i}` }));
-  const m0 = mapOf(h(0), null); assert.deepEqual(m0.filter((d) => d.open).map((d) => d.id), ['bazaar']);
+  const m0 = mapOf(h(0), null); assert.deepEqual(m0.filter((d) => d.open).map((d) => d.id), ['spice_lane']);
   assert.equal(mapOf(h(2), null).filter((d) => d.open).length, 2);
   assert.equal(mapOf(h(3), 'explorer').filter((d) => d.open).length, 3); assert.equal(mapOf(h(3), null).filter((d) => d.open).length, 2);
   const m = mapOf(h(9), null); assert.equal(m.reduce((a, d) => a + d.cases.length, 0), 9);

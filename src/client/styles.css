@@ -327,3 +327,9 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 .district.locked { filter: grayscale(.8) brightness(.7); border-style: dashed; }
 .district em { font-size: .78rem; color: #ffd36b; font-style: normal; }
 .stats .stat b { color: #7a1f45; } .stats .stat small { color: #6b4a3a; }
+
+.map-frame { position: relative; margin: 8px auto; max-width: 340px; border-radius: 14px; overflow: hidden; border: 2px solid #d9a441; }
+.map-bg { display: block; width: 100%; height: auto; }
+.map-pin { position: absolute; transform: translate(-50%, -50%); width: 30%; padding: 0; border: 0; background: none; cursor: pointer; }
+.map-pin img { width: 100%; display: block; } .map-pin:focus-visible { outline: 3px solid #ffd36b; border-radius: 12px; }
+.map-pin.locked { opacity: .9; }

@@ -1,0 +1,171 @@
+{
+ "canvas": {
+  "width": 1080,
+  "height": 1920,
+  "note": "center_pct = x,y as percent of width,height from top-left"
+ },
+ "regions": [
+  {
+   "id": "spice_lane",
+   "center_pct": {
+    "x": 26.9,
+    "y": 19.3
+   },
+   "bounds_pct": [
+    [
+     5.6,
+     4.2
+    ],
+    [
+     51.9,
+     3.1
+    ],
+    [
+     48.1,
+     33.3
+    ],
+    [
+     5.6,
+     35.4
+    ]
+   ],
+   "icon": "region_spice_lane.png",
+   "icon_locked": "region_spice_lane_locked.png"
+  },
+  {
+   "id": "caravan_road",
+   "center_pct": {
+    "x": 71.3,
+    "y": 20.3
+   },
+   "bounds_pct": [
+    [
+     51.9,
+     3.1
+    ],
+    [
+     94.4,
+     5.2
+    ],
+    [
+     94.4,
+     36.5
+    ],
+    [
+     48.1,
+     33.3
+    ]
+   ],
+   "icon": "region_caravan_road.png",
+   "icon_locked": "region_caravan_road_locked.png"
+  },
+  {
+   "id": "mill_village",
+   "center_pct": {
+    "x": 25.0,
+    "y": 48.4
+   },
+   "bounds_pct": [
+    [
+     5.6,
+     35.4
+    ],
+    [
+     48.1,
+     33.3
+    ],
+    [
+     44.4,
+     61.5
+    ],
+    [
+     5.6,
+     62.5
+    ]
+   ],
+   "icon": "region_mill_village.png",
+   "icon_locked": "region_mill_village_locked.png"
+  },
+  {
+   "id": "weavers_quarter",
+   "center_pct": {
+    "x": 69.4,
+    "y": 48.4
+   },
+   "bounds_pct": [
+    [
+     48.1,
+     33.3
+    ],
+    [
+     94.4,
+     36.5
+    ],
+    [
+     94.4,
+     60.4
+    ],
+    [
+     44.4,
+     61.5
+    ]
+   ],
+   "icon": "region_weavers_quarter.png",
+   "icon_locked": "region_weavers_quarter_locked.png"
+  },
+  {
+   "id": "harbor",
+   "center_pct": {
+    "x": 25.9,
+    "y": 78.1
+   },
+   "bounds_pct": [
+    [
+     5.6,
+     62.5
+    ],
+    [
+     44.4,
+     61.5
+    ],
+    [
+     48.1,
+     95.8
+    ],
+    [
+     5.6,
+     93.8
+    ]
+   ],
+   "icon": "region_harbor.png",
+   "icon_locked": "region_harbor_locked.png"
+  },
+  {
+   "id": "festival_fairground",
+   "center_pct": {
+    "x": 70.4,
+    "y": 78.1
+   },
+   "bounds_pct": [
+    [
+     44.4,
+     61.5
+    ],
+    [
+     94.4,
+     60.4
+    ],
+    [
+     94.4,
+     94.8
+    ],
+    [
+     48.1,
+     95.8
+    ]
+   ],
+   "icon": "region_festival_fairground.png",
+   "icon_locked": "region_festival_fairground_locked.png"
+  }
+ ]
+}
