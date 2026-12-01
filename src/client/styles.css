@@ -413,3 +413,10 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 .chip { text-align: center; white-space: nowrap; }
 details.info > summary { font-weight: 700; color: #6b1d3a; cursor: pointer; min-height: 32px; font-family: Georgia, serif; font-size: 1.1rem; }
 details.info p { margin: 8px 0 0; }
+.citycard { padding-bottom: 12px; }
+.map-frame.city { transition: transform .75s ease-in, opacity .3s ease-in .45s; }
+.map-frame.city.travel { transform: scale(2.6); opacity: 0; }
+.map-pin.today .pin-dot { background: #f2b431; color: #3d0f22; animation: pinpulse 1.6s ease-in-out infinite; }
+.map-pin.here { pointer-events: none; }
+@keyframes pinpulse { 0%,100% { box-shadow: 0 0 0 0 rgba(242,180,49,.7); } 50% { box-shadow: 0 0 0 10px rgba(242,180,49,0); } }
+@media (prefers-reduced-motion: reduce) { .map-frame.city { transition: none; } .map-pin.today .pin-dot { animation: none; } }

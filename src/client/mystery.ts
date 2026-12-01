@@ -434,7 +434,7 @@ export async function openHub(h: H): Promise<void> {
   const res = (await (await fetch('/api/mystery/hub')).json()) as HubApi;
   if (res.status !== 'ok') { root.replaceChildren(el('p', 'muted center', res.message)); return; }
   const back = () => { void openHub(h); };
-  const bar = el('header', 'topbar'); const t = el('div', 'logo'); t.innerHTML = `<span class="logo-gavel">${ico('scales', 22)}</span><span>Court of Mysteries</span>`;
+  const bar = el('header', 'topbar'); const t = el('div', 'logo'); t.innerHTML = `<span class="logo-gavel">${ico('scales', 22)}</span><span>The Court</span>`;
   const quick = el('button', 'back-btn', 'Quick Verdict'); quick.addEventListener('click', h.onExit);
   bar.append(t, soundButton(h), quick);
   const stage = el('section', 'mys-stage'); stage.append(el('div', 'bg')); const hero = el('section', 'mys-hero'); hero.append(hootSprite(res.profile.played ? 'hoot-hero' : 'hoot-welcome', 120));
@@ -447,7 +447,35 @@ export async function openHub(h: H): Promise<void> {
   stage.append(hero); root.replaceChildren(bar, stage, rank);
   const td = el('section', 'mys-card today'); td.append(el('small', null, `Today's mystery  |  ${res.date} UTC`), el('h3', null, res.today.title));
   td.append(el('p', 'muted', res.today.done ? `Verdict delivered. Score ${res.today.score}/100. One scored attempt per case.` : 'One scored attempt. Six questions. Free evidence.'));
-  const go = el('button', 'cta', res.today.done ? 'See my ruling' : 'Enter the case'); go.addEventListener('click', () => { unlock(); play('doors'); void openMystery(h, res.today.id, back); }); td.append(go); root.append(td);
+  const enter = (): void => { unlock(); play('doors'); void openMystery(h, res.today.id, back); };
+  const go = el('button', 'cta', res.today.done ? 'See my ruling' : 'Enter the case'); go.addEventListener('click', enter); td.append(go);
+  // City map as the home entry. Districts open from the player's real personal progress; Spice Lane (the bazaar) always holds today's case.
+  const cityCard = el('section', 'mys-card citycard'); cityCard.append(el('h3', null, 'The city'));
+  const cinfo = el('p', 'muted', 'Tap Spice Lane to travel to the bazaar and today\'s case.');
+  const cframe = el('div', 'map-frame city'); const cimg = new Image(); cimg.src = 'art/city/city.webp'; cimg.alt = 'Painted city map with six districts around the courthouse'; cimg.className = 'map-bg'; cframe.append(cimg);
+  void (async () => {
+    let open = new Set<string>(['spice_lane']);
+    try { const pr = (await (await fetch('/api/personal/state')).json()) as { status: string; world?: { map?: Array<{ id: string; open: boolean }> } }; const mp = pr.world?.map; if (pr.status === 'ok' && mp) open = new Set(mp.filter((d) => d.open).map((d) => d.id).concat('spice_lane')); } catch { /* keep default */ }
+    const lay = (await (await fetch('art/city/layout.json')).json()) as { regions: Record<string, { center: [number, number] }>; courthouse: { center: [number, number] } };
+    const NAMES: Record<string, string> = { spice_lane: 'Spice Lane', harbor: 'Harbor', weavers_quarter: "Weavers' Quarter", mill_village: 'Mill Village', caravan_road: 'Caravan Road', festival_fairground: 'Festival Fairground' };
+    Object.entries(lay.regions).forEach(([id, rg]) => {
+      const isOpen = open.has(id);
+      if (!isOpen) { const fg = new Image(); fg.src = `art/city/fog_${id}.webp`; fg.alt = ''; fg.className = 'map-fog'; fg.setAttribute('aria-hidden', 'true'); cframe.append(fg); }
+      const b = el('button', 'map-pin' + (isOpen ? '' : ' locked') + (id === 'spice_lane' ? ' today' : '')); b.style.left = `${Math.max(24, Math.min(76, rg.center[0]))}%`; b.style.top = `${rg.center[1]}%`;
+      b.setAttribute('aria-label', id === 'spice_lane' ? 'Spice Lane: travel to today\'s case' : isOpen ? NAMES[id] ?? id : `Locked district ${NAMES[id] ?? id}`);
+      b.innerHTML = `<span class="pin-dot">${id === 'spice_lane' ? ico('search', 16) : isOpen ? ico('check', 16) : '&#128274;&#xFE0E;'}</span><span class="pin-name">${id === 'spice_lane' ? "Today's case" : NAMES[id] ?? id}</span>`;
+      b.addEventListener('click', () => {
+        play('paper');
+        if (id === 'spice_lane') {
+          cinfo.textContent = 'Travelling to Spice Lane...'; cframe.style.transformOrigin = `${rg.center[0]}% ${rg.center[1]}%`; cframe.classList.add('travel');
+          setTimeout(enter, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 750);
+        } else cinfo.textContent = isOpen ? `${NAMES[id] ?? id} is open in your personal investigation.` : `${NAMES[id] ?? id} is locked. Districts open as you finish personal investigation cases.`;
+      });
+      cframe.append(b);
+    });
+    const ch = el('div', 'map-pin court here'); ch.style.left = `${lay.courthouse.center[0]}%`; ch.style.top = `${lay.courthouse.center[1]}%`; ch.innerHTML = '<span class="pin-dot">&#9878;&#xFE0E;</span><span class="pin-name">You are here</span>'; cframe.append(ch);
+  })();
+  cityCard.append(cinfo, cframe); root.insertBefore(cityCard, stage); root.append(td);
   if (res.archive.length) {
     const ar = el('section', 'mys-card'); ar.append(el('h3', null, 'Earlier cases'));
     res.archive.forEach((a) => { const b = el('button', 'row-btn'); b.append(el('span', null, a.title), el('b', null, a.done ? `${a.score}/100` : 'Not played')); b.addEventListener('click', () => { void openMystery(h, a.id, back); }); ar.append(b); });
