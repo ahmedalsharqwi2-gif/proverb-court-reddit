@@ -1,0 +1,239 @@
+{
+ "id": "mystery-020",
+ "title": "Eight Casks Lost in the Storm",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the ports and the events are invented. Only the proverb is real literature.",
+ "setting": "The coastal trade between Port Dakhla and Port Tin, with one overnight stop at the quay of Marsa Hamra, all made up",
+ "intro": "The coaster Salwa carried twenty-four casks of olive oil from Port Dakhla to Port Tin, with an overnight stop at Marsa Hamra on the way. A real storm hit the coast on the third night. At Port Tin only sixteen casks came off the boat, and the mate reported that eight had been cut loose and lost in the storm. The owner suspects the story. Four people are in the harbor office. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "rashad",
+   "name": "Rashad",
+   "role": "The mate",
+   "blurb": "Runs the deck and the hold. Wrote the loss report."
+  },
+  {
+   "id": "basil",
+   "name": "Basil",
+   "role": "The captain",
+   "blurb": "Master of the Salwa. Signed the report on the mate's word."
+  },
+  {
+   "id": "idris",
+   "name": "Idris",
+   "role": "The cargo owner",
+   "blurb": "Owns the oil and stands to lose eight casks, or be paid by the insurer."
+  },
+  {
+   "id": "wafaa",
+   "name": "Wafaa",
+   "role": "The Marsa quay clerk",
+   "blurb": "Counts every cask that crosses her quay. Keeps the stopover tally."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "tally",
+   "title": "Wafaa's quay tally at Marsa",
+   "kind": "register",
+   "glance": "A counting sheet from the Marsa quay, dated the second night.",
+   "detail": "On the evening of the stopover the quay clerk counted the casks aboard when the boat left the quay at nine: sixteen. Her sheet is stamped by the quay office and countersigned by the master."
+  },
+  {
+   "id": "storm-log",
+   "title": "The lighthouse keeper's log",
+   "kind": "register",
+   "glance": "The lighthouse log for the coast between Marsa Hamra and Port Tin.",
+   "detail": "The storm began just after midnight on the third night and passed by two. The log records the sea as calm on the second night, with a clear sky."
+  },
+  {
+   "id": "receipt",
+   "title": "A receipt from a warehouse at Marsa",
+   "kind": "receipt",
+   "glance": "A paper receipt for goods bought on the second night.",
+   "detail": "Eight casks of olive oil, bought for cash on the second night from a man who came ashore from the Salwa and showed a hold key on a red cord as proof the oil was the boat's to sell. The casks bear Idris's brand."
+  },
+  {
+   "id": "keys",
+   "title": "The key register",
+   "kind": "register",
+   "glance": "The boat's list of hold keys and who carries them.",
+   "detail": "Two hold keys. Red cord: the mate. Green cord: the captain, kept in the chart room, in his office, in a locked box."
+  },
+  {
+   "id": "harbor-pass",
+   "title": "The Marsa harbor office pass",
+   "kind": "document",
+   "glance": "A visitor's pass stamped by the harbor office.",
+   "detail": "Issued to the master of the Salwa at sunset on the second night and handed back at ten, when the master left the office. The office is across the harbor from the quay."
+  },
+  {
+   "id": "letter",
+   "title": "Idris's post stamp",
+   "kind": "document",
+   "glance": "A stamped post slip from Port Tin.",
+   "detail": "Idris mailed a letter from Port Tin on the second night and was there for three days. He boarded nothing until the boat came in."
+  }
+ ],
+ "questions": [
+  {
+   "id": "rashad-load",
+   "characterId": "rashad",
+   "text": "How many casks left Marsa?",
+   "answer": "All twenty-four, lashed and covered. We were never short."
+  },
+  {
+   "id": "rashad-storm",
+   "characterId": "rashad",
+   "text": "What happened in the storm?",
+   "answer": "It hit hard after midnight on the third night. Eight casks on the after deck broke loose and went over. I cut the lashings myself so they would not take the boat with them."
+  },
+  {
+   "id": "rashad-marsa",
+   "characterId": "rashad",
+   "text": "Did you leave the boat at Marsa?",
+   "answer": "Never. I stayed aboard all night to watch the hold."
+  },
+  {
+   "id": "basil-where",
+   "characterId": "basil",
+   "text": "Where were you at Marsa?",
+   "answer": "At the harbor office with the pass, doing our papers from sunset until ten."
+  },
+  {
+   "id": "basil-report",
+   "characterId": "basil",
+   "text": "Why did you sign the report?",
+   "answer": "The mate runs the deck. I took his word. I was below, riding out the storm."
+  },
+  {
+   "id": "basil-key",
+   "characterId": "basil",
+   "text": "Who keeps your hold key?",
+   "answer": "In my chart room, in a locked box. It never left it."
+  },
+  {
+   "id": "idris-where",
+   "characterId": "idris",
+   "text": "Were you aboard?",
+   "answer": "No. I was at Port Tin for three days waiting for my oil."
+  },
+  {
+   "id": "idris-claim",
+   "characterId": "idris",
+   "text": "What do you want?",
+   "answer": "Either my oil or the insurer's money. I want the truth first."
+  },
+  {
+   "id": "idris-brand",
+   "characterId": "idris",
+   "text": "Are the casks marked?",
+   "answer": "Every cask carries my brand burned into the lid."
+  },
+  {
+   "id": "wafaa-count",
+   "characterId": "wafaa",
+   "text": "What did you count at Marsa?",
+   "answer": "I count every cask on my quay. When the boat left that evening, I counted sixteen."
+  },
+  {
+   "id": "wafaa-keys",
+   "characterId": "wafaa",
+   "text": "Do you hold any key to the boat?",
+   "answer": "No, never. I count what I see on the quay. Nothing more."
+  },
+  {
+   "id": "wafaa-storm",
+   "characterId": "wafaa",
+   "text": "Do you know about the storm?",
+   "answer": "I know the sky was clear that night. The sea was flat."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "rashad",
+   "text": "Rashad sold eight casks at Marsa and called it a storm loss"
+  },
+  {
+   "id": "basil",
+   "text": "Basil sold eight casks at Marsa and called it a storm loss"
+  },
+  {
+   "id": "idris",
+   "text": "Idris sold his own eight casks and claimed a loss"
+  },
+  {
+   "id": "wafaa",
+   "text": "Wafaa let eight casks leave her quay without counting them"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-count",
+   "text": "The quay clerk counted only sixteen aboard before the storm, and a man with the mate's red-cord key sold eight casks at Marsa while the mate swore he never left the boat and that all twenty-four sailed."
+  },
+  {
+   "id": "r-report",
+   "text": "The captain signed the loss report, so he must be the one who invented it."
+  },
+  {
+   "id": "r-gain",
+   "text": "The owner would be paid by the insurer, so the owner must have faked it."
+  },
+  {
+   "id": "r-clerk",
+   "text": "The clerk is the only one who handled the casks on the quay, so she must have misplaced them."
+  }
+ ],
+ "solution": {
+  "verdictId": "rashad",
+  "reasonId": "r-count",
+  "decisive": [
+   "e:tally",
+   "e:receipt",
+   "q:rashad-load"
+  ],
+  "contradictions": [
+   {
+    "id": "c-load",
+    "summary": "Rashad says all twenty-four casks left Marsa, but the quay clerk counted only sixteen aboard when the boat left at nine on the second night, a day before the storm.",
+    "pairs": [
+     [
+      "q:rashad-load",
+      "e:tally"
+     ]
+    ]
+   },
+   {
+    "id": "c-ashore",
+    "summary": "Rashad says he never left the boat at Marsa, but eight casks with the owner's brand were sold that night by a man who came ashore with a hold key on a red cord, and the red cord is the mate's.",
+    "pairs": [
+     [
+      "q:rashad-marsa",
+      "e:receipt"
+     ]
+    ]
+   }
+  ],
+  "truth": "The storm was real, and Rashad used it. On the quiet second night at Marsa he took the red-cord key, rolled eight casks to a warehouse and sold them for cash. The next night the storm arrived on schedule, and he wrote that eight casks had been lost over the after deck. Basil was across the harbor at the office with his pass and his key locked in the chart room. Idris was in Port Tin, and Wafaa counted sixteen honestly and holds no key.",
+  "missed": {
+   "e:tally": "The quay clerk counted only sixteen aboard before the storm.",
+   "e:receipt": "A man with a red-cord hold key sold eight casks at Marsa.",
+   "q:rashad-load": "Ask the mate how many casks left Marsa; the clerk's sheet can answer him.",
+   "q:rashad-marsa": "Ask the mate whether he left the boat; the warehouse receipt can answer him.",
+   "e:keys": "The red cord belongs to the mate."
+  }
+ },
+ "proverb": {
+  "ar": "حاميها حراميها",
+  "en": "Its protector is its thief.",
+  "note": "An Egyptian Arabic folk proverb. Arabic Wikiquote's page of Egyptian proverbs (أمثال مصرية) lists it with the meaning that the one who protects a house or facility is the very one who robs it, and explains that it is said when corruption spreads among people in positions of trust. The page gives no origin story and none is claimed here.",
+  "sources": [
+   "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+  ]
+ },
+ "explanation": "The storm in the story was genuine and not anyone's fault. The fault is a man who was trusted with the hold and its key, and who borrowed a disaster that had not yet happened. A loss that is blamed on the weather must still agree with the log, the count and the key. Here the count was taken before the storm and the key was in the mate's pocket, so his account fails twice."
+}
