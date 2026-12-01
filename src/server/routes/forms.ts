@@ -24,7 +24,7 @@ forms.post('/post-case-submit', async (c) => {
     const date = dateString(Date.now());
     const post = await redditPost(caseId, date, Boolean(values.bonus));
     return c.json<UiResponse>(
-      { navigateTo: `https://reddit.com/r/${context.subredditName}/comments/${post.id}` },
+      { navigateTo: `https://reddit.com/r/${context.subredditName}/comments/${post.id.replace(/^t3_/, '')}` },
       200,
     );
   } catch (e) {

@@ -10,8 +10,8 @@ menu.post('/post-today', async (c) => {
     const { id, existed } = await createTodaysPost(Date.now());
     return c.json<UiResponse>(
       existed
-        ? { showToast: "Today's case is already posted" , navigateTo: `https://reddit.com/r/${context.subredditName}/comments/${id}` }
-        : { navigateTo: `https://reddit.com/r/${context.subredditName}/comments/${id}` },
+        ? { showToast: "Today's case is already posted" , navigateTo: `https://reddit.com/r/${context.subredditName}/comments/${id.replace(/^t3_/, '')}` }
+        : { navigateTo: `https://reddit.com/r/${context.subredditName}/comments/${id.replace(/^t3_/, '')}` },
       200,
     );
   } catch (e) {
@@ -30,7 +30,7 @@ menu.post('/post-case-form', async (c) => {
           fields: [
             {
               name: 'caseId',
-              label: 'Case ID (for example dv-001; see docs/CONTENT.md)',
+              label: 'Case ID (for example case-001; see docs/CONTENT.md)',
               type: 'string',
               required: true,
             },
