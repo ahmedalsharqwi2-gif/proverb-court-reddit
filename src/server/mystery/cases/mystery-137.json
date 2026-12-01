@@ -1,0 +1,240 @@
+{
+ "id": "mystery-137",
+ "title": "The Open House",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Kroi Bardhe, a made-up Albanian mountain village, where a wedding feast fills the host's house for three days",
+ "intro": "At midnight the wedding gifts were counted and sealed in the carved box; at dawn the box lay empty in the lane. The house had stood open all night, as a wedding house does. Four people moved between the feast and the strongbox room. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "luan",
+   "name": "Luan",
+   "role": "The traveling guest",
+   "blurb": "A trader from the lowlands, given the seat of honor as a stranger under the host's roof."
+  },
+  {
+   "id": "besnik",
+   "name": "Besnik",
+   "role": "The groom's father",
+   "blurb": "Kept the guest book at the door and presided over the toasts."
+  },
+  {
+   "id": "drita",
+   "name": "Drita",
+   "role": "The bride's mother",
+   "blurb": "Counted the gifts at midnight, with two aunts beside her."
+  },
+  {
+   "id": "mimoza",
+   "name": "Mimoza",
+   "role": "The bride's cousin",
+   "blurb": "Carried the gift box from the feast table toward the strongbox room."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "box",
+   "title": "The gift box",
+   "kind": "object",
+   "glance": "The carved gift box, found empty in the lane.",
+   "detail": "The lock is unforced, opened with its small key; the key had hung in the passage, in plain sight, as it always does at a wedding."
+  },
+  {
+   "id": "guestbook",
+   "title": "The guest book",
+   "kind": "register",
+   "glance": "The host's guest book.",
+   "detail": "Every guest was signed in at the door in Besnik's own hand, an unbroken line through the evening, and the toasts kept him at the head table till midnight."
+  },
+  {
+   "id": "passage",
+   "title": "The passage bench",
+   "kind": "object",
+   "glance": "The bench where the box was set at midnight.",
+   "detail": "Mimoza set the box there a minute while she lit the lamps; a silver cloak clasp, of no kin's pattern in the house, hangs in the bench's splinter."
+  },
+  {
+   "id": "traderledger",
+   "title": "The trader's ledger",
+   "kind": "document",
+   "glance": "Luan's trading ledger, left open at the inn.",
+   "detail": "He owed the lowland factors a sum due that week; the last page counts his stock and comes short."
+  },
+  {
+   "id": "lampglass",
+   "title": "The broken lamp glass",
+   "kind": "object",
+   "glance": "A lamp glass broken in the passage at midnight.",
+   "detail": "Drita broke the lamp lighting the way for the box and called for a broom at once; the kitchen girls answered, and the box then stood whole on the bench."
+  },
+  {
+   "id": "stablelog",
+   "title": "The inn stable book",
+   "kind": "register",
+   "glance": "The village inn's stable book.",
+   "detail": "No horse was brought round that night till dawn; the inn boy slept across the yard gate and was never woken."
+  }
+ ],
+ "questions": [
+  {
+   "id": "luan-horses",
+   "characterId": "luan",
+   "text": "Why did you leave the feast?",
+   "answer": "My horses fret among strange lanterns. I went out to quiet them."
+  },
+  {
+   "id": "luan-cloak",
+   "characterId": "luan",
+   "text": "Is this clasp from your cloak?",
+   "answer": "A thousand cloaks carry silver clasps. Mine is whole on my shoulder."
+  },
+  {
+   "id": "luan-seat",
+   "characterId": "luan",
+   "text": "Where did you sit at the feast?",
+   "answer": "At the head, where honor put me. A guest does not wander another man's house."
+  },
+  {
+   "id": "besnik-book",
+   "characterId": "besnik",
+   "text": "Where were you through the evening?",
+   "answer": "At the door with the guest book, then at the head table for the toasts. The whole village saw my face."
+  },
+  {
+   "id": "besnik-box",
+   "characterId": "besnik",
+   "text": "When did you last see the box full?",
+   "answer": "At the midnight counting. After that it went with the girl toward the house."
+  },
+  {
+   "id": "besnik-debt",
+   "characterId": "besnik",
+   "text": "Do you owe anyone?",
+   "answer": "A host owes his guests a full table. That debt I paid, and gladly."
+  },
+  {
+   "id": "drita-count",
+   "characterId": "drita",
+   "text": "Who counted the gifts?",
+   "answer": "I did, at midnight, with two aunts beside me. Every coin went into the box, and the box went toward the house."
+  },
+  {
+   "id": "drita-lamp",
+   "characterId": "drita",
+   "text": "What happened in the passage?",
+   "answer": "My lamp broke as I lit the girl's way. I called for a broom and the kitchen answered. The box stood whole on the bench."
+  },
+  {
+   "id": "drita-key",
+   "characterId": "drita",
+   "text": "Who holds the box key?",
+   "answer": "It hung in the passage, in plain sight, as it always does at a wedding."
+  },
+  {
+   "id": "mimoza-carry",
+   "characterId": "mimoza",
+   "text": "Did you carry the box to the house?",
+   "answer": "To the passage bench, while I lit the lamps. When I came with a fresh lamp it stood there still; at dawn it was gone from the strongbox room."
+  },
+  {
+   "id": "mimoza-clasp",
+   "characterId": "mimoza",
+   "text": "Did you see a stranger in the passage?",
+   "answer": "Only shadows and lamps. But the clasp in the bench is no kin's clasp of ours."
+  },
+  {
+   "id": "mimoza-door",
+   "characterId": "mimoza",
+   "text": "Was the strongbox forced?",
+   "answer": "No. The house door stood open all night, as a wedding house does."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "luan",
+   "text": "Luan emptied the gift box in the passage and left it in the lane"
+  },
+  {
+   "id": "besnik",
+   "text": "Besnik staged the theft to keep his guests' gifts"
+  },
+  {
+   "id": "drita",
+   "text": "Drita kept the gift money when she counted it at midnight"
+  },
+  {
+   "id": "mimoza",
+   "text": "Mimoza kept the box when she carried it from the feast"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-passage",
+   "text": "Luan said he left the feast only to quiet his horses, but the inn's stable book shows no horse brought round till dawn, and a silver clasp of no kin's pattern hangs in the passage bench where the box stood."
+  },
+  {
+   "id": "r-host",
+   "text": "The host kept the gift box, so he must have staged the theft to keep the gifts."
+  },
+  {
+   "id": "r-mother",
+   "text": "The bride's mother counted the gifts at midnight, so she must have kept the money then."
+  },
+  {
+   "id": "r-cousin",
+   "text": "The cousin carried the box from the feast, so she must have kept it on the way."
+  }
+ ],
+ "solution": {
+  "verdictId": "luan",
+  "reasonId": "r-passage",
+  "decisive": [
+   "e:passage",
+   "e:stablelog",
+   "q:luan-horses"
+  ],
+  "contradictions": [
+   {
+    "id": "c-horses",
+    "summary": "Luan says he left the feast to quiet his horses, but the inn's stable book shows no horse brought round till dawn.",
+    "pairs": [
+     [
+      "q:luan-horses",
+      "e:stablelog"
+     ]
+    ]
+   },
+   {
+    "id": "c-wander",
+    "summary": "Luan says a guest does not wander another man's house, but a silver clasp of no kin's pattern hangs in the passage bench where the box stood.",
+    "pairs": [
+     [
+      "q:luan-seat",
+      "e:passage"
+     ]
+    ]
+   }
+  ],
+  "truth": "The house gave its best to a stranger, and the stranger carried it off. Luan sat in the seat of honor, left the feast on a story about his horses, and went where a guest had no call to go: the passage, where the box stood a minute in the lamplight. His clasp stayed in the bench's splinter; the box rode to the lane without its coins. The stable book shows no horse stirred till dawn. Besnik's unbroken guest book keeps him at the door and the head table, Drita's broken lamp and quick call keep the box whole at midnight, and Mimoza carried it no farther than the bench she lit.",
+  "missed": {
+   "e:passage": "A stranger's silver clasp hangs in the bench splinter.",
+   "e:stablelog": "No horse was brought round till dawn.",
+   "q:luan-horses": "Ask Luan why he left; the stable book answers him.",
+   "q:luan-seat": "Ask Luan where he sat; the clasp answers him.",
+   "e:traderledger": "His ledger comes short, with a debt due that week."
+  }
+ },
+ "proverb": {
+  "ar": "bukë, krypë e zemër",
+  "en": "Bread, salt and heart.",
+  "note": "An Albanian saying of welcome. The English Wikipedia article on bread and salt gives 'buke, krype e zemer' (bread, salt and heart) as a traditional Albanian way of honoring guests, with heart meaning hospitality. A Telegraf column is titled with the same phrase. No origin story is used.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bread_and_salt",
+   "https://telegraf.al/suplement/suplementi-pena-shqiptare-ethem-ruka-buke-kripe-e-zemer/"
+  ]
+ },
+ "explanation": "Kroi Bardhe kept the old law of the open house: a stranger fed, honored and trusted at the head table. Luan answered that welcome by walking the passage in the dark. Every witness who served the feast is cleared by the record of it: the host by his own unbroken book, the mother by the lamp she broke in the open, the cousin by the clasp that was never hers. The ledger at the inn says why; the stable book says when."
+}

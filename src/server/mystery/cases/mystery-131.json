@@ -1,0 +1,241 @@
+{
+ "id": "mystery-131",
+ "title": "The Silent Air",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Brimsvik, a made-up Norwegian fishing village, where the autumn herring fleet waits out a rising gale",
+ "intro": "The night before the fleet's last haul of the season, the harbor weather radio was found wrecked in its shed, and the boats sailed deaf into the storm. Four people moved around that shed. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "knut",
+   "name": "Knut",
+   "role": "The boat owner",
+   "blurb": "Skipper of the Sildre; owed the boat yard for repairs and staked everything on one last haul."
+  },
+  {
+   "id": "guro",
+   "name": "Guro",
+   "role": "The harbor master",
+   "blurb": "Held the call to sail or stay, and had argued all week for staying in."
+  },
+  {
+   "id": "solveig",
+   "name": "Solveig",
+   "role": "The radio keeper",
+   "blurb": "Tended the harbor weather set and logged every call it made."
+  },
+  {
+   "id": "bjarne",
+   "name": "Bjarne",
+   "role": "The fleet's eldest skipper",
+   "blurb": "Sailed out with the fleet and led the boats home through the gale."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "radio",
+   "title": "The wrecked radio",
+   "kind": "object",
+   "glance": "The harbor weather set, smashed in its shed.",
+   "detail": "The set was struck with a hooked tool, and its storm-tape spool is gone; the desk log was left dry and open."
+  },
+  {
+   "id": "shedlock",
+   "title": "The shed door",
+   "kind": "object",
+   "glance": "The radio shed's door and padlock.",
+   "detail": "The padlock was opened with a key, not forced; only the keeper's key and the harbor office spare exist."
+  },
+  {
+   "id": "keylog",
+   "title": "The office key board",
+   "kind": "register",
+   "glance": "The harbor office key board and its pencil log.",
+   "detail": "The spare key went out once that night, signed for by Knut for a lamp fuse, and was hung up an hour later."
+  },
+  {
+   "id": "repairbill",
+   "title": "The boat yard bill",
+   "kind": "document",
+   "glance": "The boat yard's repair bill for the Sildre.",
+   "detail": "The bill fell due on the haul's return, and the yard master had warned that no payment meant no sailing next spring."
+  },
+  {
+   "id": "nightlog",
+   "title": "The keeper's night log",
+   "kind": "register",
+   "glance": "The radio keeper's log of that evening.",
+   "detail": "The last entry reads 21:00, gale warning received and phoned to the harbor master; after that the page is blank."
+  },
+  {
+   "id": "hook",
+   "title": "The gaff hook",
+   "kind": "object",
+   "glance": "A gaff hook found under the radio desk.",
+   "detail": "Its handle is wrapped in blue boat line of the kind the Sildre carries, and it fits the set's wounds."
+  }
+ ],
+ "questions": [
+  {
+   "id": "knut-key",
+   "characterId": "knut",
+   "text": "Did you hold the shed key that night?",
+   "answer": "No. I was aboard mending lines till late, then home. Keys are the keeper's business."
+  },
+  {
+   "id": "knut-bill",
+   "characterId": "knut",
+   "text": "Is your yard bill settled?",
+   "answer": "Long since. The yard and I are square."
+  },
+  {
+   "id": "knut-hook",
+   "characterId": "knut",
+   "text": "Is this gaff hook yours?",
+   "answer": "Every boat in the harbor carries hooks. Blue line too."
+  },
+  {
+   "id": "guro-call",
+   "characterId": "guro",
+   "text": "Were you warned of the gale?",
+   "answer": "At nine the keeper phoned me. I ordered the warning held for the dawn muster broadcast, loud for every boat."
+  },
+  {
+   "id": "guro-key",
+   "characterId": "guro",
+   "text": "Where is the office spare key?",
+   "answer": "On the office board, where the log keeps it. Whoever signed for it, the board remembers."
+  },
+  {
+   "id": "guro-night",
+   "characterId": "guro",
+   "text": "Did you go to the shed that night?",
+   "answer": "My work is the quay and the muster, not the shed. I learned of the wreck at dawn."
+  },
+  {
+   "id": "solveig-warning",
+   "characterId": "solveig",
+   "text": "When did the warning come?",
+   "answer": "At nine in the evening. I logged it and phoned the harbor master the same minute."
+  },
+  {
+   "id": "solveig-key",
+   "characterId": "solveig",
+   "text": "Who holds keys to the shed?",
+   "answer": "Mine on my belt, and the office spare on its board. No third key exists."
+  },
+  {
+   "id": "solveig-night",
+   "characterId": "solveig",
+   "text": "Where were you overnight?",
+   "answer": "Home by ten, at the shed again by five for the muster call. The set answered my check at nine; at five it was wood and wire."
+  },
+  {
+   "id": "bjarne-fleet",
+   "characterId": "bjarne",
+   "text": "Did the fleet get a warning?",
+   "answer": "Not a word. We sailed at the muster horn and met the gale at the skerries. I led the boats home by the lead line."
+  },
+  {
+   "id": "bjarne-grudge",
+   "characterId": "bjarne",
+   "text": "Do you grudge the younger skippers?",
+   "answer": "I taught half of them to row. A gale at sea disgraces no one but the sea itself."
+  },
+  {
+   "id": "bjarne-line",
+   "characterId": "bjarne",
+   "text": "What line does your boat carry?",
+   "answer": "Hemp, tarred black, same as my father used. Blue line is the Sildre's mark; the yard sells it to her owner alone."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "knut",
+   "text": "Knut wrecked the weather set so the fleet would sail without the warning"
+  },
+  {
+   "id": "guro",
+   "text": "Guro staged the wreck to frame the keeper and tighten her hold on the harbor"
+  },
+  {
+   "id": "solveig",
+   "text": "Solveig wrecked her own set to hide a warning she slept through"
+  },
+  {
+   "id": "bjarne",
+   "text": "Bjarne wrecked the set so the younger skippers would sail deaf and disgrace themselves"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-key",
+   "text": "Knut said he never held the shed key and owed the yard nothing, but the office board logs the spare key out to him that night, and the yard's own bill fell due on the haul's return with a warning of no sailing next spring."
+  },
+  {
+   "id": "r-master",
+   "text": "The harbor master held the call to sail or stay, so she must have staged the wreck to control the fleet."
+  },
+  {
+   "id": "r-keeper",
+   "text": "The keeper's own set was wrecked on her watch, so she must have wrecked it to hide a warning she missed."
+  },
+  {
+   "id": "r-elder",
+   "text": "The eldest skipper grudged the younger boats the catch, so he must have wrecked the set to send them out deaf."
+  }
+ ],
+ "solution": {
+  "verdictId": "knut",
+  "reasonId": "r-key",
+  "decisive": [
+   "e:keylog",
+   "e:hook",
+   "q:knut-key"
+  ],
+  "contradictions": [
+   {
+    "id": "c-key",
+    "summary": "Knut says keys are the keeper's business, but the office board logs the spare shed key out to him that night.",
+    "pairs": [
+     [
+      "q:knut-key",
+      "e:keylog"
+     ]
+    ]
+   },
+   {
+    "id": "c-owe",
+    "summary": "Knut says the yard and he are square, but the yard's bill for the Sildre fell due on the haul's return, with a warning of no sailing next spring.",
+    "pairs": [
+     [
+      "q:knut-bill",
+      "e:repairbill"
+     ]
+    ]
+   }
+  ],
+  "truth": "Knut owed the boat yard, and the yard's bill came due on the haul's return. A kept-in fleet meant an empty hold and a lost boat, and he would not give the season up. He signed out the office spare key, opened the shed without forcing the lock, smashed the weather set with his own line-wrapped gaff, and took the storm-tape spool. The fleet sailed deaf and met the gale at the skerries. The keeper's log shows the warning phoned to the harbor master at nine, which clears Solveig of sleeping through it and Guro of hiding it, and the hook's blue line, which the yard sells to the Sildre's owner alone, clears Bjarne.",
+  "missed": {
+   "e:keylog": "The spare shed key went out to Knut that night.",
+   "e:repairbill": "The Sildre's bill fell due on the haul's return.",
+   "e:hook": "The wrecking tool carries the Sildre's blue line.",
+   "q:knut-key": "Ask Knut about the key; the office board answers him.",
+   "q:knut-bill": "Ask Knut about the yard; the bill answers him.",
+   "e:shedlock": "The padlock was opened with a key, not forced."
+  }
+ },
+ "proverb": {
+  "ar": "det er ingen skam å snu",
+  "en": "There is no shame in turning back.",
+  "note": "A Norwegian proverb. Klisjeer.no lists it among Norwegian sayings with the reading that it is wise, not disgraceful, to give up a plan when conditions go wrong. The Norwegian Trekking Association includes it as one of its official mountain rules, 'Det er ingen skam å snu'. No origin story is used.",
+  "sources": [
+   "https://www.klisjeer.no/ordsprak/det-er-ingen-skam-a-snu",
+   "https://www.dnt.no/fjellvettreglene/"
+  ]
+ },
+ "explanation": "The whole case is one refusal to retreat. The warning was real, the gale was real, and the wise course was to stay in port. Knut could not afford wisdom, so he silenced the air instead of changing his course. Guro chose the careful course and is cleared by the keeper's own log, Solveig did her duty by the same page, and Bjarne, who led the boats home through the storm, carries hemp line, not blue."
+}

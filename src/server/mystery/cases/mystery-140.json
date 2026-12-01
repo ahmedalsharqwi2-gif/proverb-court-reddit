@@ -1,0 +1,240 @@
+{
+ "id": "mystery-140",
+ "title": "The Early Stall",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Sidalas, a made-up Lithuanian village of weavers, where the autumn cloth fair opens at first light",
+ "intro": "On fair morning, the master weaver's drying shed stood empty, and his season's rolls were found for sale in a neighbor's stall. The stall holder swore the cloth was his own work. Four people handled those rolls, on paper or in fact. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "martynas",
+   "name": "Martynas",
+   "role": "The stall holder",
+   "blurb": "Took orders and advances for twenty rolls due at the fair."
+  },
+  {
+   "id": "jurgis",
+   "name": "Jurgis",
+   "role": "The master weaver",
+   "blurb": "Wove the season's finest rolls and lost them the night before the fair."
+  },
+  {
+   "id": "ona",
+   "name": "Ona",
+   "role": "The dyer",
+   "blurb": "Dyed yarn for both weavers and keeps the dye-house books."
+  },
+  {
+   "id": "ruta",
+   "name": "Ruta",
+   "role": "The fair clerk",
+   "blurb": "Registers every stall and roll at the fair gate."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "rolls",
+   "title": "The recovered rolls",
+   "kind": "object",
+   "glance": "The stolen rolls, found in Martynas's stall.",
+   "detail": "The rolls carry Jurgis's mark woven into the selvage, a small wave pattern he sets into every piece he makes."
+  },
+  {
+   "id": "orderbook",
+   "title": "The order book",
+   "kind": "register",
+   "glance": "Martynas's order book.",
+   "detail": "He took advances for twenty rolls due at the fair; his loom held warp for twelve."
+  },
+  {
+   "id": "loom",
+   "title": "The unfinished warp",
+   "kind": "object",
+   "glance": "Martynas's loom, as the fair opened.",
+   "detail": "Warp for twelve rolls is on the loom, half of it still unwoven; no finished cloth is anywhere in his house."
+  },
+  {
+   "id": "dyebill",
+   "title": "The dye-house book",
+   "kind": "register",
+   "glance": "Ona's dye-house book.",
+   "detail": "Jurgis's blue yarn was dyed in her vats and signed out to him, paid in full; her books owe and are owed nothing."
+  },
+  {
+   "id": "stallcard",
+   "title": "The stall card",
+   "kind": "document",
+   "glance": "The fair stall registration.",
+   "detail": "Martynas registered his stall a week before the fair, listing twenty rolls, before any loom could have finished them."
+  },
+  {
+   "id": "watchdog",
+   "title": "The gate watch log",
+   "kind": "register",
+   "glance": "The fairground gate watch log.",
+   "detail": "On the theft night, one cart entered the fairground after dark, signed by Martynas, with rolls for early display."
+  }
+ ],
+ "questions": [
+  {
+   "id": "martynas-finished",
+   "characterId": "martynas",
+   "text": "Were your rolls ready for the fair?",
+   "answer": "Twenty rolls, woven and ready. My stall card proves it."
+  },
+  {
+   "id": "martynas-mark",
+   "characterId": "martynas",
+   "text": "Why do your rolls carry Jurgis's mark?",
+   "answer": "Weavers copy each other's patterns. A wave in the selvage is no man's property."
+  },
+  {
+   "id": "martynas-orders",
+   "characterId": "martynas",
+   "text": "How many orders did you take?",
+   "answer": "Twenty rolls' worth. I work fast; the loom keeps up with the orders."
+  },
+  {
+   "id": "jurgis-rolls",
+   "characterId": "jurgis",
+   "text": "When did you last see your rolls?",
+   "answer": "The night before the fair, in my drying shed. By morning the shed was empty."
+  },
+  {
+   "id": "jurgis-mark",
+   "characterId": "jurgis",
+   "text": "Is the wave mark yours?",
+   "answer": "Mine and my father's. I set it in every piece I weave; the dye-house knows my blue."
+  },
+  {
+   "id": "jurgis-sale",
+   "characterId": "jurgis",
+   "text": "Had you sold the rolls before?",
+   "answer": "Promised to the fair, not sold. A weaver's word is worth more than his cloth."
+  },
+  {
+   "id": "ona-yarn",
+   "characterId": "ona",
+   "text": "Whose yarn is in the stolen rolls?",
+   "answer": "Jurgis's blue, from my vats, signed out to him and paid in full. My books owe and are owed nothing."
+  },
+  {
+   "id": "ona-night",
+   "characterId": "ona",
+   "text": "Where were you on the theft night?",
+   "answer": "At the vats till dark, then home. Dye work keeps daylight hours."
+  },
+  {
+   "id": "ona-debt",
+   "characterId": "ona",
+   "text": "Is the dye-house in debt?",
+   "answer": "Read my book. Every vat is square; I dye for coin, not for credit."
+  },
+  {
+   "id": "ruta-gate",
+   "characterId": "ruta",
+   "text": "Who brought the rolls into the fairground?",
+   "answer": "One cart after dark, signed in honest ink: Martynas, with rolls for early display. My log hides nothing."
+  },
+  {
+   "id": "ruta-share",
+   "characterId": "ruta",
+   "text": "Were you paid to look away?",
+   "answer": "I am paid to look, and I looked. The log is my looking."
+  },
+  {
+   "id": "ruta-card",
+   "characterId": "ruta",
+   "text": "When was the stall registered?",
+   "answer": "A week before the fair, twenty rolls on paper, before any loom could have finished them."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "martynas",
+   "text": "Martynas stole Jurgis's rolls to fill orders he could not weave"
+  },
+  {
+   "id": "jurgis",
+   "text": "Jurgis hid his own rolls to sell them twice"
+  },
+  {
+   "id": "ona",
+   "text": "Ona took the rolls to cover her dye-house debts"
+  },
+  {
+   "id": "ruta",
+   "text": "Ruta waved the stolen rolls through the gate for a share"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-finished",
+   "text": "Martynas said his twenty rolls were woven and ready, but his loom holds warp for twelve, half of it unwoven, and the rolls in his stall carry Jurgis's selvage mark."
+  },
+  {
+   "id": "r-weaver",
+   "text": "The rolls were Jurgis's work, so he must have hidden them himself to sell them twice."
+  },
+  {
+   "id": "r-dyer",
+   "text": "The rolls are woven from the dyer's yarn, so she must have taken them to cover her debts."
+  },
+  {
+   "id": "r-clerk",
+   "text": "The rolls entered the fairground after dark, so the gate clerk must have waved them through for a share."
+  }
+ ],
+ "solution": {
+  "verdictId": "martynas",
+  "reasonId": "r-finished",
+  "decisive": [
+   "e:rolls",
+   "e:loom",
+   "q:martynas-finished"
+  ],
+  "contradictions": [
+   {
+    "id": "c-finished",
+    "summary": "Martynas says his twenty rolls were woven and ready, but his loom holds warp for twelve, half of it unwoven, and no finished cloth is in his house.",
+    "pairs": [
+     [
+      "q:martynas-finished",
+      "e:loom"
+     ]
+    ]
+   },
+   {
+    "id": "c-mark",
+    "summary": "Martynas says the rolls in his stall are his own work, but they carry Jurgis's wave mark woven into the selvage.",
+    "pairs": [
+     [
+      "q:martynas-mark",
+      "e:rolls"
+     ]
+    ]
+   }
+  ],
+  "truth": "Martynas counted his fair before it came: twenty rolls sold on paper, twelve on the loom, and a stall card registered a week early. When the loom would not catch up with the order book, he filled the gap in the dark, taking Jurgis's finished rolls from the drying shed and signing them into the fairground as early display. The selvage mark tells whose work they are. Jurgis lost his season and reported it, not hid it; Ona's books are square to the last vat; and Ruta's log hid nothing, which is exactly what trapped the cart that passed her gate.",
+  "missed": {
+   "e:rolls": "The rolls carry Jurgis's selvage mark.",
+   "e:loom": "Warp for twelve, half unwoven; no finished cloth.",
+   "q:martynas-finished": "Ask Martynas if his rolls were ready; the loom answers him.",
+   "q:martynas-mark": "Ask Martynas about the mark; the selvage answers him.",
+   "e:watchdog": "One cart after dark, signed by Martynas."
+  }
+ },
+ "proverb": {
+  "ar": "linai nesėti, o jau drobes audžia",
+  "en": "The flax is not yet sown, and they are already weaving the linen.",
+  "note": "A Lithuanian proverb. The UCL atlas of Lithuanian proverbs gives the literal translation 'flax is not yet sown and they are already weaving the linen' with the meaning 'don't be too confident that something will succeed', and Lingalot's collection gives the same saying and reading. No origin story is used.",
+  "sources": [
+   "https://www.ucl.ac.uk/atlas/lithuanian/proverbs.html",
+   "https://www.lingalot.com/lithuanian-quotes/"
+  ]
+ },
+ "explanation": "Martynas lived the saying backwards: the crop was not in the ground and he had already sold the cloth. Advances taken, a stall registered early, orders beyond his loom; when the work would not come, the theft came instead. The selvage mark names the true maker, the dye-house book is square, and the gate log, honestly kept, is the trap that caught him."
+}

@@ -1,0 +1,241 @@
+{
+ "id": "mystery-133",
+ "title": "The Brass Bands",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Nkwantabisa, a made-up Ghanaian town, where an ancestral stool has come home from the city museum for the heritage festival",
+ "intro": "The ancestral stool came home for the festival under a sealed crate, and at the first weighing its gold bands rang false. The real bands, or the real stool, had gone somewhere between the museum shelf and the shrine. Four people stood along that road. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "kwame",
+   "name": "Kwame",
+   "role": "The museum registrar",
+   "blurb": "Catalogued the stool, wrote its condition report and sealed its crate in the city."
+  },
+  {
+   "id": "akosua",
+   "name": "Akosua",
+   "role": "The shrine keeper",
+   "blurb": "Held the shrine keys and received the stool at unsealing."
+  },
+  {
+   "id": "yaw",
+   "name": "Yaw",
+   "role": "The goldsmith",
+   "blurb": "Tested the stool's gold bands for the festival and found the forgery."
+  },
+  {
+   "id": "efua",
+   "name": "Efua",
+   "role": "The festival clerk",
+   "blurb": "Kept the procession ledger and read the seal's number aloud at unsealing."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "stool",
+   "title": "The festival stool",
+   "kind": "object",
+   "glance": "The carved stool displayed at the festival.",
+   "detail": "Its gold bands ring dull under the goldsmith's touchstone, and the carving beneath the bands is fresh wood stained to age."
+  },
+  {
+   "id": "crate",
+   "title": "The transport crate",
+   "kind": "object",
+   "glance": "The sealed crate that carried the stool from the city.",
+   "detail": "The museum's numbered seal arrived whole and was read aloud at unsealing; the crate had not been opened on the road."
+  },
+  {
+   "id": "loanbook",
+   "title": "The loan register",
+   "kind": "register",
+   "glance": "The museum's loan register.",
+   "detail": "The stool's loan was signed out and countersigned by Kwame, who also wrote the condition report that closed the crate."
+  },
+  {
+   "id": "touchstone",
+   "title": "The goldsmith's test",
+   "kind": "object",
+   "glance": "Yaw's touchstone reading of the bands.",
+   "detail": "A needle of metal from a band's edge tests as brass wash over tin; the old bands the elders remember were red gold and soft."
+  },
+  {
+   "id": "letter",
+   "title": "The dealer's letter",
+   "kind": "document",
+   "glance": "A letter from a coastal art dealer.",
+   "detail": "Addressed to Kwame, offering a sum for an old stool with true bands, quietly, before the festival ends."
+  },
+  {
+   "id": "processledger",
+   "title": "The procession ledger",
+   "kind": "register",
+   "glance": "The festival clerk's ledger of the procession.",
+   "detail": "From crate to procession to shrine the stool passed in view of drummers and elders the whole way; no unwitnessed hour is recorded in town."
+  }
+ ],
+ "questions": [
+  {
+   "id": "kwame-test",
+   "characterId": "kwame",
+   "text": "Did you check the bands before sealing the crate?",
+   "answer": "Of course. Gold rings true; I tested and passed them myself."
+  },
+  {
+   "id": "kwame-dealer",
+   "characterId": "kwame",
+   "text": "Have you had offers for the stool?",
+   "answer": "None. The stool is not merchandise."
+  },
+  {
+   "id": "kwame-crate",
+   "characterId": "kwame",
+   "text": "When was the crate sealed?",
+   "answer": "In the city, under my signature, before the lorry came. The seal they read aloud is the seal I tied."
+  },
+  {
+   "id": "akosua-keys",
+   "characterId": "akosua",
+   "text": "Who held the shrine keys?",
+   "answer": "I did, from the day the stool was promised. No hand but mine opened the shrine, and the stool never entered it unguarded."
+  },
+  {
+   "id": "akosua-gold",
+   "characterId": "akosua",
+   "text": "What would the old bands be worth?",
+   "answer": "Worth? The stool is our grandmother's lap. Ask the dealer what gold is worth."
+  },
+  {
+   "id": "akosua-night",
+   "characterId": "akosua",
+   "text": "Was the stool ever alone in the shrine?",
+   "answer": "Drummers at the gate, elders at the door. It rested more guarded than the chief."
+  },
+  {
+   "id": "yaw-test",
+   "characterId": "yaw",
+   "text": "How did you test the bands?",
+   "answer": "Touchstone and needle, the way my master taught me. The wash is brass and the core is tin; I wrote it down the same hour."
+  },
+  {
+   "id": "yaw-before",
+   "characterId": "yaw",
+   "text": "Had you seen the stool before?",
+   "answer": "As a boy, in procession. The bands then were red and soft. These ring like cheap bells."
+  },
+  {
+   "id": "yaw-gain",
+   "characterId": "yaw",
+   "text": "Do you gain by crying forgery?",
+   "answer": "I gain enemies. A goldsmith who passes brass eats once; a goldsmith who catches it eats always."
+  },
+  {
+   "id": "efua-ledger",
+   "characterId": "efua",
+   "text": "Could the stool have been swapped in town?",
+   "answer": "My ledger walks with the stool. Crate to procession to shrine, every hour is written and witnessed."
+  },
+  {
+   "id": "efua-seal",
+   "characterId": "efua",
+   "text": "Was the crate's seal whole when it arrived?",
+   "answer": "Whole and numbered. I read the number aloud at unsealing, with the keeper beside me."
+  },
+  {
+   "id": "efua-town",
+   "characterId": "efua",
+   "text": "Do you accuse anyone in town?",
+   "answer": "I accuse no one. I keep paper, and paper says the town is clean."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "kwame",
+   "text": "Kwame swapped the stool for a replica before the crate was sealed in the city"
+  },
+  {
+   "id": "akosua",
+   "text": "Akosua swapped the stool in the shrine to sell the old gold"
+  },
+  {
+   "id": "yaw",
+   "text": "Yaw forged the bands during his testing and cried forgery to hide it"
+  },
+  {
+   "id": "efua",
+   "text": "Efua staged the swap in procession week and wrote the ledger to cover it"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-report",
+   "text": "Kwame said he tested the bands himself and passed them, and said no dealer had approached him, but the goldsmith's touchstone shows brass wash over tin, and a coastal dealer's letter to him offers a sum for true bands, quietly."
+  },
+  {
+   "id": "r-keeper",
+   "text": "The shrine keeper held the shrine keys, so she must have made the swap where the stool was to rest."
+  },
+  {
+   "id": "r-goldsmith",
+   "text": "The goldsmith alone tested the bands, so he must have forged them and cried forgery to hide it."
+  },
+  {
+   "id": "r-clerk",
+   "text": "The clerk kept the procession ledger, so she must have staged the swap and written the record to cover it."
+  }
+ ],
+ "solution": {
+  "verdictId": "kwame",
+  "reasonId": "r-report",
+  "decisive": [
+   "e:letter",
+   "e:touchstone",
+   "q:kwame-test"
+  ],
+  "contradictions": [
+   {
+    "id": "c-test",
+    "summary": "Kwame says he tested the bands himself and passed them, but the goldsmith's touchstone shows brass wash over tin.",
+    "pairs": [
+     [
+      "q:kwame-test",
+      "e:touchstone"
+     ]
+    ]
+   },
+   {
+    "id": "c-dealer",
+    "summary": "Kwame says no one offered for the stool, but a coastal dealer's letter to him names a price for true bands, quietly, before the festival ends.",
+    "pairs": [
+     [
+      "q:kwame-dealer",
+      "e:letter"
+     ]
+    ]
+   }
+  ],
+  "truth": "The town went to fetch its past, and the past arrived hollow. The swap could not have happened in Nkwantabisa: the clerk's ledger puts drummers and elders beside the stool every witnessed hour, and the keeper's shrine never held it unguarded. It happened before the seal, in the city, under the one signature that closed the crate. Kwame wrote the condition report, passed bands he called true, and kept a dealer's letter that priced the true bands quietly. Yaw's touchstone caught what the registrar's report had blessed, and the goldsmith who exposed the fake had nothing to sell but his name for catching it.",
+  "missed": {
+   "e:letter": "A dealer's offer to Kwame for true bands, quietly.",
+   "e:touchstone": "The bands are brass wash over tin.",
+   "q:kwame-test": "Ask Kwame about testing; the touchstone answers him.",
+   "q:kwame-dealer": "Ask Kwame about offers; the dealer's letter answers him.",
+   "e:processledger": "No unwitnessed hour in town.",
+   "e:crate": "The seal arrived whole; the swap predates it."
+  }
+ },
+ "proverb": {
+  "ar": "se wo were fi na wosan kofa a yenkyi",
+  "en": "It is not taboo to go back and fetch what you forgot.",
+  "note": "An Akan proverb in the Twi language, the saying behind the Sankofa symbol. Adinkra Symbols gives it as 'it is not taboo to go back and get something after you have forgotten it' (their spelling: se wo were firi na wosan kofa a, yenkyiri), and the Adinkra Alphabet page lists the same proverb. Twi spellings vary between sources. No origin story is used.",
+  "sources": [
+   "https://www.adinkrasymbols.org/symbols/sankofa/",
+   "https://www.adinkraalphabet.com/2019/09/22/sankofa-proverb/"
+  ]
+ },
+ "explanation": "Nkwantabisa did what the saying blesses: it reached into the past to carry something precious forward. Kwame treated that reaching as a market, priced the true bands, and sent home a shell of the stool under an honest seal. The ledger and the keeper's watch clear the town; the touchstone and the dealer's letter fix the loss where the crate was closed, and who closed it."
+}

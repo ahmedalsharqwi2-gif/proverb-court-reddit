@@ -1,0 +1,241 @@
+{
+ "id": "mystery-132",
+ "title": "The Unsigned Note",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Cluain Ard, a made-up Irish village, where the autumn choral festival fills the hall for one week a year",
+ "intro": "Two days before the festival solo, the lead singer withdrew over an unsigned letter that called her voice finished. The note reached her music folder in the practice room, in a hand she trusted. Four people stood close to that folder. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "siobhan",
+   "name": "Siobhan",
+   "role": "The understudy",
+   "blurb": "Stood to sing the solo if the lead withdrew, and drilled the part all season."
+  },
+  {
+   "id": "declan",
+   "name": "Declan",
+   "role": "The choir master",
+   "blurb": "Built the festival program on the lead singer's high line."
+  },
+  {
+   "id": "aoife",
+   "name": "Aoife",
+   "role": "The lead singer",
+   "blurb": "Withdrew the morning after the letter reached her folder."
+  },
+  {
+   "id": "cormac",
+   "name": "Cormac",
+   "role": "The festival secretary",
+   "blurb": "Ran the hall, the sponsors and the festival post room."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "letter",
+   "title": "The unsigned letter",
+   "kind": "document",
+   "glance": "The note that reached the lead singer's folder.",
+   "detail": "Written on choir practice paper in a careful copy of the choir master's slant, but his crossed sevens are missing; whoever wrote it was imitating his hand."
+  },
+  {
+   "id": "drafts",
+   "title": "The torn drafts",
+   "kind": "object",
+   "glance": "Crumpled drafts found in the practice-room bin.",
+   "detail": "The same sentences in the same copied hand, torn from a practice folder; the torn tab fits Siobhan's folder."
+  },
+  {
+   "id": "inkpot",
+   "title": "The understudies' ink pot",
+   "kind": "object",
+   "glance": "The green ink pot at the understudies' stand.",
+   "detail": "The letter is written in green ink; only the understudies' stand keeps green ink, for marking cuts."
+  },
+  {
+   "id": "timetable",
+   "title": "The practice-room timetable",
+   "kind": "register",
+   "glance": "The sign-in sheet of the practice room.",
+   "detail": "On the letter's evening the choir was off; one name is signed in, Siobhan's, from eight till ten."
+  },
+  {
+   "id": "supperbook",
+   "title": "The supper book",
+   "kind": "register",
+   "glance": "The sponsors' supper seating book.",
+   "detail": "Cormac presided in the hall from six till midnight that evening, with twenty seats witnessed."
+  },
+  {
+   "id": "engagement",
+   "title": "The engagement book",
+   "kind": "document",
+   "glance": "The lead singer's engagement book.",
+   "detail": "The solo is entered and underlined, with fees and fittings noted; nothing in the book shows any plan to withdraw."
+  }
+ ],
+ "questions": [
+  {
+   "id": "siobhan-write",
+   "characterId": "siobhan",
+   "text": "Did you write to Aoife?",
+   "answer": "Never. Singers sing; we do not send notes."
+  },
+  {
+   "id": "siobhan-evening",
+   "characterId": "siobhan",
+   "text": "Where were you the evening before she withdrew?",
+   "answer": "Home with my music. I practice alone."
+  },
+  {
+   "id": "siobhan-solo",
+   "characterId": "siobhan",
+   "text": "Did you want the solo?",
+   "answer": "Every understudy wants to sing. Wanting is not writing."
+  },
+  {
+   "id": "declan-hand",
+   "characterId": "declan",
+   "text": "Is the letter in your hand?",
+   "answer": "It wears my slant and not my sevens. I cross my sevens; that writer does not."
+  },
+  {
+   "id": "declan-view",
+   "characterId": "declan",
+   "text": "Did you think Aoife past her best?",
+   "answer": "Her high line was the soul of the piece. I built the program on it."
+  },
+  {
+   "id": "declan-paper",
+   "characterId": "declan",
+   "text": "Is that your practice paper?",
+   "answer": "The whole choir draws on the same stack. Paper tells nothing."
+  },
+  {
+   "id": "aoife-letter",
+   "characterId": "aoife",
+   "text": "Why did you withdraw?",
+   "answer": "The note said my voice was thin and finished, in a hand I trusted. I believed it."
+  },
+  {
+   "id": "aoife-plan",
+   "characterId": "aoife",
+   "text": "Had you meant to sing?",
+   "answer": "It was my solo of the year. My book is full of it."
+  },
+  {
+   "id": "aoife-fear",
+   "characterId": "aoife",
+   "text": "Were you afraid to sing?",
+   "answer": "Nervous, the way a singer is. Not afraid."
+  },
+  {
+   "id": "cormac-supper",
+   "characterId": "cormac",
+   "text": "Where were you that evening?",
+   "answer": "Hosting the sponsors' supper in the hall, six till midnight. Twenty plates can vouch."
+  },
+  {
+   "id": "cormac-sponsor",
+   "characterId": "cormac",
+   "text": "Did the sponsors want another singer?",
+   "answer": "Sponsors want a full hall. Aoife's name filled it."
+  },
+  {
+   "id": "cormac-post",
+   "characterId": "cormac",
+   "text": "Who handles festival letters?",
+   "answer": "The post room franked the note late, after the last collection. Whoever carried it in had a key to that room."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "siobhan",
+   "text": "Siobhan wrote the false critique to drive Aoife out and take the solo"
+  },
+  {
+   "id": "declan",
+   "text": "Declan wrote the note himself to drop a singer he thought past her best"
+  },
+  {
+   "id": "aoife",
+   "text": "Aoife invented the letter to withdraw with grace from a solo she feared"
+  },
+  {
+   "id": "cormac",
+   "text": "Cormac forged the note to please a sponsor's favorite"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-drafts",
+   "text": "Siobhan said she never wrote to the singer and was home that evening, but the bin holds drafts of the letter torn from her own folder, and the sign-in sheet puts her in the practice room from eight till ten."
+  },
+  {
+   "id": "r-master",
+   "text": "The note copies the choir master's hand, so he must have written it himself to drop a singer."
+  },
+  {
+   "id": "r-singer",
+   "text": "The singer withdrew at once, so she must have invented the letter to escape a solo she feared."
+  },
+  {
+   "id": "r-secretary",
+   "text": "The letter passed through festival post, so the secretary must have forged it to please the sponsors."
+  }
+ ],
+ "solution": {
+  "verdictId": "siobhan",
+  "reasonId": "r-drafts",
+  "decisive": [
+   "e:drafts",
+   "e:timetable",
+   "q:siobhan-write"
+  ],
+  "contradictions": [
+   {
+    "id": "c-write",
+    "summary": "Siobhan says singers do not send notes, but the practice-room bin holds drafts of the letter torn from her own folder.",
+    "pairs": [
+     [
+      "q:siobhan-write",
+      "e:drafts"
+     ]
+    ]
+   },
+   {
+    "id": "c-evening",
+    "summary": "Siobhan says she was home that evening, but the practice-room sign-in sheet puts her there from eight till ten.",
+    "pairs": [
+     [
+      "q:siobhan-evening",
+      "e:timetable"
+     ]
+    ]
+   }
+  ],
+  "truth": "The letter was never honest counsel; it was a costume. Siobhan copied the choir master's slant, missed his crossed sevens, drafted the note in green understudy ink, tore the drafts from her own folder, and signed herself into the empty practice room to plant it. Aoife withdrew, and the solo fell to the understudy. Declan is cleared by the imitated hand, for a man does not imitate himself; Aoife's engagement book, full of the solo she meant to sing, clears her of inventing an escape; and the supper book keeps Cormac in the hall all evening.",
+  "missed": {
+   "e:drafts": "Drafts of the letter, torn from Siobhan's folder.",
+   "e:timetable": "Siobhan signed into the practice room that evening.",
+   "q:siobhan-write": "Ask Siobhan about writing; the drafts answer her.",
+   "q:siobhan-evening": "Ask Siobhan about her evening; the sign-in sheet answers her.",
+   "e:inkpot": "The letter is written in the understudies' green ink.",
+   "e:letter": "The hand imitates the choir master, sevens and all."
+  }
+ },
+ "proverb": {
+  "ar": "is maith an scáthán súil charad",
+  "en": "A friend's eye is a good mirror.",
+  "note": "An Irish proverb. The Daltai blog post on the proverb gives it as 'A friend's eye is a good mirror', and the Shandon Gaeltacht proverb-of-the-week page gives the same Irish text with the same English. No origin story is used.",
+  "sources": [
+   "https://daltai.com/is-maith-an-scathan-suil-charad-2/",
+   "https://www.shandongaeltacht.ie/seanfhocal-na-seachtaine/is-maith-an-scathan-suil-charad"
+  ]
+ },
+ "explanation": "Aoife was wounded not by a true reflection but by a forged one: a note that wore a trusted slant and carried none of its sevens. The case asks who profited when the singer stepped aside, and every page answers Siobhan. Declan is cleared by the imitation itself, Aoife by a book full of the solo she wanted, and Cormac by twenty witnessed plates."
+}

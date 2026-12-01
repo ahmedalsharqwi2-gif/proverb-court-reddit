@@ -1,0 +1,240 @@
+{
+ "id": "mystery-138",
+ "title": "The Pasted Page",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Wharekoau, a made-up Maori coastal settlement, rebuilding its marae after the storm",
+ "intro": "The rebuild fund was voted to house six storm-driven families; then a rare carved lintel came up for sale, and the fund was empty. The minute book says the committee chose the carving. Four people stood between the vote and the money. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "wiremu",
+   "name": "Wiremu",
+   "role": "The marae treasurer",
+   "blurb": "Kept the rebuild fund's books and signed its cheques."
+  },
+  {
+   "id": "aroha",
+   "name": "Aroha",
+   "role": "The families' spokeswoman",
+   "blurb": "Speaks for the six households waiting on the rebuild."
+  },
+  {
+   "id": "tane",
+   "name": "Tane",
+   "role": "The master carver",
+   "blurb": "Offered the rare old lintel for sale, and priced it in good faith."
+  },
+  {
+   "id": "hinewai",
+   "name": "Hinewai",
+   "role": "The trust secretary",
+   "blurb": "Kept the minutes and the resolution book."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "minutes",
+   "title": "The minute book",
+   "kind": "register",
+   "glance": "The trust's minute book.",
+   "detail": "The housing vote stands in the secretary's own hand; the carving purchase appears on a pasted-in page, in a careful copy of that hand, and the paste is fresh."
+  },
+  {
+   "id": "cheque",
+   "title": "The fund cheque",
+   "kind": "document",
+   "glance": "The cheque stub from the rebuild fund.",
+   "detail": "One cheque paid the fund's whole housing sum to the carver's agent, signed by the treasurer, the day after the price was fixed."
+  },
+  {
+   "id": "receipt",
+   "title": "The carver's receipt",
+   "kind": "document",
+   "glance": "Tane's receipt for the lintel.",
+   "detail": "The receipt matches the cheque to the cent, and the price was declared to the whole committee before the sale."
+  },
+  {
+   "id": "housinglist",
+   "title": "The housing list",
+   "kind": "register",
+   "glance": "The families' housing list.",
+   "detail": "Six households are entered for the rebuild, each to sign on payment; no name is signed."
+  },
+  {
+   "id": "resolution",
+   "title": "The housing resolution",
+   "kind": "document",
+   "glance": "The resolution the committee passed.",
+   "detail": "The resolution binds the fund to housing first; it carries every member's mark, the treasurer's among them."
+  },
+  {
+   "id": "notice",
+   "title": "The sale notice",
+   "kind": "document",
+   "glance": "The notice offering the lintel.",
+   "detail": "The lintel was offered quietly, a week to pay or lose it; the notice went to the treasurer's desk and was never laid before the committee."
+  }
+ ],
+ "questions": [
+  {
+   "id": "wiremu-vote",
+   "characterId": "wiremu",
+   "text": "Did the committee vote for the carving?",
+   "answer": "Unanimously. It is all in the minute book."
+  },
+  {
+   "id": "wiremu-families",
+   "characterId": "wiremu",
+   "text": "Were the families paid first?",
+   "answer": "Every household, in order. The list will tell you so."
+  },
+  {
+   "id": "wiremu-notice",
+   "characterId": "wiremu",
+   "text": "When did you hear of the lintel sale?",
+   "answer": "The whole coast heard of it. A chance like that comes once."
+  },
+  {
+   "id": "aroha-list",
+   "characterId": "aroha",
+   "text": "Has any household been paid?",
+   "answer": "Not one. We sign the list when we are paid, and our names stand waiting."
+  },
+  {
+   "id": "aroha-debts",
+   "characterId": "aroha",
+   "text": "Do the families owe debts?",
+   "answer": "We owe patience, mostly. The rebuild was to end that."
+  },
+  {
+   "id": "aroha-carving",
+   "characterId": "aroha",
+   "text": "Do you grudge the carving?",
+   "answer": "A lintel honors a house that stands. We asked for the houses first."
+  },
+  {
+   "id": "tane-price",
+   "characterId": "tane",
+   "text": "Was your price fair?",
+   "answer": "Fair and declared. I named it before the whole committee, and my receipt shows no more."
+  },
+  {
+   "id": "tane-agent",
+   "characterId": "tane",
+   "text": "How were you paid?",
+   "answer": "Through my agent, one sum, by the fund's cheque. Honest money, honestly taken."
+  },
+  {
+   "id": "tane-minutes",
+   "characterId": "tane",
+   "text": "Did you see the purchase vote?",
+   "answer": "I carve wood, not minutes. The committee's papers are its own."
+  },
+  {
+   "id": "hinewai-minutes",
+   "characterId": "hinewai",
+   "text": "Is the purchase entry yours?",
+   "answer": "It wears my hand and is not my writing. I write my minutes at the meeting, in the book, before all."
+  },
+  {
+   "id": "hinewai-vote",
+   "characterId": "hinewai",
+   "text": "Was there a purchase vote?",
+   "answer": "The book I kept holds a housing vote. The rest I learned with you."
+  },
+  {
+   "id": "hinewai-page",
+   "characterId": "hinewai",
+   "text": "Could a page be added later?",
+   "answer": "Paste and patience can add anything. The meeting cannot."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "wiremu",
+   "text": "Wiremu forged the purchase vote and paid the fund to the carver's agent"
+  },
+  {
+   "id": "aroha",
+   "text": "Aroha spent the fund on the families' debts and blamed the carving"
+  },
+  {
+   "id": "tane",
+   "text": "Tane overpriced the lintel to bleed the rebuild fund"
+  },
+  {
+   "id": "hinewai",
+   "text": "Hinewai falsified the minute book to cover the purchase"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-minutes",
+   "text": "Wiremu said the committee voted the carving and the families were paid first, but the purchase page is pasted into the minute book in a copied hand, and the housing list shows no household paid."
+  },
+  {
+   "id": "r-spokeswoman",
+   "text": "The families' money is gone, so their spokeswoman must have spent it on debts and blamed the carving."
+  },
+  {
+   "id": "r-carver",
+   "text": "The carver took the fund's whole sum, so he must have overpriced the lintel to bleed it."
+  },
+  {
+   "id": "r-secretary",
+   "text": "The purchase stands in the minute book, so the secretary must have falsified the record."
+  }
+ ],
+ "solution": {
+  "verdictId": "wiremu",
+  "reasonId": "r-minutes",
+  "decisive": [
+   "e:minutes",
+   "e:housinglist",
+   "q:wiremu-vote"
+  ],
+  "contradictions": [
+   {
+    "id": "c-vote",
+    "summary": "Wiremu says the committee voted the carving unanimously, but the purchase page is pasted into the minute book in a copied hand, over a housing vote in the secretary's true one.",
+    "pairs": [
+     [
+      "q:wiremu-vote",
+      "e:minutes"
+     ]
+    ]
+   },
+   {
+    "id": "c-families",
+    "summary": "Wiremu says every household was paid in order, but the housing list shows no name signed as paid.",
+    "pairs": [
+     [
+      "q:wiremu-families",
+      "e:housinglist"
+     ]
+    ]
+   }
+  ],
+  "truth": "The fund was voted to put roofs over six families, and a rare lintel tempted one man to put a carving over them instead. Wiremu took the sale notice to his own desk, copied the secretary's hand onto a pasted page, and signed the housing sum away in one honest-looking cheque. Tane's receipt is clean and openly declared; he sold a treasure, not a trick. Hinewai's own minutes were counterfeited, and a keeper does not forge her own hand. Aroha's list still waits, unsigned, which is the whole sorrow of the case: the money chose a thing, and the families are still waiting for a roof.",
+  "missed": {
+   "e:minutes": "The purchase page is pasted in, in a copied hand.",
+   "e:housinglist": "No household is signed as paid.",
+   "q:wiremu-vote": "Ask Wiremu about the vote; the minute book answers him.",
+   "q:wiremu-families": "Ask Wiremu about payment; the housing list answers him.",
+   "e:notice": "The sale notice never reached the committee."
+  }
+ },
+ "proverb": {
+  "ar": "he aha te mea nui o te ao? he tangata, he tangata, he tangata",
+  "en": "What is the most important thing in the world? It is people, it is people, it is people.",
+  "note": "A Maori whakatauki. Te Taura Whiri i te Reo Maori (the Maori Language Commission) quotes it in an article titled with the saying, and Te Hiku Media carries the same saying in its title. No origin story is used.",
+  "sources": [
+   "https://www.tetaurawhiri.govt.nz/he-aha-te-mea-nui-o-te-ao",
+   "https://tehiku.nz/te-hiku-radio/taumatahanga/12706/he-aha-te-mea-nui-o-te-ao-he-tangata-he-tangata-he-tangata"
+  ]
+ },
+ "explanation": "The saying asks its question and answers it three times over. Wharekoau's fund gave the same answer: houses before carvings, families before treasures. Wiremu reversed the order with paste and a copied hand. The receipt clears the carver, the pasted page itself clears the secretary whose hand was copied, and the unsigned housing list clears the families and names the real loss."
+}
