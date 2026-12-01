@@ -1,0 +1,240 @@
+{
+ "id": "mystery-014",
+ "title": "The Frost on the Mill Yard",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Valle Hondo, a made-up farming village where one channel feeds the mill wheel and every field",
+ "intro": "In the dry month the channel gives enough water to turn the mill wheel for one batch before noon, and the village rule is simple: whoever reaches the mill yard before the others takes the day's first water turn and hangs a peg in the first hole of the turn board. This morning the turn board shows Julian's peg in the first hole and Pilar's in the third, and both farmers swear they reached the mill yard before anyone else. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "pilar",
+   "name": "Pilar",
+   "role": "Farmer",
+   "blurb": "Grows barley on the lower terraces. Says she reached the mill first and hung her peg in the first hole."
+  },
+  {
+   "id": "julian",
+   "name": "Julian",
+   "role": "Farmer",
+   "blurb": "Grows wheat on the upper terraces. Holds the first water turn by the board."
+  },
+  {
+   "id": "nico",
+   "name": "Nico",
+   "role": "The miller's boy",
+   "blurb": "Lights the oven and fetches the well water before first light. Takes no side."
+  },
+  {
+   "id": "gabriela",
+   "name": "Gabriela",
+   "role": "The neighbor",
+   "blurb": "Widow whose cottage faces the mill yard. Sleeps lightly."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "turn-board",
+   "title": "The turn board",
+   "kind": "object",
+   "glance": "A plank by the mill door with three pegs hanging.",
+   "detail": "Three holes, three pegs. Julian's peg (three notches) hangs in the first hole, old Teo's (one notch) in the second, and Pilar's (two notches) in the third. The turn is meant to follow the order of arrival."
+  },
+  {
+   "id": "yard-tracks",
+   "title": "Tracks in the mill yard frost",
+   "kind": "scene",
+   "glance": "The mill yard, white with hard frost before sunrise.",
+   "detail": "Two cart tracks cross the yard to the mill door: a narrow track pressed by iron tyres, and a broader track from wooden wheels. Where they cross, the broad track runs over the narrow one, never the other way. No other track lies under either."
+  },
+  {
+   "id": "cart-axles",
+   "title": "The two carts",
+   "kind": "object",
+   "glance": "Two farm carts standing by the oven wall.",
+   "detail": "Pilar's cart has narrow iron-tyred wheels and black pitch on the axle. Julian's cart has broad wooden-rimmed wheels and a smear of yellow tallow and beeswax on the axle."
+  },
+  {
+   "id": "peg-grease",
+   "title": "Pilar's peg",
+   "kind": "object",
+   "glance": "A small wooden peg with two notches.",
+   "detail": "The head is bent and a smear of yellow tallow and beeswax lies along the shaft. The first hole of the board shows fresh pale scarring, wider than any single peg. The third hole is loose."
+  },
+  {
+   "id": "well-prints",
+   "title": "Prints between the oven and the well",
+   "kind": "scene",
+   "glance": "A path of small boot prints in the frost.",
+   "detail": "Small boot prints run from the mill door to the well and back, several times, with a ring where a heavy pail was set down. They never come nearer to the board than the corner of the wall."
+  },
+  {
+   "id": "miller-ledger",
+   "title": "The miller's day ledger",
+   "kind": "register",
+   "glance": "A page of the day's milling order in the miller's hand.",
+   "detail": "Julian's grain is first in the milling order, Teo's second, Pilar's third, all written at the first bell. The entry follows the pegs and says nothing of who actually arrived first."
+  }
+ ],
+ "questions": [
+  {
+   "id": "pilar-arrive",
+   "characterId": "pilar",
+   "text": "When did you reach the mill?",
+   "answer": "Before first light, with the frost hard. I hung my peg in the first hole and went to warm my hands at the oven. When I came back it was in the third."
+  },
+  {
+   "id": "pilar-cart",
+   "characterId": "pilar",
+   "text": "What cart do you drive?",
+   "answer": "My father's narrow cart with the iron tyres. Black pitch on the axle."
+  },
+  {
+   "id": "pilar-teo",
+   "characterId": "pilar",
+   "text": "Did you see old Teo?",
+   "answer": "He came after the bell and hung his peg in what was left. A sleepy man."
+  },
+  {
+   "id": "julian-first",
+   "characterId": "julian",
+   "text": "Were you first at the mill? Any tracks before yours?",
+   "answer": "First. The frost was clean as a plate when my wheels rolled in. I hung my peg in the first hole and went to see to the ox."
+  },
+  {
+   "id": "julian-peg",
+   "characterId": "julian",
+   "text": "Did you touch anyone's peg but your own?",
+   "answer": "Not one. I touched only mine."
+  },
+  {
+   "id": "julian-cart",
+   "characterId": "julian",
+   "text": "What cart do you drive?",
+   "answer": "My broad cart with the wooden wheels. The axle is greased with my wife's tallow and beeswax."
+  },
+  {
+   "id": "nico-door",
+   "characterId": "nico",
+   "text": "What did you do at first light?",
+   "answer": "Opened the mill door, lit the oven, then ran to the well for water. The pail is heavy and I am slow."
+  },
+  {
+   "id": "nico-board",
+   "characterId": "nico",
+   "text": "Did you touch the turn board?",
+   "answer": "The board is not for the boy to touch, the miller says. I never went near it."
+  },
+  {
+   "id": "nico-saw",
+   "characterId": "nico",
+   "text": "Did you see who came first?",
+   "answer": "I was at the well in the dark. I saw lantern light but nothing clear."
+  },
+  {
+   "id": "gab-heard",
+   "characterId": "gabriela",
+   "text": "What did you hear before dawn?",
+   "answer": "Iron tyres on the frost, a narrow cart, the first sound of the morning. A heavier cart much later, wood creaking."
+  },
+  {
+   "id": "gab-saw",
+   "characterId": "gabriela",
+   "text": "Did you see who came?",
+   "answer": "My shutters were closed against the frost. I only heard."
+  },
+  {
+   "id": "gab-bad",
+   "characterId": "gabriela",
+   "text": "Is there ill feeling between them?",
+   "answer": "Their grandfathers fought over this channel. These two only grumble."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "pilar-first",
+   "text": "Pilar arrived first and Julian moved her peg to take her turn"
+  },
+  {
+   "id": "julian-first",
+   "text": "Julian arrived first and Pilar invented her story"
+  },
+  {
+   "id": "nico",
+   "text": "The miller's boy moved the pegs for a tip"
+  },
+  {
+   "id": "wind",
+   "text": "The pegs were knocked about by the wind and the board means nothing"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-tracks",
+   "text": "The narrow iron-tyred track lies under the broad wooden one, and Pilar's peg carries the yellow grease of Julian's cart."
+  },
+  {
+   "id": "r-board",
+   "text": "The board shows Julian's peg first, so he arrived first."
+  },
+  {
+   "id": "r-ledger",
+   "text": "The miller wrote Julian first, and the miller's book decides."
+  },
+  {
+   "id": "r-boy",
+   "text": "The boy was up before everyone and alone near the board."
+  }
+ ],
+ "solution": {
+  "verdictId": "pilar-first",
+  "reasonId": "r-tracks",
+  "decisive": [
+   "e:yard-tracks",
+   "e:peg-grease",
+   "e:cart-axles"
+  ],
+  "contradictions": [
+   {
+    "id": "c-first",
+    "summary": "Julian says the frost was clean as a plate when he rolled in, but the broad track of his cart lies over the narrow iron-tyred track that was already there.",
+    "pairs": [
+     [
+      "q:julian-first",
+      "e:yard-tracks"
+     ]
+    ]
+   },
+   {
+    "id": "c-peg",
+    "summary": "Julian says he touched only his own peg, but Pilar's peg carries the yellow tallow and beeswax of his cart axle, and the first hole is freshly scarred.",
+    "pairs": [
+     [
+      "q:julian-peg",
+      "e:peg-grease"
+     ]
+    ]
+   }
+  ],
+  "truth": "Pilar's narrow cart crossed the hard frost first and she hung her peg in the first hole, as she says. Julian arrived later, rolling his broad cart over her track, and with a hand greased from his own axle he pulled her peg out, put his in its place and pushed hers into the third hole. The boy was at the well, the wind moves nothing in a plank that holds pegs tight, and the miller wrote what the board showed.",
+  "missed": {
+   "e:yard-tracks": "The frost in the mill yard shows which cart crossed first.",
+   "e:peg-grease": "Look at Pilar's peg: the yellow grease on it is not hers.",
+   "e:cart-axles": "The two carts are told apart by their wheels and their axle grease.",
+   "q:julian-first": "Ask Julian whether he was first; the frost can answer him.",
+   "q:julian-peg": "Ask Julian whether he touched another peg; the peg can answer him."
+  }
+ },
+ "proverb": {
+  "ar": "اللي سبق أكل النبق",
+  "en": "The one who is first eats the nabq.",
+  "note": "An Arabic folk proverb used in Egyptian speech. Masrawy (22 Feb 2025) explains it as stressing the priority of arriving or acting first to win gains or chances; a collection of Bedouin proverbs (thahabi.org) glosses it as: whoever arrives first at the nabq tree (jujube) picks the best of its fruit before others reach it. Masrawy also quotes an archaeologist's account of a Levantine origin with a Qaraqush anecdote; we did not verify that story and do not rely on it. The English wording is our translation.",
+  "sources": [
+   "https://www.masrawy.com/howa_w_hya/relationship/details/2025/2/22/2731862/-%D8%A7%D9%84%D9%84%D9%8A-%D8%B3%D8%A8%D9%82-%D8%A3%D9%83%D9%84-%D8%A7%D9%84%D9%86%D8%A8%D9%82-%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D9%8A%D8%A9-%D9%88%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%AB%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%B1",
+   "https://thahabi.org/book/18175/read/49"
+  ]
+ },
+ "explanation": "The rule of the channel is first come, first served, so the whole case turns on who really came first. A turn board only shows the order the pegs hang in, and a peg can be moved. The frost kept the true order: a narrow track under a broad one, a peg with the wrong man's grease on it, and a boy whose prints never went near the board."
+}

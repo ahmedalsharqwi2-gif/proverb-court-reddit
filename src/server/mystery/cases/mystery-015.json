@@ -1,0 +1,248 @@
+{
+ "id": "mystery-015",
+ "title": "The Lantern Festival Purse",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Kafr el-Fanous, a made-up Nile Delta village that holds a lantern procession every year",
+ "intro": "During the lantern procession the festival committee's money bag vanished from the committee tent. By the time the drums stopped the bag was gone from its place. Four people were near the tent that evening. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "mahmoud",
+   "name": "Mahmoud",
+   "role": "The treasurer",
+   "blurb": "Keeps the festival purse for the committee and left it in the tent at half past seven."
+  },
+  {
+   "id": "fawzia",
+   "name": "Fawzia",
+   "role": "Sweets seller",
+   "blurb": "Sells honey sweets from a stall facing the tent."
+  },
+  {
+   "id": "ragab",
+   "name": "Ragab",
+   "role": "The lead drummer",
+   "blurb": "Walks at the front of the procession with the big drum."
+  },
+  {
+   "id": "dalia",
+   "name": "Dalia",
+   "role": "Young volunteer",
+   "blurb": "Was given the stool at the tent door for the evening."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "bank-slip",
+   "title": "The bank counter slip",
+   "kind": "receipt",
+   "glance": "A small slip stamped by the town bank.",
+   "detail": "Dated that day at seven in the evening: Mahmoud paid in four hundred and eighty pounds in notes from the festival takings. Only the coins, one hundred and twenty pounds, stayed in the bag. The slip is the only record of this, and it was never shown to the committee."
+  },
+  {
+   "id": "program",
+   "title": "The printed festival program",
+   "kind": "document",
+   "glance": "A printed sheet with the evening's timings.",
+   "detail": "The procession of lanterns stepped off at eight, led by the drummers, who by custom never leave the line until the lanterns are set down at a quarter to nine. The mayor's speech ran from ten past eight until twenty to nine with the treasurer seated beside him on the stage."
+  },
+  {
+   "id": "sweet-book",
+   "title": "Fawzia's receipt book",
+   "kind": "register",
+   "glance": "A thin book of numbered receipts.",
+   "detail": "Numbered receipts in her hand, one every few minutes from eight until twenty to nine, each with a different customer's name or mark. No gap is longer than four minutes."
+  },
+  {
+   "id": "stool",
+   "title": "The stool at the tent door",
+   "kind": "scene",
+   "glance": "A wooden stool beside the tent flap.",
+   "detail": "The stool is pushed back against the tent pole, a half-finished sweet still sticky on its seat. The tent door-rope is untied, not cut, and tied again in a loose bow."
+  },
+  {
+   "id": "empty-bag",
+   "title": "The empty bag",
+   "kind": "object",
+   "glance": "A blue cloth bag with a red knot, found behind the tea stall.",
+   "detail": "Found at nine, turned inside out and dropped under a crate. Not a note nor a scrap of paper inside; a few tiny crumbs of honey sweet cling to the seam. The red knot is a simple loop, undone."
+  },
+  {
+   "id": "rota",
+   "title": "The volunteers' rota",
+   "kind": "document",
+   "glance": "A hand-written list pinned in the tent.",
+   "detail": "The door stool is assigned to Dalia from half past seven until nine. Next to her name someone has written 'do not leave the door, not for the lanterns, not for anything'."
+  }
+ ],
+ "questions": [
+  {
+   "id": "mahmoud-bag",
+   "characterId": "mahmoud",
+   "text": "What was taken?",
+   "answer": "The festival purse in its blue bag with the red knot. I left it in the tent, shut, at half past seven."
+  },
+  {
+   "id": "mahmoud-secret",
+   "characterId": "mahmoud",
+   "text": "Who knew what was in the bag?",
+   "answer": "Nobody but me. I took the notes to the bank at seven and did not tell the committee, not even my wife. I wanted to give a proper count at the end of the night."
+  },
+  {
+   "id": "mahmoud-stage",
+   "characterId": "mahmoud",
+   "text": "Where were you from eight?",
+   "answer": "On the stage beside the mayor until nearly nine. Hundreds saw me."
+  },
+  {
+   "id": "fawzia-stool",
+   "characterId": "fawzia",
+   "text": "Who watched the tent door?",
+   "answer": "Dalia had the stool. Just after the first drum round I looked across and the stool was empty and the flap was hanging loose. I thought she had gone to see the lanterns."
+  },
+  {
+   "id": "fawzia-stall",
+   "characterId": "fawzia",
+   "text": "Did you leave your stall?",
+   "answer": "Never. I sold sweets until nine. Count my receipts."
+  },
+  {
+   "id": "fawzia-heard",
+   "characterId": "fawzia",
+   "text": "Did you hear anything from the tent?",
+   "answer": "Drums! At the procession you cannot hear your own mother."
+  },
+  {
+   "id": "ragab-line",
+   "characterId": "ragab",
+   "text": "Were you in the procession?",
+   "answer": "At the front of the line, drum on my belly, from the first beat until the lanterns were set down. A drummer who leaves his line is shamed for a year."
+  },
+  {
+   "id": "ragab-lost",
+   "characterId": "ragab",
+   "text": "What do you think was taken?",
+   "answer": "The whole purse. Six hundred pounds, everyone says. Poor Mahmoud."
+  },
+  {
+   "id": "ragab-saw",
+   "characterId": "ragab",
+   "text": "Did you see anyone near the tent?",
+   "answer": "From the front of a procession? I see my drum and the backs of the lanterns."
+  },
+  {
+   "id": "dalia-door",
+   "characterId": "dalia",
+   "text": "Were you at the door all evening?",
+   "answer": "Every moment, on my stool. A good volunteer never leaves her door. Nobody got past me."
+  },
+  {
+   "id": "dalia-lost",
+   "characterId": "dalia",
+   "text": "What do you make of the theft?",
+   "answer": "A pity. But thank God the thief got only the coins, not the notes. Tomorrow's count will be smaller, that is all."
+  },
+  {
+   "id": "dalia-saw",
+   "characterId": "dalia",
+   "text": "Did you see anyone out of place?",
+   "answer": "No one. The drums were so loud I could not have heard a lion."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "dalia",
+   "text": "Dalia left her post, opened the tent and took the bag"
+  },
+  {
+   "id": "mahmoud",
+   "text": "Mahmoud staged the theft of his own committee's purse"
+  },
+  {
+   "id": "fawzia",
+   "text": "Fawzia crossed to the tent from her stall and took the bag"
+  },
+  {
+   "id": "ragab",
+   "text": "Ragab slipped out of the procession and took the bag"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-slip",
+   "text": "The thief knew the bag held only coins, a fact only the treasurer and the bank slip knew, and the tent-door stool was empty from the start of the procession."
+  },
+  {
+   "id": "r-door",
+   "text": "The thief had to pass the door, and the girl on the stool is the only one assigned to it."
+  },
+  {
+   "id": "r-alone",
+   "text": "The treasurer alone had the key to the bag and knew its contents, so he staged it."
+  },
+  {
+   "id": "r-sweets",
+   "text": "Honey crumbs in the bag prove the sweets seller handled it."
+  }
+ ],
+ "solution": {
+  "verdictId": "dalia",
+  "reasonId": "r-slip",
+  "decisive": [
+   "e:bank-slip",
+   "q:dalia-lost",
+   "q:fawzia-stool"
+  ],
+  "contradictions": [
+   {
+    "id": "c-coins",
+    "summary": "Dalia says the thief got only the coins, not the notes, but nobody except the treasurer knew the notes had been banked; everyone else believes the whole purse of six hundred was taken, and the bank slip was never shown to anyone.",
+    "pairs": [
+     [
+      "q:dalia-lost",
+      "e:bank-slip"
+     ],
+     [
+      "q:dalia-lost",
+      "q:ragab-lost"
+     ]
+    ]
+   },
+   {
+    "id": "c-door",
+    "summary": "Dalia says she never left her stool, but Fawzia saw the stool empty with the flap loose soon after the first drum round, and the stool and door-rope show it was left in a hurry.",
+    "pairs": [
+     [
+      "q:dalia-door",
+      "q:fawzia-stool"
+     ],
+     [
+      "q:dalia-door",
+      "e:stool"
+     ]
+    ]
+   }
+  ],
+  "truth": "Dalia left her stool once the lantern drums began, untied the tent door-rope, opened the bag and took the coins. She tied the rope again in a loose bow and dropped the empty bag behind the tea stall. By the next morning she said too much: she thanked God the thief had taken only coins, a fact nobody but the treasurer could know unless they had looked inside the bag. Mahmoud was on the stage with the mayor, Fawzia's receipts run without a gap and Ragab never left the head of the procession.",
+  "missed": {
+   "e:bank-slip": "The bank slip shows the notes were gone from the bag before the theft, and that no one else knew.",
+   "q:dalia-lost": "Listen to what Dalia says the thief took; compare it with what the others believe.",
+   "q:fawzia-stool": "Fawzia can say whether the door stool was occupied.",
+   "q:dalia-door": "Ask Dalia whether she left the door; another witness can answer her.",
+   "q:ragab-lost": "Ragab believes the whole purse of six hundred was taken, like everyone else who was not told.",
+   "e:stool": "The door stool and the door-rope show a hurried exit and a loose retying."
+  }
+ },
+ "proverb": {
+  "ar": "كاد المريب أن يقول خذوني",
+  "en": "The suspicious one almost says, 'Take me.'",
+  "note": "A classical-sounding Arabic proverb in wide use. The proverb page on 6dahar.com explains it: a person with something to hide can give himself away through his movements, words and nervousness, as if he were telling people to take him. That page says proverb books record the saying; we did not locate the entry in a classical collection ourselves and claim no origin. The English wording is our translation.",
+  "sources": [
+   "https://6dahar.com/shadhara.php?slug=kad-almryb-an-yqwl-khdhwny"
+  ]
+ },
+ "explanation": "Everyone in the village believed six hundred pounds was gone, because the treasurer kept the bank deposit to himself. Only one person spoke as if she knew better, and she gave herself away by comforting everyone about the notes: a nervous tongue did what no witness could. Her insistence that she never left the door was undone by the sweets seller across the way and by the stool itself. Honey crumbs and a loose knot point at nobody in particular; the careless words did the work."
+}

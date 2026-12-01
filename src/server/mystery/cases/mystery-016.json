@@ -1,0 +1,240 @@
+{
+ "id": "mystery-016",
+ "title": "The Gray Hanging of Haj Mansour",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Wadi Sabah, a made-up oasis town with a cloth bazaar and a small museum",
+ "intro": "When old Haj Mansour died, his heirs shared out his house and sold what was left. The last item, a worn gray wall hanging, went to the cloth dealer Nabil for twenty dinars. A week later a museum agent announced the hanging is three hundred years old and worth a fortune. The heirs cry fraud. The dealer says he is as surprised as they are. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "tamer",
+   "name": "Tamer",
+   "role": "The heir",
+   "blurb": "The late Haj Mansour's son, who sold the hanging and spent the money on the roof."
+  },
+  {
+   "id": "nabil",
+   "name": "Nabil",
+   "role": "The cloth dealer",
+   "blurb": "Bought the hanging for twenty dinars. Says he knows only grain sacks and plain cloth."
+  },
+  {
+   "id": "farid",
+   "name": "Dr. Farid",
+   "role": "The appraiser",
+   "blurb": "Retired furniture appraiser who looked at the estate before the sale."
+  },
+  {
+   "id": "zahra",
+   "name": "Aunt Zahra",
+   "role": "The other heir",
+   "blurb": "Haj Mansour's sister. Believes her nephew was cheated or was careless."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "sale-bill",
+   "title": "The bill of sale",
+   "kind": "receipt",
+   "glance": "A short bill written on the day of sale.",
+   "detail": "Dated the fifth: 'One old gray wool hanging, worn, sold as seen, twenty dinars.' Signed with Tamer's mark and Nabil's mark."
+  },
+  {
+   "id": "copy-book",
+   "title": "Nabil's letter copy-book",
+   "kind": "register",
+   "glance": "A shop book where Nabil copies his outgoing letters.",
+   "detail": "A copied letter dated the second, three days before the sale, to a museum agent in the capital: 'I shall have the old Mansour hanging, a pre-1750 piece, in hand by the end of the week, price to be agreed.' The book also holds copies of three earlier letters offering antique rugs and hangings to the same agent, each at several hundred dinars."
+  },
+  {
+   "id": "appraiser-note",
+   "title": "Dr. Farid's note",
+   "kind": "letter",
+   "glance": "A short letter on cheap paper.",
+   "detail": "Dated the first, to Tamer: 'The wall hanging is worn gray wool. I am a furniture man and know nothing of old textiles. If it matters to you, ask a textile specialist.' Signed by Farid. No fee is mentioned."
+  },
+  {
+   "id": "tamer-ledger",
+   "title": "Tamer's household ledger",
+   "kind": "diary",
+   "glance": "A small account book with sums and notes.",
+   "detail": "The twenty dinars appear on the fifth, spent the same week on roof tiles. No other income appears, no gift, no commission, no loan repaid. The page also lists the other house items sold that week at fair prices."
+  },
+  {
+   "id": "museum-report",
+   "title": "The museum's condition report",
+   "kind": "document",
+   "glance": "A formal report from the capital museum.",
+   "detail": "The hanging is a dyed wool piece woven before 1750, with rare natural dyes. The museum values it at a sum several hundred times the sale price. The report also notes the piece has been hung in the same place in the Mansour house for three generations."
+  },
+  {
+   "id": "inventory",
+   "title": "Haj Mansour's own inventory",
+   "kind": "letter",
+   "glance": "A faded list in the old man's hand.",
+   "detail": "'Old gray hanging over the stair, from my father. Nothing special. Keep it or sell it as you like.' No mention of age or origin."
+  }
+ ],
+ "questions": [
+  {
+   "id": "tamer-sale",
+   "characterId": "tamer",
+   "text": "Why did you sell the hanging for twenty dinars?",
+   "answer": "It was an old gray rag over the stair. My father called it nothing special. The roof was leaking and I needed the money."
+  },
+  {
+   "id": "tamer-ask",
+   "characterId": "tamer",
+   "text": "Did you ask anyone what it was worth?",
+   "answer": "The old furniture appraiser looked at the estate. I did not trouble him about a rag."
+  },
+  {
+   "id": "tamer-nabil",
+   "characterId": "tamer",
+   "text": "How did Nabil come to buy it?",
+   "answer": "He came by on the fifth, glanced at it, shrugged, and offered twenty. I took it."
+  },
+  {
+   "id": "nabil-first",
+   "characterId": "nabil",
+   "text": "When did you first look closely at the hanging?",
+   "answer": "On the fifth, the day I bought it. I thought it was junk and paid twenty to be kind to a grieving man."
+  },
+  {
+   "id": "nabil-textiles",
+   "characterId": "nabil",
+   "text": "Do you deal in old textiles?",
+   "answer": "Not at all. Grain sacks, plain cloth, the occasional blanket. I would not know an old rug from a doormat."
+  },
+  {
+   "id": "nabil-museum",
+   "characterId": "nabil",
+   "text": "Why were you in touch with the museum?",
+   "answer": "I was not, until the museum came to me about the hanging. A week after the sale."
+  },
+  {
+   "id": "farid-look",
+   "characterId": "farid",
+   "text": "What did you tell Tamer about the hanging?",
+   "answer": "That it was worn gray wool, and that I knew nothing of textiles. I told him to ask a specialist."
+  },
+  {
+   "id": "farid-paid",
+   "characterId": "farid",
+   "text": "Were you paid by anyone for your view?",
+   "answer": "By nobody. I looked at the furniture for the old man's sake."
+  },
+  {
+   "id": "farid-old",
+   "characterId": "farid",
+   "text": "Did you notice anything about the hanging?",
+   "answer": "Only that it was old and faded. To me, it looked ordinary."
+  },
+  {
+   "id": "zahra-blame",
+   "characterId": "zahra",
+   "text": "Who do you blame?",
+   "answer": "Everyone and nobody. My nephew sold a treasure for roof tiles. A man who knows cloth would have known better."
+  },
+  {
+   "id": "zahra-father",
+   "characterId": "zahra",
+   "text": "What did your brother think of the hanging?",
+   "answer": "He had it from our father and never gave it a second thought. It hung over the stair for sixty years."
+  },
+  {
+   "id": "zahra-money",
+   "characterId": "zahra",
+   "text": "Did Tamer get a share of anything?",
+   "answer": "Twenty dinars, and the roof is mended. I looked at his book."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "tamer",
+   "text": "Tamer knew its worth and sold it cheaply to Nabil for a secret share"
+  },
+  {
+   "id": "nabil",
+   "text": "Nabil knew the hanging's worth and bought it cheaply from an heir who did not"
+  },
+  {
+   "id": "farid",
+   "text": "Dr. Farid told Tamer it was worthless to help Nabil"
+  },
+  {
+   "id": "honest",
+   "text": "Nobody cheated; everyone in the sale was ignorant of its worth"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-before",
+   "text": "Nabil's own letter, dated three days before the sale, already names the Mansour hanging as an old piece for the museum, while he says he only looked at it on the day he bought it."
+  },
+  {
+   "id": "r-cheap",
+   "text": "Twenty dinars is far below the real value, so the buyer must have cheated."
+  },
+  {
+   "id": "r-ignorant",
+   "text": "The heir and his father both thought it nothing special, so no one involved could have known its worth."
+  },
+  {
+   "id": "r-appraiser",
+   "text": "The appraiser looked at the estate before the sale, so he is the one who should have known."
+  }
+ ],
+ "solution": {
+  "verdictId": "nabil",
+  "reasonId": "r-before",
+  "decisive": [
+   "e:copy-book",
+   "e:appraiser-note",
+   "q:nabil-first"
+  ],
+  "contradictions": [
+   {
+    "id": "c-first",
+    "summary": "Nabil says he first looked closely at the hanging on the day he bought it and thought it junk, but his copy-book shows a letter dated three days earlier offering the Mansour hanging to a museum agent as a pre-1750 piece.",
+    "pairs": [
+     [
+      "q:nabil-first",
+      "e:copy-book"
+     ]
+    ]
+   },
+   {
+    "id": "c-textiles",
+    "summary": "Nabil says he knows nothing of old textiles and deals only in grain sacks and plain cloth, but his copy-book holds three earlier letters offering antique rugs and hangings to the same museum agent at several hundred dinars each.",
+    "pairs": [
+     [
+      "q:nabil-textiles",
+      "e:copy-book"
+     ]
+    ]
+   }
+  ],
+  "truth": "Nabil knew exactly what hung over the Mansour stair. Three days before the sale he had already written to the museum agent promising the piece, and he had sold antiques to that agent before. He walked in, shrugged at an heir who knew only that it was a gray rag, and paid twenty dinars. Tamer, his late father and the honest appraiser who told him to ask a specialist were all ignorant; only the dealer was not.",
+  "missed": {
+   "e:copy-book": "Nabil's own copy-book shows what he knew before he bought.",
+   "e:appraiser-note": "The appraiser told Tamer he knew nothing of textiles and to ask a specialist, so the appraiser deceived nobody.",
+   "q:nabil-first": "Ask Nabil when he first looked closely at the hanging; his copy-book can answer him.",
+   "q:nabil-textiles": "Ask Nabil whether he deals in old textiles; his copy-book can answer him.",
+   "e:tamer-ledger": "Tamer's ledger shows no secret income, so he was not paid to sell cheaply."
+  }
+ },
+ "proverb": {
+  "ar": "اللي ما يعرف الصقر يشويه",
+  "en": "He who does not know the falcon roasts it.",
+  "note": "An Egyptian Arabic proverb, also listed on Wikiquote's 'Arabic proverbs' page with a citation to Nawfal (1981). A ProZ glossary entry by an Egyptian translator explains that it is said of someone who does something he does not understand, or does something strange in a craft he knows nothing about. No origin story is given and none is claimed here.",
+  "sources": [
+   "https://en.wikiquote.org/wiki/Arabic_proverbs",
+   "https://www.proz.com/kudoz/arabic-to-english/idioms-maxims-sayings/3667069-%D8%A7%D9%84%D9%84%D9%8A-%D9%85%D8%A7-%D9%8A%D8%B9%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D9%82%D8%B1-%D9%8A%D8%B4%D9%88%D9%8A%D9%87.html"
+  ]
+ },
+ "explanation": "The heirs were the ones who did not know what they had, and the proverb fits them: a family that treated a masterpiece as a gray rag. But ignorance on one side is not ignorance on both. The dealer's own copy-book shows he knew the hanging, named it to a museum agent before buying and had sold antiques to that agent before. The appraiser said plainly that he did not know textiles, and the heir's ledger shows no secret share."
+}

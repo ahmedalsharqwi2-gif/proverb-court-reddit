@@ -1,0 +1,100 @@
+{
+  "id": "mystery-072",
+  "title": "The Border Stone and the Pepper Sacks",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the caravan and the border are invented. Only the proverb is real folklore.",
+  "setting": "A made-up spice caravan on the road between two old towns, and the border stone between them",
+  "intro": "At the border stone, the customs scribe weighed and sealed every sack of the small caravan. At the market, the merchant Jabir opens his pepper and finds dust and gravel under a finger of real pepper on top. The seals are whole. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "jabir", "name": "Jabir", "role": "The pepper merchant", "blurb": "The victim. His two sacks of pepper left the border sealed at full weight and arrived holding dust." },
+    { "id": "awwad", "name": "Awwad", "role": "The hired road companion", "blurb": "Joined the caravan at the last well for company on the pass. Owns a black goat-hair tent." },
+    { "id": "tammam", "name": "Tammam", "role": "The rival merchant", "blurb": "Trades the same market. Quarreled with Jabir over load-sharing on the road." },
+    { "id": "khalil", "name": "Khalil", "role": "The border scribe", "blurb": "Independent witness. Weighed, sealed and tallied every sack and camel at the stone." }
+  ],
+  "evidence": [
+    { "id": "seal", "title": "The border seal", "kind": "document", "glance": "The customs wax, unbroken, on the sack's cord.",
+      "detail": "The wax is genuine and unbroken, but the cord under it is re-knotted: a customs cord passes through the wax ring once. This cord was slipped out of the soft wax and slipped back." },
+    { "id": "stitch", "title": "The sack's bottom seam", "kind": "object", "glance": "The bottom seam of the dust sack, re-stitched.",
+      "detail": "Re-stitched with black goat-hair thread. Every caravan sack is sewn with white flax. The bottom was opened, the pepper drawn, dust poured, and the seam closed again." },
+    { "id": "ruin", "title": "The ruin at the last well", "kind": "scene", "glance": "A tumbled shelter by the caravan's last well before the border.",
+      "detail": "Under a black goat-hair tent cloth: two sacks of real pepper, seams intact, matching Jabir's marks. Someone stashed the true sacks where the column had watered." },
+    { "id": "tracks", "title": "Camel tracks on the pass", "kind": "scene", "glance": "Tracks that leave the column and return.",
+      "detail": "One camel's prints break from the column after the border stone, make a laden round trip toward the well side, and rejoin before dawn. The prints are fresh over the night's dew." },
+    { "id": "slate2", "title": "The border scribe's tally", "kind": "diary", "glance": "The weights slate from the border stone.",
+      "detail": "Jabir's two sacks recorded at full pepper weight, sealed, the evening the caravan crossed. Whatever happened to the pepper happened after the stone, not before it." },
+    { "id": "peg", "title": "A tent peg in the ruin", "kind": "object", "glance": "A carved wooden peg in the ruin's floor crack.",
+      "detail": "A tent peg of the kind the hired companion uses for his goat-hair tent: same wood, same carving notch. It pins the stash to the tent's owner." }
+  ],
+  "questions": [
+    { "id": "jabir-sacks", "characterId": "jabir", "text": "Tell me about the sacks.",
+      "answer": "Two sacks, my own marks, full at the border; the scribe weighed them himself. At market I cut one and the dust puffed in my face, judge, a finger of pepper on top to cheat a glance." },
+    { "id": "jabir-rival", "characterId": "jabir", "text": "You quarreled with Tammam on the road?",
+      "answer": "Over the camels' loads, judge, a road quarrel, hot words at a hot hour. He sells pepper as I do; a ruined rival's goods help no honest seller's price." },
+    { "id": "jabir-report", "characterId": "jabir", "text": "What did you do when you found the dust?",
+      "answer": "Ran to the market bailiff with the sacks uncut further, judge. A man staging a loss sells it quiet; I shouted it." },
+    { "id": "awwad-seal", "characterId": "awwad", "text": "Could the sacks have been opened on the road?",
+      "answer": "Impossible, judge. The border sealed them and nobody touched them after; the wax on the cords stands whole as the scribe pressed it." },
+    { "id": "awwad-rear", "characterId": "awwad", "text": "Where did you ride that night?",
+      "answer": "At the head of the column, judge, from the stone to the dawn halt. I hired on for company, not for cargo, and a hired man keeps where the fire is." },
+    { "id": "awwad-tent", "characterId": "awwad", "text": "Your tent is goat hair?",
+      "answer": "Black goat hair, judge, my father's weave, and it has never come off my camel except to shade my own sleep." },
+    { "id": "tammam-quarrel", "characterId": "tammam", "text": "What was the quarrel about?",
+      "answer": "His sacks rode light on fresh camels while mine rode heavy on tired ones, judge. I spoke my heat and it passed. My own pepper came through whole; ask the scribe's slate." },
+    { "id": "tammam-night", "characterId": "tammam", "text": "Where did you sleep on the pass night?",
+      "answer": "In the column's midst, judge, between the fire and my beasts, in every man's sight. My tent is white linen and stood pitched where I slept." },
+    { "id": "tammam-trade", "characterId": "tammam", "text": "What would Jabir's ruin gain you?",
+      "answer": "A bad name in a small market, judge. Buyers remember dust, not merchants; the whole road's price suffers." },
+    { "id": "khalil-column", "characterId": "khalil", "text": "Describe the column as it passed your stone.",
+      "answer": "I tally camels, judge, not faces: the column passed at moonset with its full count, and one camel came back past my stone laden toward the well side, then past again before dawn. I logged it as a strayer." },
+    { "id": "khalil-seal", "characterId": "khalil", "text": "Can your seal be lifted and replaced?",
+      "answer": "Not by an honest hand, judge. But wax pressed warm on a new cord closes whole again; I would not swear to what sits under sound wax without looking at the knot." },
+    { "id": "khalil-weights", "characterId": "khalil", "text": "You stand by the recorded weights?",
+      "answer": "Every sack on the scale, judge, my own hand on the beam. Full pepper at my stone; dust was poured somewhere past it." }
+  ],
+  "verdicts": [
+    { "id": "v-awwad", "text": "Awwad the hired companion swapped the sacks on the pass night" },
+    { "id": "v-tammam", "text": "Tammam the rival swapped the sacks to ruin Jabir's goods" },
+    { "id": "v-border", "text": "The border men skimmed the pepper at sealing" },
+    { "id": "v-jabir", "text": "Jabir staged the dust to claim compensation from the caravan" }
+  ],
+  "reasons": [
+    { "id": "r-stitch", "text": "The whole wax hides a re-knotted cord, the bottom is re-stitched in black goat hair, and the real pepper waits in the well ruin under a goat-hair cloth beside a carved tent peg." },
+    { "id": "r-rival", "text": "The quarrel gives a motive; a rival who sells the same market profits from a competitor's dust." },
+    { "id": "r-customs", "text": "The seals came from the border; the easiest theft is the one with the scale in hand." },
+    { "id": "r-owner", "text": "A staged loss collects the caravan's compensation and the pepper both." }
+  ],
+  "solution": {
+    "verdictId": "v-awwad",
+    "reasonId": "r-stitch",
+    "decisive": ["e:stitch", "e:ruin", "q:khalil-column"],
+    "contradictions": [
+      { "id": "c-seal", "summary": "The companion says nobody touched the sealed sacks after the border, but the wax hides a re-knotted cord and the bottom seam is re-stitched in thread no caravan sack uses.",
+        "pairs": [["q:awwad-seal", "e:seal"], ["q:awwad-seal", "e:stitch"]] },
+      { "id": "c-rear", "summary": "The companion says he rode at the head of the column all night, but the scribe tallied a laden camel breaking back toward the well side and returning before dawn, and the tracks agree.",
+        "pairs": [["q:awwad-rear", "q:khalil-column"], ["q:awwad-rear", "e:tracks"]] }
+    ],
+    "truth": "The company was hired at the well, and the well is where the pepper went back to. The genuine seals were lifted on a re-knotted cord, the bottoms opened and closed in black goat hair, and the true sacks left under a goat-hair tent cloth in the ruin, to be collected when the road forgot. The scribe's slate proves the pepper was whole at the stone; his tally and the tracks prove one camel made the laden round trip in the night. The quarrel was hot air; the border was honest; the owner shouted his loss before he could profit from it.",
+    "missed": {
+      "e:stitch": "The dust sack's bottom is re-stitched in black goat hair, and caravan sacks are sewn in white flax. Inspect it.",
+      "e:ruin": "The true pepper sacks lie in the well ruin under a goat-hair tent cloth. Inspect it.",
+      "q:khalil-column": "Ask the scribe about the column: one camel broke back laden toward the well side at night. He logged it.",
+      "q:awwad-seal": "His nobody-touched-them claim is what the re-knotted cord answers. Ask him.",
+      "q:awwad-rear": "His head-of-the-column claim is what the scribe's tally and the tracks answer. Ask him.",
+      "e:seal": "Sound wax over a re-knotted cord: the seal was lifted warm. Inspect it.",
+      "e:tracks": "One camel's laden round trip after the stone. Inspect the tracks."
+    }
+  },
+  "proverb": {
+    "ar": "الرفيق قبل الطريق",
+    "en": "Weigh your trail-mate ahead of the path.",
+    "note": "Classic Arabic proverb: weigh your travel companion before you weigh your route, because the road is only as safe as the one beside you. Jabir tested his camels and his sacks; the one thing he did not test was the man who hired on at the last well.",
+    "sources": [
+      "Khaleej Arabic language academy dictionary (KSAA), entry and meaning: https://dictionary.ksaa.gov.sa/ (search: الرفيق قبل الطريق)",
+      "Mizan Al-Arab proverbs archive, entry: https://mizanalarab.com/mathal/1565"
+    ]
+  },
+  "explanation": "The seals are genuine and the wax unbroken, which is exactly the trick: the cord was slipped out of warm wax and slipped back. The re-stitched bottom seam in black goat hair, the pepper under a goat-hair cloth in the well ruin, the carved peg, and the scribe's tally of a laden camel making a night round trip all point at the one man who owned that weave. The border's slate clears the border; the rival's white linen and visible sleeping place clear the rival; the owner's public report clears the owner."
+}

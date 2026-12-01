@@ -1,0 +1,238 @@
+{
+  "id": "mystery-054",
+  "title": "The Wrong Parcel from Dunmere Depot",
+  "setting": "Dunmere Depot and the village of Fenwick, both made up",
+  "intro": "Ines paid in advance for four kilos of rare seed. The parcel arrived sealed and the right weight, but inside there is only quarry stone. Four people handled it. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "ines",
+      "name": "Ines",
+      "role": "The farmer",
+      "blurb": "Ordered the seed for her spring planting."
+    },
+    {
+      "id": "tavi",
+      "name": "Tavi",
+      "role": "The courier",
+      "blurb": "Drives the coach-day cart from the depot to the village."
+    },
+    {
+      "id": "ruben",
+      "name": "Ruben",
+      "role": "The depot clerk",
+      "blurb": "Weighs, labels and seals parcels at the depot counter."
+    },
+    {
+      "id": "ada",
+      "name": "Ada",
+      "role": "Ines's neighbour",
+      "blurb": "Signed for the parcel when Ines was out."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "waybill",
+      "title": "The waybill",
+      "kind": "letter",
+      "glance": "A slip tied to the parcel string.",
+      "detail": "The seed house weighed the parcel at four kilos at dispatch and sealed it in green wax. The village scale shows four kilos on arrival."
+    },
+    {
+      "id": "packing",
+      "title": "The opened parcel",
+      "kind": "object",
+      "glance": "Sacking, stones and string.",
+      "detail": "Grey quarry chips in rough sacking. The string is the depot's blue string, tied in a quick knot, not the seed house's neat bow."
+    },
+    {
+      "id": "daybook",
+      "title": "The depot day book",
+      "kind": "diary",
+      "glance": "A ledger with two columns.",
+      "detail": "On coach day two four-kilo parcels were weighed one minute apart at ten to five: no. 17 \"seed for Ines\" and no. 18 \"stone samples for the quarry office\". The quarry office reports its samples never arrived."
+    },
+    {
+      "id": "wax",
+      "title": "The wax seal",
+      "kind": "object",
+      "glance": "A cracked seal.",
+      "detail": "The seal carries the depot's mark and is red. The seed house always seals in green."
+    },
+    {
+      "id": "timetable",
+      "title": "The coach timetable",
+      "kind": "map",
+      "glance": "A board at the depot door.",
+      "detail": "The last coach leaves at five. The counter closes at ten past five."
+    },
+    {
+      "id": "receipt",
+      "title": "Ada's receipt book",
+      "kind": "letter",
+      "glance": "A small book of signed receipts.",
+      "detail": "Ada signed at noon on Friday: \"parcel received, seal whole.\" Ines collected it that evening with the same seal."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ines-order",
+      "characterId": "ines",
+      "text": "What did you order?",
+      "answer": "Four kilos of heritage seed, paid in advance. Without it my spring planting fails."
+    },
+    {
+      "id": "ines-open",
+      "characterId": "ines",
+      "text": "How was the parcel when you opened it?",
+      "answer": "Sealed in wax, exactly as it was delivered. No tampering that I could see. Stones inside."
+    },
+    {
+      "id": "ines-enemy",
+      "characterId": "ines",
+      "text": "Does anyone want to hurt you?",
+      "answer": "Nobody. I keep to my farm."
+    },
+    {
+      "id": "tavi-route",
+      "characterId": "tavi",
+      "text": "Describe your delivery.",
+      "answer": "I took what the depot gave me, drove to the village and left it with the neighbour at noon, as arranged."
+    },
+    {
+      "id": "tavi-shelf",
+      "characterId": "tavi",
+      "text": "Where did you pick up the parcel?",
+      "answer": "Not from the counter. I was waved to the returned-goods shelf at the back, told it had been put there by mistake, and I took it on my way out as the coach was about to leave."
+    },
+    {
+      "id": "tavi-hurry",
+      "characterId": "tavi",
+      "text": "Were you in a hurry?",
+      "answer": "We always are on coach day."
+    },
+    {
+      "id": "ruben-route",
+      "characterId": "ruben",
+      "text": "How did the parcel reach the courier?",
+      "answer": "From my scale straight into the courier's hands. The returned-goods shelf is for returns. Nothing outgoing ever sits there."
+    },
+    {
+      "id": "ruben-one",
+      "characterId": "ruben",
+      "text": "Was there another parcel of that weight that day?",
+      "answer": "No. Only the one four-kilo parcel for the village."
+    },
+    {
+      "id": "ruben-rush",
+      "characterId": "ruben",
+      "text": "Were you rushed?",
+      "answer": "No more than on any coach day."
+    },
+    {
+      "id": "ada-noon",
+      "characterId": "ada",
+      "text": "When did the parcel come?",
+      "answer": "At noon on Friday. I signed, put it on my shelf and did not open it."
+    },
+    {
+      "id": "ada-seal",
+      "characterId": "ada",
+      "text": "Was the parcel sealed?",
+      "answer": "Sealed in wax, and the seal was whole when I put it away and when Ines took it."
+    },
+    {
+      "id": "ada-farm",
+      "characterId": "ada",
+      "text": "Do you know anything about Ines's seed?",
+      "answer": "Only that she has talked about it for weeks. I know nothing about seed."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "ruben",
+      "text": "Ruben, the clerk, mixed up the parcels"
+    },
+    {
+      "id": "tavi",
+      "text": "Tavi, the courier, swapped the contents"
+    },
+    {
+      "id": "ada",
+      "text": "Ada, the neighbour, took the seed and put in stones"
+    },
+    {
+      "id": "seedhouse",
+      "text": "The seed house packed the stones itself"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His account of how the parcel left the depot is contradicted by the courier and by the depot's own day book."
+    },
+    {
+      "id": "r-seal",
+      "text": "A depot seal proves the clerk sealed it deliberately."
+    },
+    {
+      "id": "r-hurry",
+      "text": "He was in a hurry, so he must be at fault."
+    },
+    {
+      "id": "r-access",
+      "text": "The parcel sat on their shelf, so they had the chance."
+    }
+  ],
+  "solution": {
+    "verdictId": "ruben",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:tavi-shelf",
+      "q:ruben-route",
+      "e:daybook"
+    ],
+    "contradictions": [
+      {
+        "id": "c-shelf",
+        "summary": "Ruben says the parcel went from his scale straight to the courier, but Tavi says he was waved to the returned-goods shelf to collect it.",
+        "pairs": [
+          [
+            "q:ruben-route",
+            "q:tavi-shelf"
+          ]
+        ]
+      },
+      {
+        "id": "c-two",
+        "summary": "Ruben says there was only one four-kilo parcel that day, but the day book lists two weighed a minute apart.",
+        "pairs": [
+          [
+            "q:ruben-one",
+            "e:daybook"
+          ]
+        ]
+      }
+    ],
+    "truth": "With the last coach about to leave, Ruben weighed two identical four-kilo parcels a minute apart, and sent the quarry stones to Ines while Ines's seed went astray. He resealed the stones in the depot's red wax with a hasty knot, then claimed there was only one parcel and that it went straight to the courier. Tavi took what he was told to take, Ada's seal was whole, and the seed house always seals in green.",
+    "missed": {
+      "q:ruben-route": "Ruben's account of how the parcel reached the courier can be checked against the courier.",
+      "q:tavi-shelf": "Tavi collected the parcel. Ask him where he picked it up.",
+      "e:daybook": "The depot's own day book records every parcel weighed that day.",
+      "q:ruben-one": "Asking Ruben whether any other parcel weighed the same sets his answer against the day book."
+    }
+  },
+  "proverb": {
+    "ar": "اللى ميشفش من الغربال يبقى أعمى",
+    "en": "Whoever cannot see through the sieve is blind.",
+    "note": "An Egyptian proverb. Arabic Wikiquote glosses it: you cannot insist you are right when all the evidence shows the opposite. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "Ruben kept insisting there was one parcel and that it went straight to the courier, with the evidence plain against him. Tavi was sent to a back shelf and the day book listed two parcels a minute apart. The wax shows the depot sealed the stones, which clears the seed house, and Ada's whole seal clears her.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

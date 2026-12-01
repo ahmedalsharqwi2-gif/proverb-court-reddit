@@ -1,0 +1,232 @@
+{
+  "id": "mystery-051",
+  "title": "The Changed Mark at Linden Hill School",
+  "setting": "Linden Hill School, a made-up village school",
+  "intro": "The year's scholarship goes to whoever tops the examination, and the marks book has just been posted. One mark looks wrong. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "orla",
+      "name": "Mistress Orla",
+      "role": "The teacher",
+      "blurb": "Marks every paper in green ink and keeps the marks book."
+    },
+    {
+      "id": "bram",
+      "name": "Bram",
+      "role": "A pupil",
+      "blurb": "Sat the examination hoping for the scholarship."
+    },
+    {
+      "id": "cato",
+      "name": "Cato",
+      "role": "The class monitor",
+      "blurb": "Signs out the schoolroom key to sweep each evening."
+    },
+    {
+      "id": "dina",
+      "name": "Dina",
+      "role": "A pupil",
+      "blurb": "Carries water from the well for her mother after school."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "marksbook",
+      "title": "The marks book",
+      "kind": "diary",
+      "glance": "Rows of marks in ink.",
+      "detail": "Bram's total reads 77. A 4 has been overwritten into a 7, and the strokes are brown, not the teacher's green. Every other mark is untouched."
+    },
+    {
+      "id": "paper",
+      "title": "Bram's examination paper",
+      "kind": "letter",
+      "glance": "Sums, with notes in the margin.",
+      "detail": "The margin tally adds up to 47, with the teacher's initials beside it. Nothing on the paper supports 77."
+    },
+    {
+      "id": "pencase",
+      "title": "Bram's pencil case",
+      "kind": "object",
+      "glance": "A tin case with a sliding lid.",
+      "detail": "Inside: a quill whose nib is stained brown with walnut ink, and a stub of brown ink cake. The school's own ink is blue."
+    },
+    {
+      "id": "keyboard",
+      "title": "The key board",
+      "kind": "object",
+      "glance": "Hooks by the teacher's cottage door.",
+      "detail": "The schoolroom key was signed out by Cato at a quarter to five for sweeping and signed back at six. Only the monitor may sign it out."
+    },
+    {
+      "id": "window",
+      "title": "The side window",
+      "kind": "scene",
+      "glance": "A latched window beside the teacher's desk.",
+      "detail": "The latch is old and can be lifted from outside with a thin blade. The sill has a faint scuff on the outside edge."
+    },
+    {
+      "id": "ranking",
+      "title": "The posted ranking",
+      "kind": "letter",
+      "glance": "A list pinned to the school door.",
+      "detail": "Before the change: Dina 62, Cato 55, Bram 47. As posted: Bram 77, Dina 62, Cato 55. First place takes the scholarship."
+    }
+  ],
+  "questions": [
+    {
+      "id": "orla-marks",
+      "characterId": "orla",
+      "text": "How were the marks written?",
+      "answer": "In my green ink, one by one, with my initials in each paper's margin. I wrote the totals on Thursday afternoon and did not touch the book again."
+    },
+    {
+      "id": "orla-stake",
+      "characterId": "orla",
+      "text": "What is at stake?",
+      "answer": "The scholarship to the town academy goes to whoever tops the examination. Every family has been waiting for it."
+    },
+    {
+      "id": "orla-door",
+      "characterId": "orla",
+      "text": "Who can open the schoolroom?",
+      "answer": "I keep the key at my cottage. The monitor signs it out to sweep and signs it back. That is the only way I know of."
+    },
+    {
+      "id": "bram-home",
+      "characterId": "bram",
+      "text": "Where were you after school on Thursday?",
+      "answer": "I went straight home when the bell rang at four and stayed in. My mother saw me. I did not go back to the school."
+    },
+    {
+      "id": "bram-ink",
+      "characterId": "bram",
+      "text": "What ink do you write with?",
+      "answer": "The school's blue ink, like everyone. Walnut ink stains your fingers and I never use it."
+    },
+    {
+      "id": "bram-result",
+      "characterId": "bram",
+      "text": "Are you pleased with your result?",
+      "answer": "I studied hard. I was as surprised as anyone to hear I had topped the class."
+    },
+    {
+      "id": "cato-sweep",
+      "characterId": "cato",
+      "text": "What did you do after school?",
+      "answer": "I helped Dina carry water from the well until a quarter to five. Then I fetched the key from the cottage, swept, and returned the key at six."
+    },
+    {
+      "id": "cato-book",
+      "characterId": "cato",
+      "text": "Did you see the marks book?",
+      "answer": "It lay closed on the teacher's desk while I swept. I did not open it."
+    },
+    {
+      "id": "dina-seen",
+      "characterId": "dina",
+      "text": "Did you see anyone at the school after four?",
+      "answer": "At about half past four, Cato and I were at the well beside the yard. A boy came back across the yard and climbed in at the side window. I saw his back only."
+    },
+    {
+      "id": "dina-rank",
+      "characterId": "dina",
+      "text": "How did you do?",
+      "answer": "Second place. I wanted first, but I will not pretend to a mark I did not earn."
+    },
+    {
+      "id": "dina-tease",
+      "characterId": "dina",
+      "text": "Any quarrel with anyone in the class?",
+      "answer": "Some pupils tease me about my slow sums. I tell them sums are learned, and I will get there."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "bram",
+      "text": "Bram changed his own mark"
+    },
+    {
+      "id": "cato",
+      "text": "Cato, the monitor, changed the mark"
+    },
+    {
+      "id": "dina",
+      "text": "Dina changed the mark"
+    },
+    {
+      "id": "orla",
+      "text": "Mistress Orla made an honest slip in the book"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His own account of that afternoon is contradicted by a witness, and walnut ink was found in his own case."
+    },
+    {
+      "id": "r-key",
+      "text": "They held the schoolroom key as monitor."
+    },
+    {
+      "id": "r-gain",
+      "text": "They gained the most from the changed mark."
+    },
+    {
+      "id": "r-slip",
+      "text": "The book was marked in a hurry, so an error is likely."
+    }
+  ],
+  "solution": {
+    "verdictId": "bram",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:bram-home",
+      "q:dina-seen",
+      "e:pencase"
+    ],
+    "contradictions": [
+      {
+        "id": "c-return",
+        "summary": "Bram says he went straight home and never came back, but Dina saw a boy climb in at the window while she and Cato were together at the well.",
+        "pairs": [
+          [
+            "q:bram-home",
+            "q:dina-seen"
+          ]
+        ]
+      },
+      {
+        "id": "c-ink",
+        "summary": "Bram says he never uses walnut ink, but his own pencil case holds a walnut-stained quill and an ink cake, and the changed digit is in brown ink.",
+        "pairs": [
+          [
+            "q:bram-ink",
+            "e:pencase"
+          ]
+        ]
+      }
+    ],
+    "truth": "Bram slipped back to the school at half past four, lifted the loose latch of the side window, and turned the 4 of his true 47 into a 7 with his own walnut ink. Cato was at the well with Dina and only signed the key out later. Dina would gain nothing by raising a rival's mark. The margin tally shows the honest mark was 47, so Mistress Orla made no slip.",
+    "missed": {
+      "q:bram-home": "Bram's own account of the afternoon is what the sighting at the window contradicts. Ask him where he was.",
+      "q:dina-seen": "Dina is the only independent witness to the half hour after school. Ask her what she saw.",
+      "e:pencase": "Bram's pencil case holds the walnut-ink quill that matches the brown digit.",
+      "q:bram-ink": "Asking Bram about his ink sets his answer against the contents of his pencil case."
+    }
+  },
+  "proverb": {
+    "ar": "ذنبه على جنبه",
+    "en": "His fault lies at his own side.",
+    "note": "An Egyptian proverb meaning a person must carry the blame for his own doing. Listed on the Arabic Wikiquote page of Egyptian proverbs without a gloss; the meaning is the standard one. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "Bram changed the number himself and the fault stays at his own side. He swore he never returned and never used walnut ink, yet a witness saw a boy at the window and his own case held the brown ink. The key, the rivalry and the gain are true of others, but none of them is proof.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

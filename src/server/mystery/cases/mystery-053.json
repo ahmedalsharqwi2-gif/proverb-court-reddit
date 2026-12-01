@@ -1,0 +1,238 @@
+{
+  "id": "mystery-053",
+  "title": "The Bracelet at the Harrow Barn Wedding",
+  "setting": "Harrow Barn, a made-up hill village hall decorated for a wedding",
+  "intro": "At the wedding of Lina and Omar the bride's silver bracelet, a gift from her grandmother, has vanished from the gift table. The box is empty and there was no sign of force. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "salma",
+      "name": "Aunt Salma",
+      "role": "The host",
+      "blurb": "Planned the wedding and hired everyone for it."
+    },
+    {
+      "id": "teo",
+      "name": "Teo",
+      "role": "The fiddler",
+      "blurb": "Hired to play for the evening."
+    },
+    {
+      "id": "mira",
+      "name": "Mira",
+      "role": "The caterer",
+      "blurb": "Served the feast and the desserts."
+    },
+    {
+      "id": "dov",
+      "name": "Dov",
+      "role": "The bride's brother",
+      "blurb": "Carried the gifts in from the carts."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "box",
+      "title": "The bracelet box",
+      "kind": "object",
+      "glance": "A small carved box with its lid ajar.",
+      "detail": "Only the velvet lining is left. The lid carries a fine amber powder, the kind of resin dust that falls from a fiddle bow. No scratches, no force."
+    },
+    {
+      "id": "handbill",
+      "title": "A crumpled handbill",
+      "kind": "letter",
+      "glance": "A printed notice found under the stage.",
+      "detail": "It announces a wedding feast in the next valley the same evening. Two fiddlers are listed as the music. One of them is Teo."
+    },
+    {
+      "id": "screens",
+      "title": "The hall plan",
+      "kind": "map",
+      "glance": "A chalk plan on a slate.",
+      "detail": "The gift table stands in the far corner. During dessert, long cloth screens were hung in front of it, so it could not be seen from the hall."
+    },
+    {
+      "id": "note",
+      "title": "Dov's note",
+      "kind": "letter",
+      "glance": "A folded paper from his coat.",
+      "detail": "A debt of twelve coins owed to the miller. Stamped \"paid\" on the morning of the wedding."
+    },
+    {
+      "id": "tray",
+      "title": "The dessert count",
+      "kind": "diary",
+      "glance": "A tally in the caterer's hand.",
+      "detail": "One hundred twenty plates went out and one hundred twenty came back. Every knife and spoon was counted. None missing."
+    },
+    {
+      "id": "path",
+      "title": "Straw by the gift table",
+      "kind": "scene",
+      "glance": "Trodden straw in the corner.",
+      "detail": "Flecks of the same amber powder mark a path through the straw from the gift table to a gap in the curtain at the back of the stage."
+    }
+  ],
+  "questions": [
+    {
+      "id": "salma-gift",
+      "characterId": "salma",
+      "text": "When did you last see the bracelet?",
+      "answer": "Just before dessert, around ten o'clock. I counted the gifts then. At the last dance, past midnight, the box was empty."
+    },
+    {
+      "id": "salma-music",
+      "characterId": "salma",
+      "text": "Was there music all evening?",
+      "answer": "I cannot say. I was greeting guests. The guests danced a great deal."
+    },
+    {
+      "id": "salma-hire",
+      "characterId": "salma",
+      "text": "Who did you hire?",
+      "answer": "The fiddler, the caterer, and my nephew helped carry the gifts. Everyone else is family."
+    },
+    {
+      "id": "teo-played",
+      "characterId": "teo",
+      "text": "Did you play all evening?",
+      "answer": "Every minute, from the first dance to the last. I never left the stage, not even for water."
+    },
+    {
+      "id": "teo-table",
+      "characterId": "teo",
+      "text": "Did you go near the gift table?",
+      "answer": "Never. A fiddler keeps to his stage."
+    },
+    {
+      "id": "teo-other",
+      "characterId": "teo",
+      "text": "Did you have other work tonight?",
+      "answer": "A fiddler has many invitations. I took this one because the family asked first."
+    },
+    {
+      "id": "mira-quiet",
+      "characterId": "mira",
+      "text": "What was the dessert like?",
+      "answer": "Loud with plates, and for nearly an hour there was no music at all. I set my pace by the fiddle, and I could not hear it."
+    },
+    {
+      "id": "mira-screens",
+      "characterId": "mira",
+      "text": "Where was your serving station?",
+      "answer": "Beside the long cloth screens in front of the gift table. I faced the guests all hour and saw nothing behind me."
+    },
+    {
+      "id": "mira-count",
+      "characterId": "mira",
+      "text": "Is anything missing from your service?",
+      "answer": "Not a spoon. One hundred twenty plates went out and came back."
+    },
+    {
+      "id": "dov-debt",
+      "characterId": "dov",
+      "text": "Any money troubles?",
+      "answer": "I owed the miller twelve coins. Aunt Salma settled it that morning, bless her."
+    },
+    {
+      "id": "dov-gifts",
+      "characterId": "dov",
+      "text": "What did you do at the gift table?",
+      "answer": "I carried the gifts in from the carts until eight, then I went to dance. I never touched the bracelet box."
+    },
+    {
+      "id": "dov-dance",
+      "characterId": "dov",
+      "text": "What did you notice from the dance floor?",
+      "answer": "The early dances were loud and bright. Later I stepped out for air and did not notice what played."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "teo",
+      "text": "Teo, the fiddler, took the bracelet"
+    },
+    {
+      "id": "mira",
+      "text": "Mira, the caterer, took the bracelet"
+    },
+    {
+      "id": "dov",
+      "text": "Dov, the bride's brother, took the bracelet"
+    },
+    {
+      "id": "mislaid",
+      "text": "No one took it; the bracelet was only mislaid"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claim to have played without a break is contradicted by a witness, and resin dust runs from the gift table to the stage."
+    },
+    {
+      "id": "r-debt",
+      "text": "They were in debt and needed money."
+    },
+    {
+      "id": "r-access",
+      "text": "They stood beside the gift table all evening."
+    },
+    {
+      "id": "r-hurry",
+      "text": "They had another booking, so they were in a hurry."
+    }
+  ],
+  "solution": {
+    "verdictId": "teo",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:teo-played",
+      "q:mira-quiet",
+      "e:path"
+    ],
+    "contradictions": [
+      {
+        "id": "c-music",
+        "summary": "Teo says he played every minute without a break, but Mira says there was no music for nearly an hour during dessert.",
+        "pairs": [
+          [
+            "q:teo-played",
+            "q:mira-quiet"
+          ]
+        ]
+      },
+      {
+        "id": "c-table",
+        "summary": "Teo says he never went near the gift table, but fiddle-resin dust marks a path from the gift table to the back of his stage.",
+        "pairs": [
+          [
+            "q:teo-table",
+            "e:path"
+          ]
+        ]
+      }
+    ],
+    "truth": "Teo had accepted two weddings for the same evening. During dessert, with the music stopped and the screens up, he slipped behind the curtain to the gift table, took the bracelet and left resin dust on the box and the straw. He denied both the break and the table. Mira stood by the screens with her counts correct, and Dov's debt was already paid.",
+    "missed": {
+      "q:teo-played": "Teo's claim to have played all evening can be tested against someone who listened.",
+      "q:mira-quiet": "Mira served through dessert and noticed the silence. Ask her what dessert was like.",
+      "e:path": "The straw by the gift table carries the same powder as the box lid.",
+      "q:teo-table": "Asking Teo about the gift table sets his answer against the trail in the straw."
+    }
+  },
+  "proverb": {
+    "ar": "من بره هالله هالله ، ومن جوا يعلم الله",
+    "en": "From outside, praise be; from inside, only God knows.",
+    "note": "An Egyptian proverb. Arabic Wikiquote glosses it: from outside you admire what you see in a person or thing, but what is inside, good or bad, only God knows. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "The fiddler looked devoted from the outside. Teo said he played every minute, and the caterer heard an hour of silence. He said he never went near the gift table, and the resin trail ran from it to his stage. The debt, the access and the hurry were true of someone and proved nothing.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

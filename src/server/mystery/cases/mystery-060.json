@@ -1,0 +1,238 @@
+{
+  "id": "mystery-060",
+  "title": "The Thinning Saffron of Attar Wahba",
+  "setting": "Attar Wahba's herb and spice shop in the market of a made-up old city",
+  "intro": "Attar Wahba's saffron jar has been getting lighter for weeks, and nothing is ever found missing at the count. This Saturday the jar was lighter again after the shop was locked. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "wahba",
+      "name": "Attar Wahba",
+      "role": "The herbalist",
+      "blurb": "Owns the shop and the saffron."
+    },
+    {
+      "id": "basma",
+      "name": "Basma",
+      "role": "His apprentice",
+      "blurb": "Learns to weigh and blend. Opens the shop at dawn."
+    },
+    {
+      "id": "mahrous",
+      "name": "Mahrous",
+      "role": "The porter",
+      "blurb": "Hauls sacks and baskets for the lane. Wears a rope belt with a brass tag."
+    },
+    {
+      "id": "soad",
+      "name": "Soad",
+      "role": "Neighbouring herb seller",
+      "blurb": "Her stall faces the herbalist's shutters."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "jar",
+      "title": "The saffron jar",
+      "kind": "object",
+      "glance": "A glass jar on a high shelf.",
+      "detail": "A line scratched on the glass by the master on Thursday shows the level. The saffron now sits well below it. The jar was not broken or moved."
+    },
+    {
+      "id": "twist",
+      "title": "A paper twist",
+      "kind": "receipt",
+      "glance": "A small folded paper.",
+      "detail": "Stamped with the herbalist's wax mark. Found in the corner of the porter's handcart, with a few threads of saffron inside."
+    },
+    {
+      "id": "scale",
+      "title": "The master's scale",
+      "kind": "object",
+      "glance": "A brass scale with weights.",
+      "detail": "Level and true. The weights match the guild's stamp. Nothing has been tampered with."
+    },
+    {
+      "id": "shutter",
+      "title": "The shutter latch",
+      "kind": "scene",
+      "glance": "An iron latch on the shop shutter.",
+      "detail": "Clean, with no marks. A thin slit between the slats is wide enough to slip a hand through and lift the inner bar."
+    },
+    {
+      "id": "fair",
+      "title": "A market-day schedule",
+      "kind": "letter",
+      "glance": "A posted notice.",
+      "detail": "The market is closed on Saturday afternoons for the weekly cleaning. The porters are not called in on Saturdays."
+    },
+    {
+      "id": "count",
+      "title": "The master's count",
+      "kind": "diary",
+      "glance": "A page in his hand.",
+      "detail": "Each night he counts the jars. Thursday: full. Friday: full. Saturday: short by about a handful, though nothing else is touched."
+    }
+  ],
+  "questions": [
+    {
+      "id": "wahba-jar",
+      "characterId": "wahba",
+      "text": "How long has this been going on?",
+      "answer": "For weeks, a little at a time. I scratched the level on the glass on Thursday to be sure."
+    },
+    {
+      "id": "wahba-who",
+      "characterId": "wahba",
+      "text": "Who has been in the shop?",
+      "answer": "Basma and I. I let the porter in on weekdays to carry sacks. Never alone."
+    },
+    {
+      "id": "wahba-enemy",
+      "characterId": "wahba",
+      "text": "Any quarrels?",
+      "answer": "None that matter. A herbalist keeps to his shop."
+    },
+    {
+      "id": "basma-key",
+      "characterId": "basma",
+      "text": "Who has the key?",
+      "answer": "The master and I. I open at dawn and lock at sunset, always with him."
+    },
+    {
+      "id": "basma-sat",
+      "characterId": "basma",
+      "text": "Were you in the shop on Saturday?",
+      "answer": "At dawn I opened, we worked until noon, and then we locked up and I went home."
+    },
+    {
+      "id": "basma-saffron",
+      "characterId": "basma",
+      "text": "Have you touched the saffron?",
+      "answer": "Only to weigh it for the master, with him standing there."
+    },
+    {
+      "id": "mahrous-sat",
+      "characterId": "mahrous",
+      "text": "Were you at the shop on Saturday?",
+      "answer": "Never. The market is closed Saturday afternoons, and I take that day for myself. I did not come near the lane."
+    },
+    {
+      "id": "mahrous-money",
+      "characterId": "mahrous",
+      "text": "Do you have side dealings?",
+      "answer": "None. I haul sacks and I am paid by the day. I trade in nothing."
+    },
+    {
+      "id": "mahrous-cart",
+      "characterId": "mahrous",
+      "text": "What is in your cart?",
+      "answer": "Baskets, rope and my lunch. Nothing else."
+    },
+    {
+      "id": "soad-sat",
+      "characterId": "soad",
+      "text": "What did you see on Saturday afternoon?",
+      "answer": "Through my stall's side gap I saw a person in a rope belt with a brass tag at the herbalist's shutter. A hand came through the slats and reached up for a jar. I took it for the master."
+    },
+    {
+      "id": "soad-stall",
+      "characterId": "soad",
+      "text": "Why were you at your stall on Saturday?",
+      "answer": "I was sweeping for the weekly cleaning. I stay until the lane is washed."
+    },
+    {
+      "id": "soad-rival",
+      "characterId": "soad",
+      "text": "Do you compete with the herbalist?",
+      "answer": "A little, over cumin. We are on good terms."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "mahrous",
+      "text": "Mahrous took the saffron"
+    },
+    {
+      "id": "basma",
+      "text": "Basma took the saffron"
+    },
+    {
+      "id": "soad",
+      "text": "Soad took the saffron"
+    },
+    {
+      "id": "wahba",
+      "text": "Attar Wahba miscounted his own jar"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claim of never being near the lane on Saturday is contradicted by a witness, and the stamped twist was in his cart."
+    },
+    {
+      "id": "r-key",
+      "text": "They held a key to the shop."
+    },
+    {
+      "id": "r-rival",
+      "text": "They compete with the herbalist."
+    },
+    {
+      "id": "r-count",
+      "text": "The count proves someone inside took it."
+    }
+  ],
+  "solution": {
+    "verdictId": "mahrous",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:mahrous-sat",
+      "q:soad-sat",
+      "e:twist"
+    ],
+    "contradictions": [
+      {
+        "id": "c-sat",
+        "summary": "Mahrous says he never came near the lane on Saturday, but Soad saw a person in a rope belt with a brass tag put a hand through the shutter slats that afternoon.",
+        "pairs": [
+          [
+            "q:mahrous-sat",
+            "q:soad-sat"
+          ]
+        ]
+      },
+      {
+        "id": "c-cart",
+        "summary": "Mahrous says his cart holds only baskets, rope and lunch, but a paper twist stamped with the herbalist's wax mark, with saffron threads inside, lay in the corner of it.",
+        "pairs": [
+          [
+            "q:mahrous-cart",
+            "e:twist"
+          ]
+        ]
+      }
+    ],
+    "truth": "For weeks Mahrous slipped a hand through the slats on quiet afternoons and took a pinch of saffron at a time, wrapping it in a twist stamped with the herbalist's mark. On Saturday, when the market was closed and the lane empty, he took a handful. He denied being near the lane, but Soad was sweeping in the lane and saw his belt tag, and the twist was in his cart. The scale and the latch show no tampering, and Basma only ever weighed with the master.",
+    "missed": {
+      "q:mahrous-sat": "Mahrous's account of his Saturday is what Soad's sighting contradicts.",
+      "q:soad-sat": "Soad stayed to sweep the lane on Saturday afternoon. Ask her what she saw.",
+      "e:twist": "A stamped paper twist with saffron threads turned up in one of the carts.",
+      "q:mahrous-cart": "Asking Mahrous about his cart sets his answer against the twist found in it."
+    }
+  },
+  "proverb": {
+    "ar": "مش كل مرة تسلم الجرة",
+    "en": "The jar does not survive every time.",
+    "note": "An Egyptian proverb for a risk that works once and fails in the end, from the image of a jar carried to the well again and again. Listed on the Arabic Wikiquote page of Egyptian proverbs without a gloss; the meaning is the standard one. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "The jar did not survive every time. A pinch at a time went unnoticed until a handful on a closed Saturday left a line on the glass. Mahrous said he was nowhere near the lane and that his cart held nothing of the shop's, but the neighbour saw the brass tag at the shutter and a stamped twist with saffron threads sat in his cart. The rival, the apprentice's key and the miscount were each only possible.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

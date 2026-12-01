@@ -1,0 +1,238 @@
+{
+  "id": "mystery-057",
+  "title": "The Prize Ram of Dar Sabil",
+  "setting": "The Dar Sabil livestock fair, a made-up market town fair",
+  "intro": "Umm Saad's prize ram was penned beside four others the night before the judging. At dawn the pen held a ram, but not hers. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "saad",
+      "name": "Umm Saad",
+      "role": "The owner",
+      "blurb": "Breeds the ram and has won the fair three years running."
+    },
+    {
+      "id": "hamdi",
+      "name": "Hamdi",
+      "role": "The shepherd",
+      "blurb": "Minds the pens at night."
+    },
+    {
+      "id": "nour",
+      "name": "Nour",
+      "role": "A rival breeder",
+      "blurb": "Brought three rams to the fair."
+    },
+    {
+      "id": "gad",
+      "name": "Gad",
+      "role": "The gatekeeper's assistant",
+      "blurb": "Keeps the gate tally and sleeps at the gate hut."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ear",
+      "title": "The ram in the pen",
+      "kind": "object",
+      "glance": "A ram with a plain ear.",
+      "detail": "Umm Saad's ram carries a notched left ear, cut when it was a lamb. The ram in the pen has a plain ear and a fresh smear of dye on its fleece."
+    },
+    {
+      "id": "tally",
+      "title": "The gate tally",
+      "kind": "diary",
+      "glance": "A tally board by the gate hut.",
+      "detail": "On the night before the judging, Nour's red-wheeled cart came in with three rams and went out before dawn with four. No other cart is marked with a different number in and out."
+    },
+    {
+      "id": "gatebar",
+      "title": "The pen gate",
+      "kind": "object",
+      "glance": "A wooden pen gate.",
+      "detail": "The gate was lifted off its pegs, not broken. A dab of red cart grease is on the top rail."
+    },
+    {
+      "id": "record",
+      "title": "A fair record",
+      "kind": "letter",
+      "glance": "A page from last year's fair book.",
+      "detail": "Nour was fined two years ago for presenting a lamb under another breeder's name. The fine was paid and the matter closed."
+    },
+    {
+      "id": "feed",
+      "title": "The feed bucket",
+      "kind": "object",
+      "glance": "A bucket by the pen.",
+      "detail": "Emptied of its grain. Hamdi fills it each night at nine."
+    },
+    {
+      "id": "judge",
+      "title": "The judging list",
+      "kind": "letter",
+      "glance": "A list on a board.",
+      "detail": "Rams to be judged at nine. The ram of Umm Saad is listed first, as last year's winner."
+    }
+  ],
+  "questions": [
+    {
+      "id": "saad-ram",
+      "characterId": "saad",
+      "text": "How do you know it is not your ram?",
+      "answer": "My ram has a notch cut in his left ear, since he was a lamb. This one has a plain ear and dye on his coat."
+    },
+    {
+      "id": "saad-enemy",
+      "characterId": "saad",
+      "text": "Who might want to hurt you?",
+      "answer": "Anyone who has lost to me three years running. That is half the fair."
+    },
+    {
+      "id": "saad-night",
+      "characterId": "saad",
+      "text": "When did you last see him?",
+      "answer": "At nine, when Hamdi fed the pens. Everything was in order."
+    },
+    {
+      "id": "hamdi-night",
+      "characterId": "hamdi",
+      "text": "Did you stay with the pens?",
+      "answer": "All night. At midnight I dozed an hour on the straw. Nothing woke me."
+    },
+    {
+      "id": "hamdi-past",
+      "characterId": "hamdi",
+      "text": "Any trouble at past fairs?",
+      "answer": "One of the breeders here was once fined for passing a lamb under another name. That was long ago, and the fair book has it."
+    },
+    {
+      "id": "hamdi-feed",
+      "characterId": "hamdi",
+      "text": "Did you feed the pens?",
+      "answer": "At nine, as always. The bucket was full when I left it."
+    },
+    {
+      "id": "nour-arrive",
+      "characterId": "nour",
+      "text": "When did you arrive at the fair?",
+      "answer": "At first light, with my three rams and no more. I slept at home last night. I was not here at all in the dark."
+    },
+    {
+      "id": "nour-count",
+      "characterId": "nour",
+      "text": "How many rams did you bring?",
+      "answer": "Three. I brought three and I took three home."
+    },
+    {
+      "id": "nour-dye",
+      "characterId": "nour",
+      "text": "Do you use dye on your rams?",
+      "answer": "Never. It is not allowed at the fair, and I am not a cheat."
+    },
+    {
+      "id": "gad-dusk",
+      "characterId": "gad",
+      "text": "What did you see at the gate?",
+      "answer": "Near midnight a red-wheeled cart came in with its lantern covered and left again before dawn. I was asked to keep quiet about a late delivery. I did not like it."
+    },
+    {
+      "id": "gad-tally",
+      "characterId": "gad",
+      "text": "Do you keep the tally?",
+      "answer": "Yes. Every cart in and out, with the number of animals. I write it on the board myself."
+    },
+    {
+      "id": "gad-sleep",
+      "characterId": "gad",
+      "text": "Did you sleep at the gate?",
+      "answer": "On a mat in the gate hut. I wake for every cart."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "nour",
+      "text": "Nour swapped the ram"
+    },
+    {
+      "id": "hamdi",
+      "text": "Hamdi let the swap happen for pay"
+    },
+    {
+      "id": "gad",
+      "text": "Gad swapped the ram"
+    },
+    {
+      "id": "saad",
+      "text": "Umm Saad staged the swap"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claims of arriving at dawn with three rams are contradicted by the gate tally and by the gatekeeper's assistant."
+    },
+    {
+      "id": "r-past",
+      "text": "He was fined for a similar trick before."
+    },
+    {
+      "id": "r-dye",
+      "text": "Dye on the fleece proves who dyed it."
+    },
+    {
+      "id": "r-rival",
+      "text": "He is the rival who loses most if she wins."
+    }
+  ],
+  "solution": {
+    "verdictId": "nour",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:nour-arrive",
+      "q:gad-dusk",
+      "e:tally"
+    ],
+    "contradictions": [
+      {
+        "id": "c-arrive",
+        "summary": "Nour says he arrived at first light and was not at the fair in the dark, but Gad saw a red-wheeled cart come in near midnight and leave before dawn.",
+        "pairs": [
+          [
+            "q:nour-arrive",
+            "q:gad-dusk"
+          ]
+        ]
+      },
+      {
+        "id": "c-count",
+        "summary": "Nour says he brought three rams and took three home, but the gate tally shows his red-wheeled cart in with three and out with four.",
+        "pairs": [
+          [
+            "q:nour-count",
+            "e:tally"
+          ]
+        ]
+      }
+    ],
+    "truth": "Nour came in by night with a covered lantern, lifted the pen gate off its pegs, led away Umm Saad's ram and left a dyed, plain-eared ram in its place so the pen would look full. His cart left with four rams and the tally shows it. Hamdi slept an hour and was not paid; Gad wrote down what he saw. Nour's old fine is a reason to look, not a proof.",
+    "missed": {
+      "q:nour-arrive": "Nour's account of when he came is what the gatekeeper's assistant and the tally contradict.",
+      "q:gad-dusk": "Gad sleeps at the gate and wakes for every cart. Ask him what he saw.",
+      "e:tally": "The gate tally records every cart and how many animals it carried.",
+      "q:nour-count": "Asking Nour how many rams he brought sets his answer against the tally."
+    }
+  },
+  "proverb": {
+    "ar": "ديل الكلب عمره ما يتعدل",
+    "en": "A dog's tail never straightens.",
+    "note": "An Egyptian proverb for a person who never changes his ways. Listed on the Arabic Wikiquote page of Egyptian proverbs (spelled 'ديل الكلب عمره ما يتعدل ، ولو علقّوا فيه قالب' there) without a gloss. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "A dog's tail never straightens, and a man once fined for passing a lamb under another name tried again with a ram. He said he arrived at dawn and that he took home three rams, while the gate tally and the gatekeeper's assistant said otherwise. His record made him a suspect. The tally made him the thief.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

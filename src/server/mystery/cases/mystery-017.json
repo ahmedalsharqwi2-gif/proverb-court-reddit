@@ -1,0 +1,240 @@
+{
+ "id": "mystery-017",
+ "title": "Six Months of Short Weight",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Pwani Kuu, a made-up coastal town with a grain yard, a toll bridge and a market",
+ "intro": "Merchant Amina signed a contract to buy two thousand pounds of grain from the grower Juma every month for six months. Each month her store weighs in a few dozen pounds short, three hundred pounds across the season, and she refuses to pay for it. Juma insists he sent every pound. The contract says the risk passes to the buyer at the yard gate, so the question is where the pounds went and who owes what. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "amina",
+   "name": "Amina",
+   "role": "The buyer",
+   "blurb": "Merchant who contracted for the grain and wants a price cut for the shortfall."
+  },
+  {
+   "id": "juma",
+   "name": "Juma",
+   "role": "The grower",
+   "blurb": "Seller of the grain. Says every load left his yard at full weight."
+  },
+  {
+   "id": "baraka",
+   "name": "Baraka",
+   "role": "The hauler",
+   "blurb": "Amina's carter of eleven years. Drives each load from the yard to her store."
+  },
+  {
+   "id": "neema",
+   "name": "Neema",
+   "role": "The store-keeper",
+   "blurb": "Weighs each delivery into Amina's store and writes it in the receiving book."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "yard-slips",
+   "title": "The yard weight slips",
+   "kind": "receipt",
+   "glance": "A bundle of six slips from the grower's yard.",
+   "detail": "Each month: two thousand pounds, weighed on the town's stamped scale in the yard, with the signature of Juma and the mark of the carter Baraka beside it. Six slips, six identical weights."
+  },
+  {
+   "id": "bridge-slips",
+   "title": "The toll bridge slips",
+   "kind": "receipt",
+   "glance": "Six small stamped slips from the toll bridge.",
+   "detail": "The toll bridge has its own public scale. Each month the loaded cart was weighed there and stamped at two thousand pounds, at five or ten minutes past nine."
+  },
+  {
+   "id": "store-book",
+   "title": "The store receiving book",
+   "kind": "register",
+   "glance": "A ruled book with weights and times in Neema's hand.",
+   "detail": "Six entries, written while the loaded cart stood on the store scale with the carter's mark beside each: 1,950; 1,940; 1,955; 1,945; 1,950 and 1,960 pounds, a total shortfall of three hundred pounds. Arrival times run from five minutes to ten o'clock to ten past ten."
+  },
+  {
+   "id": "scale-seal",
+   "title": "The store scale's inspection seal",
+   "kind": "object",
+   "glance": "A lead seal on the store scale's beam.",
+   "detail": "The inspector sealed the scale at the start of the season and found it true within one pound. The seal is unbroken, and the pattern weights beside it match those used at the yard and the bridge."
+  },
+  {
+   "id": "cart-bed",
+   "title": "Baraka's cart",
+   "kind": "object",
+   "glance": "A plain farm cart with a flat bed of boards.",
+   "detail": "Under two loose planks in the bed lies a shallow hidden trough, packed with grain husks and a few kernels. The trough's hinge is freshly oiled. The same planks are clean on top."
+  },
+  {
+   "id": "contract",
+   "title": "The contract",
+   "kind": "document",
+   "glance": "A contract in Amina's own wording, signed by both.",
+   "detail": "Two thousand pounds a month for six months, weighed on the stamped scale at the grower's yard gate. Risk passes to the buyer when the load is weighed at the gate. The buyer arranges the carting. Payment is due on the weight shown on the yard slip."
+  }
+ ],
+ "questions": [
+  {
+   "id": "amina-short",
+   "characterId": "amina",
+   "text": "What exactly is short?",
+   "answer": "Three hundred pounds across six deliveries. I pay only for what lands in my store."
+  },
+  {
+   "id": "amina-contract",
+   "characterId": "amina",
+   "text": "Who arranged the carting?",
+   "answer": "I did. Baraka is my carter of eleven years. The contract says the risk is mine from Juma's gate."
+  },
+  {
+   "id": "amina-trust",
+   "characterId": "amina",
+   "text": "How well do you trust your carter?",
+   "answer": "Eleven years. He has never given me cause, and I would not hear a word against him."
+  },
+  {
+   "id": "juma-weigh",
+   "characterId": "juma",
+   "text": "How was each load weighed at your yard?",
+   "answer": "On the town's stamped scale, in front of the carter, a slip signed by both of us. Two thousand pounds each time."
+  },
+  {
+   "id": "juma-seen",
+   "characterId": "juma",
+   "text": "Did you see anything odd with the carter at your yard?",
+   "answer": "He loads fast and drives off. Nothing else."
+  },
+  {
+   "id": "juma-terms",
+   "characterId": "juma",
+   "text": "Why does the contract weigh at your gate?",
+   "answer": "Amina wrote that clause herself. She wanted to arrange her own carting."
+  },
+  {
+   "id": "baraka-straight",
+   "characterId": "baraka",
+   "text": "How did you drive from the bridge to the store?",
+   "answer": "Straight, no stops, a quarter of an hour. I know that road in my sleep."
+  },
+  {
+   "id": "baraka-cart",
+   "characterId": "baraka",
+   "text": "What does your cart carry?",
+   "answer": "Only the sacks on the slip. The bed is plain boards, a lashing rope and my water jug."
+  },
+  {
+   "id": "baraka-bridge",
+   "characterId": "baraka",
+   "text": "Do you pass the toll bridge scale each time?",
+   "answer": "Always. They stamp the slip and I drive on."
+  },
+  {
+   "id": "neema-scale",
+   "characterId": "neema",
+   "text": "Is your scale true?",
+   "answer": "Sealed by the inspector at the start of the season. The seal is on it still."
+  },
+  {
+   "id": "neema-time",
+   "characterId": "neema",
+   "text": "When does the cart usually arrive?",
+   "answer": "Just before ten. I write the time in the book next to the weight."
+  },
+  {
+   "id": "neema-sacks",
+   "characterId": "neema",
+   "text": "Do the sacks look tampered with?",
+   "answer": "They come sewn shut. Now and then I see a fresh bit of white thread at a corner where the sewing was redone."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "juma",
+   "text": "Juma shorted each load at his yard"
+  },
+  {
+   "id": "baraka",
+   "text": "Baraka skimmed grain from each load between the bridge and the store"
+  },
+  {
+   "id": "neema",
+   "text": "Neema took grain after weighing it into the store"
+  },
+  {
+   "id": "amina",
+   "text": "Amina invented the shortfall to cut the price"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-chain",
+   "text": "Each load weighed full at the yard and again at the bridge, the sealed store scale shows the loss, and the carter's cart hides a trough and loses fifty minutes on a quarter-hour road."
+  },
+  {
+   "id": "r-risk",
+   "text": "The contract says the risk passes at the yard gate, so the grower is clear and the buyer pays."
+  },
+  {
+   "id": "r-trust",
+   "text": "Baraka has driven for eleven years without complaint, so he cannot be the one."
+  },
+  {
+   "id": "r-store",
+   "text": "The loss is only visible in the store book, so the store-keeper must be the one."
+  }
+ ],
+ "solution": {
+  "verdictId": "baraka",
+  "reasonId": "r-chain",
+  "decisive": [
+   "e:bridge-slips",
+   "e:store-book",
+   "e:cart-bed"
+  ],
+  "contradictions": [
+   {
+    "id": "c-straight",
+    "summary": "Baraka says he drove straight from the bridge to the store in a quarter of an hour, but the bridge slips are stamped at about five past nine and the store book shows arrival close to ten, nearly fifty minutes later.",
+    "pairs": [
+     [
+      "q:baraka-straight",
+      "e:store-book"
+     ]
+    ]
+   },
+   {
+    "id": "c-cart",
+    "summary": "Baraka says the cart carries only the slip's sacks and plain boards, but the bed hides a freshly oiled trough packed with grain husks and kernels.",
+    "pairs": [
+     [
+      "q:baraka-cart",
+      "e:cart-bed"
+     ]
+    ]
+   }
+  ],
+  "truth": "Each month Baraka drove the loaded cart over the toll bridge scale at full weight, then turned aside for most of an hour. He lifted the planks of his cart bed, opened a corner of a sack, slid out some grain into the hidden trough, and sewed the corner again with fresh white thread. At the store the sealed scale told the truth: fifty pounds short here, sixty there, three hundred over the season. Juma's weights were true at the gate and at the bridge. Neema's book only recorded what arrived.",
+  "missed": {
+   "e:bridge-slips": "The bridge scale weighed every load full, so the loss came after it.",
+   "e:store-book": "The store book shows the late arrival times and the short weights.",
+   "e:cart-bed": "Look at the cart bed under the loose planks.",
+   "q:baraka-straight": "Ask the carter about the road from the bridge; the store book can answer him.",
+   "q:baraka-cart": "Ask the carter what he carries; the cart can answer him.",
+   "e:scale-seal": "The store scale is sealed and true, so the book is reliable."
+  }
+ },
+ "proverb": {
+  "ar": "قطرة قطرة يتملى الواد",
+  "en": "Drop by drop the wadi fills.",
+  "note": "An Algerian Arabic folk proverb. The proverb site Elfahras lists it as a popular Algerian saying meaning that big things are built from the gathering of small ones: the wadi (valley) fills with tiny drops of water in time. The page gives no origin story and none is claimed here. The English wording is our translation.",
+  "sources": [
+   "https://elfahras.com/wisdom/qatra-qatra-yatamalla-al-wad/"
+  ]
+ },
+ "explanation": "Three hundred pounds sounds like one big theft, but it was six small ones, fifty pounds at a time, each too small to notice on its own. Nobody on the paper trail changed the weights: the yard and the bridge agree, and the store scale is sealed and true. The loss sits in the gap between the bridge and the store, and the only person alone with the load in that gap is the carter. The contract shows who bears the loss, but not who caused it."
+}

@@ -1,0 +1,99 @@
+{
+  "id": "mystery-073",
+  "title": "The Mislabeled Manuscript",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the library and the manuscripts are invented. Only the proverb is real folklore.",
+  "setting": "The House of Paper, a made-up copyists' library in an old city",
+  "intro": "The House of Paper's prized grammar treatise, in a fine old hand, is gone from its shelf. In its place stands a thin school primer wearing the treatise's parchment label. Nobody signed for the treatise. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "labib", "name": "Ustadh Labib", "role": "The chief librarian", "blurb": "Keeps the register and the keys. Found the gap and raised the alarm himself." },
+    { "id": "warqa", "name": "Warqa", "role": "The junior scribe", "blurb": "Copies labels and school texts for the House. Paid up her room rent suddenly this week." },
+    { "id": "maqdisi", "name": "Maqdisi", "role": "The senior scribe", "blurb": "Copies fine texts. Quarreled openly with the librarian over copy fees last week." },
+    { "id": "hilal", "name": "Hilal", "role": "The door porter", "blurb": "Independent witness. Tallies every bundle that passes his door, in and out." }
+  ],
+  "evidence": [
+    { "id": "label", "title": "The primer's label", "kind": "document", "glance": "A parchment label on the primer's spine, in a neat hand.",
+      "detail": "The parchment was scraped and reused: under the treatise's name, the ghost of older ink gives the primer's true name. The label itself is stolen goods." },
+    { "id": "stitch2", "title": "The primer's binding", "kind": "object", "glance": "A thin school primer, stitching at the spine.",
+      "detail": "Fresh thread through old holes: the primer was recently unbound and re-sewn, the moment its label was switched onto it." },
+    { "id": "shelf", "title": "The shelf gap", "kind": "scene", "glance": "A gap in the treatise's shelf, filled by the primer.",
+      "detail": "The dust outline in the gap is a thick volume's outline; the primer is thin. A thin volume wearing a thick volume's label stands in a thick volume's place." },
+    { "id": "receipt", "title": "The bookseller's receipt", "kind": "document", "glance": "A folded receipt in the junior scribe's copy basket.",
+      "detail": "From a market bookseller: paid for one grammar treatise, fine old hand, no provenance asked. The price matches a room rent paid up in full this week." },
+    { "id": "register", "title": "The library register", "kind": "diary", "glance": "The House's register of volumes and readers.",
+      "detail": "The treatise checked in at the first bell of that day. No reader's name signed against it after. It never legally left its shelf." },
+    { "id": "ink", "title": "The junior scribe's inkwell", "kind": "object", "glance": "An inkwell on the junior scribe's desk.",
+      "detail": "Her iron-gall mix, thinned with her lamp soot the way she likes it. The new writing on the scraped label is the same batch." }
+  ],
+  "questions": [
+    { "id": "labib-gap", "characterId": "labib", "text": "How did you find the gap?",
+      "answer": "At the evening tally, judge. I counted the shelf and the outline in the dust was wrong: too much dust for the thin thing wearing the label. I raised the alarm before the second bell." },
+    { "id": "labib-keys", "characterId": "labib", "text": "Who holds keys to the House?",
+      "answer": "Myself, judge, on this cord, day and night. The door porter has the gate key, not the library key. Every volume moves under my register." },
+    { "id": "labib-quarrel", "characterId": "labib", "text": "You quarreled with your senior scribe?",
+      "answer": "Over fees, judge, loudly and in front of the copy hall, as honest men quarrel. His hand copies our finest texts; if he wanted a volume, he could copy one, not pinch one." },
+    { "id": "warqa-shelf", "characterId": "warqa", "text": "What stood on the treatise's shelf that day?",
+      "answer": "What stands there now, judge: the primer. That shelf has held that volume since before I came. The label says what the volume is; I write labels, I should know." },
+    { "id": "warqa-out", "characterId": "warqa", "text": "What did you carry out that evening?",
+      "answer": "My own copy sheets, judge, school primers I had finished, wrapped in my cloth. A scribe's work goes home with a scribe; nothing of the House's was in my bundle." },
+    { "id": "warqa-rent", "characterId": "warqa", "text": "Your rent was paid up suddenly?",
+      "answer": "My mother sent money, judge. A scribe's wages are slow; a family's help is faster. Ask my landlady, she will show the purse." },
+    { "id": "maqdisi-quarrel", "characterId": "maqdisi", "text": "What was your quarrel with the librarian?",
+      "answer": "Fees, judge, said in daylight with the hall listening, which is how a man speaks when he plans nothing in the dark. We settled it the same week; ask him." },
+    { "id": "maqdisi-day", "characterId": "maqdisi", "text": "Where were you that day?",
+      "answer": "At the hall's long desk from first bell to last, judge, on a commission of twenty folios, watched by six copying students. My bundle going home was paper I had written, and thin." },
+    { "id": "maqdisi-treatise", "characterId": "maqdisi", "text": "What is the treatise worth?",
+      "answer": "To a reader, little, judge; to a bookseller with no questions, a month of fees. It is a heavy thing to carry for its price. One wraps it as something thinner." },
+    { "id": "hilal-gate", "characterId": "hilal", "text": "What bundles passed your door that day?",
+      "answer": "Readers in empty and out empty, judge, as always; the senior scribe out with a thin sheaf; and one bundle out thick as a fine volume, wrapped as copy sheets. I tally shapes, judge, not faces." },
+    { "id": "hilal-register", "characterId": "hilal", "text": "Do readers sign for what they consult?",
+      "answer": "Every one, judge, in the register at my elbow, or the volume does not leave the hall. That day no reader's name stood against any treatise." },
+    { "id": "hilal-primer", "characterId": "hilal", "text": "Would you know a school primer's shape?",
+      "answer": "Thin as a griddle cake, judge. What went out wrapped was three primers thick, and school sheets do not grow in the sun." }
+  ],
+  "verdicts": [
+    { "id": "v-warqa", "text": "Warqa the junior scribe switched the labels and carried the treatise out as copy sheets" },
+    { "id": "v-maqdisi", "text": "Maqdisi the senior scribe took it over his fees quarrel" },
+    { "id": "v-reader", "text": "A reader walked out with it under his cloak" },
+    { "id": "v-labib", "text": "Ustadh Labib sold it quietly and raised a false alarm" }
+  ],
+  "reasons": [
+    { "id": "r-label", "text": "The label is scraped and reused, the primer freshly re-sewn to wear it, a thick volume's gap holds a thin volume, and the bookseller's receipt sits in the junior scribe's basket beside her rent money." },
+    { "id": "r-senior", "text": "The fees quarrel is a motive on the shelf; the senior scribe had the skill to value the treatise." },
+    { "id": "r-reader", "text": "The simplest theft: a reader, a cloak, an unwatched door." },
+    { "id": "r-chief", "text": "The keeper of keys and register can move any volume and then count it missing." }
+  ],
+  "solution": {
+    "verdictId": "v-warqa",
+    "reasonId": "r-label",
+    "decisive": ["e:label", "e:receipt", "q:hilal-gate"],
+    "contradictions": [
+      { "id": "c-label", "summary": "The junior scribe says that shelf has always held that primer, but the label is scraped parchment over the primer's true name and the binding is freshly re-sewn.",
+        "pairs": [["q:warqa-shelf", "e:label"], ["q:warqa-shelf", "e:stitch2"]] },
+      { "id": "c-out", "summary": "She says she carried out only her own thin copy sheets, but the porter tallied one bundle out thick as a fine volume wrapped as copy sheets, and a bookseller's receipt for a fine-hand treatise lies in her basket.",
+        "pairs": [["q:warqa-out", "q:hilal-gate"], ["q:warqa-out", "e:receipt"]] }
+    ],
+    "truth": "The label said the treatise; the scraped parchment and the ghost beneath it say otherwise. A thin primer was unbound, re-sewn, and dressed in the treatise's name to stand in its dust, while the treatise, wearing no name at all, went out wrapped as copy sheets in the one thick bundle the porter tallied. The bookseller paid; the rent was paid; the receipt stayed in the basket. The senior scribe's quarrel was daylight noise, the readers signed for everything, and the keeper raised the alarm before anyone asked him to.",
+    "missed": {
+      "e:label": "The primer's label is scraped parchment over the primer's true name. Inspect it.",
+      "e:receipt": "A bookseller's receipt for a fine-hand treatise lies in the junior scribe's copy basket. Inspect it.",
+      "q:hilal-gate": "Ask the porter about the bundles: one went out thick as a fine volume, wrapped as copy sheets.",
+      "q:warqa-shelf": "Her the-shelf-always-held-it claim is what the scraped label answers. Ask her.",
+      "q:warqa-out": "Her only-thin-sheets claim is what the porter's tally answers. Ask her.",
+      "e:stitch2": "The primer was freshly unbound and re-sewn to carry the switched label. Inspect it."
+    }
+  },
+  "proverb": {
+    "ar": "الكتاب يقرأ من عنوانه",
+    "en": "A scroll is judged by its heading.",
+    "note": "Arabic proverb: the cover tells you what to expect inside, for people as for texts. Here the cover was the whole crime: the treatise walked out under no name, and a school primer stood guard under its label. The court read past the label; the thief counted on everyone else reading only the label.",
+    "sources": [
+      "Al-Eqtisadiah (Saudi press), article titled after the proverb: https://www.aleqt.com/2019/02/13/article_1541431.html",
+      "Al-Akhbar (Lebanese press), on the proverb's use: https://al-akhbar.com/Kalimat/217784"
+    ]
+  },
+  "explanation": "Every physical detail serves the switch: scraped label, fresh stitching, a thin volume in a thick volume's dust, a thick bundle past a counting porter, a receipt in a basket, rent paid from nowhere. The senior scribe is cleared by six watching students and a public quarrel; readers are cleared by the register; the librarian by his own alarm and his cord-worn keys."
+}

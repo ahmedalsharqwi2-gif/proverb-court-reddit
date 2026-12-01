@@ -1,0 +1,101 @@
+{
+  "id": "mystery-075",
+  "title": "The Master's Ewer",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the guild and the works are invented. Only the proverb is real folklore.",
+  "setting": "The coppersmiths' guild hall, a made-up guild in an old city",
+  "intro": "A candidate for mastership sets his masterpiece on the guild's table: a fine copper ewer. Before the masters can vote, the ewer is seized: a senior smith swears no hand in this city made it, and that the candidate bought his masterpiece instead of making it. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "aziz", "name": "Master Aziz", "role": "The guild master", "blurb": "Chairs the mastership examination. Seized the ewer and called this court." },
+    { "id": "saalim", "name": "Saalim", "role": "The candidate", "blurb": "A smith of the guild seeking his mastership. The ewer went to the table under his name." },
+    { "id": "jurjis", "name": "Jurjis", "role": "The senior smith", "blurb": "The accuser. Swore no hand in the city made the ewer; suspected of envy of a rising man." },
+    { "id": "miqdad", "name": "Miqdad", "role": "The metal merchant", "blurb": "Independent witness. Sells sheet, solder and finished wares to half the guilds." }
+  ],
+  "evidence": [
+    { "id": "seam", "title": "The ewer's seam", "kind": "object", "glance": "A fine copper ewer, its seam bright at the shoulder.",
+      "detail": "Brazed with white solder. Every furnace in this guild brazes with yellow solder; white solder is the southern towns' recipe. No furnace in this city could have closed this seam." },
+    { "id": "mark", "title": "The maker's mark", "kind": "object", "glance": "A punched mark at the ewer's foot.",
+      "detail": "The candidate's mark, punched deep, but over an older mark half-erased by hammering: the ghost of a foreign journeyman's stamp shows beneath." },
+    { "id": "sheet", "title": "The test sheet", "kind": "document", "glance": "The candidate's written answers from the examination.",
+      "detail": "The masters ask a maker about his own piece: sheet weight, anneal count, seam order. The candidate's answers are wrong on all three for this very ewer." },
+    { "id": "ledger", "title": "The metal merchant's ledger", "kind": "diary", "glance": "The merchant's ledger, open at last week's page.",
+      "detail": "One fine finished ewer, southern make, sold last week to a candidate of the smiths' guild, paid in full. The buyer's trade is written, as the custom is, not his name." },
+    { "id": "forge", "title": "The candidate's forge", "kind": "scene", "glance": "A small rented forge off the smiths' row.",
+      "detail": "Cold this season: the floor's seams swept clean of filings, the solder pot crusted with yellow solder untouched, no copper sheet on the racks. No ewer was made here this year." },
+    { "id": "piece", "title": "The accuser's own test piece", "kind": "object", "glance": "A modest bowl Jurjis made for his own mastership, years ago.",
+      "detail": "Honestly made, marks clean, yellow solder at its seams, its making described by its maker to the last hammer blow. The accuser knows what a made thing knows about itself." }
+  ],
+  "questions": [
+    { "id": "aziz-seizure", "characterId": "aziz", "text": "Why did you seize the ewer?",
+      "answer": "Because Jurjis swore to the seam before the vote, judge, and a guild that buys its masterpieces buys its masters. I stopped the vote until the court looks." },
+    { "id": "aziz-exam", "characterId": "aziz", "text": "What does the examination ask of a candidate?",
+      "answer": "A masterpiece on the table, judge, and its making on paper: sheet weight, anneal count, seam order. A man's own work answers him like his own name." },
+    { "id": "aziz-candidate", "characterId": "aziz", "text": "What do you know of the candidate's work?",
+      "answer": "Plain journeyman's work, judge, honest and slow; nothing wrong with it and nothing like that ewer in it. Men improve; seams do not change cities." },
+    { "id": "saalim-made", "characterId": "saalim", "text": "Did you make this ewer?",
+      "answer": "With these hands, judge, in my own forge, through this whole winter. A man makes one fine thing in his life and the guild calls him a buyer for it." },
+    { "id": "saalim-test", "characterId": "saalim", "text": "Your written answers failed on your own piece?",
+      "answer": "Nerves, judge. The masters stare, the pen shakes, the numbers run. In my head I know every hammer blow in that ewer as I know my children." },
+    { "id": "saalim-mark", "characterId": "saalim", "text": "Whose ghost mark lies under your punch?",
+      "answer": "Ghost, judge? The metal is old sheet, re-melted and re-rolled; old metal carries old ghosts. Every smith in the row re-rolls old sheet." },
+    { "id": "jurjis-accuse", "characterId": "jurjis", "text": "On what do you swear no city hand made it?",
+      "answer": "On the seam, judge. White solder is the southern recipe; our furnaces braze yellow and always have. I said it before the vote, in the open, where envy would have whispered after." },
+    { "id": "jurjis-envy", "characterId": "jurjis", "text": "Are you not simply envious of a rising man?",
+      "answer": "I have my mastership and my gray hair, judge; what rises past me rises past many. My own test piece sits on that table too; judge what a made thing knows about itself, then judge me." },
+    { "id": "jurjis-piece", "characterId": "jurjis", "text": "Describe making your own test piece.",
+      "answer": "Sheet of three, annealed twice, seam at the shoulder last, yellow solder, judge, and the mark punched while the foot was still warm. Ask me the same of any piece I have made." },
+    { "id": "miqdad-ledger", "characterId": "miqdad", "text": "What does your ledger say of ewers?",
+      "answer": "One fine finished ewer, southern make, sold last week, judge. The custom writes the buyer's trade, not his name: a candidate of the smiths' guild. My tongue stays out of guild wars; my ledger is in none." },
+    { "id": "miqdad-solder", "characterId": "miqdad", "text": "Who buys white solder in this city?",
+      "answer": "Nobody, judge; I do not stock it. White solder is the southern towns' recipe and southern wares carry it in from the south, soldered already." },
+    { "id": "miqdad-custom", "characterId": "miqdad", "text": "Does the candidate buy from you?",
+      "answer": "Sheet and yellow solder, judge, small honest weights, every month until this winter. This winter, judge, his sheet orders stopped, though a masterpiece eats sheet like a feast." }
+  ],
+  "verdicts": [
+    { "id": "v-saalim", "text": "Saalim bought a southern ewer, punched his mark over its maker's, and tabled it as his masterpiece" },
+    { "id": "v-jurjis", "text": "Jurjis invented the foreign-solder story out of envy" },
+    { "id": "v-miqdad", "text": "Miqdad forged the ledger line to ruin the guild's name" },
+    { "id": "v-mix", "text": "An honest mix-up: two ewers exchanged on the examination table" }
+  ],
+  "reasons": [
+    { "id": "r-solder", "text": "White southern solder no city furnace uses, a foreign maker's ghost under a fresh punch, a forge cold and swept all winter, wrong answers on the piece's own making, and a ledger line for one fine ewer sold to a guild candidate." },
+    { "id": "r-envy", "text": "A senior smith watching a young man rise has every reason to cry bought work before the vote." },
+    { "id": "r-ledger", "text": "A merchant's pen can name any buyer's trade; the ledger is the accusation dressed as paper." },
+    { "id": "r-mix", "text": "Tables and wrappings mix; an honest exchange of ewers explains everything without a crime." }
+  ],
+  "solution": {
+    "verdictId": "v-saalim",
+    "reasonId": "r-solder",
+    "decisive": ["e:seam", "e:ledger", "e:sheet"],
+    "contradictions": [
+      { "id": "c-made", "summary": "The candidate swears he made the ewer in his own forge this winter, but his forge is cold and swept of filings and the ewer's seam is brazed in white solder no city furnace uses.",
+        "pairs": [["q:saalim-made", "e:forge"], ["q:saalim-made", "e:seam"]] },
+      { "id": "c-know", "summary": "He says he knows every hammer blow in the piece, yet his written answers fail on its sheet weight, anneal count and seam order, and he cannot name the ghost mark under his own punch.",
+        "pairs": [["q:saalim-test", "e:sheet"], ["q:saalim-mark", "e:mark"]] }
+    ],
+    "truth": "A masterpiece was bought because a masterpiece could not be made. The seam is closed in the southern towns' white solder; the foot carries a foreign journeyman's half-erased ghost under a fresh deep punch; the rented forge stood cold and swept through the very winter the work was claimed; the written examination failed on the piece's own making; and the metal merchant's ledger, which writes trades and not names, sold one fine southern ewer to a candidate of the smiths' guild last week. The accuser spoke before the vote, in the open, and his own honestly-made bowl shows he knows what making knows.",
+    "missed": {
+      "e:seam": "The seam is brazed in white solder, the southern recipe no city furnace uses. Inspect it.",
+      "e:ledger": "The merchant's ledger sold one fine southern ewer to a guild candidate last week. Inspect it.",
+      "e:sheet": "The candidate's own written answers fail on his own piece's making. Inspect the test sheet.",
+      "q:saalim-made": "His own-forge claim is what the cold swept forge answers. Ask him.",
+      "q:saalim-test": "His nerves claim is what the three wrong answers answer. Ask him.",
+      "e:forge": "The rented forge stood cold and clean all winter. Inspect it.",
+      "e:mark": "A foreign journeyman's ghost lies under the fresh punch. Inspect the mark.",
+      "q:saalim-mark": "His re-rolled-sheet answer is the second leg of the knowing contradiction. Ask him."
+    }
+  },
+  "proverb": {
+    "ar": "اللي ما يعرفش يقول عدس",
+    "en": "The clueless one cries: lentils.",
+    "note": "Egyptian colloquial proverb: pressed on something they don't know, some people answer with anything at all. The candidate, pressed on his own masterpiece, answered like a man who had never made it, because he hadn't. His wrong numbers said lentils louder than his swearing said smith.",
+    "sources": [
+      "Al-Ahram, on the proverb's story: https://gate.ahram.org.eg/News/4517460.aspx",
+      "Sout Al-Umma, on its meaning: https://www.soutalomma.com/Article/737259"
+    ]
+  },
+  "explanation": "The physical record does the accusing: foreign solder, a ghost mark, a cold forge, a ledger line, and three wrong answers about the candidate's own work. The accuser is cleared by his open pre-vote timing and his honestly made bowl; the merchant by the ledger's trade-not-names custom and his physical solder stock; the mix-up theory by the deliberate punch hammered over an erased mark."
+}

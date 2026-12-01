@@ -1,0 +1,244 @@
+{
+ "id": "mystery-012",
+ "title": "The Tea Merchant's Last Will",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the river town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Plum Ferry, a made-up river town of tea warehouses and wooden docks",
+ "intro": "Old Master Lin, a tea merchant, died on the fourteenth. His spring will shared his tea garden among all three children. Then a second will turned up after the funeral, dated the twelfth, leaving the whole garden to his daughter Mei. Wei, her brother, calls it false. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "wei",
+   "name": "Wei",
+   "role": "The elder son",
+   "blurb": "Runs the tea caravans of the house. Would receive a third of the garden under the spring will."
+  },
+  {
+   "id": "mei",
+   "name": "Mei",
+   "role": "The daughter",
+   "blurb": "Keeps the tea-house accounts. Produced the second will."
+  },
+  {
+   "id": "tang",
+   "name": "Dr. Tang",
+   "role": "The physician",
+   "blurb": "Treated Master Lin through his last winter and keeps a day-book of visits."
+  },
+  {
+   "id": "shu",
+   "name": "Granny Shu",
+   "role": "The neighbor",
+   "blurb": "Witnessed the spring will and lived next door for forty years."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "will-a",
+   "title": "The spring will",
+   "kind": "letter",
+   "glance": "A sheet in a steady brush hand, witnessed twice.",
+   "detail": "Dated in the spring, signed with Master Lin's brush name and sealed. It divides the garden, the warehouse and the savings equally among Wei, Mei and their younger brother. Two neighbors signed as witnesses, one of them Granny Shu."
+  },
+  {
+   "id": "will-b",
+   "title": "The second will",
+   "kind": "letter",
+   "glance": "A sheet on red-ruled paper, dated the twelfth.",
+   "detail": "Leaves the whole tea garden to Mei. The signature is a flowing brush hand with a long final stroke, and the seal is pressed in fresh red paste. No witnesses are named. The date reads the twelfth."
+  },
+  {
+   "id": "day-book",
+   "title": "Dr. Tang's day-book",
+   "kind": "diary",
+   "glance": "A physician's visit book, soft with handling.",
+   "detail": "Entries since the winter fever show that Master Lin's right hand shook too hard to hold a brush; every note he sent was marked with his thumbprint and his seal while Dr. Tang wrote the words. The last entry before his death records the same, on the eleventh. No brush signature appears anywhere in the book after the winter."
+  },
+  {
+   "id": "stationer",
+   "title": "A stationer's slip",
+   "kind": "receipt",
+   "glance": "A small shop slip with a stamp and a pressed mark.",
+   "detail": "Hengtai Stationers: one packet of red-ruled paper from the new batch cut on the fifteenth, sold on the sixteenth to the tea-house account and signed for with the tea-house mark. The clerk notes that the old batch was cut in the autumn and had no red rulings."
+  },
+  {
+   "id": "toll-book",
+   "title": "The river gate toll book",
+   "kind": "diary",
+   "glance": "A ledger kept by the gate warden.",
+   "detail": "Lines for the fifteenth and the eighteenth: Wei's tea caravan passed out through the river gate on the fifteenth and returned on the eighteenth. No other pass in his name between those dates."
+  },
+  {
+   "id": "seal-box",
+   "title": "Master Lin's seal box",
+   "kind": "object",
+   "glance": "A lacquered box by the bedside.",
+   "detail": "The seal rests in its box and the red paste has been renewed within the month. The key hangs on a cord at the foot of the bed, in plain view of anyone who enters the room."
+  }
+ ],
+ "questions": [
+  {
+   "id": "wei-will",
+   "characterId": "wei",
+   "text": "What do you know of the two wills?",
+   "answer": "Father made his spring will in front of the neighbors. The second one appeared only after the funeral, from my sister's hand. I never heard of it while he lived."
+  },
+  {
+   "id": "wei-caravan",
+   "characterId": "wei",
+   "text": "Where were you after your father died?",
+   "answer": "On the river road with the caravan, from the fifteenth until the eighteenth. I came back for the mourning."
+  },
+  {
+   "id": "wei-hand",
+   "characterId": "wei",
+   "text": "How was your father's hand at the end?",
+   "answer": "Bad. The winter fever left it shaking. I had to hold the cup for him some days."
+  },
+  {
+   "id": "mei-will",
+   "characterId": "mei",
+   "text": "Tell me about the second will.",
+   "answer": "Father wrote it himself, with his own brush, on the evening of the twelfth. He wanted the garden to stay whole. I was in the next room and I saw him blow on the ink."
+  },
+  {
+   "id": "mei-paper",
+   "characterId": "mei",
+   "text": "Where did the paper for it come from?",
+   "answer": "Out of his own desk. There was always paper in his desk. I never bought any, I have no use for a stationer's."
+  },
+  {
+   "id": "mei-days",
+   "characterId": "mei",
+   "text": "What did you do after he died?",
+   "answer": "Mourned. Washed him, sat the vigil, received the neighbors. I did not leave the house for days."
+  },
+  {
+   "id": "tang-hand",
+   "characterId": "tang",
+   "text": "When did you last see Master Lin write with his brush?",
+   "answer": "Not since the winter. I wrote his letters at his word. He gave a thumbprint and pressed the seal himself, and even that took two tries."
+  },
+  {
+   "id": "tang-last",
+   "characterId": "tang",
+   "text": "When did he fall ill at the end?",
+   "answer": "He sank on the thirteenth and died in the small hours of the fourteenth. The last two days his mind drifted."
+  },
+  {
+   "id": "tang-fee",
+   "characterId": "tang",
+   "text": "Were you paid for your visits?",
+   "answer": "By the month, from the tea house. The accounts will show it. Nothing is owed to me."
+  },
+  {
+   "id": "shu-spring",
+   "characterId": "shu",
+   "text": "What do you remember of the spring will?",
+   "answer": "I signed it as witness. He wrote it carefully at his table and asked us to read it back to him. Equal thirds, he said, so there would be no weeping."
+  },
+  {
+   "id": "shu-seal",
+   "characterId": "shu",
+   "text": "Who could reach the seal?",
+   "answer": "The box sits by his bed. Anyone who nursed him could. The key hung on a cord at the bed's foot, we all saw it daily."
+  },
+  {
+   "id": "shu-visit",
+   "characterId": "shu",
+   "text": "Did you visit him in his last days?",
+   "answer": "Twice. He did not speak of land. He asked after the old tea bushes and slept."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "will-b-genuine",
+   "text": "The second will is genuine and Mei inherits the whole garden"
+  },
+  {
+   "id": "mei-forged",
+   "text": "Mei had the second will written after her father's death and passed it off as his"
+  },
+  {
+   "id": "wei-framed",
+   "text": "Wei forged the second will to ruin his sister's claim"
+  },
+  {
+   "id": "tang-forged",
+   "text": "Dr. Tang wrote the second will in Master Lin's name"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-hand-paper",
+   "text": "Master Lin's hand could not hold a brush, and the paper of the second will did not exist until two days after its date and was bought on Mei's own account."
+  },
+  {
+   "id": "r-late",
+   "text": "A will that appears only after the funeral is always false."
+  },
+  {
+   "id": "r-seal",
+   "text": "The seal is on the second will, so the master pressed it himself."
+  },
+  {
+   "id": "r-gain",
+   "text": "Mei gains the whole garden, so she must be the forger."
+  }
+ ],
+ "solution": {
+  "verdictId": "mei-forged",
+  "reasonId": "r-hand-paper",
+  "decisive": [
+   "e:day-book",
+   "e:stationer",
+   "q:mei-paper"
+  ],
+  "contradictions": [
+   {
+    "id": "c-hand",
+    "summary": "Mei says her father wrote the second will himself with his brush on the twelfth, but his physician's book shows his hand could not hold a brush since winter, and the will carries a flowing brush signature.",
+    "pairs": [
+     [
+      "q:mei-will",
+      "e:day-book"
+     ],
+     [
+      "q:mei-will",
+      "q:tang-hand"
+     ]
+    ]
+   },
+   {
+    "id": "c-paper",
+    "summary": "Mei says the paper came from her father's desk and that she never bought any, but the stationer's slip shows red-ruled paper from a batch cut on the fifteenth was sold on the sixteenth to the tea-house account, signed with the tea-house mark.",
+    "pairs": [
+     [
+      "q:mei-paper",
+      "e:stationer"
+     ]
+    ]
+   }
+  ],
+  "truth": "Master Lin died on the fourteenth. On the sixteenth Mei bought a packet of the new red-ruled paper on the tea-house account and copied her father's brush signature in the quiet of the mourning days. She dated the sheet the twelfth to fall before his last illness and pressed the seal that lay in plain view by the bed. Her brother was on the river road when the paper was bought and the physician gained nothing from the sheet.",
+  "missed": {
+   "e:day-book": "The physician's book shows Master Lin's right hand could not hold a brush after the winter fever.",
+   "e:stationer": "The stationer's slip dates the paper of the second will two days after the date written on it.",
+   "q:mei-paper": "Ask Mei where the paper came from; her answer can be checked against the stationer's slip.",
+   "q:mei-will": "Ask Mei how the second will was written; her answer can be checked against the physician's book.",
+   "q:tang-hand": "Dr. Tang can tell you how Master Lin signed in his last months.",
+   "e:will-b": "Look at the paper and the date of the second will."
+  }
+ },
+ "proverb": {
+  "ar": "الأقارب عقارب",
+  "en": "Relatives are scorpions.",
+  "note": "An Arabic folk saying in wide use, including in Egyptian speech. The Egyptian proverb site Etghadabih explains it as: harm from kin can be worse than a stranger's, because they are closest and know your weak points; it is said bitterly after a household quarrel or envy from a relative. The page gives no origin story and none is claimed here. The English wording is our translation.",
+  "sources": [
+   "https://etghadabih.com/amthal/aqareb"
+  ]
+ },
+ "explanation": "The people closest to Master Lin knew his house, his seal and his hand, and one of them used that knowledge against the others, as the saying warns. But the facts, not feelings, settle it: a brush signature on a sheet dated the twelfth could not be Master Lin's if his hand could not hold a brush, and paper first sold on the sixteenth cannot carry a date of the twelfth. Mei's claim that she never bought paper collapses on the stationer's slip, which is signed with her own tea-house mark. The late appearance of the will, the seal and Mei's gain are only hints; each can be true of a genuine will."
+}

@@ -1,0 +1,238 @@
+{
+  "id": "mystery-058",
+  "title": "The Empty Box on Lantern Night",
+  "setting": "The Lantern Night festival in Bab Al-Nahr, a made-up river town",
+  "intro": "On Lantern Night the festival committee's cash box was stolen from the committee hut. When it was opened, the thief found almost nothing in it. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "samira",
+      "name": "Hajja Samira",
+      "role": "The treasurer",
+      "blurb": "Counts the festival takings for the committee."
+    },
+    {
+      "id": "tarek",
+      "name": "Tarek",
+      "role": "Stage builder",
+      "blurb": "Built the festival stage and keeps his tools in the hut."
+    },
+    {
+      "id": "dalia",
+      "name": "Dalia",
+      "role": "Sweet vendor",
+      "blurb": "Sells sugared almonds beside the hut."
+    },
+    {
+      "id": "emad",
+      "name": "Emad",
+      "role": "Night watchman",
+      "blurb": "Walks the square from sundown to dawn."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "window",
+      "title": "The hut window",
+      "kind": "scene",
+      "glance": "A small window at the back of the hut.",
+      "detail": "The shutter was forced and the sill scraped. Beneath it, two square dents in the soft ground where the feet of a ladder stood."
+    },
+    {
+      "id": "bank",
+      "title": "A bank slip",
+      "kind": "receipt",
+      "glance": "A slip from the river-bank office.",
+      "detail": "Hajja Samira paid in the festival's takings at noon: 1,240 coins. The box held only 38 small coins for change."
+    },
+    {
+      "id": "toolbox",
+      "title": "The stage crew's toolbox",
+      "kind": "object",
+      "glance": "A wooden toolbox under the stage.",
+      "detail": "Among the saws and nails lies a lantern with green glass. Its wick is freshly burnt and the glass is still warm with soot. It is not the festival's lantern."
+    },
+    {
+      "id": "ladder",
+      "title": "The stage ladder",
+      "kind": "object",
+      "glance": "A long ladder with white bands.",
+      "detail": "Lying beside the stage, its feet fresh with soft earth that matches the dents under the hut window."
+    },
+    {
+      "id": "sweets",
+      "title": "Dalia's takings",
+      "kind": "letter",
+      "glance": "A tin on her stall.",
+      "detail": "Her sweets sold out by ten. She counted her coins with the neighbouring vendors, who confirm it."
+    },
+    {
+      "id": "watch",
+      "title": "The watchman's round",
+      "kind": "map",
+      "glance": "A chalk plan of his route.",
+      "detail": "His round passes the hut every hour. At midnight he stopped at the ironmonger's stall for a minute."
+    }
+  ],
+  "questions": [
+    {
+      "id": "samira-box",
+      "characterId": "samira",
+      "text": "What was in the box?",
+      "answer": "Thirty-eight coins for change. I banked the takings at noon. I tell no one when I do that, not even the committee."
+    },
+    {
+      "id": "samira-key",
+      "characterId": "samira",
+      "text": "Who has keys to the hut?",
+      "answer": "Only I. The hut was bolted, not locked, and the window shutter is old."
+    },
+    {
+      "id": "samira-who",
+      "characterId": "samira",
+      "text": "Who knew the box was empty?",
+      "answer": "Nobody but me. Everyone thought the takings were in it."
+    },
+    {
+      "id": "tarek-bed",
+      "characterId": "tarek",
+      "text": "Where were you at midnight?",
+      "answer": "In my bed by nine. I was up at dawn to take down the stage. I saw nothing and heard nothing."
+    },
+    {
+      "id": "tarek-light",
+      "characterId": "tarek",
+      "text": "What lamps do you use?",
+      "answer": "The stage's yellow lamps, like everyone on the crew. I own no lantern of my own."
+    },
+    {
+      "id": "tarek-hut",
+      "characterId": "tarek",
+      "text": "Do you go into the hut?",
+      "answer": "Only to fetch my saw, in daylight. I cannot even see the back window from the stage."
+    },
+    {
+      "id": "dalia-stall",
+      "characterId": "dalia",
+      "text": "What did you see from your stall?",
+      "answer": "Nothing. I packed up when the sweets sold out at ten and walked home along the river."
+    },
+    {
+      "id": "dalia-box",
+      "characterId": "dalia",
+      "text": "Did you know about the cash box?",
+      "answer": "Everyone knew there was a box. Nobody knew what was in it."
+    },
+    {
+      "id": "dalia-quarrel",
+      "characterId": "dalia",
+      "text": "Did you quarrel with the committee?",
+      "answer": "About my stall place, last year. It is settled."
+    },
+    {
+      "id": "emad-ladder",
+      "characterId": "emad",
+      "text": "What did you see on your round?",
+      "answer": "Near midnight, when I was coming back from the ironmonger's, I saw a long ladder with white bands leaning at the back of the hut and a green-glass lantern moving inside the window. I called out, and the light went dark."
+    },
+    {
+      "id": "emad-round",
+      "characterId": "emad",
+      "text": "Did you see who it was?",
+      "answer": "No. I was at the far end of the square, and it was dark by then."
+    },
+    {
+      "id": "emad-stop",
+      "characterId": "emad",
+      "text": "Why did you stop at the ironmonger's?",
+      "answer": "For a minute, to buy a match. I was not away long."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "tarek",
+      "text": "Tarek took the cash box"
+    },
+    {
+      "id": "dalia",
+      "text": "Dalia took the cash box"
+    },
+    {
+      "id": "emad",
+      "text": "Emad took the cash box"
+    },
+    {
+      "id": "samira",
+      "text": "Hajja Samira staged the theft"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claims of being asleep and owning no lantern are contradicted by the watchman and by what is in his toolbox."
+    },
+    {
+      "id": "r-empty",
+      "text": "The box was empty, so it was an inside job."
+    },
+    {
+      "id": "r-key",
+      "text": "They had a key to the hut."
+    },
+    {
+      "id": "r-quarrel",
+      "text": "They quarrelled with the committee."
+    }
+  ],
+  "solution": {
+    "verdictId": "tarek",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:tarek-bed",
+      "q:emad-ladder",
+      "e:toolbox"
+    ],
+    "contradictions": [
+      {
+        "id": "c-bed",
+        "summary": "Tarek says he was in bed from nine, but Emad saw the stage crew's white-banded ladder at the hut window near midnight and a green lantern inside.",
+        "pairs": [
+          [
+            "q:tarek-bed",
+            "q:emad-ladder"
+          ]
+        ]
+      },
+      {
+        "id": "c-lantern",
+        "summary": "Tarek says he owns no lantern but the festival's, yet his crew's toolbox holds a green-glass lantern with a freshly burnt wick.",
+        "pairs": [
+          [
+            "q:tarek-light",
+            "e:toolbox"
+          ]
+        ]
+      }
+    ],
+    "truth": "Tarek took the stage ladder at midnight, forced the back shutter and climbed in with his own green lantern, believing the festival takings were in the box. He left with thirty-eight small coins, because Hajja Samira had banked the real money at noon. Dalia was gone by ten, Emad was at the ironmonger's and saw the ladder on his return, and Samira had no need to steal what was hers.",
+    "missed": {
+      "q:tarek-bed": "Tarek's account of his night is what the watchman's sighting contradicts.",
+      "q:emad-ladder": "Emad walks the square at night. Ask him what he saw near midnight.",
+      "e:toolbox": "The crew's toolbox holds a lantern that does not belong to the festival.",
+      "q:tarek-light": "Asking Tarek about lamps sets his answer against his own toolbox."
+    }
+  },
+  "proverb": {
+    "ar": "خرج من المولد بلا حُمّص",
+    "en": "He left the festival without even chickpeas.",
+    "note": "An Egyptian proverb for someone who gets nothing from an event he hoped to profit from. Listed on the Arabic Wikiquote page of Egyptian proverbs without a gloss; the meaning is the standard one. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "He left the festival without even the chickpeas. The thief went through a window for money that had been banked at noon. Tarek said he was asleep and owned no lantern, while the watchman saw the crew's ladder at the window and the toolbox held a warm green lantern. The empty box points to someone who did not know the treasurer's habit, not to an inside job.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

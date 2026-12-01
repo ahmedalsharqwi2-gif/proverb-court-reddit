@@ -1,0 +1,100 @@
+{
+  "id": "mystery-071",
+  "title": "The Purse at the Fig Tree Inn",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the inn and the events are invented. Only the proverb is real folklore.",
+  "setting": "The Fig Tree Inn, a made-up travelers' inn on the road outside an old city",
+  "intro": "A silk merchant wakes at the Fig Tree Inn with his purse cut from his belt as he slept in the shared dormitory. Two nights earlier someone hooked eggs out of the inn's pantry through the window bars, and the stable boy was beaten for it. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "bishr", "name": "Master Bishr", "role": "The innkeeper", "blurb": "Keeps the Fig Tree Inn. Beat the stable boy for the missing eggs and wants the purse matter settled." },
+    { "id": "siraj", "name": "Siraj", "role": "The silk merchant", "blurb": "The victim. His purse held the silver he traveled with to buy silk." },
+    { "id": "ghanim", "name": "Ghanim", "role": "The wash-house man", "blurb": "Does the inn's laundry and errands. Sleeps in the wash-house behind the yard." },
+    { "id": "bariha", "name": "Aunt Bariha", "role": "The inn's cook", "blurb": "Independent witness. Up before everyone, knows every corner of the yard." }
+  ],
+  "evidence": [
+    { "id": "bars", "title": "The pantry window bars", "kind": "scene", "glance": "Iron bars on the pantry window, old scratches between them.",
+      "detail": "Scratches between the bars at a low pulling angle: something hooked the egg basket toward the window. The stable boy was beaten for this two nights ago." },
+    { "id": "hook", "title": "The hooked stick", "kind": "object", "glance": "A long stick with a bent nail at its end, behind the wash-house.",
+      "detail": "A reacher's tool: a bent nail lashed to a pole. On the nail, a blue silk fiber, and dried egg white in the lashing." },
+    { "id": "lattice", "title": "The dormitory lattice", "kind": "scene", "glance": "A wooden lattice above the travelers' cots.",
+      "detail": "Fresh scratches at the same low pulling angle as the pantry bars, level with the sleeping merchant's belt. The purse was hooked out through the lattice." },
+    { "id": "purse", "title": "The emptied purse", "kind": "object", "glance": "A cut purse in the ash pit behind the wash-house.",
+      "detail": "The merchant's blue silk purse, cut cleanly from its cord and emptied, thrown in the ash pit behind the wash-house." },
+    { "id": "shells", "title": "Eggshells behind the wash-house", "kind": "scene", "glance": "A scatter of eggshells by the wash-house wall.",
+      "detail": "Eggshells and hen feathers in the lee of the wash-house, from the night the pantry lost its eggs. Both meals were eaten in the same lee." },
+    { "id": "slate", "title": "The innkeeper's slate", "kind": "diary", "glance": "The inn's tally slate by the door.",
+      "detail": "The merchant's bill is paid in full, marked the evening before. The wash-house man's wages are docked twice for dice debts, marked this week." }
+  ],
+  "questions": [
+    { "id": "bishr-egg", "characterId": "bishr", "text": "Why did you beat the stable boy for the eggs?",
+      "answer": "The eggs went from the pantry and the boy sleeps nearest the yard. It looked plain, judge. It looked plain." },
+    { "id": "bishr-night", "characterId": "bishr", "text": "Who slept where, the night of the purse?",
+      "answer": "The travelers in the dormitory, the boy in the stables, the cook in her loft, the wash-house man in the wash-house. Myself above the gate." },
+    { "id": "bishr-wages", "characterId": "bishr", "text": "How stand the staff's wages?",
+      "answer": "The cook and the boy, regular. The wash-house man I have docked twice for dice; the slate shows it." },
+    { "id": "siraj-purse", "characterId": "siraj", "text": "Describe the purse and the night.",
+      "answer": "Blue silk, on my belt, the cord cut clean as I slept. My buying silver, judge, a season's work. I paid my inn bill the evening before, from the same purse, in front of the innkeeper." },
+    { "id": "siraj-dorm", "characterId": "siraj", "text": "Who shared the dormitory?",
+      "answer": "Two other travelers, both elderly, both snoring before I slept. I heard nothing more until the morning." },
+    { "id": "siraj-bill", "characterId": "siraj", "text": "Did you owe the inn anything?",
+      "answer": "Not a copper. The slate by the door shows the bill paid; the innkeeper marked it himself." },
+    { "id": "ghanim-sleep", "characterId": "ghanim", "text": "Where were you that night?",
+      "answer": "Asleep in the wash-house, judge, alone, from the evening prayer to the dawn. The dormitory lattice is above any man's reach anyway; what happened inside is the travelers' affair." },
+    { "id": "ghanim-egg", "characterId": "ghanim", "text": "What do you know of the pantry eggs?",
+      "answer": "That the boy was beaten for them, judge, and that a beating settles a pantry faster than a search does." },
+    { "id": "ghanim-dice", "characterId": "ghanim", "text": "Is it true you dice?",
+      "answer": "A man amuses himself, judge. The innkeeper docks, I pay, the slate balances." },
+    { "id": "bariha-boy", "characterId": "bariha", "text": "Where was the stable boy when the eggs went?",
+      "answer": "Currying the mare beside me in the lamplight, judge; her hoof had a stone and we worked late. I vouched it then and was answered with the strap." },
+    { "id": "bariha-yard", "characterId": "bariha", "text": "What did you find lighting your fire that morning?",
+      "answer": "Shells in the lee of the wash-house, judge, and feathers. I thought it foxes then. Foxes do not lash nails to poles." },
+    { "id": "bariha-lattice", "characterId": "bariha", "text": "Is the dormitory lattice truly out of reach?",
+      "answer": "From a man's hand, yes, judge. From a hooked pole, the purse hangs level with the lattice, easy as plucking figs." }
+  ],
+  "verdicts": [
+    { "id": "v-ghanim", "text": "Ghanim the wash-house man hooked the purse through the lattice" },
+    { "id": "v-naji", "text": "Naji the stable boy took the purse as he took the eggs" },
+    { "id": "v-traveler", "text": "One of the dormitory travelers cut the purse from inside" },
+    { "id": "v-siraj", "text": "Siraj staged the loss to dodge his inn bill" }
+  ],
+  "reasons": [
+    { "id": "r-method", "text": "The same hooked-stick trick worked the pantry bars for eggs and the lattice for the purse; the hook carries blue silk and egg white, and the emptied purse lies in the wash-house's own ash pit." },
+    { "id": "r-boy", "text": "The boy was beaten for the eggs; one hand for both thefts is the simplest account." },
+    { "id": "r-inside", "text": "The purse was cut from a sleeping man's belt; only someone in the dormitory could reach it." },
+    { "id": "r-bill", "text": "A traveler crying loss pays no bill; staging costs nothing." }
+  ],
+  "solution": {
+    "verdictId": "v-ghanim",
+    "reasonId": "r-method",
+    "decisive": ["e:hook", "e:lattice", "q:bariha-boy"],
+    "contradictions": [
+      { "id": "c-egg", "summary": "The inn settled the eggs on the stable boy because he slept nearest, but the cook kept him in lamplight at the mare's hoof, and the pantry bars show a hooked-stick pull, not a boy's hand.",
+        "pairs": [["q:bishr-egg", "q:bariha-boy"], ["q:bishr-egg", "e:bars"]] },
+      { "id": "c-lattice", "summary": "The wash-house man says the lattice is beyond reach and the dormitory is the travelers' affair, but the lattice bears fresh hooked scratches and the emptied purse lies in his own ash pit.",
+        "pairs": [["q:ghanim-sleep", "e:lattice"], ["q:ghanim-sleep", "e:purse"]] }
+    ],
+    "truth": "The dice took the wages, and the hooked stick took the rest. The same hand that worked the pantry bars for the eggs worked the dormitory lattice for the purse: one tool, one angle, one ash pit. The stable boy was in the lamplight at the mare's hoof both nights, and the strap answered for a hooked nail. The emptied purse lies where the eggshells lie, behind the wash-house.",
+    "missed": {
+      "e:hook": "The hooked stick behind the wash-house carries blue silk and egg white on the same nail. Inspect it.",
+      "e:lattice": "The dormitory lattice has fresh scratches at the pantry bars' angle. Inspect it.",
+      "q:bariha-boy": "Ask the cook where the boy was: in her lamplight, at the mare's hoof, both nights.",
+      "q:bishr-egg": "The innkeeper's egg verdict is what the cook and the bars overturn. Ask him why he beat the boy.",
+      "q:ghanim-sleep": "His out-of-reach claim is what the lattice scratches answer. Ask him about the night.",
+      "e:purse": "The emptied purse lies in the wash-house's ash pit. Inspect it.",
+      "e:bars": "The pantry bars show a hooked pull, not a hand. Inspect them."
+    }
+  },
+  "proverb": {
+    "ar": "اللي يسرق البيضة يسرق الجملة",
+    "en": "Who takes an egg will take a camel.",
+    "note": "Egyptian colloquial proverb: the hand that practices on small things graduates to big ones. The hooked stick that took an egg out of the pantry took a purse out of the dormitory, and the court reads the small theft as the rehearsal of the large.",
+    "sources": [
+      "Toratheyat (Arabic heritage network), entry on the proverb: http://toratheyat.com/t-17666.html",
+      "Wafa (Palestinian press), folk proverbs list including it: https://info.wafa.ps/pages/details/29759"
+    ]
+  },
+  "explanation": "One tool convicts: a bent nail on a pole, carrying the purse's blue silk and the pantry's egg white. The pantry bars and the dormitory lattice bear the same pulling scratches. The stable boy is cleared by the cook's lamplight alibi, the travelers by the outside-in method, and the merchant by his paid bill. The small theft and the large one are one hand at two windows."
+}

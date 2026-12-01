@@ -1,0 +1,238 @@
+{
+  "id": "mystery-055",
+  "title": "The Bitter Tea of Willow Row",
+  "setting": "Willow Row, a made-up row of market stalls and a small dispensary",
+  "intro": "Elder Wen drank his tea from the healer's dispensary and was ill for two days. He has recovered. The healer's tea jar holds more than it should. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "role": "The healer",
+      "blurb": "Keeps the dispensary. Her teas are bitter and honest."
+    },
+    {
+      "id": "kiro",
+      "name": "Kiro",
+      "role": "The herb gatherer",
+      "blurb": "Sells dried herbs to healers and market stalls."
+    },
+    {
+      "id": "sela",
+      "name": "Sela",
+      "role": "The sweet seller",
+      "blurb": "Runs a sweet stall in the market and sells a honey tonic."
+    },
+    {
+      "id": "boro",
+      "name": "Boro",
+      "role": "Elder Wen's grandson",
+      "blurb": "Runs errands for his grandfather."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "jar",
+      "title": "The tea jar",
+      "kind": "object",
+      "glance": "A clay jar with a paper tag.",
+      "detail": "Among the dried bittervine leaves are look-alike leaves of ghostmint, which Hana never stocks. Ghostmint smells sweet and minty."
+    },
+    {
+      "id": "slip",
+      "title": "A gatherer's slip",
+      "kind": "letter",
+      "glance": "A receipt in Kiro's hand.",
+      "detail": "Records one bundle of ghostmint sold on Tuesday morning \"to the sweet stall at the market, for colouring candy\"."
+    },
+    {
+      "id": "wrapper",
+      "title": "A candy wrapper",
+      "kind": "object",
+      "glance": "A twist of waxed paper.",
+      "detail": "Found by the dispensary door. Printed with a small leaf mark. The paper seller at the market prints that mark on wrapping paper for many stalls."
+    },
+    {
+      "id": "cup",
+      "title": "Elder Wen's cup",
+      "kind": "object",
+      "glance": "A cup with dried dregs.",
+      "detail": "The dregs smell faintly sweet and minty. Hana's own tea smells only of bitter bark."
+    },
+    {
+      "id": "book",
+      "title": "The dispensary book",
+      "kind": "diary",
+      "glance": "A neat daily record.",
+      "detail": "The jar was refilled on Monday from Kiro's delivery of pure bittervine, weighed in full. No other entry touches the jar."
+    },
+    {
+      "id": "door",
+      "title": "The dispensary door",
+      "kind": "scene",
+      "glance": "A wooden door propped open.",
+      "detail": "Hana leaves it open in the daytime for patients. The waiting bench sits within reach of the tea shelf."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hana-tea",
+      "characterId": "hana",
+      "text": "What is in the tea?",
+      "answer": "Bittervine and a little bark. It is sour and harsh and always has been. A good tea is a bitter one."
+    },
+    {
+      "id": "hana-jar",
+      "characterId": "hana",
+      "text": "Who can reach the jar?",
+      "answer": "Anyone on the waiting bench in the daytime. I do not lock the door while patients come."
+    },
+    {
+      "id": "hana-rival",
+      "characterId": "hana",
+      "text": "Does anyone compete with you?",
+      "answer": "Patients sometimes buy a tonic at the market instead of my tea. That is trade. I bear no one a grudge."
+    },
+    {
+      "id": "kiro-sold",
+      "characterId": "kiro",
+      "text": "What did you sell lately?",
+      "answer": "Pure bittervine to the healer on Monday. On Tuesday morning I sold one bundle of ghostmint, which I gather only for colouring candy."
+    },
+    {
+      "id": "kiro-stock",
+      "characterId": "kiro",
+      "text": "Could your bundles get mixed?",
+      "answer": "Never. Bittervine and ghostmint are tied in different cloth and I deliver them to different people."
+    },
+    {
+      "id": "kiro-wen",
+      "characterId": "kiro",
+      "text": "Do you know Elder Wen?",
+      "answer": "I know of him. I sell to many people and keep no quarrels."
+    },
+    {
+      "id": "sela-herbs",
+      "characterId": "sela",
+      "text": "Do you buy herbs?",
+      "answer": "Never. My sweets are honey and fruit only, and nothing I buy comes from a gatherer."
+    },
+    {
+      "id": "sela-bench",
+      "characterId": "sela",
+      "text": "Have you been to the dispensary?",
+      "answer": "Not once. I would not know where her jar sits."
+    },
+    {
+      "id": "sela-tonic",
+      "characterId": "sela",
+      "text": "Is your tonic popular?",
+      "answer": "Very. People say it is a kinder cure than bitter tea."
+    },
+    {
+      "id": "boro-saw",
+      "characterId": "boro",
+      "text": "What did you see at the dispensary?",
+      "answer": "On Tuesday afternoon I waited on the bench with grandfather's prescription. A woman in a honey-stained apron came in, asked for a cough drop, and stood a long while at the tea shelf with her back to me."
+    },
+    {
+      "id": "boro-wen",
+      "characterId": "boro",
+      "text": "When did your grandfather drink the tea?",
+      "answer": "Wednesday morning, from the jar the healer filled for him."
+    },
+    {
+      "id": "boro-candy",
+      "characterId": "boro",
+      "text": "Did you eat any candy?",
+      "answer": "A sweet from the market stall, on the way. I dropped the wrapper at the door."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "sela",
+      "text": "Sela, the sweet seller, spoiled the tea"
+    },
+    {
+      "id": "kiro",
+      "text": "Kiro, the gatherer, sold bad herbs on purpose"
+    },
+    {
+      "id": "boro",
+      "text": "Boro put the herb in the jar"
+    },
+    {
+      "id": "hana",
+      "text": "Hana mixed the herbs by carelessness"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "Her denials are contradicted by the gatherer's slip and by a witness at the tea shelf."
+    },
+    {
+      "id": "r-rival",
+      "text": "She competes with the healer for customers."
+    },
+    {
+      "id": "r-supplier",
+      "text": "She supplied the herb."
+    },
+    {
+      "id": "r-access",
+      "text": "The jar was within anyone's reach."
+    }
+  ],
+  "solution": {
+    "verdictId": "sela",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:slip",
+      "q:boro-saw",
+      "q:sela-herbs"
+    ],
+    "contradictions": [
+      {
+        "id": "c-herbs",
+        "summary": "Sela says she never buys herbs, but Kiro's slip records a bundle of ghostmint sold to the sweet stall on Tuesday morning.",
+        "pairs": [
+          [
+            "q:sela-herbs",
+            "e:slip"
+          ]
+        ]
+      },
+      {
+        "id": "c-bench",
+        "summary": "Sela says she has never been to the dispensary, but Boro saw a woman in a honey-stained apron standing at the tea shelf on Tuesday afternoon.",
+        "pairs": [
+          [
+            "q:sela-bench",
+            "q:boro-saw"
+          ]
+        ]
+      }
+    ],
+    "truth": "Sela bought a bundle of ghostmint on Tuesday morning, walked into the open dispensary that afternoon, and mixed the sweet leaves into Hana's jar to turn patients against bitter tea and toward her own tonic. Hana's book shows a clean refill on Monday and Kiro delivers the two herbs separately. The wrapper is a distractor, since many stalls use the same printed paper.",
+    "missed": {
+      "q:sela-herbs": "Sela's claim that she never buys herbs can be tested against the gatherer's slip.",
+      "e:slip": "Kiro's own slip records who bought the ghostmint.",
+      "q:boro-saw": "Boro sat on the bench in the afternoon. Ask him what he saw.",
+      "q:sela-bench": "Asking Sela about the dispensary sets her answer against what Boro saw."
+    }
+  },
+  "proverb": {
+    "ar": "مثل القطط ياكل وينكر",
+    "en": "Like the cats, he eats and then denies it.",
+    "note": "An Arabic proverb for someone who does a thing and then denies it. Listed on the Arabic Wikiquote page of Arabic proverbs without a gloss; the meaning is the standard one. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "Sela denied everything: she said she never buys herbs and never entered the dispensary, but Kiro's slip and Boro's sighting both contradict her. Kiro delivers honestly, Hana's book is clean, and the wrapper could come from any stall.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}
