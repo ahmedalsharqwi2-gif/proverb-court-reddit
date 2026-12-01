@@ -29,7 +29,7 @@ test('perfect investigation scores 100', () => {
   assert.ok(r.ok && r.reveal.breakdown.total === 100, JSON.stringify(r.ok && r.reveal.breakdown));
 });
 
-test('alternative valid path (ask Sabri about keys instead) also scores 100', () => {
+test('alternative valid path (ask Kwame about keys instead) also scores 100', () => {
   const s = play(['karim-home', 'umm-dawn', 'sabri-key'], ['receipt']);
   const r = deliver(C, s, { ...best, contradictions: [['q:karim-home', 'q:umm-dawn'], ['q:receipt'.replace('q:receipt', 'e:receipt'), 'q:sabri-key']] });
   assert.ok(r.ok && r.reveal.breakdown.total === 100);
@@ -80,10 +80,10 @@ test('missed leads explain what the player skipped', () => {
 });
 
 test('missed leads derive from pair structure: any completed alternative counts as found', () => {
-  const viaKarim = deliver(C, play(['karim-home', 'umm-dawn', 'karim-key'], ['receipt']), { verdictId: 'karim', reasonId: 'r-contradicted', support: [], contradictions: [] });
-  const viaSabri = deliver(C, play(['karim-home', 'umm-dawn', 'sabri-key'], ['receipt']), { verdictId: 'karim', reasonId: 'r-contradicted', support: [], contradictions: [] });
-  assert.ok(viaKarim.ok && viaSabri.ok);
-  if (viaKarim.ok && viaSabri.ok) { assert.deepEqual(viaKarim.reveal.missedLeads, []); assert.deepEqual(viaSabri.reveal.missedLeads, []); }
+  const viaKenji = deliver(C, play(['karim-home', 'umm-dawn', 'karim-key'], ['receipt']), { verdictId: 'karim', reasonId: 'r-contradicted', support: [], contradictions: [] });
+  const viaKwame = deliver(C, play(['karim-home', 'umm-dawn', 'sabri-key'], ['receipt']), { verdictId: 'karim', reasonId: 'r-contradicted', support: [], contradictions: [] });
+  assert.ok(viaKenji.ok && viaKwame.ok);
+  if (viaKenji.ok && viaKwame.ok) { assert.deepEqual(viaKenji.reveal.missedLeads, []); assert.deepEqual(viaKwame.reveal.missedLeads, []); }
   const none = deliver(C, play(['karim-home', 'umm-dawn']), { verdictId: 'karim', reasonId: 'r-contradicted', support: [], contradictions: [] });
   assert.ok(none.ok); if (none.ok) assert.ok(none.reveal.missedLeads.length >= 1);
 });
