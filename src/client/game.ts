@@ -1,4 +1,5 @@
 import './styles.css';
+import { openMystery } from './mystery';
 import { CASES } from '../shared/content';
 import { caseForDay, utcMidnight, DAY_MS } from '../shared/rotation';
 import type {
@@ -23,6 +24,7 @@ const REASONING_LABELS: Record<Reasoning, string> = {
 
 type Stage = 'open' | 'case' | 'evidence' | 'pick' | 'reason' | 'verdict';
 type State = {
+  mystery?: boolean;
   stage: Stage;
   seen: Set<number>;
   celebrating: boolean;
@@ -534,7 +536,9 @@ function renderFooter(): void {
   const f = el('div', 'foot');
   const arch = el('button', 'ghost', 'Previous cases');
   arch.addEventListener('click', () => { st.view = 'archive'; render(); });
-  f.append(arch);
+  const mys = el('button', 'cta mys-btn', 'Court of Mysteries: new case');
+  mys.addEventListener('click', launchMystery);
+  f.append(mys, arch);
   root.append(f);
 }
 
@@ -588,7 +592,14 @@ function renderReveal(rv: Extract<RevealResponse, { status: 'ok' }>): void {
   root.append(back);
 }
 
+function launchMystery(): void {
+  st.mystery = true;
+  root.innerHTML = '';
+  void openMystery({ el, ico, judge, root, onExit: () => { st.mystery = false; render(); } });
+}
+
 function render(): void {
+  if (st.mystery) return;
   root.innerHTML = '';
   if (st.error) {
     root.append(topBar('archive'));
@@ -626,6 +637,7 @@ async function boot(): Promise<void> {
   const want = PARAMS.get('stage') as Stage | null;
   if (want && STAGES.includes(want) && !res.answered) { st.stage = want; if (PARAMS.has('pick')) st.selected = PARAMS.get('pick'); }
   render();
+  if (PARAMS.has('mystery')) launchMystery();
   if (MOCK && PARAMS.has('slam')) void celebrate(PARAMS.get('slam') === 'win');
 }
 

@@ -1,0 +1,77 @@
+/** Public (client-safe) types for the Court of Mysteries investigation mode.
+ *  The hidden solution lives only in src/server/mystery and is never bundled for the client. */
+export type Ref = string; // 'q:<questionId>' testimony or 'e:<evidenceId>' evidence detail
+
+export type PublicCharacter = { id: string; name: string; role: string; blurb: string };
+export type PublicEvidence = { id: string; title: string; kind: string; glance: string };
+export type PublicQuestion = { id: string; characterId: string; text: string };
+export type PublicChoice = { id: string; text: string };
+
+export type PublicMystery = {
+  id: string;
+  title: string;
+  subtitle: string;
+  fiction: string;
+  setting: string;
+  intro: string;
+  questionBudget: number;
+  maxSupport: number;
+  maxContradictions: number;
+  characters: PublicCharacter[];
+  evidence: PublicEvidence[];
+  questions: PublicQuestion[];
+  verdicts: PublicChoice[];
+  reasons: PublicChoice[];
+};
+
+export type NotebookEntry = { ref: Ref; label: string; text: string; who: string };
+
+export type MysterySession = {
+  caseId: string;
+  asked: string[];
+  inspected: string[];
+  done: boolean;
+  questionsLeft: number;
+  notebook: NotebookEntry[];
+};
+
+export type ScoreBreakdown = {
+  verdict: number; verdictMax: number; verdictNote: string;
+  reasoning: number; reasoningMax: number;
+  reasonPoints: number; contradictionPoints: number;
+  evidence: number; evidenceMax: number;
+  total: number;
+  contradictionsFound: number; contradictionsTotal: number;
+  decisiveFound: number; decisiveTotal: number;
+  xp: number;
+};
+
+export type MysteryReveal = {
+  breakdown: ScoreBreakdown;
+  verdictCorrect: boolean;
+  correctVerdict: PublicChoice;
+  correctReason: PublicChoice;
+  truth: string;
+  proverb: { ar: string; en: string; note: string; sources: string[] };
+  explanation: string;
+  missedLeads: string[];
+  genuineContradictions: string[];
+  /** Real counts from players who finished this case. Popularity is not correctness. */
+  community?: { total: number; distribution: Record<string, number>; top: Array<{ user: string; score: number }> };
+};
+
+export type MysteryApi =
+  | { status: 'ok'; mystery: PublicMystery; session: MysterySession; reveal?: MysteryReveal }
+  | { status: 'error'; message: string };
+export type AskApi =
+  | { status: 'ok'; session: MysterySession; entry: NotebookEntry }
+  | { status: 'error'; message: string };
+export type VerdictRequest = {
+  verdictId: string;
+  reasonId: string;
+  support: Ref[];
+  contradictions: Array<[Ref, Ref]>;
+};
+export type VerdictApi =
+  | { status: 'ok'; session: MysterySession; reveal: MysteryReveal }
+  | { status: 'error'; message: string };
