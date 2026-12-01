@@ -1,0 +1,251 @@
+{
+  "id": "mystery-048",
+  "title": "The Loudest Oath in the Crowd",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The fair and its people are invented. Only the proverb is real folklore.",
+  "setting": "Saha al-Fanus, an invented square where the shadow-play of Karagoz draws a packed crowd every night of the spring fair",
+  "intro": "Three purses were cut in the crowd at tonight's shadow-play, all during the big laugh, when a thousand heads tipped back at once. The crowd caught the beggar boy Ammar with a cut purse a strings' length from his bare feet, and he has been swearing his innocence ever since, louder than the play. The showman, the tea-seller and a robbed merchant each saw a different crowd. You may ask six questions in all. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "ammar",
+      "name": "Ammar",
+      "role": "The beggar boy",
+      "blurb": "Found beside a cut purse. Swears by everything holy that he touched nothing, and swears it very loudly."
+    },
+    {
+      "id": "shallal",
+      "name": "Shallal",
+      "role": "The shadow-play showman",
+      "blurb": "Works the Karagoz screen. Sees the whole crowd from behind the lamp, silhouettes and hands."
+    },
+    {
+      "id": "madbuli",
+      "name": "Madbuli",
+      "role": "The tea-seller",
+      "blurb": "Carries his brass tray through the crowd every night. Everyone's friend at the big laugh, when nobody watches their hip."
+    },
+    {
+      "id": "hajtawfiq",
+      "name": "Haj Tawfiq",
+      "role": "The robbed merchant",
+      "blurb": "Lost the heaviest purse of the three. Stood at the crowd's edge and watched faces, not the play."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cutpurses",
+      "title": "The three cut purses",
+      "kind": "object",
+      "glance": "Three leather purses, straps sliced.",
+      "detail": "All three straps cut with the same short upward stroke, right-handed, from behind and below: a small blade worked low, near the hip, while heads were tipped back laughing."
+    },
+    {
+      "id": "plantedpurse",
+      "title": "The purse found by Ammar",
+      "kind": "object",
+      "glance": "The purse the crowd found nearest the boy.",
+      "detail": "Dropped, not hidden: its coins are gone but its cut is fresh, and it fell on clean ground beside the boy's bare feet, thrown there as the shout went up."
+    },
+    {
+      "id": "teatray",
+      "title": "The tea tray's false edge",
+      "kind": "object",
+      "glance": "Madbuli's brass tray with its glass rack.",
+      "detail": "The rack's rear edge hides a flat pocket lined with felt, sized for coins and small leather, worked into the tray by a tinsmith, not born in it. The tray passes a hundred hips a night and nobody looks at tea."
+    },
+    {
+      "id": "lemonblade",
+      "title": "The lemon knife",
+      "kind": "object",
+      "glance": "A small folding knife among Madbuli's lemons.",
+      "detail": "A short right-handed blade for cutting lemons, its edge nicked fresh by leather thread. It sits in the lemon box that hangs at Madbuli's hip, exactly the height of the three cuts."
+    },
+    {
+      "id": "coinhoard",
+      "title": "Coins in the tea urn",
+      "kind": "object",
+      "glance": "The big tea urn on Madbuli's stand.",
+      "detail": "Tied in a rag inside the urn's hollow charcoal foot: coins from three purses, still mixed with a merchant's two dinars sealed with wax, which Haj Tawfiq marked for the caravan master."
+    },
+    {
+      "id": "laughcards",
+      "title": "The showman's laugh list",
+      "kind": "document",
+      "glance": "Shallal's prompt cards for the play.",
+      "detail": "The big laugh lands at the same three beats every night, each a full count of ten. Whoever worked the crowd knew the beats: all three cuts happened inside them."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ammar-oath",
+      "characterId": "ammar",
+      "text": "Did you cut those purses, boy?",
+      "answer": "By the Prophet and the saints and my mother's grave, no! I beg with my hand open, everybody sees my hand! A purse fell out of the air and now I am the thief of the whole fair!"
+    },
+    {
+      "id": "ammar-shout",
+      "characterId": "ammar",
+      "text": "Who shouted 'thief' first?",
+      "answer": "The tea-seller, behind me, close, his tray still warm against my shoulder. Then the purse was at my feet and a hundred hands were on me. He shouted before I even saw it fall."
+    },
+    {
+      "id": "ammar-night",
+      "characterId": "ammar",
+      "text": "Where were you during the play?",
+      "answer": "By the tea stand where the lamp is kind, begging the merchants as they laugh. Madbuli kept passing me all night, tray low, and I thought he only hated beggars near his customers."
+    },
+    {
+      "id": "shallal-crowd",
+      "characterId": "shallal",
+      "text": "What did you see from behind the screen?",
+      "answer": "Silhouettes and hands. During the big laugh every head goes back, and that is when a low hand can work. I saw the tea tray weave close behind the laughing men, three times, always at the beats."
+    },
+    {
+      "id": "shallal-beats",
+      "characterId": "shallal",
+      "text": "Do the laughs come at fixed moments?",
+      "answer": "Same three beats every night, a count of ten each. My living depends on it. Anyone who works the square two nights knows them better than his prayers, and the tea-seller works every night I do."
+    },
+    {
+      "id": "shallal-boy",
+      "characterId": "shallal",
+      "text": "Why would the beggar boy be blamed?",
+      "answer": "Because the crowd believes its eyes, and its eyes were full of a boy beside a purse. Whoever threw it knew the crowd would rather catch a beggar than think."
+    },
+    {
+      "id": "madbuli-rounds",
+      "characterId": "madbuli",
+      "text": "Where did your tray go during the play?",
+      "answer": "Where the thirsty are, forward always; a tray does not circle. I pass each man once and the night is gone. If someone saw my tray twice, he was drinking more than tea."
+    },
+    {
+      "id": "madbuli-tray",
+      "characterId": "madbuli",
+      "text": "Tell the court about your tray and its rack.",
+      "answer": "Brass, from my father, and honest. The rack holds glasses. If there is some pocket in it, a tinsmith could say better than me where it came from; I sell tea, not furniture."
+    },
+    {
+      "id": "madbuli-urn",
+      "characterId": "madbuli",
+      "text": "Who tends the tea urn?",
+      "answer": "The urn is mine alone, the foot hollow for charcoal. Nobody opens it but me, nobody, not even to clean. Coins in my urn? Then the whole fair has gone mad tonight, and I want a lawyer and a doctor both."
+    },
+    {
+      "id": "hajtawfiq-loss",
+      "characterId": "hajtawfiq",
+      "text": "How was your purse taken?",
+      "answer": "Cut from behind at the second big laugh, with my head back like a fool. I felt nothing. Two dinars in it were wax-sealed, marked for the caravan master, and those coins cannot be spent without shame."
+    },
+    {
+      "id": "hajtawfiq-watch",
+      "characterId": "hajtawfiq",
+      "text": "You watched faces all night. What did you see?",
+      "answer": "The tea-seller's path was strange: he passed the same laughing men again and again, and always hip-first, tray low. Tea finds the thirsty once; his tray went in circles."
+    },
+    {
+      "id": "hajtawfiq-shout",
+      "characterId": "hajtawfiq",
+      "text": "Tell the court about the shout of 'thief'.",
+      "answer": "It rose before the purse touched ground, from a man already pointing, with a voice trained to carry over a crowd. A true shout follows the eye; this one led it. I marked that even while my own pocket bled."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "ammar",
+      "text": "Ammar cut the purses and the purse at his feet is his own dropped work"
+    },
+    {
+      "id": "madbuli",
+      "text": "Madbuli cut the purses at the laugh beats, hid the coins in his urn, and threw the last purse at the boy with the first shout"
+    },
+    {
+      "id": "shallal",
+      "text": "Shallal timed the thefts to his own show; the laugh beats were his accomplice"
+    },
+    {
+      "id": "hajtawfiq",
+      "text": "Haj Tawfiq staged his own robbery to hide his debts and blamed the crowd"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "Madbuli's account is contradicted by his own urn and his own path: he says nobody opens the urn but him, yet three purses' coins sit in its foot with a merchant's wax-sealed dinars; he says a tray does not circle, yet two watchers marked his tray circling the laughing men at exactly the three beats."
+    },
+    {
+      "id": "r-tools",
+      "text": "The tools accuse: one blade for three identical low cuts hanging at his hip, a felt pocket in his tray, and a hollow urn foot that answers to his hand alone."
+    },
+    {
+      "id": "r-boy",
+      "text": "The purse was at the beggar's feet and the crowd saw what it saw; a caught boy needs no deeper story."
+    },
+    {
+      "id": "r-showman",
+      "text": "Only the showman knew the beats; the man who owns the clock owns the hour."
+    }
+  ],
+  "solution": {
+    "verdictId": "madbuli",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:coinhoard",
+      "e:cutpurses",
+      "q:shallal-crowd"
+    ],
+    "contradictions": [
+      {
+        "id": "c-shout",
+        "summary": "The crowd's story says the boy was caught with the purse, but the merchant heard the shout rise before the purse touched ground, and the boy names the tea-seller's voice behind him: the shout led the eye instead of following it.",
+        "pairs": [
+          [
+            "q:hajtawfiq-shout",
+            "e:plantedpurse"
+          ],
+          [
+            "q:ammar-shout",
+            "q:hajtawfiq-shout"
+          ]
+        ]
+      },
+      {
+        "id": "c-circles",
+        "summary": "Madbuli says a tray does not circle and he passes each man once, but the showman watched his tray weave behind the laughing men at the three beats, the merchant marked the circular hip-first path, and the wax-sealed coins sit in the urn only he may open.",
+        "pairs": [
+          [
+            "q:madbuli-rounds",
+            "q:shallal-crowd"
+          ],
+          [
+            "q:madbuli-urn",
+            "e:coinhoard"
+          ]
+        ]
+      }
+    ],
+    "truth": "Madbuli the tea-seller knew the show's three laugh beats as well as the showman did; he worked the same nights for years. Each night of the fair he circled hip-first through the tipped-back crowd, cut low with the lemon blade, and slipped the coins through the tray's felt pocket into the urn's hollow foot, the one place nobody touches but him. When the crowd stirred, he threw the last emptied purse at the beggar boy's feet and raised the shout himself, before it landed, giving the crowd a thief it was built to believe. The identical cuts, the wax-sealed dinars in his own urn and the early shout cut through the loudest voice in the square. Asked to swear, the thief had already shouted his rescue: a beggar boy.",
+    "missed": {
+      "e:coinhoard": "The wax-sealed dinars in the urn's hollow foot tie the stand to all three thefts; only one hand opens that urn, and marked coins cannot be argued with.",
+      "e:cutpurses": "Three identical low right-handed cuts name one blade and one method, worked from behind during the laughs.",
+      "q:shallal-crowd": "From behind the lamp, the showman saw the tea tray at the laughing men's backs at all three beats.",
+      "q:hajtawfiq-shout": "A shout that rises before the purse lands is a planted shout, and it points away from the boy.",
+      "q:ammar-shout": "The boy names the tea-seller's voice behind him: the accuser stood where the thrower stood.",
+      "e:plantedpurse": "Dropped, emptied and fresh-cut on clean ground: a thrown decoy, not a dropped theft.",
+      "q:madbuli-rounds": "His forward-always claim fails against two watchers who marked the tray's circling, hip-first path.",
+      "q:madbuli-urn": "His nobody-but-me account is the lock on his own cell: the marked coins sat where only his hand reaches."
+    }
+  },
+  "proverb": {
+    "ar": "قالوا للحرامي احلف قال جالك الفرج",
+    "en": "They told the thief: swear. He said: here comes the rescue.",
+    "note": "A much-quoted Egyptian folk proverb about the guilty man's loud oath counting as his deliverance. Madbuli's shout of 'thief' at the beggar boy was the rescue, raised before the purse even landed.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+      "https://wodoh.net/%d9%82%d8%a7%d9%84%d9%88%d8%a7-%d9%84%d9%84%d8%ad%d8%b1%d8%a7%d9%85%d9%8a-%d8%a7%d8%ad%d9%84%d9%81-%d9%82%d8%a7%d9%84-%d8%ac%d8%a7%d9%84%d9%83-%d8%a7%d9%84%d9%81%d8%b1%d8%ac/"
+    ]
+  },
+  "explanation": "The early shout and the thrown purse clear the boy; the identical low cuts, the felt pocket, the circling tray and the wax-sealed coins in an urn only Madbuli opens catch the tea-seller. In this crowd, the loudest oath belonged to the man who threw the purse."
+}
