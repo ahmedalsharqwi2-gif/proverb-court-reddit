@@ -4,6 +4,8 @@ import { createServer, getServerPort } from '@devvit/web/server';
 import { api } from './routes/api';
 import { mystery } from './routes/mystery';
 import { personal } from './routes/personal';
+import survival from './routes/survival';
+import { duel } from './routes/duel';
 import { forms } from './routes/forms';
 import { menu } from './routes/menu';
 import { triggers } from './routes/triggers';
@@ -19,6 +21,8 @@ internal.route('/scheduler', scheduler);
 
 app.route('/api/mystery', mystery);
 app.route('/api/personal', personal);
+app.route('/api/survival', survival);
+app.route('/api/duel', duel);
 app.route('/api', api);
 app.route('/internal', internal);
 

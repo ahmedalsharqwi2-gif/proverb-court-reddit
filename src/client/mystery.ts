@@ -3,6 +3,8 @@ import { ACHIEVEMENTS } from '../shared/progress';
 import { hootImg, portraitImg, portraitsFor, propImg } from './art';
 void 0;
 import { openShareCard } from './share';
+import { openSurvival } from './survival';
+import { openDuel } from './duel';
 import { play, setMuted, isMuted, setAmbient, ambientOn, unlock } from './audio';
 import type {
   AskApi, HubApi, MysteryApi, MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, VerdictApi,
@@ -337,6 +339,8 @@ export async function openHub(h: H): Promise<void> {
   wk.append(el('p', 'muted', res.weekly.total < 5 ? `Only ${res.weekly.total} verdict${res.weekly.total === 1 ? '' : 's'} delivered this week, so this board is tiny and not a trend.` : `${res.weekly.total} verdicts delivered this week.`));
   res.weekly.top.forEach((x, i) => wk.append(el('div', 'lb', `${i + 1}. u/${x.user}  ${x.score} points`))); root.append(wk);
   const me = el('section', 'mys-card'); me.append(el('h3', null, 'Your Adventure'), el('p', 'muted', 'Cases picked for you, in your own order. Practice mode, not ranked.')); const meGo = el('button', 'cta', 'Start your adventure'); meGo.addEventListener('click', () => { unlock(); void openPersonal(h, back); }); me.append(meGo); root.append(me);
+  const sv = el('section', 'mys-card'); sv.append(el('h3', null, 'Survival'), el('p', 'muted', 'One life. Correct verdicts in a row until the first miss. Not ranked.')); const svGo = el('button', 'cta', 'Start a survival run'); svGo.addEventListener('click', () => { unlock(); void openSurvival(h, back); }); sv.append(svGo); root.append(sv);
+  const du = el('section', 'mys-card'); du.append(el('h3', null, 'Duel'), el('p', 'muted', 'Same case, same question budget, one other real player. Higher server score wins.')); const duGo = el('button', 'cta', 'Open the duel hall'); duGo.addEventListener('click', () => { unlock(); void openDuel(h, back); }); du.append(duGo); root.append(du);
   const snd = el('section', 'mys-card'); const amb = el('button', 'row-btn'); const paintA = () => { amb.replaceChildren(el('span', null, 'Courtroom ambience (quiet loop)'), el('b', null, ambientOn() ? 'On' : 'Off')); };
   paintA(); amb.addEventListener('click', () => { unlock(); setAmbient(!ambientOn()); paintA(); }); snd.append(amb); root.append(snd);
 }

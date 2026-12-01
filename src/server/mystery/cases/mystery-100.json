@@ -1,0 +1,240 @@
+{
+ "id": "mystery-100",
+ "title": "The Spiked Syrup at the Honey Fair",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the fair and the events are invented. Only the proverb is real folklore.",
+ "setting": "Dar Asal, a made-up town whose yearly Honey Fair crowns the best honey cake, judged by a panel in a tent behind the stalls",
+ "intro": "At the Honey Fair of Dar Asal, five judges were carried out of the judging tent at about ten past three, doubled over with violent cramps. The rose syrup jug on the judges' table had been spiked with a strong laxative herb. Nobody was badly hurt, but the fair is ruined and the committee wants the culprit. Four people are in the frame. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "gamila",
+   "name": "Gamila",
+   "role": "The honey-cake baker",
+   "blurb": "Her stall is the favourite to win. She entered cakes in the judging."
+  },
+  {
+   "id": "sherif",
+   "name": "Sherif",
+   "role": "The rival baker",
+   "blurb": "Runs the stall at the end of the row and has lost to Gamila twice."
+  },
+  {
+   "id": "dina",
+   "name": "Dina",
+   "role": "The judges' steward",
+   "blurb": "Dresses the plates with syrup and serves the panel."
+  },
+  {
+   "id": "yehia",
+   "name": "Yehia",
+   "role": "The town chemist",
+   "blurb": "Sells herbs and powders from a shop on the square."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "aid-log",
+   "title": "The first-aid tent log",
+   "kind": "register",
+   "glance": "The log of the fair's first-aid tent.",
+   "detail": "A baker from the end of the row came in at ten to one with sharp cramps and an urgent need for the washroom, and was given charcoal and water. At ten past three the five judges and the steward arrived with the same complaint. The log gives the stall number of each visitor."
+  },
+  {
+   "id": "chemist",
+   "title": "The chemist's sales book",
+   "kind": "register",
+   "glance": "A page of the chemist's sales book from the evening before the fair.",
+   "detail": "At five on Friday evening, a strong purgative herb in a large measure was sold to a customer who signed with the licence number of stall seven, the honey-cake stall at the end of the row. The chemist writes that the customer wore a flour-dusted apron and paid in cash."
+  },
+  {
+   "id": "plan",
+   "title": "The fair stall plan",
+   "kind": "document",
+   "glance": "The committee's plan of the stalls.",
+   "detail": "Stall three: Gamila. Stall seven, at the end of the row: Sherif. The judges' tent stands behind stall seven. The committee notes that the syrup jug was set on the judges' table at noon and left uncovered while the panel was at lunch."
+  },
+  {
+   "id": "rota",
+   "title": "The steward's rota",
+   "kind": "register",
+   "glance": "The steward's sign-in sheet for the judges' tent.",
+   "detail": "Dina signed in at half past two, an hour after the syrup was set out, and left the jug untouched except to pour. She dressed the first plates at three and was taken ill with the judges at ten past three."
+  },
+  {
+   "id": "gate",
+   "title": "Gamila's gate pass",
+   "kind": "receipt",
+   "glance": "A stamped fair gate pass.",
+   "detail": "Gamila entered the fair at a quarter to three, having spent the morning and noon at her sister's wedding in the next village, with the groom's family signing the visitors' book."
+  },
+  {
+   "id": "seal",
+   "title": "The chemist's shop shutter log",
+   "kind": "register",
+   "glance": "The guild's shutter log for the square.",
+   "detail": "The chemist's shop was sealed by the guild inspector on Saturday morning for the whole fair day as a stock check, and re-opened by the inspector at six that evening. Yehia signed both times."
+  }
+ ],
+ "questions": [
+  {
+   "id": "sherif-well",
+   "characterId": "sherif",
+   "text": "How were you feeling during the fair?",
+   "answer": "Fine all day. Never so much as a stomach ache. I was too busy selling to be ill."
+  },
+  {
+   "id": "sherif-senna",
+   "characterId": "sherif",
+   "text": "Have you bought any herbs from the chemist lately?",
+   "answer": "Never. I do not even know where his shop is. What would I need from there?"
+  },
+  {
+   "id": "sherif-rival",
+   "characterId": "sherif",
+   "text": "Do you mind losing to Gamila?",
+   "answer": "I have lost twice. It does not trouble me. My cakes sell well enough."
+  },
+  {
+   "id": "gamila-where",
+   "characterId": "gamila",
+   "text": "Where were you before the fair?",
+   "answer": "At my sister's wedding in the next village until the afternoon. I arrived at a quarter to three."
+  },
+  {
+   "id": "gamila-plate",
+   "characterId": "gamila",
+   "text": "Was your plate dressed with the syrup?",
+   "answer": "Yes, like every plate, by the steward. I did not go near the tent."
+  },
+  {
+   "id": "gamila-rival",
+   "characterId": "gamila",
+   "text": "Why would anyone want to ruin the fair?",
+   "answer": "I cannot say. I only wanted my cakes judged."
+  },
+  {
+   "id": "dina-when",
+   "characterId": "dina",
+   "text": "When did you start work?",
+   "answer": "At half past two. The syrup was already set out on the table."
+  },
+  {
+   "id": "dina-ill",
+   "characterId": "dina",
+   "text": "What happened to you?",
+   "answer": "I was ill with the judges at ten past three. I had poured from the same jug."
+  },
+  {
+   "id": "dina-jug",
+   "characterId": "dina",
+   "text": "Who could reach the jug before you?",
+   "answer": "The tent was open at the back from noon. Anyone in the stall row could walk in."
+  },
+  {
+   "id": "yehia-sale",
+   "characterId": "yehia",
+   "text": "Did you sell any strong purgative herb lately?",
+   "answer": "On Friday evening, a large measure, to a baker who signed for a stall."
+  },
+  {
+   "id": "yehia-fair",
+   "characterId": "yehia",
+   "text": "Where were you on fair day?",
+   "answer": "In my shop, which the guild sealed for a stock check. I could not sell a thing."
+  },
+  {
+   "id": "yehia-buyer",
+   "characterId": "yehia",
+   "text": "How did the buyer pay?",
+   "answer": "In cash, with a flour-dusted apron. A baker, I thought."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "sherif",
+   "text": "Sherif spiked the judges' syrup jug"
+  },
+  {
+   "id": "gamila",
+   "text": "Gamila spiked the jug so her cakes would be judged last"
+  },
+  {
+   "id": "dina",
+   "text": "Dina spiked the jug while dressing the plates"
+  },
+  {
+   "id": "yehia",
+   "text": "Yehia spiked the jug to sell cures"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-aid",
+   "text": "The end-stall baker fell ill at ten to one, before any judging began, and a large measure of the herb was bought on Friday under the licence of stall seven, though he claimed he was well all day and never used the chemist."
+  },
+  {
+   "id": "r-fav",
+   "text": "The favourite to win has the most at stake, so she did it."
+  },
+  {
+   "id": "r-steward",
+   "text": "The steward poured the syrup and handled the plates, so she did it."
+  },
+  {
+   "id": "r-chem",
+   "text": "The chemist sold the herb, so he must have used it."
+  }
+ ],
+ "solution": {
+  "verdictId": "sherif",
+  "reasonId": "r-aid",
+  "decisive": [
+   "e:aid-log",
+   "e:chemist",
+   "q:sherif-well"
+  ],
+  "contradictions": [
+   {
+    "id": "c-well",
+    "summary": "Sherif says he was fine all day, but the first-aid log has a baker from the end of the row in at ten to one with sharp cramps, hours before the judges fell ill.",
+    "pairs": [
+     [
+      "q:sherif-well",
+      "e:aid-log"
+     ]
+    ]
+   },
+   {
+    "id": "c-buy",
+    "summary": "Sherif says he never bought anything from the chemist, but a large measure of the strong herb was sold on Friday evening, signed with the licence of stall seven, which is his stall.",
+    "pairs": [
+     [
+      "q:sherif-senna",
+      "e:chemist"
+     ]
+    ]
+   }
+  ],
+  "truth": "Sherif had lost to Gamila twice and meant to spoil this year's judging. On Friday he bought a large measure of the purgative herb on his stall's licence, and at noon, with the judges at lunch, he walked in the open back of the tent and stirred it into the rose syrup. He could not leave it alone: he tried a spoon of the syrup to check it had no smell, and by ten to one he was in the first-aid tent. At ten past three the judges and the steward fell ill from the same jug. Gamila was at a wedding until a quarter to three, Dina arrived at half past two and was ill herself, and the chemist's shop was sealed by the guild all day.",
+  "missed": {
+   "e:aid-log": "A baker from the end of the row was in the first-aid tent at ten to one.",
+   "e:chemist": "A large measure of the herb was bought on Friday with the licence of stall seven.",
+   "q:sherif-well": "Ask the rival baker how he felt; the first-aid log can answer him.",
+   "q:sherif-senna": "Ask him about the chemist; the sales book can answer him.",
+   "e:plan": "Stall seven is Sherif's and stands right beside the judges' tent."
+  }
+ },
+ "proverb": {
+  "ar": "طباخ السم بيدوقه",
+  "en": "The one who brews the venom gets a sip of it.",
+  "note": "An Egyptian Arabic folk proverb. Masrawy (1 Apr 2024) quotes a researcher of folk literature, Dr Adel Salem, who says it is used to show that whoever digs a pit for his brother must fall into it, and it also retells a story of its origin (a sultan and scheming princes), which is the researcher's account and is not used or verified here. The Arabic Comprehensive Dictionary (arabicterminology.com) lists a close colloquial variant, 'طباخ السم لا بد يدوقه', glossing it as the preparer of the venom who must sample some of it, said of those who work to harm others and end up harmed. The wording differs slightly between the two sources.",
+  "sources": [
+   "https://www.masrawy.com/howa_w_hya/relationship/details/2024/4/1/2561540/%D9%84%D9%86-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AB%D9%84-%D8%B7%D8%A8%D8%A7%D8%AE-%D8%A7%D9%84%D8%B3%D9%85-%D8%A8%D9%8A%D8%AF%D9%88%D9%82%D9%87-",
+   "https://www.arabicterminology.com/content/%D8%B7%D9%8E%D8%A8%D9%91%D9%8E%D8%A7%D8%AE%D9%90-%D8%A7%D9%84%D8%B3%D9%91%D9%90%D9%85-%D9%84%D9%8E%D8%A7-%D8%A8%D9%8F%D8%AF%D9%91%D9%90-%D9%8A%D9%92%D8%AF%D9%8F%D9%88%D9%82%D9%8F%D9%87%D9%92"
+  ]
+ },
+ "explanation": "The one who prepared the trouble was the first to suffer from it. Sherif's body gave him away hours before the judging, and his own claim to have been well all day was the first thing to fail. His denial of the chemist fails against the sales book. Gamila has a wedding book, Dina was a victim of the same jug, and the chemist's shop was sealed."
+}
