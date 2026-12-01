@@ -4,7 +4,9 @@
  */
 import { emptyStory, migrateStory } from './story.ts';
 import type { StoryState, SideKind } from './story.ts';
-export const WORLD_VERSION = 2;
+import { emptyCampaign, migrateCampaign } from './campaign-types.ts';
+import type { CampaignProgress } from './campaign-types.ts';
+export const WORLD_VERSION = 3;
 export const SPECIALIZATIONS = [
   { id: 'investigator', name: 'Investigator', perk: 'Practice only: the notebook shows how many clues you hold from each witness.' },
   { id: 'judge', name: 'Judge', perk: 'Practice only: the verdict screen shows a checklist of what a verdict must contain.' },
@@ -23,8 +25,9 @@ export type PlayerWorld = {
   notebook: Record<string, string[]>;   // caseId -> saved note ids
   regions: string[];                    // unlocked map regions
   story: StoryState;                    // decisions, relationships, side quests (see story.ts)
+  campaign: CampaignProgress;           // Season One: flags, seals, choices, solved cases (see campaign-types.ts)
 };
-export const emptyWorld = (): PlayerWorld => ({ v: WORLD_VERSION, spec: null, tier: 'standard', tierLocked: false, current: null, history: [], flags: {}, notebook: {}, regions: ['old-city'], story: emptyStory() });
+export const emptyWorld = (): PlayerWorld => ({ v: WORLD_VERSION, spec: null, tier: 'standard', tierLocked: false, current: null, history: [], flags: {}, notebook: {}, regions: ['old-city'], story: emptyStory(), campaign: emptyCampaign() });
 
 /** Load any stored shape (missing fields, older versions, garbage) into the current version without losing progress. */
 export function migrateWorld(raw: unknown): PlayerWorld {
@@ -40,6 +43,7 @@ export function migrateWorld(raw: unknown): PlayerWorld {
     notebook: r.notebook && typeof r.notebook === 'object' ? r.notebook : {},
     regions: Array.isArray(r.regions) && r.regions.length ? r.regions : base.regions,
     story: migrateStory(r.story),
+    campaign: migrateCampaign(r.campaign),
     current: r.current && typeof r.current === 'object' ? r.current : null,
   };
 }

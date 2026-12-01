@@ -76,6 +76,15 @@
    "kind": "document",
    "glance": "The fair board's inspection letter.",
    "detail": "A surprise check of the public scale, ordered after the complaint, found it true to the grain."
+  },
+  {
+   "id": "seal1",
+   "title": "A pricked star",
+   "kind": "mark",
+   "glance": "A very small mark. Optional.",
+   "detail": "Under the stall scale's pan, a tiny star is pricked into the wood. It does not change what the weights, the receipt or the witnesses show.",
+   "optional": true,
+   "setsFlag": "seal_1"
   }
  ],
  "questions": [
@@ -236,5 +245,21 @@
    "https://en.wikiquote.org/wiki/Finnish_proverbs"
   ]
  },
- "explanation": "He quoted the rule to hide the cheat. Ahti leaned on the old word that a deal done cannot be complained about, but that rule was written for honest scales, and his scale lied by his own hand. The drilled weight and the founder's receipt answer him where his buyers could not. The scale mistress, the buyer and the stall hand each have records that clear them."
+ "explanation": "He quoted the rule to hide the cheat. Ahti leaned on the old word that a deal done cannot be complained about, but that rule was written for honest scales, and his scale lied by his own hand. The drilled weight and the founder's receipt answer him where his buyers could not. The scale mistress, the buyer and the stall hand each have records that clear them.",
+ "campaign": {
+  "arc": "old-city",
+  "requires": [],
+  "sets": [
+   "s1_bazaar_done"
+  ],
+  "page": {
+   "number": 1,
+   "title": "The Page of the Market Cry"
+  },
+  "theme": "responsibility",
+  "themes": [
+   "responsibility",
+   "prudence"
+  ]
+ }
 }

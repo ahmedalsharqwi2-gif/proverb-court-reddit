@@ -3,7 +3,7 @@
 export type Ref = string; // 'q:<questionId>' testimony or 'e:<evidenceId>' evidence detail
 
 export type PublicCharacter = { id: string; name: string; role: string; blurb: string };
-export type PublicEvidence = { id: string; title: string; kind: string; glance: string };
+export type PublicEvidence = { id: string; title: string; kind: string; glance: string; hotspot?: string };
 export type PublicQuestion = { id: string; characterId: string; text: string };
 export type PublicChoice = { id: string; text: string };
 
@@ -33,6 +33,8 @@ export type MysterySession = {
   done: boolean;
   questionsLeft: number;
   notebook: NotebookEntry[];
+  /** Server-authoritative puzzle state: puzzle id -> solved. Absent on cases without puzzles. */
+  puzzles?: Record<string, boolean>;
 };
 
 export type ScoreBreakdown = {

@@ -54,7 +54,7 @@
    "title": "The release order",
    "kind": "document",
    "glance": "The order releasing forty sacks to the Heron.",
-   "detail": "Forty sacks from the city salt store to the barge Heron, dated the twelfth, 'at noon', stamped with the Courthouse seal and signed by E. Pryce, clerk. A tiny star is pricked into the corner of the seal."
+   "detail": "Forty sacks from the city salt store to the barge Heron, dated the twelfth, 'at noon', stamped with the Courthouse seal and signed by E. Pryce, clerk."
   },
   {
    "id": "weighslip",
@@ -76,6 +76,15 @@
    "kind": "register",
    "glance": "The quay's takings for two days.",
    "detail": "The takings for the eleventh and twelfth match the dockets. No stray deposit and no sum unaccounted for."
+  },
+  {
+   "id": "seal2",
+   "title": "A pricked star",
+   "kind": "mark",
+   "glance": "A very small mark. Optional.",
+   "detail": "Tilt the release order toward the lantern and a tiny star shows, pricked into the corner of the seal. It does not change what the order says.",
+   "optional": true,
+   "setsFlag": "seal_2"
   }
  ],
  "questions": [
@@ -237,7 +246,7 @@
    "https://fastitalianlearning.com/proverbs/nazionale/il-tempo-e-galantuomo"
   ]
  },
- "explanation": "The case is an order that arrived late. A forged date can sit on a page, but the tide, the gate log and the weigh-house slip kept their own hours, and they would not agree with it. Lena, Brask and Joss all stand where their records put them. A paper can be backdated, but the tide cannot be asked to come twice.",
+ "explanation": "The case is an order that arrived late. A forged date can sit on a paper, but the tide, the gate log and the weigh-house slip kept their own hours, and they would not agree with it. Lena, Brask and Joss all stand where their records put them. A paper can be backdated, but the tide cannot be asked to come twice.",
  "campaign": {
   "arc": "old-city",
   "requires": [
@@ -245,6 +254,21 @@
   ],
   "sets": [
    "s1_harbor_done"
+  ],
+  "page": {
+   "number": 2,
+   "title": "The Page of the Late Hour"
+  },
+  "theme": "patience",
+  "themes": [
+   "patience",
+   "consequences"
   ]
+ },
+ "mechanic": {
+  "proverb": "Il tempo è galantuomo",
+  "kind": "wait-and-compare",
+  "effect": "The case rewards waiting for the records to line up: the order, the tide and the gate log each hold a fixed hour, and the answer appears when they are set in order. A hurried accusation of the bargewoman is refuted by her toll pass.",
+  "engine": "TODAY (timeline on the deduction desk as pinned cards)"
  }
 }

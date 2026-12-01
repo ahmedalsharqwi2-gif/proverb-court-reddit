@@ -65,3 +65,17 @@ Version 0.0.4 is on r/proverb_verdict_dev only; r/DailyVerdict is still on 0.0.3
 | Performance: first personal state call | DONE locally | 5.2 s to about 10 ms (1612ba3). Real Reddit latency not measured. |
 | Real-Reddit playtest of V4 | PENDING | No deploy authorized. |
 | Recorded gameplay video | PENDING | Handled by a separate harness agent. |
+
+## V5: The Lost Book of Wisdom (in progress)
+
+| V5 item | Status | Evidence / honest note |
+|---|---|---|
+| Campaign engine: saved flags, requires/sets gating, Seal Mark cards, per-case choices, when-filter (cases 7/8), palace gate (>=4 of seal_1..7), endings E1-E4, mastery | DONE locally, engine + data only (no campaign UI/routes yet) | `src/server/mystery/campaign.ts`, `src/shared/campaign-types.ts`; `campaign.test.ts`: validateCampaign clean, walkthrough (gating, choices, seals, palace, ending), per-flag-combo solvability, mastery transitions. seal_7 counts toward the gate if the card was inspected before the case-7 verdict (plain reading of the rule; flagged to Sanad for confirmation). |
+| Season One content: 8 cases + campaign.json + pages/themes | DONE locally, validated | `src/server/mystery/campaign/`; validateCase on all 8 + per-combo solvability (4 flag combinations on 7/8, same per-character question counts). mystery-122/117 optimal scores verified unchanged at 100 before and after the Seal Mark card (old files replayed from git). |
+| Campaign cases out of all pools | DONE locally | mystery-117/122 removed from the daily rotation (`MYSTERIES` now 111); test asserts no campaign case id appears in the rotation. Rotation-length change shifts which case is "today" only for installs after this lands; the public sub still runs 0.0.3. |
+| Fragment puzzle (case 3) and substitution cipher (case 5) | DONE locally, server-authoritative | `solveFragmentPuzzle`/`solveCipher` in `engine.ts`; the client sends fragment ids or decoded text, never a "solved" flag. Cipher gated on inspecting its evidence (`requiresEvidence: key`). |
+| Book of Wisdom: per-player payload contract + builder | DONE locally, server side | `src/shared/book.ts`, `src/server/mystery/book.ts`; missing pages carry NO text (id + chapter only); recovered pages carry original wording, translation, meaning, language, sources, recovery date, mastery. Builder uses case-file wording (matches the reveal); content records staged at `src/server/mystery/book/content.json` with reviewStatus 'draft' until the source re-fetch pass. |
+| Book content records (43) | DRAFT | Staged; open warnings: 8 draft statuses, s1-03 translation rendering differs from the case file (same original; Sanad to pick), proverb-123 http URL, 4 records with one dead source each (132, 133, 137, 138) needing replacements. |
+| PlayerWorld campaign state | DONE locally | WORLD_VERSION 3, migration keeps prior progress; `campaign` field added. |
+| Book UI (P2) + Muse art integration | NOT BUILT (next) | P2 files received (`src/client/book/`), Muse batches 1-2 + deduction board received; wiring and visual verification pending. |
+| Compliance doc vs live Devpost rules | DONE (2026-12-02) | `docs/COMPETITION_COMPLIANCE.md` rewritten from the verifier's live fetch; open items listed (Devvit Rules/Terms read, public sub or devvit-dev-bot, judge access through Dec 16, text description, asset coverage, final rules recheck). |

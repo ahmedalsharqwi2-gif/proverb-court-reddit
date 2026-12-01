@@ -76,6 +76,15 @@
    "kind": "register",
    "glance": "The notary's appointment book.",
    "detail": "The measuring was set a month ahead. A margin note reads: the elder cousin asked twice whether the old stones would stand as the marks."
+  },
+  {
+   "id": "seal6",
+   "title": "A pricked star",
+   "kind": "mark",
+   "glance": "A very small mark. Optional.",
+   "detail": "On the underside of one flipped stone, a tiny star is pricked into the base. It does not change where the stones stood or who moved them.",
+   "optional": true,
+   "setsFlag": "seal_6"
   }
  ],
  "questions": [
@@ -232,8 +241,27 @@
   "en": "Whoever wants everything loses everything.",
   "note": "A Portuguese proverb. Ditos.pt gives the sense: greed punishes itself; whoever is not content with a fair share risks ending with nothing. The Cervantes refranero lists it as very common, with the same warning. No origin story is used.",
   "sources": [
-   "https://ditos.pt/proverbios/quem-tudo-quer-tudo-perde/"
+   "https://ditos.pt/proverbios/quem-tudo-quer-tudo-perde/",
+   "https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=6&Par=58835"
   ]
  },
- "explanation": "Half a grove was his by right, and he reached for more. The flipped stones would have cost him nothing but the lie, and the lie cost him the claim itself. His boots and the fresh earth answered the questions he had already answered falsely. The clerk, the cousin and the shepherd each have records that clear them."
+ "explanation": "Half a grove was his by right, and he reached for more. The flipped stones would have cost him nothing but the lie, and the lie cost him the claim itself. His boots and the fresh earth answered the questions he had already answered falsely. The clerk, the cousin and the shepherd each have records that clear them.",
+ "campaign": {
+  "arc": "old-city",
+  "requires": [
+   "s1_oldtown_done"
+  ],
+  "sets": [
+   "s1_stones_done"
+  ],
+  "page": {
+   "number": 6,
+   "title": "The Page of the Moved Stones"
+  },
+  "theme": "greed",
+  "themes": [
+   "greed",
+   "consequences"
+  ]
+ }
 }

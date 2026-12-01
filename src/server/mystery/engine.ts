@@ -3,12 +3,26 @@ import type {
   MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, ScoreBreakdown, VerdictRequest,
 } from '../../shared/mystery-types';
 
+/** Campaign fields on a case item. `when`: the item exists only while every listed flag is set on the
+ *  player's campaign progress. `optional` + `setsFlag`: a Seal Mark card; it is never part of the
+ *  solution, never decisive, never in a contradiction pair, and sets its flag when inspected. */
+export type CaseEvidence = { id: string; title: string; kind: string; glance: string; detail: string; hotspot?: string; optional?: boolean; setsFlag?: string; when?: string[] };
+export type CaseQuestion = { id: string; characterId: string; text: string; answer: string; when?: string[] };
+/** Order puzzle (rebuilt document). The answer is checked server-side; the client sends fragment ids. */
+export type FragmentPuzzle = { id: string; type: 'order'; prompt: string; fragments: Array<{ id: string; text: string }>; answerOrder: string[]; plaintext: string; purpose?: string };
+/** Substitution cipher. The answer is checked server-side; the client sends decoded text. */
+export type CipherPuzzle = { type: 'substitution'; title: string; prompt: string; table: Record<string, string>; ciphertext: string; plaintext: string; wordSeparator?: string; answerRule?: string; purpose?: string; requiresEvidence?: string };
+export type CampaignChoice = { id: string; prompt: string; options: Array<{ label: string; setsFlag: string }> };
+export type CampaignMeta = { arc: string; requires: string[]; sets: string[]; choice?: CampaignChoice };
+/** A conceptual reminder pointing at earlier Book pages. Never evidence, never part of the solution. */
+export type WisdomNote = { fromPages: number[]; theme: string; text: string; notEvidence: boolean; note: string };
+
 export type MysteryCase = {
   id: string; title: string; subtitle: string; fiction: string; setting: string; intro: string;
   questionBudget: number; maxSupport: number; maxContradictions: number;
   characters: Array<{ id: string; name: string; role: string; blurb: string }>;
-  evidence: Array<{ id: string; title: string; kind: string; glance: string; detail: string }>;
-  questions: Array<{ id: string; characterId: string; text: string; answer: string }>;
+  evidence: CaseEvidence[];
+  questions: CaseQuestion[];
   verdicts: Array<{ id: string; text: string }>;
   reasons: Array<{ id: string; text: string }>;
   solution: {
@@ -20,7 +34,28 @@ export type MysteryCase = {
   explanation: string;
   /** Passport stamp earned by a correct verdict. Defaults to the case id and title. */
   stamp?: { id: string; name: string };
+  fragmentPuzzle?: FragmentPuzzle;
+  cipher?: CipherPuzzle;
+  campaign?: CampaignMeta;
+  /** Design note describing how the proverb shapes the mechanics. Not shown to players as a hint. */
+  mechanic?: unknown;
+  wisdomNote?: WisdomNote;
 };
+
+/** Campaign flags active for a session. Ranked/daily/personal-random play never sets any. */
+export type Flags = ReadonlySet<string>;
+export const NO_FLAGS: Flags = new Set<string>();
+const active = (when: string[] | undefined, flags: Flags): boolean => !when || when.every((f) => flags.has(f));
+export const activeEvidence = (c: MysteryCase, flags: Flags): CaseEvidence[] => c.evidence.filter((e) => active(e.when, flags));
+export const activeQuestions = (c: MysteryCase, flags: Flags): CaseQuestion[] => c.questions.filter((q) => active(q.when, flags));
+
+/** All distinct flag names referenced by `when` clauses in a case. */
+export function whenFlags(c: MysteryCase): string[] {
+  const out = new Set<string>();
+  for (const e of c.evidence) for (const f of e.when ?? []) out.add(f);
+  for (const q of c.questions) for (const f of q.when ?? []) out.add(f);
+  return [...out].sort();
+}
 
 export const SCORING = { verdict: 50, unsupportedVerdict: 25, reason: 15, contradictions: 15, evidence: 20, minDecisiveForVerdict: 2 } as const;
 
@@ -50,16 +85,65 @@ export function validateCase(c: MysteryCase): string[] {
   if (c.questions.length <= c.questionBudget) p.push('budget must be smaller than the question pool (meaningful choices)');
   if (c.solution.decisive.length < SCORING.minDecisiveForVerdict) p.push('too few decisive refs');
   if (c.solution.decisive.length > c.maxSupport) p.push('maxSupport smaller than decisive refs');
+
+  // Campaign fields.
+  const optionalIds = new Set(c.evidence.filter((e) => e.optional).map((e) => `e:${e.id}`));
+  for (const e of c.evidence) {
+    if (e.setsFlag && !e.optional) p.push(`evidence ${e.id} sets a flag but is not optional`);
+    if (e.optional && !e.setsFlag) p.push(`optional evidence ${e.id} sets no flag`);
+  }
+  for (const r of c.solution.decisive) if (optionalIds.has(r)) p.push(`optional card ${r} is decisive`);
+  for (const k of c.solution.contradictions) for (const pr of k.pairs) for (const r of pr) if (optionalIds.has(r)) p.push(`optional card ${r} in contradiction ${k.id}`);
+  for (const r of Object.keys(c.solution.missed)) if (optionalIds.has(r)) p.push(`optional card ${r} has a missed-lead text`);
+  const whenItem = new Map<string, string[]>();
+  for (const e of c.evidence) if (e.when) whenItem.set(`e:${e.id}`, e.when);
+  for (const q of c.questions) if (q.when) whenItem.set(`q:${q.id}`, q.when);
+  if (whenItem.size) {
+    // Per the campaign solvability rule: decisive refs must be unconditional, and every
+    // contradiction needs at least one pair that works no matter which flags are set.
+    for (const r of c.solution.decisive) if (whenItem.has(r)) p.push(`decisive ref ${r} is flag-gated`);
+    for (const k of c.solution.contradictions) {
+      const free = k.pairs.some((pr) => pr.every((r) => !whenItem.has(r)));
+      if (!free) p.push(`contradiction ${k.id} has no unconditional pair`);
+    }
+  }
+  const fp = c.fragmentPuzzle;
+  if (fp) {
+    const ids = fp.fragments.map((f) => f.id).sort();
+    const ans = [...fp.answerOrder].sort();
+    if (ids.length !== ans.length || ids.some((x, i) => x !== ans[i])) p.push(`fragmentPuzzle ${fp.id}: answerOrder does not match fragment ids`);
+    if (new Set(ids).size !== ids.length) p.push(`fragmentPuzzle ${fp.id}: duplicate fragment id`);
+    const joined = fp.answerOrder.map((id) => fp.fragments.find((f) => f.id === id)!.text.trim()).join(' ').replace(/\s+/g, ' ');
+    if (joined.toLowerCase() !== fp.plaintext.trim().replace(/\s+/g, ' ').toLowerCase()) p.push(`fragmentPuzzle ${fp.id}: fragments in answerOrder do not read as the plaintext`);
+  }
+  if (c.cipher) {
+    const cp = c.cipher;
+    const letters = cp.plaintext.replace(/[^A-Za-z]/g, '').toUpperCase();
+    for (const ch of letters) if (!cp.table[ch]) p.push(`cipher: plaintext letter ${ch} missing from the table`);
+    const inv = new Map(Object.entries(cp.table).map(([k, v]) => [v, k]));
+    const sep = cp.wordSeparator ?? ' ';
+    const decoded = cp.ciphertext.split(sep).map((w) => [...w].map((g) => inv.get(g) ?? '?').join('')).join(' ');
+    if (decoded.toUpperCase() !== cp.plaintext.toUpperCase()) p.push(`cipher: ciphertext does not decode to the plaintext (got "${decoded}")`);
+    if (cp.requiresEvidence && !c.evidence.some((e) => e.id === cp.requiresEvidence)) p.push(`cipher: requiresEvidence ${cp.requiresEvidence} is not an evidence id`);
+  }
+  if (c.wisdomNote && c.wisdomNote.notEvidence !== true) p.push('wisdomNote must carry notEvidence: true');
+  if (c.campaign) {
+    if (!Array.isArray(c.campaign.requires) || !Array.isArray(c.campaign.sets)) p.push('campaign requires/sets must be arrays');
+    if (c.campaign.choice) {
+      const fs = c.campaign.choice.options.map((o) => o.setsFlag);
+      if (new Set(fs).size !== fs.length || fs.some((f) => !f)) p.push(`campaign choice ${c.campaign.choice.id}: bad setsFlag list`);
+    }
+  }
   return p;
 }
 
-export function toPublic(c: MysteryCase): PublicMystery {
+export function toPublic(c: MysteryCase, flags: Flags = NO_FLAGS): PublicMystery {
   return {
     id: c.id, title: c.title, subtitle: c.subtitle, fiction: c.fiction, setting: c.setting, intro: c.intro,
     questionBudget: c.questionBudget, maxSupport: c.maxSupport, maxContradictions: c.maxContradictions,
     characters: c.characters,
-    evidence: c.evidence.map(({ id, title, kind, glance }) => ({ id, title, kind, glance })),
-    questions: c.questions.map(({ id, characterId, text }) => ({ id, characterId, text })),
+    evidence: activeEvidence(c, flags).map(({ id, title, kind, glance, hotspot }) => (hotspot ? { id, title, kind, glance, hotspot } : { id, title, kind, glance })),
+    questions: activeQuestions(c, flags).map(({ id, characterId, text }) => ({ id, characterId, text })),
     verdicts: c.verdicts, reasons: c.reasons,
   };
 }
@@ -80,11 +164,11 @@ function entryFor(c: MysteryCase, ref: Ref): NotebookEntry | null {
 
 export type Step = { ok: true; session: MysterySession; entry: NotebookEntry } | { ok: false; message: string };
 
-export function ask(c: MysteryCase, s: MysterySession, questionId: string): Step {
+export function ask(c: MysteryCase, s: MysterySession, questionId: string, flags: Flags = NO_FLAGS): Step {
   if (s.done) return { ok: false, message: 'the verdict is already delivered' };
   const ref = `q:${questionId}`;
   const entry = entryFor(c, ref);
-  if (!entry) return { ok: false, message: 'unknown question' };
+  if (!entry || !active(c.questions.find((q) => q.id === questionId)?.when, flags)) return { ok: false, message: 'unknown question' };
   const existing = s.notebook.find((n) => n.ref === ref);
   if (existing) return { ok: true, session: s, entry: existing }; // repeat asks are free, never double-charged
   if (s.questionsLeft <= 0) return { ok: false, message: 'no questions left' };
@@ -92,17 +176,46 @@ export function ask(c: MysteryCase, s: MysterySession, questionId: string): Step
   return { ok: true, session: next, entry };
 }
 
-export function inspect(c: MysteryCase, s: MysterySession, evidenceId: string): Step {
+export function inspect(c: MysteryCase, s: MysterySession, evidenceId: string, flags: Flags = NO_FLAGS): Step {
   if (s.done) return { ok: false, message: 'the verdict is already delivered' };
   const ref = `e:${evidenceId}`;
   const entry = entryFor(c, ref);
-  if (!entry) return { ok: false, message: 'unknown evidence' };
+  if (!entry || !active(c.evidence.find((e) => e.id === evidenceId)?.when, flags)) return { ok: false, message: 'unknown evidence' };
   const existing = s.notebook.find((n) => n.ref === ref);
   if (existing) return { ok: true, session: s, entry: existing };
   return { ok: true, session: { ...s, inspected: [...s.inspected, evidenceId], notebook: [...s.notebook, entry] }, entry };
 }
 
 const sameSet = (a: [Ref, Ref], b: [Ref, Ref]) => (a[0] === b[0] && a[1] === b[1]) || (a[0] === b[1] && a[1] === b[0]);
+
+/** Puzzle solving is server-authoritative: the client sends fragment ids or decoded text, never a "solved" flag.
+ *  A solved puzzle records `puzzles[id] = true` in the session and returns its plaintext as a reveal.
+ *  The reveal is not a notebook entry and can never be cited as evidence. */
+export type PuzzleResult = { ok: true; session: MysterySession; reveal: string } | { ok: false; message: string };
+const solved = (s: MysterySession, id: string): boolean => s.puzzles?.[id] === true;
+const markSolved = (s: MysterySession, id: string): MysterySession => ({ ...s, puzzles: { ...(s.puzzles ?? {}), [id]: true } });
+
+export function solveFragmentPuzzle(c: MysteryCase, s: MysterySession, order: string[]): PuzzleResult {
+  const fp = c.fragmentPuzzle;
+  if (!fp) return { ok: false, message: 'this case has no fragment puzzle' };
+  if (s.done) return { ok: false, message: 'the verdict is already delivered' };
+  if (solved(s, fp.id)) return { ok: true, session: s, reveal: fp.plaintext };
+  const norm = (a: string[]) => a.map((x) => x.trim()).join('|');
+  if (norm(order) !== norm(fp.answerOrder)) return { ok: false, message: 'the pieces do not read as one sentence yet' };
+  return { ok: true, session: markSolved(s, fp.id), reveal: fp.plaintext };
+}
+
+export function solveCipher(c: MysteryCase, s: MysterySession, text: string): PuzzleResult {
+  const cp = c.cipher;
+  if (!cp) return { ok: false, message: 'this case has no cipher' };
+  if (s.done) return { ok: false, message: 'the verdict is already delivered' };
+  const id = `cipher-${c.id}`;
+  if (solved(s, id)) return { ok: true, session: s, reveal: cp.plaintext };
+  if (cp.requiresEvidence && !s.inspected.includes(cp.requiresEvidence)) return { ok: false, message: 'inspect the related evidence first' };
+  const norm = (t: string) => t.trim().replace(/\s+/g, ' ').toUpperCase();
+  if (norm(text) !== norm(cp.plaintext)) return { ok: false, message: 'that is not what the signs say' };
+  return { ok: true, session: markSolved(s, id), reveal: cp.plaintext };
+}
 
 export type Verdict = { ok: true; session: MysterySession; reveal: MysteryReveal } | { ok: false; message: string };
 

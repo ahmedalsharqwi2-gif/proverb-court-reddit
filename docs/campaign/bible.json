@@ -1,249 +1,175 @@
 {
- "title": "Daily Verdict Season One: The Secrets of the Old City",
+ "title": "Daily Verdict Season One: The Secrets of the Old City (story bible, revision 3)",
  "status_key": {
   "TODAY": "works on the engine as built (shop scene with touchable objects, witness encounters, deduction desk with pinned cards and strings, 3-step verdict, supports and clashes)",
-  "NEEDS": "needs an engine feature that does not exist yet; the item is design only until it is built"
+  "NEEDS": "needs engine work that does not exist yet; the integrator has accepted these for the campaign build"
  },
- "engine_rules": [
-  "Every case is a standalone MysteryCase and is fully playable on today's engine.",
-  "District names are story labels today. Only the shop scene exists, so every case plays in the shop-style scene. District scenes are NEEDS: district scenes.",
-  "Campaign flags (campaign.requires and campaign.sets) are stored data. Reading and writing them across cases is NEEDS: saved flags between cases.",
-  "Anything that changes a later case based on an earlier choice is NEEDS: narrative branching. The Linear Cut below is the version that ships on today's engine."
+ "engine_status": [
+  {
+   "item": "Each case as a standalone case with objects, witnesses, desk and verdict",
+   "status": "TODAY"
+  },
+  {
+   "item": "Hotspots on painted objects (Library, Old District, Court, Palace lists)",
+   "status": "TODAY as touchable objects in the existing scene; the case JSON carries a hotspot string per evidence card"
+  },
+  {
+   "item": "Campaign folder, case order, requires/sets flags, palace gate at 4 seals, endings lookup by flag set (campaign.json)",
+   "status": "NEEDS: campaign runner"
+  },
+  {
+   "item": "Two real choices (cases 3 and 5) that set flags",
+   "status": "NEEDS: choice step and saved flags"
+  },
+  {
+   "item": "when:[flag] filtering of evidence and witness answers (cases 7, 8)",
+   "status": "NEEDS: when filter"
+  },
+  {
+   "item": "Optional Seal Mark cards that set seal_N flags",
+   "status": "NEEDS: optional card plus flag write"
+  },
+  {
+   "item": "Fragment-ordering puzzle with move up/down (case 3)",
+   "status": "NEEDS: order puzzle block"
+  },
+  {
+   "item": "Keyed cipher table and text answer checked server-side (case 5)",
+   "status": "NEEDS: cipher block and server check"
+  },
+  {
+   "item": "Other districts as separate scenes",
+   "status": "NEEDS (future). District names are story labels today."
+  },
+  {
+   "item": "Narrative branching beyond the flag filter, per-sub boards, point-and-click scenes",
+   "status": "NOT built and not required by this bible"
+  },
+  {
+   "item": "Book page and theme fields on every campaign case and in campaign.json (page, theme, themes, book, mastery, wisdomNotes, honestHoot)",
+   "status": "TODAY as data fields in the delivered JSON"
+  },
+  {
+   "item": "The Book of Wisdom as an interactive illustrated object (page turning, missing-page silhouettes, recovery animation, chapter/theme collections, search)",
+   "status": "NEEDS: book UI"
+  },
+  {
+   "item": "Wisdom notes shown in a notes panel (cases 4, 5, 7, 8)",
+   "status": "NEEDS: notes panel. The note text is already in each case JSON as wisdomNote"
+  },
+  {
+   "item": "Mastery state storage (Undiscovered, Discovered, Understood, Applied)",
+   "status": "NEEDS: mastery state storage"
+  }
  ],
- "premise": "You are a trainee judge in the Old City. Hoot, an owl who has perched in the Courthouse rafters for decades, is your guide. Eight cases look unrelated: a bazaar scale, a harbor order, a library page. Each one is a small fraud, and each one changes a record. Together they are one plan to rewrite the Founding Ledger, the city's record of who holds the weights, the sluice and quay tolls, the boundary stones and the Palace grain reserve.",
- "hidden_truth": "The Ledger Wright is Magistrate Aurelian Thorne, the trainee's own sponsor and the judge who appointed them. Years ago the Ledger placed the Palace grain reserve and the harbor tolls in the city's common trust. Thorne is in debt to the Palace steward's house and plans to make the records say the Palace holds them outright, then sell. He cannot change the Ledger openly, so he changes the small records around it first: weights, orders, pages, ledgers, boundary marks. Each fraud was run by a deniable agent from the Courthouse copy office (Pryce, Fenn) or by a person in debt to him (Orrin). Every agent leaves a Seal Mark, a tiny pricked star, because Thorne uses it to count which records are done. A trainee who spots the star learns the plan; a trainee who does not still solves each case.",
- "hoot_secret": "Hoot guided Thorne when Thorne was a trainee. Hoot has suspected him for a year and could not prove it. He chose a new trainee because a fresh pair of eyes owes Thorne nothing. He keeps this from the player until the Courthouse case because he is afraid he made Thorne. His hints are fair clues, never answers.",
+ "premise": "You are a trainee judge in the Old City. Hoot, an owl who perches in the Courthouse rafters, is your guide. Eight cases look unrelated: a heavy bale, a late order, a pasted sheet, a missing case. Each one is a small fraud that changes a record, and together they are one plan to rewrite the Founding Ledger, the city's record of who holds the tolls, the stores and the boundary stones. Hoot also carries the Book of Wisdom, an ancient book whose pages are scattered across the city. Every case recovers one page: a real, sourced proverb whose principle the case plays out. The Book is a fictional storytelling device and is never presented as a real artifact.",
+ "hidden_truth": "The Ledger Wright is Magistrate Aurelian Thorne, the trainee's own sponsor. He owes the Palace steward's house a large sum that would be cleared if the tolls and the Palace stores passed to the Palace. The Ledger says they are the city's common charge, so he pays two Courthouse copy-office hands, Edmund Pryce and Ambrose Fenn, from his private purse to change the records around it. Every change is marked with a tiny pricked star from a nicked punch engraved A.T. A trainee who spots the stars sees the plan; one who does not still solves every case.",
+ "hoot_twist": "HELD pending Ahmed's answer: that Hoot once guided Thorne. Nothing in cases 2 to 8 depends on it. Hoot is a neutral guide. If approved, add only Hoot hint lines at the case intros and outros, with no change to any case JSON.",
  "cast": [
   {
-   "id": "hoot",
    "name": "Hoot",
    "role": "Owl guide",
-   "relations": "Mentor to the player; former guide to Thorne.",
-   "hidden_motive": "Wants Thorne stopped but fears the truth will show he failed him. Withholds his suspicion until case 7.",
-   "appears": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
-   "status": "TODAY (as intro and outro text and hint lines; no new engine)"
+   "note": "Neutral for now. Intros, hints and outros only."
   },
   {
-   "id": "thorne",
    "name": "Magistrate Aurelian Thorne",
    "role": "Sponsor judge; the Ledger Wright",
-   "relations": "Appointed the player. Employs Pryce and Fenn. Owes the Palace steward's house.",
-   "hidden_motive": "Rewrite the Ledger so the Palace holds the stores and tolls, then sell them to clear his debt.",
-   "appears": [
-    1,
-    7,
-    8
-   ],
-   "status": "TODAY (named in intros; becomes a witness in case 8)"
+   "note": "Named in case 8 only as a witness. Hidden motive: clear his debt by changing the Ledger. Tell: initials A.T. on the punch."
   },
   {
-   "id": "halloway",
    "name": "Registrar Corin Halloway",
    "role": "Head of the Courthouse records office",
-   "relations": "Thorne's rival; Pryce and Fenn's nominal superior.",
-   "hidden_motive": "Looks like the villain because everything is stamped by his office. In truth he is trying to catch the forger and does not trust the player until the player brings him evidence.",
-   "appears": [
-    3,
-    7,
-    8
-   ],
-   "status": "TODAY"
+   "note": "Cases 7, 8. Looks like the villain because his office stamps everything; in truth he led the audit. Hidden motive: catch the forger. Case 7 clears his name."
   },
   {
-   "id": "pryce",
    "name": "Edmund Pryce",
-   "role": "Courthouse clerk",
-   "relations": "Thorne's agent; case 2 culprit.",
-   "hidden_motive": "Owes Thorne for a pardoned debt.",
-   "appears": [
-    2,
-    7
-   ],
-   "status": "TODAY"
+   "role": "Courthouse clerk, Thorne's agent",
+   "note": "Cases 2 (culprit), 4 (the E.P. on a note), 7 (culprit), 8. Hidden motive: owes Thorne for a cleared debt."
   },
   {
-   "id": "fenn",
    "name": "Ambrose Fenn",
-   "role": "Courthouse copyist",
-   "relations": "Thorne's agent; case 3 culprit; shares a stationery stock with Pryce.",
-   "hidden_motive": "Believes the swap is a harmless tidy-up and that the Palace really owns the tolls.",
-   "appears": [
-    3,
-    7
-   ],
-   "status": "TODAY"
+   "role": "Courthouse copyist, Thorne's agent",
+   "note": "Case 3 (culprit), 7, 8. Believes the change is a tidy-up."
   },
   {
-   "id": "mara",
-   "name": "Mara Quill",
-   "role": "Innkeeper of the Gull and Lantern",
-   "relations": "Hears everything through her walls. Her brother Davin is a harbor hand who ran a small side deal for Pryce.",
-   "hidden_motive": "Protects Davin first, the truth second. Her silence is a choice the player can influence.",
-   "appears": [
-    4,
-    5,
-    8
-   ],
-   "status": "TODAY"
+   "name": "Garrick Dunn",
+   "role": "Courthouse errand-runner",
+   "note": "Case 4 (culprit), case 5 (culprit). The D. in the note. Carries the Wright's errands."
   },
   {
-   "id": "brask",
-   "name": "Teodor Brask",
-   "role": "Harbor master",
-   "relations": "Honest, but pressured to take 'a clerk's word'.",
-   "hidden_motive": "Fears losing his post, so he logs everything in plain ink as armor.",
-   "appears": [
-    2,
-    6,
-    8
-   ],
-   "status": "TODAY"
-  },
-  {
-   "id": "selene",
    "name": "Selene Arkwright",
    "role": "Head librarian",
-   "relations": "Keeps copies of old Ledger pages in a locked cabinet; suspects Fenn.",
-   "hidden_motive": "Has hidden the true page copies because she does not trust the Courthouse to keep them.",
-   "appears": [
-    3,
-    5,
-    8
-   ],
-   "status": "TODAY"
+   "note": "Case 3. Keeps the rebuilt sheet if the player holds it (page_held)."
   },
   {
-   "id": "orrin",
-   "name": "Basil Orrin",
-   "role": "Scale-maker in the Bazaar",
-   "relations": "Made the false weights in case 1 under debt to Thorne's agents.",
-   "hidden_motive": "Wants out; will give the player the coded tally key in case 5 if treated fairly.",
-   "appears": [
-    1,
-    5
-   ],
-   "status": "TODAY (case 1 text needs the connective additions listed below)"
+   "name": "Isolde Marr",
+   "role": "Palace steward",
+   "note": "Case 8. Refused Thorne's offer in writing and reported the change."
+  },
+  {
+   "name": "Teodor Brask, Lena Voss, Joss (Harbor); Ilsa Moren, Caleb Rudd (Library); Mara and Davin Quill, Tobias Wren (Inn); Fabian Stave, Tamsin Hale, Mira Quay (Old District); Mina Tarn (Courthouse)",
+   "role": "Local witnesses",
+   "note": "Each has a role in one case and an honest reason to be there."
   }
- ],
- "locations": [
-  {
-   "name": "Bazaar",
-   "function": "Where weights and prices are tested. Teaches touchable evidence and shows how small frauds hide in daily trade. Case 1.",
-   "needs": "NEEDS: district scene. Today: shop scene as the Bazaar."
-  },
-  {
-   "name": "Harbor",
-   "function": "Holds the movement records (tide, gate log, toll pass). Teaches timelines. Case 2. Brask is the anchor witness.",
-   "needs": "NEEDS: district scene."
-  },
-  {
-   "name": "Inn",
-   "function": "The gossip exchange. A place where witnesses talk and overhear; teaches contradictions between what people say they heard. Case 4. Mara is the anchor witness.",
-   "needs": "NEEDS: district scene."
-  },
-  {
-   "name": "Library",
-   "function": "Holds the record copies and the means to rebuild damaged documents. Case 3. Selene is the anchor witness.",
-   "needs": "NEEDS: district scene and torn-document interaction."
-  },
-  {
-   "name": "Old District",
-   "function": "Where private trade and coded tallies live. Teaches decoding. Cases 5 and 6. Orrin is the anchor witness.",
-   "needs": "NEEDS: district scene."
-  },
-  {
-   "name": "Courthouse",
-   "function": "Where the player's authority comes from and where records are stamped. Teaches signature comparison and the chain of custody for evidence. Case 7.",
-   "needs": "NEEDS: district scene."
-  },
-  {
-   "name": "Palace district",
-   "function": "Unlockable after case 6 is solved. Holds the grain reserve and the Founding Ledger. It is where the finale takes place. Closed until the boundary stones are read correctly, which is why case 6 comes first.",
-   "needs": "NEEDS: district scene and an unlock gate (saved flags between cases)."
-  }
- ],
- "seal_marks": "A pricked star appears on six records, one per case 1 to 6. Each is an optional discovery inside an evidence card's detail text, so it is fair and already part of the card. Four of six is enough to unlock the Palace deduction in the finale. Tracking which marks the player noticed is NEEDS: inspect tracking. Today the Seal Mark text is simply readable.",
- "flags": [
-  "s1_bazaar_done",
-  "s1_harbor_done",
-  "s1_library_done",
-  "s1_inn_done",
-  "s1_oldtown_done",
-  "s1_stones_done",
-  "s1_courthouse_done",
-  "s1_palace_done",
-  "route_book",
-  "route_ink",
-  "hoot_trust",
-  "seal_count_ge4",
-  "page_filed",
-  "page_held"
  ],
  "cases": [
   {
    "n": 1,
    "id": "mystery-122",
-   "reuse": "REUSED, delivered case 122 (Finnish scale weights)",
-   "title": "Scale weights",
+   "source": "REUSED: The Heavy Bales (Finnish: crying does not help at the market)",
    "location": "Bazaar",
-   "proverb": "Finnish (as delivered)",
-   "arc_role": "Tutorial and hook. Orrin's weights are heavy-underweight; one weight carries a pricked star.",
    "requires": [],
    "sets": [
     "s1_bazaar_done"
    ],
+   "role": "Tutorial. A wool stall's scale is rigged with a leaded weight. Seal Mark: pricked star under the scale pan (card seal1, optional).",
    "puzzles": [
     {
      "type": "hidden objects",
-     "purpose": "touch the shop's objects to find the altered weights, because the proof is physical"
+     "purpose": "touch the stall's objects to find the drilled weight, because the proof is physical"
     },
     {
      "type": "contradictions",
-     "purpose": "a trader's claim against the weights, to teach supports and clashes"
+     "purpose": "the stall keeper's claim against the weights and the receipt"
     },
     {
      "type": "presenting evidence to witnesses",
-     "purpose": "show Orrin the weight and star"
+     "purpose": "show the keeper the receipt"
     },
     {
      "type": "final verdict",
      "purpose": "3-step verdict"
     }
    ],
-   "changes": "Add campaign field, one optional evidence card (the starred weight) and a Hoot line. The card and the line need a re-run through the checker. NEEDS (for the new card only if hidden-object scenes expect a new object).",
-   "engine": "TODAY"
+   "engine": "TODAY as delivered. Only a campaign field and one optional card added.",
+   "page": 1,
+   "page_title": "The Page of the Market Cry",
+   "theme": "responsibility",
+   "themes": [
+    "responsibility",
+    "prudence"
+   ]
   },
   {
    "n": 2,
    "id": "mystery-s1-02",
-   "reuse": "NEW, delivered",
-   "title": "The Order After the Tide",
+   "source": "NEW: The Order After the Tide (Italian: il tempo è galantuomo)",
    "location": "Harbor",
-   "proverb": "Italian: Il tempo è galantuomo",
-   "arc_role": "A salt shipment is papered after it leaves. Pryce is the culprit. Shows the Courthouse is involved and the Wright's agents move city stores.",
    "requires": [
     "s1_bazaar_done"
    ],
    "sets": [
     "s1_harbor_done"
    ],
+   "role": "Forty sacks of salt are removed on the night tide and papered afterward. Culprit Pryce. First sign that Courthouse hands move city stores. Seal card seal2.",
    "puzzles": [
     {
      "type": "timeline",
-     "purpose": "tide, gate log, order and weigh slip must be put in order; the order's date is impossible against the tide"
+     "purpose": "tide, gate log, order and slip put in order; the order's date is impossible against the tide"
     },
     {
      "type": "contradictions",
-     "purpose": "two genuine clashes with Pryce"
+     "purpose": "two clashes with Pryce"
     },
     {
      "type": "presenting evidence to witnesses",
@@ -254,56 +180,75 @@
      "purpose": "3-step verdict"
     }
    ],
-   "changes": "Seal Mark on the order. Introduces Pryce, Brask.",
-   "engine": "TODAY (timeline as pinned cards and strings on the deduction desk). NEEDS: a real timeline tool for a stronger version."
+   "engine": "TODAY (timeline as pinned cards and strings). A real timeline tool is a nice-to-have.",
+   "page": 2,
+   "page_title": "The Page of the Late Hour",
+   "theme": "patience",
+   "themes": [
+    "patience",
+    "consequences"
+   ],
+   "proverb_mechanic": {
+    "proverb": "Il tempo è galantuomo",
+    "kind": "wait-and-compare",
+    "effect": "The case rewards waiting for the records to line up: the order, the tide and the gate log each hold a fixed hour, and the answer appears when they are set in order. A hurried accusation of the bargewoman is refuted by her toll pass.",
+    "engine": "TODAY (timeline on the deduction desk as pinned cards)"
+   }
   },
   {
    "n": 3,
    "id": "mystery-s1-03",
-   "reuse": "NEW, delivered",
-   "title": "The Pasted Page",
+   "source": "NEW: The Pasted Sheet (Korean: ten fathoms of water, not one person's heart)",
    "location": "Library",
-   "proverb": "Korean: 열 길 물속은 알아도 한 길 사람 속은 모른다",
-   "arc_role": "A page of the Weights volume was replaced; the old words say the tolls are the city's common charge. Fenn is the culprit. Names the plan's goal.",
    "requires": [
     "s1_bazaar_done"
    ],
    "sets": [
     "s1_library_done"
    ],
+   "role": "A sheet of the Weights scroll was replaced. The old words made the tolls the city's common charge. Culprit Fenn. Names the plan's goal. CHOICE: file the pieces with the Courthouse (page_filed) or keep them in the Library (page_held). Seal card seal3.",
    "puzzles": [
     {
      "type": "torn-document reconstruction",
-     "purpose": "three fragments rebuild the original sentence, which proves what was removed"
+     "purpose": "order three torn pieces into the old sentence; it proves what was removed"
     },
     {
      "type": "signature comparison",
-     "purpose": "paper watermark match between the new page and the issue book (a mark comparison, the same skill as a signature)"
+     "purpose": "paper marks compared between the new sheet and the Courthouse stores slip"
     },
     {
      "type": "contradictions",
-     "purpose": "two genuine clashes with Fenn"
+     "purpose": "two clashes with Fenn"
     },
     {
      "type": "evidence board",
-     "purpose": "slips, issue book and stock together"
+     "purpose": "slips, tally card, stock and stores slip together"
     },
     {
      "type": "final verdict",
      "purpose": "3-step verdict"
     }
    ],
-   "changes": "Seal Mark on the pasted page. End-of-case disposition CHOICE (see Choices): file the page with the Courthouse, or keep it in Library custody.",
-   "engine": "TODAY (fragments as a text card). NEEDS: torn-document drag-and-join interaction; NEEDS: the disposition choice (branching)."
+   "engine": "TODAY as cards. NEEDS: order puzzle block; NEEDS: choice step.",
+   "page": 3,
+   "page_title": "The Page of the Unseen Inside",
+   "theme": "appearance-vs-reality",
+   "themes": [
+    "appearance-vs-reality",
+    "trust"
+   ],
+   "proverb_mechanic": {
+    "proverb": "열 길 물속은 알아도 한 길 사람 속은 모른다",
+    "kind": "inner-vs-outer",
+    "effect": "The most open-seeming witness is not cleared by manner. The player must separate what each person shows (a calm answer) from what the records show (slips, stock, issue slip). No suspect is guilty because of how they speak.",
+    "engine": "TODAY"
+   }
   },
   {
    "n": 4,
    "id": "mystery-s1-04",
-   "reuse": "NEW, to write next",
-   "title": "The Whispering Walls",
+   "source": "NEW: The Grey Case (Japanese: walls have ears, screens have eyes)",
    "location": "Inn",
-   "proverb": "Japanese: 壁に耳あり障子に目あり (walls have ears, screens have eyes). Sources checked: nacos.org, ja.wiktionary.",
-   "arc_role": "A guest's letter case vanishes from a locked room. Mara overheard a meeting through the wall. The thief is a courier of Pryce's. Connects Pryce, Davin and the salt.",
    "requires": [
     "s1_harbor_done",
     "s1_library_done"
@@ -311,162 +256,223 @@
    "sets": [
     "s1_inn_done"
    ],
+   "role": "A letter case from the Palace steward's house is taken from a locked room. Dunn, a Courthouse errand-runner, took it on an order signed E.P. Links Pryce to the steward's letter. Seal card seal4.",
    "puzzles": [
     {
-     "type": "combination lock",
-     "purpose": "the room's strongbox opens by a code found in the inn register's room numbers, so the lock is earned from evidence"
+     "type": "presenting evidence to witnesses",
+     "purpose": "the key slate and the grate note shown to Dunn"
     },
     {
      "type": "timeline",
-     "purpose": "who was in which room when"
-    },
-    {
-     "type": "presenting evidence to witnesses",
-     "purpose": "Mara's overheard words against the register"
+     "purpose": "who held which key at which bell"
     },
     {
      "type": "contradictions",
-     "purpose": "courier's alibi against the wall evidence"
+     "purpose": "two clashes with Dunn"
+    },
+    {
+     "type": "hidden objects",
+     "purpose": "the note in the grate and the tallow on the case"
     },
     {
      "type": "final verdict",
      "purpose": "3-step verdict"
     }
    ],
-   "changes": "CHOICE: expose Davin's small side deal or let it rest. Affects Mara's cooperation in case 5.",
-   "engine": "TODAY (lock as an evidence card with a code reasoned out; NEEDS: a real combination-lock interaction)."
+   "engine": "TODAY. Combination lock is not used in this case.",
+   "page": 4,
+   "page_title": "The Page of the Thin Boards",
+   "theme": "prudence",
+   "themes": [
+    "prudence",
+    "deception"
+   ],
+   "proverb_mechanic": {
+    "proverb": "壁に耳あり障子に目あり",
+    "kind": "overheard",
+    "effect": "Ask Mara what carries between the rooms and the boards card makes sense: what was said aloud in Room 6 reached Room 7. The proverb is the motive for the theft and the way the thief learned what to take.",
+    "engine": "TODAY (a conceptual unlock, no gating): the question mara-boards is the natural first question, and the boards card is optional supporting evidence"
+   },
+   "wisdom_note": {
+    "fromPages": [
+     1
+    ],
+    "theme": "prudence",
+    "text": "Earlier page, the Market Cry: a loud claim without proof does not move a deal. Here, think about what was said aloud and who could have heard it, then look for what can be proved.",
+    "notEvidence": true,
+    "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
+   }
   },
   {
    "n": 5,
    "id": "mystery-s1-05",
-   "reuse": "NEW",
-   "title": "The Cooper's Tally",
+   "source": "NEW: The Cooper's Carved Line (Swahili: the secret of the jar is known by the ladle)",
    "location": "Old District",
-   "proverb": "Swahili: Siri ya mtungi aijuaye kata (the secret of the jar is known by the ladle). Source seen: swahili.live; a second source is still to be confirmed.",
-   "arc_role": "A cooper's tally book is a coded record of barrels, but the code lists the salt shipment's route. Orrin supplies the key if the player was fair to him.",
    "requires": [
     "s1_inn_done"
    ],
    "sets": [
     "s1_oldtown_done"
    ],
+   "role": "Eight barrels leave the cooper's yard unpaid. The line carved on his door, decoded, reads EIGHT BARRELS UNPAID. Dunn again. CHOICE: share the cipher table with the Courthouse (key_shared) or leave it with the cooper (key_kept). Seal card seal5.",
    "puzzles": [
     {
      "type": "decoding",
-     "purpose": "a symbol-for-quantity cipher with its key hidden in a dye pot, so the key is a found object and not a guess"
+     "purpose": "a keyed table turns the carved signs into words; the answer is typed and checked server-side"
     },
     {
      "type": "hidden objects",
-     "purpose": "the key is a touchable object"
+     "purpose": "the table is a slate hidden in the dye pots"
     },
     {
      "type": "contradictions",
-     "purpose": "cooper's claim against the decoded totals"
+     "purpose": "Dunn against the watch slate and the decoded line"
     },
     {
      "type": "final verdict",
      "purpose": "3-step verdict"
     }
    ],
-   "changes": "If Mara cooperated (case 4) the key is found sooner; if not, one witness question is spent finding it. Observable: question budget +1 or -1.",
-   "engine": "TODAY (decoding as a card with a key card). NEEDS: a decoding interaction; NEEDS: variant budgets by earlier choice (branching)."
+   "engine": "NEEDS: cipher block and server check; NEEDS: choice step. Otherwise TODAY.",
+   "page": 5,
+   "page_title": "The Page of the Closest Hand",
+   "theme": "trust",
+   "themes": [
+    "trust",
+    "responsibility"
+   ],
+   "proverb_mechanic": {
+    "proverb": "Siri ya mtungi aijuaye kata",
+    "kind": "closest-hand",
+    "effect": "Only the one who works with the jar knows what is in it. The cooper's table is hidden among his own dye pots, so the player finds the key by going to the work, then decodes the line.",
+    "engine": "NEEDS: cipher block and server check. Optional cipher.requiresEvidence = key (table shown after the pots hotspot is inspected; if the integrator prefers, show it always)"
+   },
+   "wisdom_note": {
+    "fromPages": [
+     3
+    ],
+    "theme": "trust",
+    "text": "Earlier page, the Unseen Inside: how a person seems tells you little about their reasons. Here, weigh who can read the work, and who you let hold the key.",
+    "notEvidence": true,
+    "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
+   }
   },
   {
    "n": 6,
    "id": "mystery-117",
-   "reuse": "REUSED, delivered case 117 (Portuguese boundary stones)",
-   "title": "Boundary stones",
+   "source": "REUSED: The Flipped Stones (Portuguese: whoever wants everything loses everything)",
    "location": "Old District to Palace gate",
-   "proverb": "Portuguese (as delivered)",
-   "arc_role": "Someone moved the boundary stones between the common ground and the Palace ground. Reading them correctly opens the Palace district.",
    "requires": [
     "s1_oldtown_done"
    ],
    "sets": [
     "s1_stones_done"
    ],
+   "role": "Moved boundary stones show what overreach costs and open the way to the Palace. Seal card seal6 (optional, added).",
    "puzzles": [
     {
      "type": "hidden objects",
-     "purpose": "find the stones' marks"
+     "purpose": "find the stones' marks and boots"
     },
     {
      "type": "contradictions",
-     "purpose": "a surveyor's claim against the stones"
+     "purpose": "a cousin's claim against the stones"
     },
     {
-     "type": "evidence board",
-     "purpose": "the stones' positions against the Library's old page"
+     "type": "presenting evidence to witnesses",
+     "purpose": "show the stones to the cousin"
     },
     {
      "type": "final verdict",
      "purpose": "3-step verdict"
     }
    ],
-   "changes": "Add campaign field, one optional card tying the stones to the old page's words, and a Hoot line. Needs a re-run through the checker.",
-   "engine": "TODAY. Unlocking the Palace is NEEDS: an unlock gate."
+   "engine": "TODAY as delivered. Only a campaign field and one optional card added. No when items.",
+   "page": 6,
+   "page_title": "The Page of the Moved Stones",
+   "theme": "greed",
+   "themes": [
+    "greed",
+    "consequences"
+   ]
   },
   {
    "n": 7,
    "id": "mystery-s1-07",
-   "reuse": "NEW",
-   "title": "Two Hands, One Name",
+   "source": "NEW: Two Hands, One Name (Russian: what is written with a pen cannot be cut out with an axe)",
    "location": "Courthouse",
-   "proverb": "Russian: Что написано пером, того не вырубишь топором (what is written with a pen cannot be cut out with an axe). Sources seen: ru.wiktionary.org, aif.ru, archive.grunwald.ca.",
-   "arc_role": "Two orders carry Halloway's signature; one is forged. Proves Pryce signed for the Registrar, clears Halloway, and exposes who gave the order. Hoot reveals his secret.",
    "requires": [
     "s1_stones_done"
    ],
    "sets": [
     "s1_courthouse_done"
    ],
+   "role": "Two orders carry Halloway's name; one is forged. Pryce signed for him. Clears Halloway. Palace opens when 4 or more seals are found. Seal card seal7. Variants by page_filed / page_held and key_shared / key_kept.",
    "puzzles": [
     {
      "type": "signature comparison",
-     "purpose": "three genuine Halloway signatures against two orders, because only handwriting detail separates them"
-    },
-    {
-     "type": "evidence board",
-     "purpose": "connect the whole season's records"
-    },
-    {
-     "type": "presenting evidence to witnesses",
-     "purpose": "show Halloway the forged order"
+     "purpose": "three genuine signatures against the forged order and Pryce's copies; only the stroke habits separate them"
     },
     {
      "type": "contradictions",
-     "purpose": "Pryce's account against the stationery issue book"
+     "purpose": "Pryce against the roster and the ink book"
+    },
+    {
+     "type": "presenting evidence to witnesses",
+     "purpose": "show Halloway the order"
+    },
+    {
+     "type": "evidence board",
+     "purpose": "the season's records"
     },
     {
      "type": "final verdict",
      "purpose": "3-step verdict"
     }
    ],
-   "changes": "The pasted page appears here either as a Courthouse copy (if filed) or as the Library original (if held). See Choices.",
-   "engine": "TODAY (signature as detail text). NEEDS: a signature overlay interaction; NEEDS: the branching variants."
+   "engine": "TODAY as cards. NEEDS: when filter; NEEDS: flags.",
+   "page": 7,
+   "page_title": "The Page of the Lasting Mark",
+   "theme": "consequences",
+   "themes": [
+    "consequences",
+    "deception",
+    "appearance-vs-reality"
+   ],
+   "proverb_mechanic": {
+    "proverb": "Что написано пером, того не вырубишь топором",
+    "kind": "record-outlasts-denial",
+    "effect": "A spoken denial is weighed against a written record. Every contradiction in this case pairs what Pryce says with a hour, an ink or a stroke habit that stays on paper.",
+    "engine": "TODAY as cards. NEEDS (optional): reason weighting so written records outrank spoken answers"
+   },
+   "wisdom_note": {
+    "fromPages": [
+     2,
+     6
+    ],
+    "theme": "consequences",
+    "text": "Earlier pages, the Late Hour and the Moved Stones: hours keep their order, and overreach has a price. Here, a record keeps what was done, whatever is said about it afterward.",
+    "notEvidence": true,
+    "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
+   }
   },
   {
    "n": 8,
    "id": "mystery-s1-08",
-   "reuse": "NEW",
-   "title": "The Founding Ledger",
+   "source": "NEW: The Founding Ledger (Spanish: truth, like oil, stays on top)",
    "location": "Palace district",
-   "proverb": "Spanish: La verdad, como el aceite, quedan encima siempre (Cervantes Virtual Refranero entry seen: cvc.cervantes.es).",
-   "arc_role": "Finale. The audit of the Palace stores shows the pledge was changed. Thorne is the Wright.",
    "requires": [
-    "s1_courthouse_done"
+    "s1_courthouse_done",
+    "palace_open"
    ],
    "sets": [
     "s1_palace_done"
    ],
+   "role": "Finale. Thorne is the Wright. Four endings, keyed by the correct verdict plus the two choice flags. Seal card seal8 (bonus).",
    "puzzles": [
     {
      "type": "evidence board",
-     "purpose": "every earlier record pinned, one string per case"
-    },
-    {
-     "type": "combination lock",
-     "purpose": "the ledger chest opens with a code taken from the six Seal Marks counted in order"
+     "purpose": "every earlier record pinned"
     },
     {
      "type": "timeline",
@@ -474,171 +480,254 @@
     },
     {
      "type": "presenting evidence to witnesses",
-     "purpose": "show Thorne the season's records"
+     "purpose": "debt note and payments shown to Thorne"
+    },
+    {
+     "type": "contradictions",
+     "purpose": "Thorne against the note and the audit"
     },
     {
      "type": "final verdict",
      "purpose": "3-step verdict"
     }
    ],
-   "changes": "Four endings, chosen by route, mark count and one disposition choice. See Endings.",
-   "engine": "TODAY as a standalone case. NEEDS: Palace district scene; NEEDS: endings branching; NEEDS: saved flags."
+   "engine": "TODAY as a standalone case. NEEDS: palace gate, when filter, endings lookup.",
+   "page": 8,
+   "page_title": "The Page of the Surfacing",
+   "theme": "honesty",
+   "themes": [
+    "honesty",
+    "greed",
+    "consequences",
+    "appearance-vs-reality"
+   ],
+   "proverb_mechanic": {
+    "proverb": "La verdad, como el aceite, quedan encima siempre",
+    "kind": "surfacing",
+    "effect": "Every wrong verdict sinks under a specific record, and the right one stays on top because the debt note, the payments and the requisition all point at one purse. The evidence board pins the season's records so shared marks surface.",
+    "engine": "TODAY as a standalone case. NEEDS: seal tracking for the full payoff"
+   },
+   "wisdom_note": {
+    "fromPages": [
+     3,
+     6,
+     7
+    ],
+    "theme": "honesty",
+    "text": "Earlier pages, the Unseen Inside, the Moved Stones and the Lasting Mark: what seems settled can be redone, whoever wants everything may lose it, and what is recorded stays. Here, ask which records still agree.",
+    "notEvidence": true,
+    "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
+   }
   }
  ],
+ "locations": [
+  {
+   "name": "Bazaar",
+   "function": "Teaches touchable evidence; small frauds hide in daily trade. Case 1."
+  },
+  {
+   "name": "Harbor",
+   "function": "Holds the movement records. Teaches timelines. Case 2."
+  },
+  {
+   "name": "Library",
+   "function": "Holds the record copies and the means to rebuild a damaged page. Case 3. Hotspots: writing desk with scroll and lantern, ladder shelf, small chest, crate of rolled scrolls, armillary globe, cat statue, scroll bundle on the low pedestal."
+  },
+  {
+   "name": "Inn",
+   "function": "The gossip exchange. Teaches what people say they heard against what the records show. Case 4."
+  },
+  {
+   "name": "Old District",
+   "function": "Private trade and coded tallies. Teaches decoding. Cases 5 and 6. Hotspots: stone well and bucket, pots, carved door, hanging cloths, street archway."
+  },
+  {
+   "name": "Courthouse",
+   "function": "Where records are stamped. Teaches signature comparison and custody. Case 7. Hotspots: judge's bench with scales, witness stand, floor star medallion, bird statues with torches."
+  },
+  {
+   "name": "Palace district",
+   "function": "Unlocked at 4 Seal Marks. Holds the Founding Ledger. Finale. Hotspots: gold gates, sphinx statue, lily pool, lantern bench."
+  }
+ ],
+ "seal_marks": "One optional evidence card per case (seal1 to seal8). Each is a pricked star that does not change any solution. Setting a seal flag is NEEDS: optional card plus flag write. The Palace opens at 4 of seal_1 to seal_7 (palaceGate in campaign.json).",
  "choices": [
   {
-   "id": "choice_page",
-   "after_case": 3,
+   "id": "page_disposition",
+   "after": "mystery-s1-03",
    "options": [
-    "File the page with the Courthouse (route_book)",
-    "Keep the page in Library custody (route_ink)"
+    "page_filed: file the pieces with the Courthouse",
+    "page_held: keep them in Library custody"
    ],
    "consequences": [
-    "If filed: in case 7 the Courthouse copy is a tampered duplicate and Halloway cites it; the player has one fewer clean card but Halloway starts cooperative. If held: in case 7 the original page is a clean evidence card, Selene appears as a witness, and Halloway starts hostile (one fewer witness question).",
-    "Both options are fair: the verdict stays the same, but the cards and witness lines differ."
-   ],
-   "needs": "NEEDS: narrative branching and saved flags."
+    "Case 7: halloway-page-f / certcopy (filed) or halloway-page-h / custody (held). Halloway greets a filed page with thanks and a held page with a stiff note.",
+    "Case 8: oldwords-f and marr-page-f, or oldwords-h and marr-page-h. Same old sentence in both, different custody and different words from Marr."
+   ]
   },
   {
-   "id": "choice_davin",
-   "after_case": 4,
+   "id": "key_disposition",
+   "after": "mystery-s1-05",
    "options": [
-    "Let Davin's small side deal rest",
-    "Expose Davin to the harbor"
+    "key_shared: share the cipher table with the Courthouse",
+    "key_kept: leave it with the cooper"
    ],
    "consequences": [
-    "Rest: Mara keeps cooperating, case 5 key found at once (budget +1).",
-    "Expose: Mara refuses to talk in case 5 and again in case 8; the key costs one question (budget -1), and one finale witness is missing."
-   ],
-   "needs": "NEEDS: narrative branching."
-  },
-  {
-   "id": "choice_stones",
-   "after_case": 6,
-   "options": [
-    "Show Hoot the whole file",
-    "Keep your suspicion from Hoot"
-   ],
-   "consequences": [
-    "Show: hoot_trust; Hoot reveals his past in case 7 and adds the one hint about Thorne.",
-    "Keep: Hoot withholds his secret until the finale; case 7 has no extra hint."
-   ],
-   "needs": "NEEDS: narrative branching."
+    "Case 7: decoded copy and tarn-key-s (shared) or the cooper's signed statement and tarn-key-k (kept).",
+    "Case 8: halloway-key-s or halloway-key-k. Decisive facts are never behind a flag."
+   ]
   }
  ],
  "routes": [
   {
-   "id": "route_book",
-   "name": "By the Book",
-   "summary": "You file evidence with the Courthouse. Halloway is an ally; the evidence trail is official but a copy can be tampered with.",
-   "differences": [
-    "Case 7: Halloway cooperative; filed page is a tampered copy to be caught.",
-    "Case 8: an official trial setting; Halloway presents the record.",
-    "Ending lean: The Open Ledger, or The Half-Told Truth."
-   ]
+   "id": "Official",
+   "flags": [
+    "page_filed",
+    "key_shared"
+   ],
+   "summary": "Everything goes through the Courthouse. Records are certified and public; the Old District's trust is spent."
   },
   {
-   "id": "route_ink",
-   "name": "Follow the Ink",
-   "summary": "You keep evidence in Library custody and trace the paper and ink yourself. Selene is the ally; Halloway is hostile until shown proof.",
-   "differences": [
-    "Case 7: clean original evidence and Selene as witness; Halloway starts hostile.",
-    "Case 8: a private reckoning in the Palace stores; Selene presents the true page copies.",
-    "Ending lean: The Quiet Correction, or The Wright's Bargain."
-   ]
+   "id": "Independent",
+   "flags": [
+    "page_held",
+    "key_kept"
+   ],
+   "summary": "Library and Old District keep custody. Records are private and the trail relies on witnesses and signed statements."
+  },
+  {
+   "id": "Mixed A",
+   "flags": [
+    "page_filed",
+    "key_kept"
+   ],
+   "summary": "A certified record in the Courthouse, a private cooper's table."
+  },
+  {
+   "id": "Mixed B",
+   "flags": [
+    "page_held",
+    "key_shared"
+   ],
+   "summary": "A Library custody record, a shared cipher table."
   }
  ],
- "linear_cut": "Today's engine: the eight cases play in order as standalone cases. The default route is By the Book. Case 3's disposition, case 4's choice and case 6's choice are fixed as: file the page, let Davin rest, show Hoot. Everything else works. The season still reads as one story because evidence, characters and intros connect.",
+ "linear_cut": "Ship order for the engine: 1) the eight cases with a fixed default of page_filed and key_shared and no when filter; 2) the flag step, the filter and the endings lookup. Each case stays solvable at every step.",
  "side_mysteries": [
   {
-   "id": "side_owl",
-   "name": "The Owl's First Perch",
-   "summary": "Who did Hoot guide before? Three hints: Hoot's reluctance in case 2, a tarnished judge's ring in case 4, and a perch scratched with an A in case 7.",
-   "solution": "Aurelian Thorne.",
-   "needs": "NEEDS: cross-case evidence memory."
-  },
-  {
-   "id": "side_weight",
-   "name": "The Missing Weight",
-   "summary": "One standard weight from the Bazaar set (case 1) turns up as a doorstop in the Harbor weigh-house (case 2).",
-   "solution": "Orrin's weights were exchanged at the weigh-house; it ties the Bazaar to the salt.",
-   "needs": "NEEDS: cross-case evidence memory."
-  },
-  {
-   "id": "side_stag",
    "name": "The Stag Paper Trail",
-   "summary": "Stag paper appears in cases 2, 3 and 7; counting issues from the Courthouse stores shows twelve sheets issued and only eleven used.",
-   "solution": "The twelfth sheet is the forged order in case 7.",
-   "needs": "NEEDS: cross-case evidence memory."
+   "summary": "Stag paper turns up in cases 3, 7 and 8; the requisition lists twelve sheets and the pasted sheet, the Palace order and the pledge cover them.",
+   "needs": "NEEDS: cross-case evidence memory for a payoff; readable as text today."
   },
   {
-   "id": "side_davin",
-   "name": "Davin's Debt",
-   "summary": "Davin's side deal with Pryce is small and has a sympathetic reason: he was repaying Mara's inn loan.",
-   "solution": "He was told it was a legal courier job.",
-   "needs": "NEEDS: cross-case evidence memory; the story is readable as text today."
+   "name": "The Nicked Star",
+   "summary": "All eight pricked stars share one blunt point. The punch in case 8 explains it.",
+   "needs": "NEEDS: seal tracking for the full payoff."
+  },
+  {
+   "name": "The Third D.",
+   "summary": "In case 4 the note says 'D.'. Dunn, Davin and the Gull and Lantern all fit; the key slate settles it.",
+   "needs": "TODAY (inside case 4)."
+  },
+  {
+   "name": "Orphan Barrels",
+   "summary": "The eight unpaid barrels from case 5 hold forty sacks' worth of space, the same as the salt moved in case 2.",
+   "needs": "Story link only; a text note in the case 8 intro would carry it (not implemented)."
   }
  ],
  "finale": {
   "case": "mystery-s1-08",
-  "setup": "In the Palace stores the audit of the Founding Ledger shows the pledge page was replaced, the boundary stones moved, the tolls changed and the salt moved. Every change is dated and every change ends in the same pricked star.",
   "verdicts": [
    "Thorne (correct)",
+   "Marr",
    "Halloway",
-   "Pryce",
-   "Palace steward"
+   "Pryce"
   ],
-  "clues_needed": "Thorne's sponsorship stamp on the stationery requisitions, the debt note from the steward's house, the star counts, and Hoot's account. Halloway is cleared by the two-hands case. Pryce only carried out orders. The steward is a creditor, not the author.",
-  "no_guessing": "Every wrong verdict is refuted by a specific evidence card, as in the delivered cases."
+  "no_guessing": "Debt note, private-purse payments and the requisition decide it; Marr refused in writing, Halloway ran the audit, Pryce only stamped."
  },
- "endings": [
-  {
-   "id": "E1",
-   "name": "The Open Ledger",
-   "requires": "route_book and seal_count_ge4 and hoot_trust",
-   "result": "Thorne is tried in the open. The Ledger is restored from the Library's copies and the Courthouse record. Halloway reforms the copy office.",
-   "consistent_because": "The filed page was caught as a copy, and the true copies came from Selene's cabinet."
-  },
-  {
-   "id": "E2",
-   "name": "The Quiet Correction",
-   "requires": "route_ink and seal_count_ge4",
-   "result": "Selene restores the Ledger from her private copies. Thorne leaves the city without a trial. The Courthouse never learns the whole story and Halloway stays wary of the player.",
-   "consistent_because": "The original page stayed in Library custody, so there was no public record of the crime."
-  },
-  {
-   "id": "E3",
-   "name": "The Half-Told Truth",
-   "requires": "seal_count below 4 (either route)",
-   "result": "Thorne is convicted only for forging the harbor order. The pledge changes remain in the Ledger and the Palace keeps the stores. The mystery stays open for a second season.",
-   "consistent_because": "Without four marks the player lacks the proof that links the cases, so only the single case can be tried."
-  },
-  {
-   "id": "E4",
-   "name": "The Wright's Bargain",
-   "requires": "route_ink and seal_count_ge4 and not hoot_trust",
-   "result": "Thorne offers the true pages back in exchange for exile. The player accepts. The Ledger is restored, but Hoot leaves the rafters, having wanted a public trial.",
-   "consistent_because": "Without Hoot's trust the player has no corroborating witness, so a private trade is the only enforceable outcome."
-  }
- ],
- "endings_note": "The verdict on guilt never branches. Endings differ only in what the player does with the proof, so all endings are consistent with the same truth. Endings are NEEDS: narrative branching and saved flags. Linear Cut ending: E1.",
- "delivery_schedule": {
-  "delivered_now": [
-   "this bible (JSON and markdown)",
-   "case mystery-s1-02 (Harbor)",
-   "case mystery-s1-03 (Library)"
-  ],
-  "next": [
-   "mystery-s1-04",
-   "mystery-s1-05",
-   "mystery-s1-07",
-   "mystery-s1-08",
-   "campaign additions for mystery-122 and mystery-117 (with the existing cases re-checked)"
-  ]
- },
+ "endings": "See campaign/campaign.json endings E1 to E4: keyed by verdict thorne plus (page_filed|page_held) x (key_shared|key_kept).",
  "open_items": [
-  "Swahili proverb for case 5 needs a second source before the case is written.",
-  "Awn must confirm the campaign field shape accepts flag names as plain strings.",
-  "Cases 122 and 117 would get only an optional campaign field and one optional card each; Awn to confirm that touching delivered cases is acceptable."
- ]
+  "Hoot twist held pending Ahmed. Hoot is honest by default in every delivered file.",
+  "Harbor and Inn hotspot lists pending from Awn.",
+  "Book pages for the earlier Arabic sets (11-20, 96-100) are not drafted; they need verified sources first."
+ ],
+ "book": {
+  "name": "The Book of Wisdom",
+  "framing": "A fictional storytelling device only. It is never presented as a real artifact. Each case recovers one page. Page content comes from the Book content file and uses only sourced meanings.",
+  "pages": [
+   {
+    "number": 1,
+    "title": "The Page of the Market Cry",
+    "case": "mystery-122",
+    "theme": "responsibility"
+   },
+   {
+    "number": 2,
+    "title": "The Page of the Late Hour",
+    "case": "mystery-s1-02",
+    "theme": "patience"
+   },
+   {
+    "number": 3,
+    "title": "The Page of the Unseen Inside",
+    "case": "mystery-s1-03",
+    "theme": "appearance-vs-reality"
+   },
+   {
+    "number": 4,
+    "title": "The Page of the Thin Boards",
+    "case": "mystery-s1-04",
+    "theme": "prudence"
+   },
+   {
+    "number": 5,
+    "title": "The Page of the Closest Hand",
+    "case": "mystery-s1-05",
+    "theme": "trust"
+   },
+   {
+    "number": 6,
+    "title": "The Page of the Moved Stones",
+    "case": "mystery-117",
+    "theme": "greed"
+   },
+   {
+    "number": 7,
+    "title": "The Page of the Lasting Mark",
+    "case": "mystery-s1-07",
+    "theme": "consequences"
+   },
+   {
+    "number": 8,
+    "title": "The Page of the Surfacing",
+    "case": "mystery-s1-08",
+    "theme": "honesty"
+   }
+  ],
+  "mastery": {
+   "states": [
+    "Undiscovered",
+    "Discovered",
+    "Understood",
+    "Applied"
+   ],
+   "rules": [
+    {
+     "state": "Discovered",
+     "when": "The case for the page is started and its page is recovered (the case is opened). Cases are completed to recover; a page is recovered when the case is solved."
+    },
+    {
+     "state": "Understood",
+     "when": "The case is solved with the correct verdict and the correct reason."
+    },
+    {
+     "state": "Applied",
+     "when": "Later in the campaign the player solves a case that shares the page's theme (primary or secondary), with the correct verdict, after opening that case's wisdom note. Reflects an actual action, never a timer."
+    }
+   ],
+   "note": "Discovered = page recovered. Understood = solved with the correct verdict. Applied = principle used in a later same-theme case. NEEDS: mastery state storage."
+  },
+  "wisdom_notes": "Cases 4, 5, 7 and 8 carry a wisdomNote: a short conceptual reminder that points to earlier pages. It is NOT evidence and never affects the solution.",
+  "honest_hoot": "Hoot is honest by default. The Ledger Wright is the human character Magistrate Aurelian Thorne. Any Hoot twist stays unresolved and is not written into any case.",
+  "content_file": "book-of-wisdom-pages.json: 43 draft records (the 37 delivered proverbs 101-140 plus the six new Season One proverbs), built only from the delivered provenance CSVs and the case sources. No invented origins, quotes or Arabic translations."
+ }
 }

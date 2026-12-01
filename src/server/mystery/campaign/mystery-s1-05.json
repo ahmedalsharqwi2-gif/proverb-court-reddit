@@ -1,0 +1,327 @@
+{
+ "id": "mystery-s1-05",
+ "title": "The Cooper's Carved Line",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "The cooperage yard in the Old District of a made-up city, beside a stone well",
+ "intro": "Eight new barrels left the cooper's yard after dark, and no one will say who took them. The cooper keeps his tally in signs carved on his door, a record few can read. Four people have a claim to the tale. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "stave",
+   "name": "Fabian Stave",
+   "role": "The cooper",
+   "blurb": "Builds the barrels and keeps his tally in carved signs."
+  },
+  {
+   "id": "hale",
+   "name": "Tamsin Hale",
+   "role": "The timber widow",
+   "blurb": "Sells the cooper his staves by the bundle."
+  },
+  {
+   "id": "mira",
+   "name": "Mira Quay",
+   "role": "The night watch",
+   "blurb": "Keeps the slate at the street archway."
+  },
+  {
+   "id": "dunn",
+   "name": "Garrick Dunn",
+   "role": "The courier",
+   "blurb": "A Courthouse errand-runner seen in the Old District."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "tally",
+   "title": "The carved line on the door",
+   "kind": "object",
+   "glance": "A line of small signs carved in the cooper's door.",
+   "detail": "The last line carved for the twelfth is a row of signs in three groups, then a pricked-star buyer sign. The cooper says the line holds the count, the goods and the terms. Use the decoding puzzle.",
+   "hotspot": "carved door"
+  },
+  {
+   "id": "key",
+   "title": "The slate in the dye pots",
+   "kind": "object",
+   "glance": "A slate hidden among the dye pots.",
+   "detail": "Scratched on the slate is the cooper's table of signs for letters, the same as the case's cipher table. A cooper who keeps his own code keeps its key close.",
+   "hotspot": "pots"
+  },
+  {
+   "id": "cashtin",
+   "title": "The cooper's cash tin",
+   "kind": "object",
+   "glance": "A tin on a rope in the well bucket.",
+   "detail": "The tin holds the takings for the month. Nothing was paid in on the twelfth.",
+   "hotspot": "stone well and bucket"
+  },
+  {
+   "id": "yardbook",
+   "title": "Widow Hale's tally cloth",
+   "kind": "document",
+   "glance": "A tally cloth pegged up to dry.",
+   "detail": "Staves sold to the cooper by the bundle, paid in full on the first of the month. No barrels are in her stock and none are missing from her yard.",
+   "hotspot": "hanging cloths"
+  },
+  {
+   "id": "gateslate",
+   "title": "The watch slate",
+   "kind": "register",
+   "glance": "The watch's slate at the street archway.",
+   "detail": "Entry for the twelfth, second bell after dark: 'A cart with a Courthouse lantern. One man, signed G. Dunn. Left empty, returned loaded.'",
+   "hotspot": "street archway"
+  },
+  {
+   "id": "seal5",
+   "title": "A pricked star",
+   "kind": "mark",
+   "glance": "A very small mark. Optional.",
+   "detail": "Among the carved signs of the door's lintel, one is not the cooper's: a pricked star beside a hollow ring. It does not change what the line says.",
+   "hotspot": "carved door",
+   "optional": true,
+   "setsFlag": "seal_5"
+  }
+ ],
+ "cipher": {
+  "type": "substitution",
+  "title": "The cooper's carved signs",
+  "prompt": "Decode the line carved on the cooper's door, then type the words.",
+  "table": {
+   "E": "▲",
+   "I": "●",
+   "G": "■",
+   "H": "◆",
+   "T": "◐",
+   "B": "◑",
+   "A": "◒",
+   "R": "◓",
+   "L": "▼",
+   "S": "◀",
+   "U": "▶",
+   "N": "✚",
+   "P": "✖",
+   "D": "≈"
+  },
+  "ciphertext": "▲●■◆◐ / ◑◒◓◓▲▼◀ / ▶✚✖◒●≈",
+  "plaintext": "EIGHT BARRELS UNPAID",
+  "wordSeparator": " / ",
+  "answerRule": "Case-insensitive, one space between words, checked server-side.",
+  "purpose": "The line is the only record of the sale and of its terms. The sale was unpaid, which shows who lost and who took.",
+  "requiresEvidence": "key"
+ },
+ "questions": [
+  {
+   "id": "stave-tally",
+   "characterId": "stave",
+   "text": "What does your tally record?",
+   "answer": "Every barrel I build, sell and fill, in my own signs. The key is mine alone and kept with my dyes."
+  },
+  {
+   "id": "stave-twelfth",
+   "characterId": "stave",
+   "text": "What happened on the twelfth?",
+   "answer": "Eight barrels left my yard after dark and I was not paid. I carved it as I always do."
+  },
+  {
+   "id": "stave-paid",
+   "characterId": "stave",
+   "text": "Were you paid?",
+   "answer": "Not a copper. Ask my cash tin."
+  },
+  {
+   "id": "hale-staves",
+   "characterId": "hale",
+   "text": "What did you sell Stave?",
+   "answer": "Staves by the bundle, paid in full on the first of the month. Barrels are not my trade."
+  },
+  {
+   "id": "hale-theft",
+   "characterId": "hale",
+   "text": "Who do you say took the barrels?",
+   "answer": "I say nothing. I cannot read his signs. I only hear he sold on the quiet."
+  },
+  {
+   "id": "hale-yard",
+   "characterId": "hale",
+   "text": "Was anything missing from your yard?",
+   "answer": "Not a stave. My tally cloth balances to the bundle."
+  },
+  {
+   "id": "mira-cart",
+   "characterId": "mira",
+   "text": "What did you see on the twelfth?",
+   "answer": "A cart with a Courthouse lantern came through the archway at the second bell after dark, empty, and left loaded. One man signed my slate."
+  },
+  {
+   "id": "mira-sign",
+   "characterId": "mira",
+   "text": "Do you keep a slate of everyone?",
+   "answer": "Everyone who comes through after dark. I write the name as they sign it."
+  },
+  {
+   "id": "mira-cooper",
+   "characterId": "mira",
+   "text": "Did the cooper pass the archway that night?",
+   "answer": "No. His lamp stayed lit in the yard until the third bell."
+  },
+  {
+   "id": "dunn-night",
+   "characterId": "dunn",
+   "text": "Were you in the Old District on the twelfth?",
+   "answer": "Never after dark. I keep to my lodging at night."
+  },
+  {
+   "id": "dunn-paid",
+   "characterId": "dunn",
+   "text": "Have you ever taken goods on credit here?",
+   "answer": "I settle in coin, at once, always. No man here is owed by me."
+  },
+  {
+   "id": "dunn-work",
+   "characterId": "dunn",
+   "text": "What is your work?",
+   "answer": "Courthouse errands. Plain messages, nothing more."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "dunn",
+   "text": "Dunn took the barrels and never paid"
+  },
+  {
+   "id": "stave",
+   "text": "Stave sold the barrels and hid the sale in his code"
+  },
+  {
+   "id": "hale",
+   "text": "Hale took the barrels to cover unpaid staves"
+  },
+  {
+   "id": "mira",
+   "text": "Mira let the cart through and kept the barrels"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-courier",
+   "text": "Dunn said he never came here after dark and always pays in coin at once, but the watch slate has his signature on a cart at the archway at the second bell, and the cooper's carved line reads eight barrels unpaid, with the cash tin empty for that day."
+  },
+  {
+   "id": "r-cooper",
+   "text": "He hid the sale in code, so he must have pocketed the money."
+  },
+  {
+   "id": "r-widow",
+   "text": "She is owed for staves and cannot read the code, so she must have taken the barrels."
+  },
+  {
+   "id": "r-watch",
+   "text": "She was on watch at the archway, so she must have kept the barrels."
+  }
+ ],
+ "solution": {
+  "verdictId": "dunn",
+  "reasonId": "r-courier",
+  "decisive": [
+   "e:gateslate",
+   "e:tally",
+   "q:dunn-paid"
+  ],
+  "contradictions": [
+   {
+    "id": "c-night",
+    "summary": "Dunn says he never came to the Old District after dark, but the watch slate has a cart with a Courthouse lantern signed G. Dunn at the second bell on the twelfth.",
+    "pairs": [
+     [
+      "q:dunn-night",
+      "e:gateslate"
+     ]
+    ]
+   },
+   {
+    "id": "c-paid",
+    "summary": "Dunn says he always pays in coin at once, but the carved line reads eight barrels unpaid, and the cash tin shows nothing paid in that day.",
+    "pairs": [
+     [
+      "q:dunn-paid",
+      "e:tally"
+     ],
+     [
+      "q:dunn-paid",
+      "e:cashtin"
+     ]
+    ]
+   }
+  ],
+  "truth": "The carved line, decoded with the cooper's table, reads EIGHT BARRELS UNPAID, and the pricked-star buyer sign is Dunn's. The watch slate shows his cart with a Courthouse lantern leaving empty and returning loaded at the second bell. The cooper's cash tin is empty for that day, so he lost the barrels and was not paid. Hale's tally cloth balances to the bundle and she sells staves, not barrels. Mira wrote down Dunn's own signature and the cooper never passed her archway.",
+  "missed": {
+   "e:gateslate": "Dunn's own signature is on the watch slate.",
+   "e:tally": "The carved line reads eight barrels unpaid.",
+   "q:dunn-night": "Ask Dunn about the night; the slate answers him.",
+   "q:dunn-paid": "Ask Dunn about credit; the line and the tin answer him.",
+   "e:cashtin": "No money came in.",
+   "e:yardbook": "Hale lost nothing and sold no barrels."
+  }
+ },
+ "proverb": {
+  "ar": "Siri ya mtungi aijuaye kata",
+  "en": "The secret of the jar is known by the ladle.",
+  "note": "A Swahili proverb. Swahili.live enters it as saying that only those intimately involved in a household or situation understand it, and glosses it 'the secret of the jar is known by the ladle'. A Swahili proverb list gives the wording with an extra 'ni' ('aijuaye ni kata'). The spelling variant is noted. No origin story is used.",
+  "sources": [
+   "https://swahili.live/dictionary/siri-ya-mtungi-aijuaye-kata",
+   "https://victoriamwanziva.wordpress.com/2019/05/04/methali-mia-sita-na-kumi-610/"
+  ]
+ },
+ "explanation": "The case is a line only the cooper could read. His door kept the count and the terms, the watch slate kept the hour and the name, and the empty cash tin kept the rest. Those closest to the work held what happened: the cooper, the watch and the tin. The one who claimed to know nothing of the yard was the one whose signature sat on its gate.",
+ "campaign": {
+  "arc": "old-city",
+  "requires": [
+   "s1_inn_done"
+  ],
+  "sets": [
+   "s1_oldtown_done"
+  ],
+  "choice": {
+   "id": "key_disposition",
+   "prompt": "What do you do with the cooper's cipher table?",
+   "options": [
+    {
+     "label": "Share it with the Courthouse records office",
+     "setsFlag": "key_shared"
+    },
+    {
+     "label": "Leave it with the cooper and the Old District trade",
+     "setsFlag": "key_kept"
+    }
+   ]
+  },
+  "page": {
+   "number": 5,
+   "title": "The Page of the Closest Hand"
+  },
+  "theme": "trust",
+  "themes": [
+   "trust",
+   "responsibility"
+  ]
+ },
+ "mechanic": {
+  "proverb": "Siri ya mtungi aijuaye kata",
+  "kind": "closest-hand",
+  "effect": "Only the one who works with the jar knows what is in it. The cooper's table is hidden among his own dye pots, so the player finds the key by going to the work, then decodes the line.",
+  "engine": "NEEDS: cipher block and server check. Optional cipher.requiresEvidence = key (table shown after the pots hotspot is inspected; if the integrator prefers, show it always)"
+ },
+ "wisdomNote": {
+  "fromPages": [
+   3
+  ],
+  "theme": "trust",
+  "text": "Earlier page, the Unseen Inside: how a person seems tells you little about their reasons. Here, weigh who can read the work, and who you let hold the key.",
+  "notEvidence": true,
+  "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "id": "mystery-s1-07",
+ "title": "Two Hands, One Name",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "The Courthouse of a made-up old city, in the judges' hall below the bench",
+ "intro": "Two orders bear the Registrar's name. One is his. One moved the keeping of the Palace stores' ledger into other hands, and the Registrar swears he never signed it. Four people work beside those papers. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "halloway",
+   "name": "Corin Halloway",
+   "role": "The Registrar",
+   "blurb": "Heads the Courthouse records office."
+  },
+  {
+   "id": "pryce",
+   "name": "Edmund Pryce",
+   "role": "The clerk",
+   "blurb": "Stamps orders for the Registrar's office."
+  },
+  {
+   "id": "tarn",
+   "name": "Mina Tarn",
+   "role": "The records keeper",
+   "blurb": "Keeps the oath book and the Registrar's file of signatures."
+  },
+  {
+   "id": "fenn",
+   "name": "Ambrose Fenn",
+   "role": "The copyist",
+   "blurb": "A copy-office hand who copies orders and tolls."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "oathbook",
+   "title": "The oath book",
+   "kind": "register",
+   "glance": "Three signatures of the Registrar.",
+   "detail": "Three genuine signatures of 'C. Halloway', each in black ink: the H is made in two strokes, the two l letters are tall and equal, and the line ends in a sharp upward flick. The keeper's loan slip shows the book was not lent out this year.",
+   "hotspot": "witness stand"
+  },
+  {
+   "id": "orderB",
+   "title": "The Palace order",
+   "kind": "document",
+   "glance": "The order moving the Palace ledger.",
+   "detail": "The order moves the keeping of the Palace stores' ledger to the Palace steward's house. It is dated the ninth, fourth bell, 'signed in my chamber', in brown ink, with the Courthouse seal. The signature: the H is made in one loop, the two l letters are unequal, and the line ends in a level tail.",
+   "hotspot": "judge's bench with scales"
+  },
+  {
+   "id": "clerkbook",
+   "title": "The clerks' copy book",
+   "kind": "register",
+   "glance": "The copy book kept at the clerks' post.",
+   "detail": "Pryce's copies of orders show the Registrar's name as a heading with the H in one loop, the two l letters unequal and a level tail. Fenn's copies show an open H, even l letters and a backward slant.",
+   "hotspot": "bird statues with torches"
+  },
+  {
+   "id": "inkbook",
+   "title": "The ink issue book",
+   "kind": "register",
+   "glance": "The stores' book of inks.",
+   "detail": "Black iron-gall ink is issued only to the Registrar's own desk. Brown ink is issued to every clerks' desk, Pryce's included.",
+   "hotspot": "judge's bench with scales"
+  },
+  {
+   "id": "roster",
+   "title": "The Great Hall roster",
+   "kind": "document",
+   "glance": "The posted roster of the oath-taking.",
+   "detail": "On the ninth the Registrar sat at the oath-taking in the Great Hall before the whole bench from the third bell to the fifth.",
+   "hotspot": "witness stand"
+  },
+  {
+   "id": "certcopy",
+   "title": "The Courthouse certified copy",
+   "kind": "document",
+   "glance": "The copy certified when the old sheet was filed.",
+   "detail": "Tarn's certified copy of the old Weights sheet reads: 'the sluice and quay tolls remain the common charge of the city, not of any single house.' It is stamped and dated, and it matches the rebuilt sentence.",
+   "hotspot": "witness stand",
+   "when": [
+    "page_filed"
+   ]
+  },
+  {
+   "id": "custody",
+   "title": "The Library custody receipt",
+   "kind": "document",
+   "glance": "The receipt for the old pieces kept in the Library.",
+   "detail": "Selene Arkwright's custody receipt lists three torn pieces of the old Weights sheet, held in the Library, and the sentence they make: 'the sluice and quay tolls remain the common charge of the city, not of any single house.'",
+   "hotspot": "witness stand",
+   "when": [
+    "page_held"
+   ]
+  },
+  {
+   "id": "decoded",
+   "title": "The decoded tally copy",
+   "kind": "document",
+   "glance": "The Courthouse clerks' decoded copy of the cooper's line.",
+   "detail": "The cooper's carved line, decoded with the shared table, reads EIGHT BARRELS UNPAID, with the pricked-star buyer sign.",
+   "hotspot": "judge's bench with scales",
+   "when": [
+    "key_shared"
+   ]
+  },
+  {
+   "id": "coopernote",
+   "title": "The cooper's signed statement",
+   "kind": "document",
+   "glance": "The cooper's signed statement.",
+   "detail": "The cooper states that his own carved line reads eight barrels unpaid, with the pricked-star buyer sign. He did not share his table, so this is his word and not a decoded copy.",
+   "hotspot": "judge's bench with scales",
+   "when": [
+    "key_kept"
+   ]
+  },
+  {
+   "id": "seal7",
+   "title": "A pricked star",
+   "kind": "mark",
+   "glance": "A very small mark. Optional.",
+   "detail": "Set into the floor medallion's rim is a single pricked star, filled with brown ink. It does not change who signed what.",
+   "hotspot": "floor star medallion",
+   "optional": true,
+   "setsFlag": "seal_7"
+  }
+ ],
+ "questions": [
+  {
+   "id": "halloway-order",
+   "characterId": "halloway",
+   "text": "Did you sign the order moving the Palace ledger?",
+   "answer": "I did not. I signed the toll memo, and every word of it is in black ink in my own hand."
+  },
+  {
+   "id": "halloway-ink",
+   "characterId": "halloway",
+   "text": "What ink does your office use?",
+   "answer": "Black iron-gall at my own desk, issued by the stores. I have never used brown."
+  },
+  {
+   "id": "halloway-page-f",
+   "characterId": "halloway",
+   "text": "What do you make of the old sheet you filed with us?",
+   "answer": "You filed it with my office. Tarn certified a copy within the hour, and I thank you for trusting the Courthouse.",
+   "when": [
+    "page_filed"
+   ]
+  },
+  {
+   "id": "halloway-page-h",
+   "characterId": "halloway",
+   "text": "What do you make of the old sheet kept in the Library?",
+   "answer": "You kept it out of my office. That is your right, but I have only a Library receipt to go by, and I will say so plainly.",
+   "when": [
+    "page_held"
+   ]
+  },
+  {
+   "id": "pryce-copy",
+   "characterId": "pryce",
+   "text": "Did you stamp the Palace order?",
+   "answer": "I stamp what the Registrar signs. He signed it in his chamber at the fourth bell and I stamped it at once."
+  },
+  {
+   "id": "pryce-hand",
+   "characterId": "pryce",
+   "text": "Do you ever write the Registrar's name?",
+   "answer": "Only as a heading, never as a signature. I would not dare."
+  },
+  {
+   "id": "pryce-ink",
+   "characterId": "pryce",
+   "text": "Which ink do you use at your desk?",
+   "answer": "The black iron-gall of the Registrar's own office, like everyone here."
+  },
+  {
+   "id": "tarn-book",
+   "characterId": "tarn",
+   "text": "Who handles the oath book?",
+   "answer": "I keep it and lend it only on the Registrar's slip. My loan slip shows no loan this year."
+  },
+  {
+   "id": "tarn-orders",
+   "characterId": "tarn",
+   "text": "How do orders reach the copy office?",
+   "answer": "Signed ones pass through my hands. The Palace order did not pass my desk."
+  },
+  {
+   "id": "tarn-key-s",
+   "characterId": "tarn",
+   "text": "What does the cooper's line say?",
+   "answer": "With the table you shared, my office read it: eight barrels unpaid, with a star buyer sign. The star matches the star on the seal's corner.",
+   "when": [
+    "key_shared"
+   ]
+  },
+  {
+   "id": "tarn-key-k",
+   "characterId": "tarn",
+   "text": "What does the cooper's line say?",
+   "answer": "The cooper kept his table, so my office cannot read it. We have only his signed statement of what it says.",
+   "when": [
+    "key_kept"
+   ]
+  },
+  {
+   "id": "fenn-copy",
+   "characterId": "fenn",
+   "text": "Did you write the Palace order?",
+   "answer": "My work was tolls. The Palace order was not mine."
+  },
+  {
+   "id": "fenn-hand",
+   "characterId": "fenn",
+   "text": "How do you write the Registrar's name?",
+   "answer": "Upright, open at the top, as I was taught. Check my copies."
+  },
+  {
+   "id": "fenn-ink",
+   "characterId": "fenn",
+   "text": "What paper and ink do you use?",
+   "answer": "Stag paper and office brown, like every hand of the copy office."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "pryce",
+   "text": "Pryce signed the Registrar's name on the Palace order"
+  },
+  {
+   "id": "halloway",
+   "text": "Halloway signed the Palace order and now denies it"
+  },
+  {
+   "id": "fenn",
+   "text": "Fenn signed the Palace order"
+  },
+  {
+   "id": "tarn",
+   "text": "Tarn copied the Registrar's signature from the oath book"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-hand",
+   "text": "Pryce said the Registrar signed in his chamber at the fourth bell, but the Registrar sat in the Great Hall then, and the order is in brown clerks' ink with the one-loop H and level tail that Pryce's own copies show."
+  },
+  {
+   "id": "r-registrar",
+   "text": "His name is on it, so he must have signed it."
+  },
+  {
+   "id": "r-copyist",
+   "text": "He works in the same copy office, so he must have signed it."
+  },
+  {
+   "id": "r-keeper",
+   "text": "She keeps the oath book, so she must have copied from it."
+  }
+ ],
+ "solution": {
+  "verdictId": "pryce",
+  "reasonId": "r-hand",
+  "decisive": [
+   "e:orderB",
+   "e:clerkbook",
+   "q:pryce-copy"
+  ],
+  "contradictions": [
+   {
+    "id": "c-chamber",
+    "summary": "Pryce says the Registrar signed the order in his chamber at the fourth bell, but the roster has the Registrar in the Great Hall from the third bell to the fifth.",
+    "pairs": [
+     [
+      "q:pryce-copy",
+      "e:roster"
+     ]
+    ]
+   },
+   {
+    "id": "c-ink",
+    "summary": "Pryce says he uses the Registrar's black ink, but the ink issue book gives Pryce's desk only brown, and the Palace order is in brown.",
+    "pairs": [
+     [
+      "q:pryce-ink",
+      "e:inkbook"
+     ]
+    ]
+   }
+  ],
+  "truth": "The order is not in the Registrar's hand. His three genuine signatures have a two-stroke H, tall equal l letters and an upward flick, in black ink. The Palace order has a one-loop H, unequal l letters and a level tail, in brown ink. Those are the habits of Pryce's own copies, and brown is the ink his desk is issued. The Registrar was in the Great Hall at the dated hour, so he could not have signed in his chamber. Fenn's copies have an open H, even l letters and a backward slant. Tarn's oath book was not lent, and the order copies no genuine signature.",
+  "missed": {
+   "e:orderB": "The signature on the order is made in one loop, with a level tail.",
+   "e:clerkbook": "The same habits appear in Pryce's own copies.",
+   "q:pryce-copy": "Ask Pryce when it was signed; the roster answers him.",
+   "q:pryce-ink": "Ask Pryce about ink; the issue book answers him.",
+   "e:roster": "The Registrar was in the Great Hall.",
+   "e:oathbook": "The genuine signatures are black, two-stroke and flicked."
+  }
+ },
+ "proverb": {
+  "ar": "Что написано пером, того не вырубишь топором",
+  "en": "What is written with a pen cannot be cut out with an axe.",
+  "note": "A Russian proverb. Russian Wiktionary enters 'что написано пером, того не вырубишь топором' as a set saying, a Nosovich collection of 1852 lists the same saying with the English gloss 'what is written with a pen cannot be cut out with an axe', and AiF explains it as the lasting power of the written word. No origin story is used.",
+  "sources": [
+   "https://ru.wiktionary.org/wiki/%D1%87%D1%82%D0%BE_%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%BE_%D0%BF%D0%B5%D1%80%D0%BE%D0%BC,_%D1%82%D0%BE%D0%B3%D0%BE_%D0%BD%D0%B5_%D0%B2%D1%8B%D1%80%D1%83%D0%B1%D0%B8%D1%88%D1%8C_%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D0%BE%D0%BC",
+   "https://archive.grunwald.ca/records/GR-REC-NOS1852-0935/"
+  ]
+ },
+ "explanation": "The case is a name signed by the wrong hand. The Registrar's own signatures keep their two strokes and their flick, and the forged one keeps the clerk's loop and level tail. A name on a paper stays on it, and the hand that put it there stays on it too.",
+ "campaign": {
+  "arc": "old-city",
+  "requires": [
+   "s1_stones_done"
+  ],
+  "sets": [
+   "s1_courthouse_done"
+  ],
+  "page": {
+   "number": 7,
+   "title": "The Page of the Lasting Mark"
+  },
+  "theme": "consequences",
+  "themes": [
+   "consequences",
+   "deception",
+   "appearance-vs-reality"
+  ]
+ },
+ "mechanic": {
+  "proverb": "Что написано пером, того не вырубишь топором",
+  "kind": "record-outlasts-denial",
+  "effect": "A spoken denial is weighed against a written record. Every contradiction in this case pairs what Pryce says with a hour, an ink or a stroke habit that stays on paper.",
+  "engine": "TODAY as cards. NEEDS (optional): reason weighting so written records outrank spoken answers"
+ },
+ "wisdomNote": {
+  "fromPages": [
+   2,
+   6
+  ],
+  "theme": "consequences",
+  "text": "Earlier pages, the Late Hour and the Moved Stones: hours keep their order, and overreach has a price. Here, a record keeps what was done, whatever is said about it afterward.",
+  "notEvidence": true,
+  "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
+ }
+}
