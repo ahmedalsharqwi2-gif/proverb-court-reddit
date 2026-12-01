@@ -1,0 +1,238 @@
+{
+  "id": "mystery-067",
+  "title": "The Stolen Combs of Kafr Al-Nahl",
+  "setting": "The apiary at Kafr Al-Nahl, a made-up village of beekeepers",
+  "intro": "Honeycombs were lifted out of three of Hajj Saber's hives at night, a week before the honey fair. The bees were angry and the thief was stung. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "saber",
+      "name": "Hajj Saber",
+      "role": "The beekeeper",
+      "blurb": "Owns the hives."
+    },
+    {
+      "id": "ramy",
+      "name": "Ramy",
+      "role": "His apprentice",
+      "blurb": "Sleeps in the apiary hut."
+    },
+    {
+      "id": "wafaa",
+      "name": "Wafaa",
+      "role": "A honey seller",
+      "blurb": "Sells jars at the village market."
+    },
+    {
+      "id": "gamal",
+      "name": "Gamal",
+      "role": "The cart driver",
+      "blurb": "Carries goods from the apiary road to the market."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "glove",
+      "title": "A torn glove",
+      "kind": "object",
+      "glance": "A leather glove in a ditch.",
+      "detail": "Left-hand glove, torn at the cuff, stings still in the leather. It is too small for Saber and Ramy."
+    },
+    {
+      "id": "jars",
+      "title": "Wafaa's stall jars",
+      "kind": "object",
+      "glance": "A row of honey jars.",
+      "detail": "Twelve jars with comb honey in them, sealed with wax. The wax carries the print of a frame's edge, the kind cut from the apiary's own frames."
+    },
+    {
+      "id": "cart",
+      "title": "The cart track",
+      "kind": "scene",
+      "glance": "Two ruts on the hive road.",
+      "detail": "A donkey cart passed at night with one light wheel track and the hoofprints of a donkey with a clipped left hoof."
+    },
+    {
+      "id": "hives",
+      "title": "The opened hives",
+      "kind": "scene",
+      "glance": "Three wooden hives.",
+      "detail": "Lids lifted, frames cut out cleanly with a thin knife. Smoke ash on the ground, from a smoker pot used by someone who knew how."
+    },
+    {
+      "id": "ledger",
+      "title": "Saber's ledger",
+      "kind": "diary",
+      "glance": "A page of sales.",
+      "detail": "Honey fair: twelve jars promised to the village feast at ten coins each. Wafaa had no honey at the stall last week."
+    },
+    {
+      "id": "moon",
+      "title": "The night sky log",
+      "kind": "diary",
+      "glance": "A note in Ramy's hand.",
+      "detail": "Moonless that night until the third hour after midnight."
+    }
+  ],
+  "questions": [
+    {
+      "id": "saber-hives",
+      "characterId": "saber",
+      "text": "What was taken?",
+      "answer": "Combs from three hives, cut out clean. Whoever it was had a smoker and a good knife."
+    },
+    {
+      "id": "saber-enemy",
+      "characterId": "saber",
+      "text": "Who might want to hurt you?",
+      "answer": "Anyone who needs honey before the fair, and half the village does."
+    },
+    {
+      "id": "saber-stung",
+      "characterId": "saber",
+      "text": "Were the bees angry?",
+      "answer": "Fierce in the morning. A thief was stung, I am certain."
+    },
+    {
+      "id": "ramy-night",
+      "characterId": "ramy",
+      "text": "Where were you?",
+      "answer": "In the hut. I sleep like a stone. I did not wake till dawn."
+    },
+    {
+      "id": "ramy-cart",
+      "characterId": "ramy",
+      "text": "Did you hear a cart?",
+      "answer": "A donkey, I think, near the third hour, but I took it for the milk man."
+    },
+    {
+      "id": "ramy-glove",
+      "characterId": "ramy",
+      "text": "Is the glove yours?",
+      "answer": "No. Too small for me and the wrong hand for my work."
+    },
+    {
+      "id": "wafaa-source",
+      "characterId": "wafaa",
+      "text": "Where does your honey come from?",
+      "answer": "My cousin's hives in the next valley, all season. I have never bought from the Hajj."
+    },
+    {
+      "id": "wafaa-night",
+      "characterId": "wafaa",
+      "text": "Where were you that night?",
+      "answer": "Asleep at home, ten miles away, with the door bolted."
+    },
+    {
+      "id": "wafaa-stall",
+      "characterId": "wafaa",
+      "text": "Why did you have no honey last week?",
+      "answer": "My cousin's hives were slow. I shut the stall for the week."
+    },
+    {
+      "id": "gamal-ride",
+      "characterId": "gamal",
+      "text": "What did you see on the hive road?",
+      "answer": "Just before dawn, a donkey cart with a clipped-hoof donkey came down from the apiary and turned toward the market lane where a honey seller keeps her stall. No lantern."
+    },
+    {
+      "id": "gamal-fare",
+      "characterId": "gamal",
+      "text": "Did anyone hire you that night?",
+      "answer": "No. I drive by day."
+    },
+    {
+      "id": "gamal-donkey",
+      "characterId": "gamal",
+      "text": "Do you know the donkey?",
+      "answer": "I know most donkeys on that road."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "wafaa",
+      "text": "Wafaa took the combs"
+    },
+    {
+      "id": "gamal",
+      "text": "Gamal took the combs"
+    },
+    {
+      "id": "ramy",
+      "text": "Ramy took the combs"
+    },
+    {
+      "id": "saber",
+      "text": "Hajj Saber staged the theft"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "Her claims about her honey and where she was are contradicted by the jars on her stall and by what was seen on the road."
+    },
+    {
+      "id": "r-stung",
+      "text": "The thief was stung, so the one who was stung did it."
+    },
+    {
+      "id": "r-market",
+      "text": "She was short of honey, so she had a motive."
+    },
+    {
+      "id": "r-donkey",
+      "text": "Her donkey has a clipped hoof."
+    }
+  ],
+  "solution": {
+    "verdictId": "wafaa",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:wafaa-source",
+      "e:jars",
+      "q:gamal-ride"
+    ],
+    "contradictions": [
+      {
+        "id": "c-jars",
+        "summary": "Wafaa says all her honey comes from her cousin's valley, but her stall jars carry the wax print of the apiary's own frames.",
+        "pairs": [
+          [
+            "q:wafaa-source",
+            "e:jars"
+          ]
+        ]
+      },
+      {
+        "id": "c-night",
+        "summary": "Wafaa says she was asleep ten miles away, but Gamal saw a clipped-hoof donkey cart come down from the apiary toward the lane where she keeps her stall.",
+        "pairs": [
+          [
+            "q:wafaa-night",
+            "q:gamal-ride"
+          ]
+        ]
+      }
+    ],
+    "truth": "Wafaa's cousin's hives failed, and she needed honey for the feast order. She took a donkey cart to the apiary on a moonless night, cut combs from three hives with a smoker and a thin knife, and was stung through a torn glove. The jars at her stall were sealed with wax pressed from the apiary's own frames. Ramy slept in his hut, and the glove fits neither him nor the Hajj.",
+    "missed": {
+      "q:wafaa-source": "Wafaa's account of where her honey comes from is what the wax print on her jars contradicts.",
+      "e:jars": "Look at the wax on the jars at her stall.",
+      "q:gamal-ride": "Gamal drives the hive road. Ask him what he saw before dawn.",
+      "q:wafaa-night": "Asking Wafaa where she was sets her answer against what Gamal saw."
+    }
+  },
+  "proverb": {
+    "ar": "اللي يحب العسل يستحمل أرس النحل",
+    "en": "Whoever loves honey must put up with the bee stings.",
+    "note": "An Egyptian proverb. Arabic Wikiquote glosses it: whoever loves something risky must bear what the risk brings. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "Whoever loves the honey must bear the stings, and the thief left the torn glove to prove it. Wafaa said her honey came from her cousin and that she was ten miles away, but her jars were sealed in the apiary's own wax and her donkey was seen coming down the hive road. The moonless night and the glove showed the thief knew bees.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

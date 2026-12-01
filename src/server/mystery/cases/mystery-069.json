@@ -1,0 +1,238 @@
+{
+  "id": "mystery-069",
+  "title": "The Courier Robbed at the Inn of Three Palms",
+  "setting": "The Inn of Three Palms on the delta road, a made-up roadside inn",
+  "intro": "A courier carrying Sitt Dawlat's payment for a cotton merchant was robbed on the delta road. Only a few people knew which road he would take and when. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "qadry",
+      "name": "Qadry",
+      "role": "The courier",
+      "blurb": "Carried the payment in a belt purse."
+    },
+    {
+      "id": "tawfik",
+      "name": "Tawfik",
+      "role": "The innkeeper",
+      "blurb": "Runs the inn where couriers rest."
+    },
+    {
+      "id": "dawlat",
+      "name": "Sitt Dawlat",
+      "role": "The sender",
+      "blurb": "Arranged the payment and the route."
+    },
+    {
+      "id": "ziad",
+      "name": "Ziad",
+      "role": "A guest",
+      "blurb": "Stayed upstairs over the kitchen that night."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "pipe",
+      "title": "The kitchen speaking pipe",
+      "kind": "object",
+      "glance": "A clay pipe in the wall.",
+      "detail": "A speaking pipe runs from the common room to the kitchen. Used as a listening tube, it lets anyone in the kitchen hear everything said by the fire. A stool stands under it."
+    },
+    {
+      "id": "ledger",
+      "title": "The inn ledger",
+      "kind": "diary",
+      "glance": "A guest book.",
+      "detail": "In the margin beside Qadry's name, in the innkeeper's hand: the road, \"by the old canal, third hour before dawn,\" and a sketch of the bend."
+    },
+    {
+      "id": "road",
+      "title": "The ambush bend",
+      "kind": "scene",
+      "glance": "A bend in the canal road.",
+      "detail": "Fresh hoof marks and a trampled reed bed where two riders waited. A torn strip of purse leather hangs on a thorn."
+    },
+    {
+      "id": "note",
+      "title": "Sitt Dawlat's note",
+      "kind": "letter",
+      "glance": "A page in her hand.",
+      "detail": "Only Qadry and she knew the route. She spoke it to Qadry alone, in the inn's common room, in a low voice."
+    },
+    {
+      "id": "lamp",
+      "title": "The kitchen lamp",
+      "kind": "object",
+      "glance": "A lamp on a hook.",
+      "detail": "Still warm in the morning. The kitchen was in use after the inn went quiet."
+    },
+    {
+      "id": "walls",
+      "title": "The inn walls",
+      "kind": "scene",
+      "glance": "Thick mud-brick walls.",
+      "detail": "Solid, except for the thin partition between the common room and the kitchen."
+    }
+  ],
+  "questions": [
+    {
+      "id": "qadry-route",
+      "characterId": "qadry",
+      "text": "Who knew your route?",
+      "answer": "Only the sender, and she told me alone in the common room, in a low voice, and I told no one."
+    },
+    {
+      "id": "qadry-rest",
+      "characterId": "qadry",
+      "text": "Where did you rest?",
+      "answer": "In the common room, then upstairs. I left before dawn."
+    },
+    {
+      "id": "qadry-rob",
+      "characterId": "qadry",
+      "text": "Who robbed you?",
+      "answer": "Two riders at the canal bend. They knew exactly where I would be."
+    },
+    {
+      "id": "tawfik-heard",
+      "characterId": "tawfik",
+      "text": "Did you hear anything of your guests' business?",
+      "answer": "Nothing. I was in the cellar all evening racking jars, and my walls are good mud-brick. A innkeeper hears nothing and says nothing."
+    },
+    {
+      "id": "tawfik-route",
+      "characterId": "tawfik",
+      "text": "Who knew the courier's route?",
+      "answer": "Nobody but the courier and the lady. I never asked and I never wrote it down."
+    },
+    {
+      "id": "tawfik-kitchen",
+      "characterId": "tawfik",
+      "text": "Who uses the kitchen at night?",
+      "answer": "Nobody. I lock it myself."
+    },
+    {
+      "id": "dawlat-route",
+      "characterId": "dawlat",
+      "text": "How did you arrange the route?",
+      "answer": "I told Qadry alone in the common room, in a low voice, as I always do, so that no stranger hears."
+    },
+    {
+      "id": "dawlat-trust",
+      "characterId": "dawlat",
+      "text": "Do you trust Qadry?",
+      "answer": "For ten years. I trust no one else."
+    },
+    {
+      "id": "dawlat-pay",
+      "characterId": "dawlat",
+      "text": "What was the payment?",
+      "answer": "Two hundred coins for a cotton merchant, a large sum."
+    },
+    {
+      "id": "ziad-kitchen",
+      "characterId": "ziad",
+      "text": "What did you hear that night?",
+      "answer": "My room is over the kitchen. After the inn went quiet I heard someone below, on a stool by the wall, and the clink of a lamp. I smelled cooking oil and cloves. In the morning the lamp was warm."
+    },
+    {
+      "id": "ziad-stool",
+      "characterId": "ziad",
+      "text": "Did you see who it was?",
+      "answer": "No. Only the lamp light under the door."
+    },
+    {
+      "id": "ziad-road",
+      "characterId": "ziad",
+      "text": "Did you ride out that night?",
+      "answer": "No. I slept until dawn."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "tawfik",
+      "text": "Tawfik, the innkeeper, sold the route"
+    },
+    {
+      "id": "qadry",
+      "text": "Qadry arranged his own robbery"
+    },
+    {
+      "id": "dawlat",
+      "text": "Sitt Dawlat arranged the robbery"
+    },
+    {
+      "id": "ziad",
+      "text": "Ziad sold the route"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claims of hearing nothing and writing nothing down are contradicted by the guest above the kitchen and by his own ledger margin."
+    },
+    {
+      "id": "r-walls",
+      "text": "The walls are thin, so he must have overheard."
+    },
+    {
+      "id": "r-trust",
+      "text": "The courier was trusted, so the innkeeper is the only suspect."
+    },
+    {
+      "id": "r-sum",
+      "text": "The sum was large, so anyone would be tempted."
+    }
+  ],
+  "solution": {
+    "verdictId": "tawfik",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:tawfik-heard",
+      "q:ziad-kitchen",
+      "e:ledger"
+    ],
+    "contradictions": [
+      {
+        "id": "c-heard",
+        "summary": "Tawfik says he was in the cellar all evening and heard nothing, but Ziad heard someone on a stool by the wall in the kitchen after the inn went quiet, with a warm lamp in the morning.",
+        "pairs": [
+          [
+            "q:tawfik-heard",
+            "q:ziad-kitchen"
+          ]
+        ]
+      },
+      {
+        "id": "c-written",
+        "summary": "Tawfik says he never wrote the route down, but his own ledger margin records the road, the hour and a sketch of the bend.",
+        "pairs": [
+          [
+            "q:tawfik-route",
+            "e:ledger"
+          ]
+        ]
+      }
+    ],
+    "truth": "The partition between the common room and the kitchen carries a speaking pipe. Tawfik sat on the stool beneath it and heard Sitt Dawlat give Qadry the route, wrote it in the margin of his ledger and sold it to two riders. Qadry and Sitt Dawlat spoke in a low voice and told no one. Ziad only heard the stool and the lamp.",
+    "missed": {
+      "q:tawfik-heard": "Tawfik's account of his evening is what the guest above the kitchen contradicts.",
+      "q:ziad-kitchen": "Ziad slept over the kitchen. Ask him what he heard.",
+      "e:ledger": "Check the margin of the inn's own ledger.",
+      "q:tawfik-route": "Asking Tawfik who knew the route sets his answer against his ledger."
+    }
+  },
+  "proverb": {
+    "ar": "الحيطان ليها ودان",
+    "en": "The walls have ears.",
+    "note": "An Egyptian proverb meaning that secrets can be overheard. Listed on the Arabic Wikiquote page of Egyptian proverbs without a gloss; the meaning is the standard one. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "The walls had ears, and the innkeeper was the one listening. Tawfik said he was in the cellar and wrote nothing down, but a guest heard someone on a stool by the kitchen wall and his own ledger margin held the road, the hour and a sketch of the bend. The courier and the sender spoke low and trusted the common room.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

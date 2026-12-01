@@ -1,0 +1,238 @@
+{
+  "id": "mystery-062",
+  "title": "The Short Sacks of Wadi Khayr",
+  "setting": "The wheat weigh-in at Wadi Khayr, a made-up farming valley",
+  "intro": "Every farmer this season has been paid for less wheat than they carried in, and the weigh-house scale has just passed the guild's check. Someone is skimming. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "selim",
+      "name": "Selim",
+      "role": "The weigh master",
+      "blurb": "Trusted by the valley for twenty years. Works the weigh-house scale."
+    },
+    {
+      "id": "farida",
+      "name": "Farida",
+      "role": "A farmer",
+      "blurb": "Counts her own sacks at the field and again at the weigh-in."
+    },
+    {
+      "id": "onsi",
+      "name": "Onsi",
+      "role": "A carter",
+      "blurb": "Hauls sacks from field to weigh-house for many farms."
+    },
+    {
+      "id": "rabab",
+      "name": "Rabab",
+      "role": "The guild clerk",
+      "blurb": "Checks scales and stamps weights twice a season."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "beam",
+      "title": "The scale beam",
+      "kind": "object",
+      "glance": "A long iron beam with a pivot.",
+      "detail": "Underneath the arm, a small plug of fresh solder sits near the pivot. It makes the beam read one sack in twelve light. The solder is still bright."
+    },
+    {
+      "id": "weights",
+      "title": "The guild weights",
+      "kind": "object",
+      "glance": "A set of stamped brass weights.",
+      "detail": "Each is intact and true. The guild stamp is clear on every one. The guild box has not been opened since Rabab's visit."
+    },
+    {
+      "id": "guild",
+      "title": "The guild check slip",
+      "kind": "receipt",
+      "glance": "A slip signed by the clerk.",
+      "detail": "Rabab checked the scale eight days ago. She weighed the weights, not the beam's pivot, which is not part of the check."
+    },
+    {
+      "id": "screen",
+      "title": "The mat screen",
+      "kind": "scene",
+      "glance": "A reed mat on a frame at the back.",
+      "detail": "Behind it stands a small bench and a second scale pan on the ground. The mat is new and there is straw trodden into the dirt."
+    },
+    {
+      "id": "tally",
+      "title": "Farida's tally stick",
+      "kind": "object",
+      "glance": "A notched stick.",
+      "detail": "Her notches count 240 sacks. The weigh-house paid her for 220."
+    },
+    {
+      "id": "line",
+      "title": "The weigh-in schedule",
+      "kind": "letter",
+      "glance": "A posted board.",
+      "detail": "Farmers weigh in order of arrival. When the line is long, the master may take sacks behind the screen to \"rest\" them, a custom nobody has questioned."
+    }
+  ],
+  "questions": [
+    {
+      "id": "selim-scale",
+      "characterId": "selim",
+      "text": "Has the scale been touched?",
+      "answer": "Not since the guild checked it eight days ago. I weigh, I write, I do not repair."
+    },
+    {
+      "id": "selim-open",
+      "characterId": "selim",
+      "text": "How do you weigh the sacks?",
+      "answer": "In the open yard, every sack before the farmer's eyes. I have never taken a sack out of sight."
+    },
+    {
+      "id": "selim-trust",
+      "characterId": "selim",
+      "text": "Why do farmers trust you?",
+      "answer": "Twenty years without a complaint."
+    },
+    {
+      "id": "farida-count",
+      "characterId": "farida",
+      "text": "How many sacks did you bring?",
+      "answer": "Two hundred and forty. I count at the field and again at the gate. My tally stick shows it."
+    },
+    {
+      "id": "farida-paid",
+      "characterId": "farida",
+      "text": "What were you paid for?",
+      "answer": "Two hundred and twenty sacks. I thought I had miscounted until I heard the others."
+    },
+    {
+      "id": "farida-screen",
+      "characterId": "farida",
+      "text": "Did you see your sacks weighed?",
+      "answer": "Some. Many of mine went behind the mat to rest, the master said."
+    },
+    {
+      "id": "onsi-screen",
+      "characterId": "onsi",
+      "text": "What happens behind the mat screen?",
+      "answer": "When the line is long, sacks are taken behind it and hauled to a second pan by whoever works the scale that day. I have seen that person come out with the empty pan only. It happens most days."
+    },
+    {
+      "id": "onsi-cart",
+      "characterId": "onsi",
+      "text": "Do you weigh any sacks yourself?",
+      "answer": "Never. I haul. That is all."
+    },
+    {
+      "id": "onsi-other",
+      "characterId": "onsi",
+      "text": "Do you know of anyone else with access?",
+      "answer": "Only the master and the guild clerk, and she visits twice a season."
+    },
+    {
+      "id": "rabab-check",
+      "characterId": "rabab",
+      "text": "What do you check on the scale?",
+      "answer": "The weights against the guild standard. The pivot and the beam are the weigh master's own care."
+    },
+    {
+      "id": "rabab-visit",
+      "characterId": "rabab",
+      "text": "When were you last here?",
+      "answer": "Eight days ago. All was in order."
+    },
+    {
+      "id": "rabab-box",
+      "characterId": "rabab",
+      "text": "Who holds the guild weights?",
+      "answer": "They are locked in the guild box. Only I open it."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "selim",
+      "text": "Selim, the weigh master, skimmed the sacks"
+    },
+    {
+      "id": "onsi",
+      "text": "Onsi, the carter, skimmed the sacks"
+    },
+    {
+      "id": "rabab",
+      "text": "Rabab, the clerk, tampered with the scale"
+    },
+    {
+      "id": "farida",
+      "text": "Farida miscounted her own sacks"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claim of weighing everything in the open is contradicted by the carter, and the beam itself was altered."
+    },
+    {
+      "id": "r-trust",
+      "text": "He is the most trusted man in the valley."
+    },
+    {
+      "id": "r-weights",
+      "text": "The guild weights are false."
+    },
+    {
+      "id": "r-check",
+      "text": "The guild check was incomplete."
+    }
+  ],
+  "solution": {
+    "verdictId": "selim",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:selim-open",
+      "q:onsi-screen",
+      "e:beam"
+    ],
+    "contradictions": [
+      {
+        "id": "c-screen",
+        "summary": "Selim says he weighs every sack in the open, but Onsi says he takes sacks behind the mat screen to a second pan.",
+        "pairs": [
+          [
+            "q:selim-open",
+            "q:onsi-screen"
+          ]
+        ]
+      },
+      {
+        "id": "c-beam",
+        "summary": "Selim says the scale has not been touched since the guild check, but a fresh solder plug sits under the beam arm.",
+        "pairs": [
+          [
+            "q:selim-scale",
+            "e:beam"
+          ]
+        ]
+      }
+    ],
+    "truth": "Selim plugged the beam with solder so it read one sack in twelve light, and used the screen and a second pan for the sacks he wanted to take. Rabab checked the weights and not the pivot, Onsi only hauled, and Farida's tally stick shows she counted right.",
+    "missed": {
+      "q:selim-open": "Selim's claim about the open yard is what the carter contradicts.",
+      "q:onsi-screen": "Onsi hauls for many farms and watches the weigh-house daily. Ask him what happens behind the mat.",
+      "e:beam": "Look under the scale beam, not at the weights.",
+      "q:selim-scale": "Asking Selim about the scale sets his answer against the solder plug."
+    }
+  },
+  "proverb": {
+    "ar": "اللي تحسبه موسى يطلع فرعون",
+    "en": "The one you think is Moses turns out to be Pharaoh.",
+    "note": "An Egyptian proverb. Arabic Wikiquote glosses it: some people you take for righteous turn out to be corrupt. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "The one the valley took for Moses turned out to be Pharaoh. Selim called his weighing open and his scale untouched, yet the carter saw the mat screen and the beam carried bright solder. The guild check covered the weights and not the pivot, and the trusted name had hidden the gap for years.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

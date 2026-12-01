@@ -1,0 +1,238 @@
+{
+  "id": "mystery-064",
+  "title": "The Late Bid of Karam the Merchant",
+  "setting": "The merchants' guild hall and the post lanes of Bab Al-Sabil, made-up",
+  "intro": "Karam's sealed bid for the guild's cloth contract arrived one day after the deadline. The guild gave the contract to a rival. Karam blames the courier. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "karam",
+      "name": "Karam",
+      "role": "The merchant",
+      "blurb": "Wrote the bid and sealed it himself."
+    },
+    {
+      "id": "hesham",
+      "name": "Hesham",
+      "role": "Karam's clerk",
+      "blurb": "Copies letters and runs the shop's paperwork."
+    },
+    {
+      "id": "taha",
+      "name": "Taha",
+      "role": "The courier",
+      "blurb": "Carries bids between shops and the guild hall."
+    },
+    {
+      "id": "rawya",
+      "name": "Rawya",
+      "role": "The guild secretary",
+      "blurb": "Receives and logs sealed bids."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "waybill",
+      "title": "The courier waybill",
+      "kind": "receipt",
+      "glance": "A slip with a dated stamp.",
+      "detail": "Signed \"received for delivery\" on Tuesday at noon. The writing and the loop on the 7 are a clerk's hand from Karam's shop. The deadline was Monday at sunset."
+    },
+    {
+      "id": "log",
+      "title": "The guild log",
+      "kind": "diary",
+      "glance": "A page in the secretary's hand.",
+      "detail": "Bid received Wednesday morning, sealed, seal whole. The deadline was Monday at sunset. No other bid was late."
+    },
+    {
+      "id": "rival",
+      "title": "The rival's cash book",
+      "kind": "diary",
+      "glance": "A small ledger.",
+      "detail": "An entry: \"20 coins, to the clerk at the cloth shop, for the figures of the other bid.\" Dated Monday."
+    },
+    {
+      "id": "copybook",
+      "title": "Karam's copybook",
+      "kind": "diary",
+      "glance": "A ledger of letters.",
+      "detail": "Karam's own copy of the bid is dated Saturday, with the line \"to be delivered Monday morning, by the shop's clerk to the courier.\""
+    },
+    {
+      "id": "seal",
+      "title": "The bid seal",
+      "kind": "object",
+      "glance": "A red wax seal.",
+      "detail": "Unbroken, with Karam's ring impression. Whoever delayed the bid did not open it."
+    },
+    {
+      "id": "route",
+      "title": "The courier route",
+      "kind": "map",
+      "glance": "A sketch of the post lanes.",
+      "detail": "The shop is two lanes from the guild hall. A courier covers it in under an hour."
+    }
+  ],
+  "questions": [
+    {
+      "id": "karam-seal",
+      "characterId": "karam",
+      "text": "Who sealed the bid?",
+      "answer": "I did, on Saturday, and I gave it to my clerk with orders to hand it to the courier on Monday morning."
+    },
+    {
+      "id": "karam-trust",
+      "characterId": "karam",
+      "text": "Do you trust your clerk?",
+      "answer": "He has the keys to my shop and my confidence. I trust him as a son."
+    },
+    {
+      "id": "karam-courier",
+      "characterId": "karam",
+      "text": "Why do you blame the courier?",
+      "answer": "Because the bid was late and he carries bids. That is his only job."
+    },
+    {
+      "id": "hesham-hand",
+      "characterId": "hesham",
+      "text": "When did you give the bid to the courier?",
+      "answer": "At eight on Monday morning, at the shop door. I told him to take it straight to the guild."
+    },
+    {
+      "id": "hesham-talk",
+      "characterId": "hesham",
+      "text": "Have you discussed the bid with anyone?",
+      "answer": "With no one outside the shop. A clerk keeps his master's figures close."
+    },
+    {
+      "id": "hesham-keys",
+      "characterId": "hesham",
+      "text": "Who holds the shop keys?",
+      "answer": "The master and I."
+    },
+    {
+      "id": "taha-got",
+      "characterId": "taha",
+      "text": "When did you receive the bid?",
+      "answer": "On Tuesday at noon. A clerk of that shop handed it to me at the door and told me to wait a day first and to take the long river road, \"to keep the dust off the seal\". I took it as told and delivered it Wednesday morning."
+    },
+    {
+      "id": "taha-wait",
+      "characterId": "taha",
+      "text": "Why did you wait?",
+      "answer": "Because I was told to. The seal was whole and I had no reason to doubt it."
+    },
+    {
+      "id": "taha-pay",
+      "characterId": "taha",
+      "text": "Were you paid extra?",
+      "answer": "A coin for the long road. I thought it odd."
+    },
+    {
+      "id": "rawya-log",
+      "characterId": "rawya",
+      "text": "When did you log the bid?",
+      "answer": "Wednesday morning, sealed. The deadline was Monday at sunset. I log everything I am handed."
+    },
+    {
+      "id": "rawya-others",
+      "characterId": "rawya",
+      "text": "Were other bids late?",
+      "answer": "None."
+    },
+    {
+      "id": "rawya-rival",
+      "characterId": "rawya",
+      "text": "Who won the contract?",
+      "answer": "The rival bidder, by a narrow margin."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "hesham",
+      "text": "Hesham, the clerk, delayed the bid"
+    },
+    {
+      "id": "taha",
+      "text": "Taha, the courier, delayed the bid"
+    },
+    {
+      "id": "karam",
+      "text": "Karam delayed his own bid"
+    },
+    {
+      "id": "rawya",
+      "text": "Rawya, the secretary, mislogged the bid"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claims of handing the bid over on Monday and of talking to no one are contradicted by the courier's account and by the rival's cash book."
+    },
+    {
+      "id": "r-keys",
+      "text": "He held the shop keys."
+    },
+    {
+      "id": "r-late",
+      "text": "The courier delivered it late, so he is to blame."
+    },
+    {
+      "id": "r-seal",
+      "text": "The seal is whole, so no one tampered."
+    }
+  ],
+  "solution": {
+    "verdictId": "hesham",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:hesham-hand",
+      "q:taha-got",
+      "e:rival"
+    ],
+    "contradictions": [
+      {
+        "id": "c-day",
+        "summary": "Hesham says he gave the bid to the courier at eight on Monday, but Taha says he received it from a clerk of that shop on Tuesday at noon, with orders to wait a day and take the long road.",
+        "pairs": [
+          [
+            "q:hesham-hand",
+            "q:taha-got"
+          ]
+        ]
+      },
+      {
+        "id": "c-talk",
+        "summary": "Hesham says he discussed the bid with no one outside the shop, but the rival's cash book records twenty coins paid to the clerk at the cloth shop for the other bid's figures.",
+        "pairs": [
+          [
+            "q:hesham-talk",
+            "e:rival"
+          ]
+        ]
+      }
+    ],
+    "truth": "Hesham sold the figures of Karam's bid to the rival on Monday and held the sealed bid back a day, then handed it to Taha with orders to wait and take the long road. The seal was never opened, so nothing was changed, only time. Taha did as he was told and delivered when he was able.",
+    "missed": {
+      "q:hesham-hand": "Hesham's account of Monday is what the courier contradicts.",
+      "q:taha-got": "Taha is the only person who knows when and from whom he took the bid. Ask him.",
+      "e:rival": "The rival's cash book records a payment that matters.",
+      "q:hesham-talk": "Asking Hesham who he talked to sets his answer against the cash book."
+    }
+  },
+  "proverb": {
+    "ar": "أسمع كلامك أصدقك أشوف أمورك أستعجب",
+    "en": "I hear your words and believe you; I see your deeds and wonder.",
+    "note": "An Egyptian proverb. Arabic Wikiquote glosses it: said of someone who does not do what he says. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "Hesham's words were smooth and his deeds told another story. He said he handed the bid over on Monday and spoke to no outsider, while the courier received it on Tuesday with orders to wait and the rival's cash book recorded twenty coins paid for the figures. The unbroken seal cleared the courier of tampering and the guild log cleared the secretary.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

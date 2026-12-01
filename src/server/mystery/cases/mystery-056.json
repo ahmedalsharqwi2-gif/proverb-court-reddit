@@ -1,0 +1,238 @@
+{
+  "id": "mystery-056",
+  "title": "The Missing Chisels of Master Fathi",
+  "setting": "Master Fathi's carpentry workshop in a made-up old quarter",
+  "intro": "Master Fathi's set of eight carving chisels, the tools he learned on, is gone from his locked tool chest. He will teach no apprentice until they are found. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "fathi",
+      "name": "Master Fathi",
+      "role": "The carpenter",
+      "blurb": "Owns the workshop and the chisels."
+    },
+    {
+      "id": "zaki",
+      "name": "Zaki",
+      "role": "Senior apprentice",
+      "blurb": "Three years in the workshop. Hopes to open his own bench one day."
+    },
+    {
+      "id": "yara",
+      "name": "Yara",
+      "role": "Junior apprentice",
+      "blurb": "Sweeps the shop and sharpens the saws."
+    },
+    {
+      "id": "hosny",
+      "name": "Hosny",
+      "role": "Timber supplier",
+      "blurb": "Delivers planks on Fridays and Saturdays."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "chest",
+      "title": "The tool chest",
+      "kind": "object",
+      "glance": "A cedar chest with an iron lock.",
+      "detail": "Opened with a key, not forced. The master wears one key on a cord. A second key hangs on a nail behind the water jar, known to the apprentices."
+    },
+    {
+      "id": "pawn",
+      "title": "A pawnbroker's slip",
+      "kind": "receipt",
+      "glance": "A slip from the sweepings.",
+      "detail": "Dawn on Saturday, the market lane: \"eight carving chisels, grey felt roll, star mark on each handle.\" No name is written. The slip is in the broker's hand."
+    },
+    {
+      "id": "corner",
+      "title": "Zaki's corner",
+      "kind": "scene",
+      "glance": "A bench in the back of the shop.",
+      "detail": "A new jack plane still in the toolseller's paper, dated Saturday, paid in silver. On a hook above it hangs a cap with a blue band."
+    },
+    {
+      "id": "swept",
+      "title": "The workshop floor",
+      "kind": "scene",
+      "glance": "Shavings and sawdust.",
+      "detail": "Fresh footprints in sawdust lead from the chest to the back door. The back bar was lifted from inside."
+    },
+    {
+      "id": "timber",
+      "title": "The timber delivery note",
+      "kind": "letter",
+      "glance": "A delivery slip.",
+      "detail": "Hosny delivered planks at noon on Friday and left at once. His cart was at the gate until sunset waiting for payment."
+    },
+    {
+      "id": "festival",
+      "title": "A festival poster",
+      "kind": "letter",
+      "glance": "A poster pinned to the wall.",
+      "detail": "An engagement feast in the next town, Friday evening to Saturday. A guest list is printed: the master's niece and her family."
+    }
+  ],
+  "questions": [
+    {
+      "id": "fathi-chisels",
+      "characterId": "fathi",
+      "text": "Who knew where the chisels were?",
+      "answer": "Everyone in the shop. They are the first thing a boy asks to touch and the last thing I allow."
+    },
+    {
+      "id": "fathi-keys",
+      "characterId": "fathi",
+      "text": "Who has keys to the chest?",
+      "answer": "I wear one. The spare hangs behind the water jar. The apprentices know it, I trusted them."
+    },
+    {
+      "id": "fathi-leave",
+      "characterId": "fathi",
+      "text": "Who left early on Friday?",
+      "answer": "One of my apprentices asked leave for his sister's engagement in the next town. I gave it. He was to be back Sunday."
+    },
+    {
+      "id": "zaki-away",
+      "characterId": "zaki",
+      "text": "Where were you from Friday noon?",
+      "answer": "At my sister's engagement feast in the next town. I walked there at noon and stayed till Sunday. I did not set foot in the workshop."
+    },
+    {
+      "id": "zaki-money",
+      "characterId": "zaki",
+      "text": "Do you have money of your own?",
+      "answer": "Not a coin. An apprentice's wage does not stretch. I own nothing worth selling and nothing I need."
+    },
+    {
+      "id": "zaki-chest",
+      "characterId": "zaki",
+      "text": "Do you use the chest?",
+      "answer": "Never without the master's word. Everyone knows the spare key, but I would not touch it."
+    },
+    {
+      "id": "yara-dusk",
+      "characterId": "yara",
+      "text": "Did you see anything at the workshop on Friday night?",
+      "answer": "I came back at dusk for my shawl. Someone in a cap with a blue band was at the master's chest with a lantern. I ran off to fetch my brother and did not see a face."
+    },
+    {
+      "id": "yara-sweep",
+      "characterId": "yara",
+      "text": "What do you do in the shop?",
+      "answer": "Sweep, sharpen saws, run errands. I am the youngest and the quickest."
+    },
+    {
+      "id": "yara-chisel",
+      "characterId": "yara",
+      "text": "Do you want to learn carving?",
+      "answer": "More than anything. That is why I would never harm the master's chisels."
+    },
+    {
+      "id": "hosny-cart",
+      "characterId": "hosny",
+      "text": "When were you at the workshop?",
+      "answer": "At noon on Friday with the planks. I waited at the gate for my payment until sunset, then left."
+    },
+    {
+      "id": "hosny-chest",
+      "characterId": "hosny",
+      "text": "Did you see the chest?",
+      "answer": "I never go into the back of the shop."
+    },
+    {
+      "id": "hosny-dust",
+      "characterId": "hosny",
+      "text": "Anything unusual at the gate?",
+      "answer": "Only a boy hurrying out with his cap pulled low just before sunset. I did not know why."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "zaki",
+      "text": "Zaki took the chisels"
+    },
+    {
+      "id": "yara",
+      "text": "Yara took the chisels"
+    },
+    {
+      "id": "hosny",
+      "text": "Hosny took the chisels"
+    },
+    {
+      "id": "fathi",
+      "text": "Master Fathi lost them himself"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His account of his whereabouts and his poverty is contradicted by a witness and by what is in his corner."
+    },
+    {
+      "id": "r-key",
+      "text": "The spare key was known to all the apprentices."
+    },
+    {
+      "id": "r-pawn",
+      "text": "The pawn slip proves who sold them."
+    },
+    {
+      "id": "r-gate",
+      "text": "He was at the gate that afternoon."
+    }
+  ],
+  "solution": {
+    "verdictId": "zaki",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:zaki-away",
+      "q:yara-dusk",
+      "e:corner"
+    ],
+    "contradictions": [
+      {
+        "id": "c-away",
+        "summary": "Zaki says he was at the engagement feast from Friday noon and never set foot in the workshop, but Yara saw someone in a blue-banded cap at the chest at dusk on Friday.",
+        "pairs": [
+          [
+            "q:zaki-away",
+            "q:yara-dusk"
+          ]
+        ]
+      },
+      {
+        "id": "c-money",
+        "summary": "Zaki says he has no money, but his corner holds a new plane paid for in silver on Saturday, and the blue-banded cap.",
+        "pairs": [
+          [
+            "q:zaki-money",
+            "e:corner"
+          ]
+        ]
+      }
+    ],
+    "truth": "Zaki used the spare key behind the water jar on Friday at dusk, took the chisels and left by the back door. He pawned them at dawn on Saturday and bought a plane with the silver, then went on to the feast to build his alibi. Yara stayed to tell what she saw. Hosny waited at the gate and had no way to the chest. The pawn slip names no one and proves only that the chisels were sold.",
+    "missed": {
+      "q:zaki-away": "Zaki's account of his Friday is what the dusk sighting contradicts.",
+      "q:yara-dusk": "Yara came back to the shop at dusk. Ask her what she saw.",
+      "e:corner": "Look in Zaki's corner: it shows what he bought and what he wears.",
+      "q:zaki-money": "Asking Zaki about money sets his answer against what is in his corner."
+    }
+  },
+  "proverb": {
+    "ar": "من فات قديمه تاه",
+    "en": "Whoever forgets his past is lost.",
+    "note": "An Egyptian proverb about a person who forgets where he came from and loses his way. Listed on the Arabic Wikiquote page of Egyptian proverbs without a gloss; the meaning is the standard one. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "Zaki forgot the master who taught him. He swore he never entered the shop and owned nothing, then a blue-banded cap was seen at the chest and the same cap hung over a plane bought in silver. The spare key, the pawn slip and the supplier's cart each point somewhere, but none of them is proof of who.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

@@ -1,0 +1,238 @@
+{
+  "id": "mystery-068",
+  "title": "The Vanished Feast Pot of Eid Square",
+  "setting": "The charity feast in Eid Square, a made-up market town",
+  "intro": "The great communal pot of rice and lamb, cooked for four hundred poor guests, vanished from its fire at sunset. The feast went hungry. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "abuward",
+      "name": "Abu Ward",
+      "role": "The cook",
+      "blurb": "Cooks the feast every year."
+    },
+    {
+      "id": "gaber",
+      "name": "Gaber",
+      "role": "A boy",
+      "blurb": "Keeps the fire under the pot."
+    },
+    {
+      "id": "fathy",
+      "name": "Umm Fathy",
+      "role": "The organiser",
+      "blurb": "Collects the money for the feast."
+    },
+    {
+      "id": "sayed",
+      "name": "Sayed",
+      "role": "The cart man",
+      "blurb": "Delivers firewood and carries the pots."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "fire",
+      "title": "The cold fire",
+      "kind": "scene",
+      "glance": "A hearth of ashes.",
+      "detail": "The ashes are cold and damp. The fire was put out with water well before the evening call, not after it. The pot's three iron stands are bent inward under a heavy lift."
+    },
+    {
+      "id": "caravan",
+      "title": "A caravan master's note",
+      "kind": "letter",
+      "glance": "A paper from the north gate.",
+      "detail": "\"One great pot of rice and lamb, bought for sixty coins from the festival cook at the north gate, at dusk, for my men.\" The pot is stamped with the square's ladle mark."
+    },
+    {
+      "id": "ladle",
+      "title": "The ladle mark",
+      "kind": "object",
+      "glance": "A heavy iron ladle.",
+      "detail": "Stamped with the same mark as on the stolen pot. It hangs on a hook by the hearth."
+    },
+    {
+      "id": "coin",
+      "title": "The feast fund",
+      "kind": "letter",
+      "glance": "A tin box.",
+      "detail": "Collected by Umm Fathy: 140 coins. No sixty coins have been added to it."
+    },
+    {
+      "id": "wheel",
+      "title": "Wheel ruts",
+      "kind": "scene",
+      "glance": "Marks in the dirt.",
+      "detail": "A handcart with a wide wheel went from the hearth to the north gate. The ruts are deep, from a heavy load."
+    },
+    {
+      "id": "call",
+      "title": "The prayer timetable",
+      "kind": "letter",
+      "glance": "A card on the mosque wall.",
+      "detail": "The evening call is at a quarter past five. The sun set at five."
+    }
+  ],
+  "questions": [
+    {
+      "id": "abuward-pot",
+      "characterId": "abuward",
+      "text": "What happened to the pot?",
+      "answer": "It was stolen from under my nose at the evening call, while I prayed ten steps away. I never left it before then."
+    },
+    {
+      "id": "abuward-sold",
+      "characterId": "abuward",
+      "text": "Do you take money from the feast?",
+      "answer": "Not a coin. I cook for the blessing and I take my share like the poor."
+    },
+    {
+      "id": "abuward-fire",
+      "characterId": "abuward",
+      "text": "Who kept the fire?",
+      "answer": "The boy, as always."
+    },
+    {
+      "id": "gaber-fire",
+      "characterId": "gaber",
+      "text": "What did you see at the hearth?",
+      "answer": "At the evening call the fire under the pot was already out and cold. I had been told to pour water on it an hour earlier and to fetch firewood from the far lane."
+    },
+    {
+      "id": "gaber-pot",
+      "characterId": "gaber",
+      "text": "Did you see the pot go?",
+      "answer": "No. I was in the far lane for the wood."
+    },
+    {
+      "id": "gaber-cook",
+      "characterId": "gaber",
+      "text": "Do you like the cook?",
+      "answer": "He taught me to cook. He is kind to me."
+    },
+    {
+      "id": "fathy-fund",
+      "characterId": "fathy",
+      "text": "What did the feast cost?",
+      "answer": "Everything we collected. A hundred forty coins for rice, lamb and wood, down to the last measure."
+    },
+    {
+      "id": "fathy-sold",
+      "characterId": "fathy",
+      "text": "Did anyone sell the food?",
+      "answer": "Nobody would dare. It is for the poor."
+    },
+    {
+      "id": "fathy-seen",
+      "characterId": "fathy",
+      "text": "Who was near the hearth?",
+      "answer": "The cook, the boy, and the carter delivering wood."
+    },
+    {
+      "id": "sayed-cart",
+      "characterId": "sayed",
+      "text": "What did you do at dusk?",
+      "answer": "Delivered the last wood, then drove my cart to the north lane. I carry what I am told to carry."
+    },
+    {
+      "id": "sayed-load",
+      "characterId": "sayed",
+      "text": "Did you carry the pot?",
+      "answer": "No. A handcart does that. I drive a donkey cart."
+    },
+    {
+      "id": "sayed-saw",
+      "characterId": "sayed",
+      "text": "Did you see the pot go?",
+      "answer": "At about five I saw a handcart under canvas go toward the north gate with someone in an apron walking beside it. I thought it was for the caravan's share."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "abuward",
+      "text": "Abu Ward sold the feast"
+    },
+    {
+      "id": "sayed",
+      "text": "Sayed took the pot"
+    },
+    {
+      "id": "gaber",
+      "text": "Gaber took the pot"
+    },
+    {
+      "id": "fathy",
+      "text": "Umm Fathy sold the feast"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claim that the pot was stolen at the call is contradicted by the boy and by the caravan master's note of a sale at the gate."
+    },
+    {
+      "id": "r-cook",
+      "text": "The cook always cooks the feast, so he is guilty."
+    },
+    {
+      "id": "r-cart",
+      "text": "A cart was seen, so the cart man is guilty."
+    },
+    {
+      "id": "r-fund",
+      "text": "The fund is short, so the organiser is guilty."
+    }
+  ],
+  "solution": {
+    "verdictId": "abuward",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:abuward-pot",
+      "q:gaber-fire",
+      "e:caravan"
+    ],
+    "contradictions": [
+      {
+        "id": "c-time",
+        "summary": "Abu Ward says the pot was stolen at the evening call, but Gaber says the fire was already out an hour earlier on the cook's own orders.",
+        "pairs": [
+          [
+            "q:abuward-pot",
+            "q:gaber-fire"
+          ]
+        ]
+      },
+      {
+        "id": "c-money",
+        "summary": "Abu Ward says he takes not a coin from the feast, but a caravan master's note records sixty coins paid to the festival cook at the north gate for the pot.",
+        "pairs": [
+          [
+            "q:abuward-sold",
+            "e:caravan"
+          ]
+        ]
+      }
+    ],
+    "truth": "Abu Ward had the boy put out the fire and sent him for wood, lifted the pot onto a handcart under canvas and sold it to a caravan master at the north gate for sixty coins. The call to prayer was his alibi after the fact. Sayed saw a handcart go by but did not carry it, and Umm Fathy's fund shows no missing money.",
+    "missed": {
+      "q:abuward-pot": "Abu Ward's account of when the pot was taken is what Gaber's evidence contradicts.",
+      "q:gaber-fire": "Gaber keeps the fire. Ask him what state it was in.",
+      "e:caravan": "A note from the north gate records a sale.",
+      "q:abuward-sold": "Asking Abu Ward about money sets his answer against the caravan note."
+    }
+  },
+  "proverb": {
+    "ar": "اللى ياكل لوحده يزور",
+    "en": "Whoever eats alone chokes.",
+    "note": "An Egyptian proverb. Arabic Wikiquote glosses it: if you do not share the good that comes to you, troubles will multiply. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "The cook ate alone and it choked him. Abu Ward blamed a theft at the call to prayer, but the boy found the fire cold an hour earlier on his orders, and a caravan master's note recorded sixty coins paid at the gate. The cart man saw the handcart but did not carry the pot, and the fund was untouched.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

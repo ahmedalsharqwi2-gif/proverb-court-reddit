@@ -1,0 +1,238 @@
+{
+  "id": "mystery-061",
+  "title": "The Two Poems of Al-Nour School",
+  "setting": "Al-Nour School, a made-up village school",
+  "intro": "Waleed says Hala copied his poem for the school prize. Sheikh Anwar must decide before the prize is given on Thursday. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "anwar",
+      "name": "Sheikh Anwar",
+      "role": "The teacher",
+      "blurb": "Reads every poem and keeps all drafts handed in."
+    },
+    {
+      "id": "hala",
+      "name": "Hala",
+      "role": "A pupil",
+      "blurb": "Her poem is the one under dispute."
+    },
+    {
+      "id": "waleed",
+      "name": "Waleed",
+      "role": "A pupil",
+      "blurb": "Says the poem is his own."
+    },
+    {
+      "id": "mariam",
+      "name": "Mariam",
+      "role": "A pupil",
+      "blurb": "Sits at the slate bench by the door."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "draft",
+      "title": "Hala's rough draft",
+      "kind": "letter",
+      "glance": "A creased page of crossings-out.",
+      "detail": "Stamped by the teacher on Monday morning. Three verses are crossed out and rewritten. A line says 'the moon sits over the wall' and the word 'wall' is spelled with an extra letter, a slip that Hala's old exercise books show she makes."
+    },
+    {
+      "id": "clean",
+      "title": "Waleed's clean copy",
+      "kind": "letter",
+      "glance": "A neat page in fair handwriting.",
+      "detail": "Handed in on Wednesday. It has no crossings-out and the same verses in the same order, with 'wall' spelled with the extra letter."
+    },
+    {
+      "id": "ink",
+      "title": "The ink bottles",
+      "kind": "object",
+      "glance": "Two bottles on the teacher's shelf.",
+      "detail": "Both are the school's blue ink, shared by every pupil. No pupil has ink of their own."
+    },
+    {
+      "id": "book",
+      "title": "The stamp book",
+      "kind": "diary",
+      "glance": "A ledger of stamped drafts.",
+      "detail": "Monday: Hala's draft stamped. No draft from Waleed is stamped on any day this week."
+    },
+    {
+      "id": "prize",
+      "title": "The prize notice",
+      "kind": "letter",
+      "glance": "A notice on the door.",
+      "detail": "The prize is a copper pen. The poem must be the pupil's own and handed in with a stamped draft."
+    },
+    {
+      "id": "slate",
+      "title": "The slate bench",
+      "kind": "scene",
+      "glance": "A long bench by the door.",
+      "detail": "Chalk dust on the bench and a smudged slate. Nothing else is left on it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "anwar-rule",
+      "characterId": "anwar",
+      "text": "What does the prize require?",
+      "answer": "A stamped rough draft and a clean copy. I stamp drafts myself on the day they are shown to me."
+    },
+    {
+      "id": "anwar-draft",
+      "characterId": "anwar",
+      "text": "Whose draft did you stamp?",
+      "answer": "Hala's, on Monday morning. No one else showed me one."
+    },
+    {
+      "id": "anwar-read",
+      "characterId": "anwar",
+      "text": "Can you judge by the poem alone?",
+      "answer": "No. Two clean poems can look alike. That is why I ask for a draft."
+    },
+    {
+      "id": "hala-write",
+      "characterId": "hala",
+      "text": "How did you write the poem?",
+      "answer": "On Sunday evening by the lamp, three times over. I crossed out the second verse twice. I showed the draft on Monday."
+    },
+    {
+      "id": "hala-copy",
+      "characterId": "hala",
+      "text": "Have you copied from anyone?",
+      "answer": "Never. I would rather hand in a poor poem of my own."
+    },
+    {
+      "id": "hala-bench",
+      "characterId": "hala",
+      "text": "Where do you keep your drafts?",
+      "answer": "In my bag, and on Tuesday I left the bag by the slate bench for the water break."
+    },
+    {
+      "id": "waleed-wrote",
+      "characterId": "waleed",
+      "text": "How did you write your poem?",
+      "answer": "At home on Tuesday night, alone, with no help from anyone. I copied nothing and I showed it to no one before Wednesday."
+    },
+    {
+      "id": "waleed-draft",
+      "characterId": "waleed",
+      "text": "Where is your rough draft?",
+      "answer": "I burned it. The family stove was cold and I needed the heat."
+    },
+    {
+      "id": "waleed-accuse",
+      "characterId": "waleed",
+      "text": "Why do you say Hala copied?",
+      "answer": "Because her poem sounds like mine. People copy what is good."
+    },
+    {
+      "id": "mariam-dawn",
+      "characterId": "mariam",
+      "text": "What did you see on Wednesday morning?",
+      "answer": "Before the bell I came early to sweep the bench. A pupil was sitting there copying from a creased page into a clean sheet, with the creased page held low on the knee. I did not see the face because the sun was in my eyes."
+    },
+    {
+      "id": "mariam-bag",
+      "characterId": "mariam",
+      "text": "Did anyone touch the bags?",
+      "answer": "They hang by the door. Anyone could."
+    },
+    {
+      "id": "mariam-hala",
+      "characterId": "mariam",
+      "text": "Is Hala a friend?",
+      "answer": "We sit near each other. That is all."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "waleed",
+      "text": "Waleed copied Hala's poem and accused her"
+    },
+    {
+      "id": "hala",
+      "text": "Hala copied Waleed's poem"
+    },
+    {
+      "id": "mariam",
+      "text": "Mariam copied from both"
+    },
+    {
+      "id": "anwar",
+      "text": "The teacher mixed up the drafts"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claim of writing it alone is contradicted by a witness and by a slip in spelling that only her draft explains."
+    },
+    {
+      "id": "r-burned",
+      "text": "He has no draft, so he must have copied."
+    },
+    {
+      "id": "r-accuse",
+      "text": "He accused first, so he must be right."
+    },
+    {
+      "id": "r-stamp",
+      "text": "Only the stamped draft is hers, so she is honest."
+    }
+  ],
+  "solution": {
+    "verdictId": "waleed",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:waleed-wrote",
+      "q:mariam-dawn",
+      "e:clean"
+    ],
+    "contradictions": [
+      {
+        "id": "c-alone",
+        "summary": "Waleed says he wrote the poem alone on Tuesday night, but Mariam saw a pupil copying from a creased page at the bench on Wednesday morning.",
+        "pairs": [
+          [
+            "q:waleed-wrote",
+            "q:mariam-dawn"
+          ]
+        ]
+      },
+      {
+        "id": "c-spell",
+        "summary": "Waleed says the poem is his own work, but his clean copy repeats the extra-letter spelling of Hala's draft, a slip Hala makes in her old books.",
+        "pairs": [
+          [
+            "q:waleed-wrote",
+            "e:clean"
+          ]
+        ]
+      }
+    ],
+    "truth": "Hala left her bag by the bench on Tuesday. Waleed took the draft from it, copied the poem fair on Wednesday morning, and burned nothing: he had no draft because he never wrote one. His clean copy repeats Hala's spelling slip. He accused her first to get in ahead of the stamp book.",
+    "missed": {
+      "q:waleed-wrote": "Waleed's account of how he wrote the poem is what the morning sighting and his own spelling contradict.",
+      "q:mariam-dawn": "Mariam came early to sweep the bench. Ask her what she saw.",
+      "e:clean": "Compare Waleed's clean copy with the draft: the spelling slip comes from one place.",
+      "q:hala-write": "Hala explains how her draft came about, but it is not what decides the case."
+    }
+  },
+  "proverb": {
+    "ar": "اللي بيته من إزاز مايحدفش الناس بالطوب",
+    "en": "Whoever has a house of glass does not throw bricks at people.",
+    "note": "An Egyptian proverb. Arabic Wikiquote glosses it: a person should not do to others what he fears being done to him, lest the harm come back. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "Waleed lived in a glass house and threw the first stone. He said he wrote the poem alone, and a witness saw a pupil copying from a creased page while his own fair copy repeated Hala's spelling slip. The missing draft and the early accusation were his; the stamp book and the draft were hers.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

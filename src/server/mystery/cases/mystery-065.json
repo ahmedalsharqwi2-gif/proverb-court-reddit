@@ -1,0 +1,238 @@
+{
+  "id": "mystery-065",
+  "title": "The Weak Syrup of Dar Al-Shifa",
+  "setting": "Dar Al-Shifa, a made-up healer's house by the river port",
+  "intro": "Haj Sobhy's cough syrup has failed three patients this month. The old recipe has not changed, but the syrup in the blue bottles is thin and sour. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "sobhy",
+      "name": "Haj Sobhy",
+      "role": "The healer",
+      "blurb": "Makes the syrup to his father's recipe."
+    },
+    {
+      "id": "ehab",
+      "name": "Ehab",
+      "role": "His assistant",
+      "blurb": "Fills and seals the blue bottles each evening."
+    },
+    {
+      "id": "hind",
+      "name": "Umm Hind",
+      "role": "The honey seller",
+      "blurb": "Supplies honey to the house. Her son works there."
+    },
+    {
+      "id": "samir",
+      "name": "Samir",
+      "role": "The water carrier",
+      "blurb": "Fills the yard cistern at night."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "bottle",
+      "title": "A blue bottle",
+      "kind": "object",
+      "glance": "A bottle with a cork.",
+      "detail": "The syrup is thin and the level marks on the glass show the bottle was topped up with water. The honey sinks to the bottom in a heavy layer."
+    },
+    {
+      "id": "buyer",
+      "title": "A boat captain's note",
+      "kind": "letter",
+      "glance": "A paper from the river port.",
+      "detail": "\"Twelve blue bottles of the cough syrup, bought for six coins from the boy at the dispensary's back gate, half the shop price, at night.\" Signed by a river captain."
+    },
+    {
+      "id": "cistern",
+      "title": "The yard cistern",
+      "kind": "object",
+      "glance": "A stone tank in the yard.",
+      "detail": "The water level is lower than Samir recorded filling it. A wet ring on the stone and a small pail beside it."
+    },
+    {
+      "id": "ledger",
+      "title": "The healer's ledger",
+      "kind": "diary",
+      "glance": "A page of daily entries.",
+      "detail": "Syrup sold in the shop is down by a third this month. The honey bought is unchanged."
+    },
+    {
+      "id": "recipe",
+      "title": "The old recipe card",
+      "kind": "letter",
+      "glance": "A card in a frame.",
+      "detail": "Honey, lemon, thyme, and one pinch of pepper. No water."
+    },
+    {
+      "id": "gate",
+      "title": "The back gate",
+      "kind": "scene",
+      "glance": "A small gate at the back of the yard.",
+      "detail": "The bolt is on the inside. A sliver of wax from a lantern lies on the sill."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sobhy-recipe",
+      "characterId": "sobhy",
+      "text": "What is in the syrup?",
+      "answer": "Honey, lemon, thyme and a pinch of pepper. Never water. My father would turn in his grave."
+    },
+    {
+      "id": "sobhy-fill",
+      "characterId": "sobhy",
+      "text": "Who fills the bottles?",
+      "answer": "The bottles are filled and sealed every evening by the house hands, before the cistern is filled."
+    },
+    {
+      "id": "sobhy-trust",
+      "characterId": "sobhy",
+      "text": "Who might harm your house?",
+      "answer": "Nobody. We have always had a good name."
+    },
+    {
+      "id": "ehab-left",
+      "characterId": "ehab",
+      "text": "When do you leave in the evening?",
+      "answer": "At six, after sealing the bottles. I go home to my mother. I do not return until the next dawn."
+    },
+    {
+      "id": "ehab-sell",
+      "characterId": "ehab",
+      "text": "Do you ever sell syrup yourself?",
+      "answer": "Never. A bottle sold on the side is a bottle stolen from the house."
+    },
+    {
+      "id": "ehab-honey",
+      "characterId": "ehab",
+      "text": "Who brings the honey?",
+      "answer": "My mother delivers it every Monday. It is the best in the quarter."
+    },
+    {
+      "id": "hind-son",
+      "characterId": "hind",
+      "text": "What is your son like?",
+      "answer": "A good boy. He has never taken so much as a date from the fruit bowl."
+    },
+    {
+      "id": "hind-honey",
+      "characterId": "hind",
+      "text": "Is your honey good?",
+      "answer": "Pure. I would swear it before the guild."
+    },
+    {
+      "id": "hind-night",
+      "characterId": "hind",
+      "text": "Where is your son at night?",
+      "answer": "Asleep in his bed, as far as I know."
+    },
+    {
+      "id": "samir-cistern",
+      "characterId": "samir",
+      "text": "What did you see at the dispensary at night?",
+      "answer": "At midnight I came to fill the yard cistern. The back gate was ajar, and inside someone was dipping a pail from the tank and pouring it into bottles by lantern. I called out, and the lantern went out."
+    },
+    {
+      "id": "samir-water",
+      "characterId": "samir",
+      "text": "How much do you fill?",
+      "answer": "The cistern, full to the brim, every night."
+    },
+    {
+      "id": "samir-face",
+      "characterId": "samir",
+      "text": "Did you see who it was?",
+      "answer": "No. They had their back to me and the lantern was low."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "ehab",
+      "text": "Ehab watered the syrup and sold the rest"
+    },
+    {
+      "id": "hind",
+      "text": "Umm Hind sold thin honey"
+    },
+    {
+      "id": "sobhy",
+      "text": "Haj Sobhy watered his own syrup"
+    },
+    {
+      "id": "samir",
+      "text": "Samir watered the syrup"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claim of leaving at six and never selling is contradicted by the water carrier and by the boat captain's note."
+    },
+    {
+      "id": "r-mother",
+      "text": "His mother vouches for him, so he is honest."
+    },
+    {
+      "id": "r-honey",
+      "text": "The honey is thin, so the honey seller is at fault."
+    },
+    {
+      "id": "r-ledger",
+      "text": "The ledger shows less syrup sold, so the healer is guilty."
+    }
+  ],
+  "solution": {
+    "verdictId": "ehab",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:ehab-left",
+      "q:samir-cistern",
+      "e:buyer"
+    ],
+    "contradictions": [
+      {
+        "id": "c-night",
+        "summary": "Ehab says he left at six and did not return until dawn, but Samir saw someone at midnight dipping a pail from the cistern into bottles.",
+        "pairs": [
+          [
+            "q:ehab-left",
+            "q:samir-cistern"
+          ]
+        ]
+      },
+      {
+        "id": "c-sell",
+        "summary": "Ehab says he never sells syrup himself, but a river captain's note records twelve blue bottles bought at half price from the boy at the back gate at night.",
+        "pairs": [
+          [
+            "q:ehab-sell",
+            "e:buyer"
+          ]
+        ]
+      }
+    ],
+    "truth": "Ehab came back at night, drew full-strength syrup from the house's stock into extra bottles to sell at the river port, and topped up the shop's bottles with water from the cistern to hide the loss. The honey was pure, the recipe card has no water, and the ledger shows only what the theft made scarce.",
+    "missed": {
+      "q:ehab-left": "Ehab's account of his evenings is what the water carrier contradicts.",
+      "q:samir-cistern": "Samir comes to the dispensary at night. Ask him what he saw.",
+      "e:buyer": "A boat captain's note records a sale at the back gate.",
+      "q:ehab-sell": "Asking Ehab about selling sets his answer against the captain's note."
+    }
+  },
+  "proverb": {
+    "ar": "القرد في عين أمه غزال",
+    "en": "The monkey is a gazelle in his mother's eyes.",
+    "note": "An Egyptian proverb. Arabic Wikiquote glosses it: those who love you do not see your faults. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "To his mother the boy was a gazelle, and her word proved nothing. Ehab said he left at six and never sold a bottle, but the water carrier saw someone pouring from the cistern at midnight and a river captain bought twelve bottles at the back gate. The honey was pure and the recipe held no water, so the fault was in the bottles.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}

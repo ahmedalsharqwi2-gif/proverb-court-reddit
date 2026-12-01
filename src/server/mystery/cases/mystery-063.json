@@ -1,0 +1,238 @@
+{
+  "id": "mystery-063",
+  "title": "The Gold That Was Brass at Qasr Al-Wardi",
+  "setting": "A wedding hall in Qasr Al-Wardi, a made-up town",
+  "intro": "The bride's gold was shown to all the guests on a velvet tray. When the families weighed it afterwards, every piece was brass. Four people can tell you something. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+  "characters": [
+    {
+      "id": "nabila",
+      "name": "Hajja Nabila",
+      "role": "The bride's mother",
+      "blurb": "Ordered and paid for the gold."
+    },
+    {
+      "id": "fouad",
+      "name": "Fouad",
+      "role": "The jeweller",
+      "blurb": "Made and delivered the pieces."
+    },
+    {
+      "id": "rim",
+      "name": "Rim",
+      "role": "A cousin",
+      "blurb": "Carried the tray from shop to hall."
+    },
+    {
+      "id": "kamel",
+      "name": "Kamel",
+      "role": "The groom's uncle",
+      "blurb": "Weighed the gold at the hall."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "mould",
+      "title": "A wax mould",
+      "kind": "object",
+      "glance": "A hollow wax cast in a drawer.",
+      "detail": "In the jeweller's workshop, a mould of the set's bracelets. A brass copy cast from it would match every curve. The wax carries Fouad's own thumb-sized maker's stamp."
+    },
+    {
+      "id": "receipt",
+      "title": "A founder's receipt",
+      "kind": "receipt",
+      "glance": "A slip in brass-founder's ink.",
+      "detail": "Three weeks ago: \"six brass copies of bracelets and a pendant, per the jeweller's mould.\" Signed with the jeweller's shop stamp."
+    },
+    {
+      "id": "scale",
+      "title": "The hall scale",
+      "kind": "object",
+      "glance": "A small brass balance.",
+      "detail": "True and recently stamped. Every piece weighs well under the gold weight written on Nabila's order."
+    },
+    {
+      "id": "box",
+      "title": "The jeweller's box",
+      "kind": "object",
+      "glance": "A lacquered box with a clasp.",
+      "detail": "Locked by the jeweller before the tray left his shop. Inside: velvet, no gold, no brass dust."
+    },
+    {
+      "id": "order",
+      "title": "Hajja Nabila's order",
+      "kind": "letter",
+      "glance": "A page in her hand.",
+      "detail": "She paid half in gold and half in coin for six bracelets and a pendant in 21-carat gold, due Thursday."
+    },
+    {
+      "id": "sweep",
+      "title": "The hall floor",
+      "kind": "scene",
+      "glance": "A swept stone floor.",
+      "detail": "Nothing unusual. The tray was set on a table by the door and not moved until the families weighed."
+    }
+  ],
+  "questions": [
+    {
+      "id": "nabila-order",
+      "characterId": "nabila",
+      "text": "What did you order?",
+      "answer": "Six bracelets and a pendant, in good gold, for my daughter. I paid half in advance and half in coin."
+    },
+    {
+      "id": "nabila-saw",
+      "characterId": "nabila",
+      "text": "When did you see the gold?",
+      "answer": "At the hall, when they set the tray. Bright, and I did not look closely."
+    },
+    {
+      "id": "nabila-trust",
+      "characterId": "nabila",
+      "text": "Did you trust the jeweller?",
+      "answer": "He made my own mother's wedding set. Yes."
+    },
+    {
+      "id": "fouad-delivered",
+      "characterId": "fouad",
+      "text": "Did you deliver real gold?",
+      "answer": "Real gold, weighed before the Hajja on Thursday. I locked it in my box and gave the box to the cousin who carried it to the hall."
+    },
+    {
+      "id": "fouad-copy",
+      "characterId": "fouad",
+      "text": "Do you make copies of jewellery?",
+      "answer": "Never. A jeweller who makes a copy of a client's set is a man the town stops trusting."
+    },
+    {
+      "id": "fouad-moulds",
+      "characterId": "fouad",
+      "text": "What is in your workshop?",
+      "answer": "Wax, files, tongs, and the clients' designs. Nothing that leaves the shop."
+    },
+    {
+      "id": "rim-light",
+      "characterId": "rim",
+      "text": "What did you notice about the tray?",
+      "answer": "The box was heavier when I first lifted it at the shop than when I set it down at the hall, and I heard nothing shift. I remember only that I did not open it."
+    },
+    {
+      "id": "rim-route",
+      "characterId": "rim",
+      "text": "What was your route?",
+      "answer": "Shop to hall, straight. I did not stop and no one touched the box."
+    },
+    {
+      "id": "rim-box",
+      "characterId": "rim",
+      "text": "Who gave you the box?",
+      "answer": "It was handed to me, locked, and I carried it as I was told."
+    },
+    {
+      "id": "kamel-weigh",
+      "characterId": "kamel",
+      "text": "What did you weigh?",
+      "answer": "Every piece, twice, on the hall's balance. Every one too light."
+    },
+    {
+      "id": "kamel-when",
+      "characterId": "kamel",
+      "text": "When did the gold arrive at the hall?",
+      "answer": "Five o'clock. It stood on the table by the door until the families weighed it after the feast."
+    },
+    {
+      "id": "kamel-guard",
+      "characterId": "kamel",
+      "text": "Who guarded the table?",
+      "answer": "Nobody in particular. The hall was full of guests."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "fouad",
+      "text": "Fouad, the jeweller, delivered brass"
+    },
+    {
+      "id": "rim",
+      "text": "Rim swapped the gold on the way"
+    },
+    {
+      "id": "kamel",
+      "text": "Kamel swapped the gold at the hall"
+    },
+    {
+      "id": "nabila",
+      "text": "Hajja Nabila never paid the full price"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His claims of real gold and no copies are contradicted by the carrier and by the founder's receipt for brass copies from his own mould."
+    },
+    {
+      "id": "r-box",
+      "text": "The box was locked by him, so he is guilty."
+    },
+    {
+      "id": "r-light",
+      "text": "The box was light, so it was swapped on the road."
+    },
+    {
+      "id": "r-trust",
+      "text": "He is the family jeweller, so he is above suspicion."
+    }
+  ],
+  "solution": {
+    "verdictId": "fouad",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "q:fouad-delivered",
+      "q:rim-light",
+      "e:receipt"
+    ],
+    "contradictions": [
+      {
+        "id": "c-light",
+        "summary": "Fouad says he locked real gold in the box, but Rim noticed the box lighter than she expected and heard nothing shift, and the box on delivery holds no gold at all.",
+        "pairs": [
+          [
+            "q:fouad-delivered",
+            "q:rim-light"
+          ]
+        ]
+      },
+      {
+        "id": "c-copy",
+        "summary": "Fouad says he never makes copies, but a founder's receipt records six brass copies cast from his own mould three weeks ago.",
+        "pairs": [
+          [
+            "q:fouad-copy",
+            "e:receipt"
+          ]
+        ]
+      }
+    ],
+    "truth": "Fouad kept the gold and cast six brass copies from his own mould three weeks ago. He locked the brass pieces in his lacquered box and handed it to Rim, who never opened it. The hall's balance, Kamel's weighing and Hajja Nabila's order show the pieces were too light, and the receipt shows who ordered the brass.",
+    "missed": {
+      "q:fouad-delivered": "Fouad's account of what he put in the box is what the carrier and the founder's receipt contradict.",
+      "q:rim-light": "Rim carried the box. Ask her what she noticed.",
+      "e:receipt": "A founder's receipt turned up. See what it records and whose stamp it bears.",
+      "q:fouad-copy": "Asking Fouad about copies sets his answer against the receipt."
+    }
+  },
+  "proverb": {
+    "ar": "الزفة مطرقعة والعروسة ضفدعة",
+    "en": "The procession is noisy and the bride is a frog.",
+    "note": "An Egyptian proverb. Arabic Wikiquote glosses it: something announced with great show turns out to be small in reality. Wording as listed on Arabic Wikiquote; the English is the writer's plain translation. Origin not verified.",
+    "sources": [
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "The procession was noisy and the tray was brass. Fouad swore he delivered gold and never made copies, but the carrier felt the box too light, and a founder's receipt recorded brass cast from his mould. The box was locked by him, the hall was crowded and the cousin never opened it, so the swap was made before the tray left the shop.",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the places and the events are invented. Only the proverb is real folklore.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2
+}
