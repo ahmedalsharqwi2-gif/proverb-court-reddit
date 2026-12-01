@@ -1,0 +1,247 @@
+{
+  "id": "mystery-031",
+  "title": "The Crate of Gulls",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the harbor and the events are invented. Only the proverb is real folklore.",
+  "setting": "Gull's Rest, a made-up harbor market on a windy coast",
+  "intro": "At dawn the trader Mazin opens his warehouse yard and finds the crate he bought yesterday smashed and empty. He thought it held a cage of screeching gulls. Others say it held something far rarer. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "mazin",
+      "name": "Mazin",
+      "role": "The buyer",
+      "blurb": "A harbor trader. Bought the sealed crate cheap and stored it in his yard."
+    },
+    {
+      "id": "bahr",
+      "name": "Bahr",
+      "role": "The sailor",
+      "blurb": "Sold the crate off his boat as seen. Runs the northern route."
+    },
+    {
+      "id": "qamar",
+      "name": "Qamar",
+      "role": "The rival trader",
+      "blurb": "Deals in hunting birds for rich patrons. Wanted the crate too."
+    },
+    {
+      "id": "washah",
+      "name": "Washah",
+      "role": "The porter",
+      "blurb": "Carried the crate from quay to yard. Sleeps at the sailors' lodging."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "crate",
+      "title": "The smashed crate",
+      "kind": "scene",
+      "glance": "Splintered wood and spilled straw.",
+      "detail": "The slats were pried from outside with a flat bar, nails bent inward. The straw is wet with night dew, so the crate was opened after dark, out in the yard, not indoors."
+    },
+    {
+      "id": "hood",
+      "title": "A leather hood",
+      "kind": "object",
+      "glance": "A small tooled hood dropped in the straw.",
+      "detail": "A falconer's hood, new, stamped with Qamar's trading mark. Falcon hoods are made to measure; no sailor or porter would carry one."
+    },
+    {
+      "id": "manifest",
+      "title": "Bahr's cargo manifest",
+      "kind": "receipt",
+      "glance": "A harbor office slip.",
+      "detail": "The manifest reads: 'one cage of gulls, sold as seen, six dirhams.' No falcon is listed. Bahr carried the cage as ballast-payment and never knew its worth."
+    },
+    {
+      "id": "feed",
+      "title": "The chandler's tally note",
+      "kind": "receipt",
+      "glance": "A shop tally from the market row.",
+      "detail": "The chandler's note: 'Qamar: one falcon hood and one measure of quail meat, paid before sunset yesterday.' Quail meat is falcon feed. It was the only falconer's order in port that day."
+    },
+    {
+      "id": "gate",
+      "title": "The yard gate slate",
+      "kind": "map",
+      "glance": "A slate hanging by the gate chain.",
+      "detail": "The gate watchman writes down every name that passes after the evening bell. No stranger's name is on the slate. The chain was found looped but not locked."
+    },
+    {
+      "id": "daybook",
+      "title": "Mazin's day book",
+      "kind": "diary",
+      "glance": "A worn trader's day book.",
+      "detail": "Mazin paid six dirhams and joked that he bought 'a crate of screeching gulls.' An hour later Qamar offered fifty dirhams for the same crate, unopened. Mazin refused."
+    }
+  ],
+  "questions": [
+    {
+      "id": "mazin-buy",
+      "characterId": "mazin",
+      "text": "How did you come by the crate?",
+      "answer": "Bahr sold it to me at the quay, as seen. Whatever screeched inside, six dirhams. I had it set in the yard and went to supper."
+    },
+    {
+      "id": "mazin-offer",
+      "characterId": "mazin",
+      "text": "Did anyone else want the crate?",
+      "answer": "Qamar came within the hour and offered fifty dirhams without opening it. I laughed him off. He said I would regret it. Traders talk."
+    },
+    {
+      "id": "mazin-lock",
+      "characterId": "mazin",
+      "text": "Was the yard locked for the night?",
+      "answer": "The warehouse was locked. The yard gate chain I looped myself at the evening bell, as always."
+    },
+    {
+      "id": "bahr-cargo",
+      "characterId": "bahr",
+      "text": "What exactly did you sell?",
+      "answer": "A cage I took in the north as ballast-payment. Gulls, I thought. The thing never stopped screeching the whole voyage."
+    },
+    {
+      "id": "bahr-know",
+      "characterId": "bahr",
+      "text": "Did you know the bird's true worth?",
+      "answer": "If I had known, would I take six dirhams? I feed my mother on that run. The manifest says gulls, and gulls is what I believed."
+    },
+    {
+      "id": "bahr-night",
+      "characterId": "bahr",
+      "text": "Where were you last night?",
+      "answer": "Aboard my own boat, caulking a seam. The harbor master logged my lamp burning till the third watch."
+    },
+    {
+      "id": "qamar-offer",
+      "characterId": "qamar",
+      "text": "Why offer fifty dirhams for an unopened crate?",
+      "answer": "A white wing through the slats, that is all. A trader trusts his eye. Mazin refused, and I went home."
+    },
+    {
+      "id": "qamar-night",
+      "characterId": "qamar",
+      "text": "Where were you after the evening bell?",
+      "answer": "In my counting house above the north stores, alone with my weights till late. No one saw me. Honest work needs no witnesses."
+    },
+    {
+      "id": "qamar-gear",
+      "characterId": "qamar",
+      "text": "Do you keep falconer's gear?",
+      "answer": "I buy and sell hunting birds, I do not fly them. I own no hoods, no feed. Such things never pass through my own hands."
+    },
+    {
+      "id": "washah-carry",
+      "characterId": "washah",
+      "text": "You carried the crate. What did you notice?",
+      "answer": "Light for its size, plenty of air holes, live birds. I set it by the east wall as Mazin told me and touched nothing else."
+    },
+    {
+      "id": "washah-night",
+      "characterId": "washah",
+      "text": "Where were you last night?",
+      "answer": "At the sailors' lodging. Four of us played draughts till the second watch. The lodging keeper keeps the tally of who slept under his roof."
+    },
+    {
+      "id": "washah-sounds",
+      "characterId": "washah",
+      "text": "Did you hear anything in the night?",
+      "answer": "Near the first light I heard gulls quarrelling over the roofs and one long bell from the watchtower. Nothing from the yard."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "qamar",
+      "text": "Qamar, the rival trader, took the bird"
+    },
+    {
+      "id": "bahr",
+      "text": "Bahr, the sailor, stole back what he sold"
+    },
+    {
+      "id": "mazin",
+      "text": "Mazin staged the loss himself"
+    },
+    {
+      "id": "stranger",
+      "text": "A passing stranger broke into the yard"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His own account is contradicted: he denied owning any falconer's gear, yet he bought a hood and feed that day, and he knew the crate's worth."
+    },
+    {
+      "id": "r-motive",
+      "text": "He had a motive: he was refused the crate and said the buyer would regret it."
+    },
+    {
+      "id": "r-seller",
+      "text": "The seller knew the cargo's true worth and came back for it."
+    },
+    {
+      "id": "r-staging",
+      "text": "The loss was staged to claim more than was paid."
+    }
+  ],
+  "solution": {
+    "verdictId": "qamar",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:hood",
+      "e:feed",
+      "q:qamar-gear"
+    ],
+    "contradictions": [
+      {
+        "id": "c-gear",
+        "summary": "Qamar says he owns no falconer's hoods or feed, but the chandler's tally shows he bought a hood and quail meat that same day, and a hood stamped with his mark was found in the straw.",
+        "pairs": [
+          [
+            "q:qamar-gear",
+            "e:feed"
+          ],
+          [
+            "q:qamar-gear",
+            "e:hood"
+          ]
+        ]
+      },
+      {
+        "id": "c-knowledge",
+        "summary": "Qamar says he went home after being refused, but no one saw him in his counting house, and the dropped hood ties him to the opened crate in the night.",
+        "pairs": [
+          [
+            "q:qamar-night",
+            "e:hood"
+          ],
+          [
+            "q:qamar-night",
+            "e:crate"
+          ]
+        ]
+      }
+    ],
+    "truth": "Qamar recognized a white hunting falcon through the slats and offered fifty dirhams, then came back after dark with his new hood and feed, pried the crate open in the yard, and hooded the bird to carry it off quietly. His mark on the dropped hood and his chandler's order break his claim that he owns no falconer's gear. Bahr sold as seen and is backed by the manifest and the harbor log. Mazin refused fifty for six, so staging a loss gains him nothing. The gate slate rules out a stranger.",
+    "missed": {
+      "e:hood": "The hood in the straw is stamped with Qamar's trading mark. It places his gear at the opened crate.",
+      "e:feed": "The chandler's tally shows Qamar bought a falcon hood and falcon feed that day, which his own answer denies.",
+      "q:qamar-gear": "Ask Qamar about falconer's gear. His denial is what the tally note and the dropped hood break.",
+      "q:qamar-night": "Qamar admits no one saw him after the evening bell. Set that against the night-opened crate and the dropped hood.",
+      "e:crate": "The crate was opened after dark in the open yard, which matches a night visit, not Mazin's locked warehouse."
+    }
+  },
+  "proverb": {
+    "ar": "كل ساقط له لاقط",
+    "en": "Every faller has a catcher.",
+    "note": "An Arabic proverb recorded on Wikiquote's Arabic proverbs page: whatever falls finds someone to pick it up. Bahr let a falcon fall as gulls, and Qamar was there to catch it.",
+    "sources": [
+      "https://en.wikiquote.org/wiki/Arabic_proverbs"
+    ]
+  },
+  "explanation": "The case turns on who knew the crate's worth and who owned falconer's gear. Qamar's claim to own no hood or feed falls against the chandler's tally, and his marked hood in the straw places him at the crate. A motive (being refused) is not proof; the broken denial is."
+}

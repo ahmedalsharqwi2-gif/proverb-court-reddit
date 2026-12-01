@@ -1,0 +1,243 @@
+{
+  "id": "mystery-034",
+  "title": "The Gilded Cargo",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the port and the events are invented. Only the proverb is real folklore.",
+  "setting": "Qantara, a made-up river port where sea cargo is weighed, sealed and barged inland",
+  "intro": "The jeweler Wardiya opens her long-awaited bales of gold-thread brocade and finds gilded copper where gold should shine. The bales crossed the sea sound and passed the customs house sealed. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "wardiya",
+      "name": "Wardiya",
+      "role": "The jeweler",
+      "blurb": "Ordered the brocade for a wedding season. Paid in advance."
+    },
+    {
+      "id": "musa",
+      "name": "Musa",
+      "role": "The shipping agent",
+      "blurb": "Booked the cargo and stored it one night in his bonded warehouse."
+    },
+    {
+      "id": "fadl",
+      "name": "Fadl",
+      "role": "The customs appraiser",
+      "blurb": "Weighed and sealed the bales at the customs house. Keeps the seal dies."
+    },
+    {
+      "id": "tarafa",
+      "name": "Tarafa",
+      "role": "The barge master",
+      "blurb": "Carried the sealed bales upriver to Wardiya's door."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "seals",
+      "title": "The bale seals",
+      "kind": "object",
+      "glance": "Wax seals on the cut cords.",
+      "detail": "Customs seals are stamped in red beeswax. These seals are white tallow, remade, and pressed with a chipped die. A fresh chip in Fadl's own brass seal matches the flaw in the tallow seals exactly."
+    },
+    {
+      "id": "filings",
+      "title": "Fadl's satchel",
+      "kind": "object",
+      "glance": "A leather work satchel.",
+      "detail": "In the satchel's seam the court's assayer found gold filings and two inches of clipped gold thread, the same twist as the true brocade. Fadl's work needs no gold: he weighs and seals, he never cuts."
+    },
+    {
+      "id": "weight",
+      "title": "The customs weight book",
+      "kind": "receipt",
+      "glance": "The official weights ledger.",
+      "detail": "The bales were booked in at one weight and booked out four ounces heavier. Gilt copper thread is heavier than gold thread of the same shine. The swap happened between the two weighings, inside the customs house."
+    },
+    {
+      "id": "manifest2",
+      "title": "The ship's manifest",
+      "kind": "receipt",
+      "glance": "The sea captain's manifest.",
+      "detail": "The manifest lists 'true gold brocade, assay-marked at loading.' The foreign assay office's mark is genuine. The cargo left the far port as real gold."
+    },
+    {
+      "id": "horse",
+      "title": "The livery stable bill",
+      "kind": "receipt",
+      "glance": "A stable's bill of sale.",
+      "detail": "Three days after the cargo passed customs, Fadl bought a mare for forty dirhams, paid in gold weight, not coin. His salary is four dirhams a month, and last year he petitioned the court for relief from debt."
+    },
+    {
+      "id": "barge",
+      "title": "The barge log",
+      "kind": "diary",
+      "glance": "A tar-stained barge log.",
+      "detail": "Tarafa's log records an unbroken watch upriver: 'sealed bales, no stop, no stranger aboard.' Two boatmen signed it. The river leg is clean."
+    }
+  ],
+  "questions": [
+    {
+      "id": "wardiya-order",
+      "characterId": "wardiya",
+      "text": "What exactly did you buy?",
+      "answer": "Six bales of gold-thread brocade, assay-marked at the far port, paid for in advance. What I opened would shame a tinker's stall."
+    },
+    {
+      "id": "wardiya-open",
+      "characterId": "wardiya",
+      "text": "How did you find the fraud?",
+      "answer": "My apprentice cut a thread to test the shine and it bent like copper and flaked. Then we saw the seals were white, not customs red."
+    },
+    {
+      "id": "wardiya-suspect",
+      "characterId": "wardiya",
+      "text": "Who do you suspect?",
+      "answer": "Whoever touched the bales between the assay mark and my door. I deal in gold; I know better than to trust its shine without a test."
+    },
+    {
+      "id": "musa-store",
+      "characterId": "musa",
+      "text": "The bales spent a night in your warehouse. Explain.",
+      "answer": "Bonded and locked, with my watchman and the customs seal unbroken. My bond would pay for any loss in my store. I carry that bond for all to see."
+    },
+    {
+      "id": "musa-seal",
+      "characterId": "musa",
+      "text": "Were the seals intact when the bales left you?",
+      "answer": "Red wax, clean stamps. The barge master counted them in daylight. Ask him; he watched every bale aboard."
+    },
+    {
+      "id": "musa-money",
+      "characterId": "musa",
+      "text": "How is trade for you this year?",
+      "answer": "Thin, like everyone's, but my bond and my name are worth more than one cargo. Ruin either and I eat stones the rest of my days."
+    },
+    {
+      "id": "fadl-open",
+      "characterId": "fadl",
+      "text": "Did you open the bales at customs?",
+      "answer": "Never. I weighed them and sealed them, that is all. The law forbids an appraiser to cut a bale, and I keep the law. I have never cut a thread of any cargo."
+    },
+    {
+      "id": "fadl-wealth",
+      "characterId": "fadl",
+      "text": "You bought a mare this month. On what means?",
+      "answer": "A small inheritance from an uncle, if the court must know. A man may buy a horse without being a thief."
+    },
+    {
+      "id": "fadl-debt",
+      "characterId": "fadl",
+      "text": "Were you in debt last year?",
+      "answer": "I petitioned for relief, yes, and paid my creditors honorably since. Old debt is no crime, and many an honest man has known it."
+    },
+    {
+      "id": "tarafa-river",
+      "characterId": "tarafa",
+      "text": "Tell the court about the river leg.",
+      "answer": "No stops, no strangers, a double watch by night. My log is signed by two boatmen. If gold went missing on my barge, may my oars rot."
+    },
+    {
+      "id": "tarafa-count",
+      "characterId": "tarafa",
+      "text": "Did you check the seals at loading?",
+      "answer": "Every bale, in daylight, at the agent's door. Red wax and clean stamps then. The white wax I saw only when Wardiya's apprentice pointed."
+    },
+    {
+      "id": "tarafa-customs",
+      "characterId": "tarafa",
+      "text": "Any oddity at the customs house itself?",
+      "answer": "Only that the weighing ran long into the evening and the night clerk was sent home early. Fadl said he would finish alone and lock up."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "fadl",
+      "text": "Fadl, the customs appraiser, swapped the gold"
+    },
+    {
+      "id": "musa",
+      "text": "Musa, the shipping agent, opened the bales in his warehouse"
+    },
+    {
+      "id": "tarafa",
+      "text": "Tarafa, the barge master, swapped the cargo on the river"
+    },
+    {
+      "id": "foreign",
+      "text": "The fraud happened at the far port, before shipping"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "His own account is contradicted: he says he never cut a thread of any cargo, yet his satchel held clipped gold thread, and the bales were resealed with his chipped die."
+    },
+    {
+      "id": "r-motive",
+      "text": "He had a motive: old debts, and a sudden mare paid for in gold weight days after the cargo passed."
+    },
+    {
+      "id": "r-warehouse",
+      "text": "The warehouse night was the only unlocked window."
+    },
+    {
+      "id": "r-river",
+      "text": "The river is dark and long; anyone could switch a bale."
+    }
+  ],
+  "solution": {
+    "verdictId": "fadl",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:filings",
+      "e:seals",
+      "q:fadl-open"
+    ],
+    "contradictions": [
+      {
+        "id": "c-cut",
+        "summary": "Fadl swears he has never cut a thread of any cargo, but his satchel held gold filings and clipped gold thread matching the true brocade.",
+        "pairs": [
+          [
+            "q:fadl-open",
+            "e:filings"
+          ]
+        ]
+      },
+      {
+        "id": "c-seal",
+        "summary": "Fadl's duty was to weigh and seal, yet the bales came out resealed in tallow pressed with a chipped die, and his own brass seal carries the matching fresh chip.",
+        "pairs": [
+          [
+            "e:seals",
+            "q:fadl-open"
+          ],
+          [
+            "e:seals",
+            "q:tarafa-count"
+          ]
+        ]
+      }
+    ],
+    "truth": "The bales left the far port as true gold and crossed the river under watch. Only the customs house lies between, where the weight book shows the bales growing heavier, as gilt copper is heavier than gold. Fadl sent the night clerk home, cut the gold thread, substituted gilt, and resealed with tallow and his own chipped die. His clipped thread and the sudden mare mark the gain. Musa's bond and Tarafa's signed log stand clean.",
+    "missed": {
+      "e:filings": "The clipped gold thread in Fadl's satchel matches the true brocade and breaks his claim that he never cut cargo.",
+      "e:seals": "The tallow seals and the chipped die tie the resealing to Fadl's own brass seal. Inspect them closely.",
+      "q:fadl-open": "Ask Fadl whether he opened the bales. His flat denial is what the satchel and the seals disprove.",
+      "q:tarafa-count": "Tarafa saw red wax at the agent's door; the white wax appeared after customs. It narrows the swap to the customs house."
+    }
+  },
+  "proverb": {
+    "ar": "مش كل ما يلمع ذهب",
+    "en": "Not everything that glitters is gold.",
+    "note": "An Egyptian proverb listed in School of Quotes' Egyptian proverbs collection. It is the Egyptian rendering of the old international proverb whose modern English wording was fixed by Shakespeare's Merchant of Venice (1596), as recorded by the Phrase Finder.",
+    "sources": [
+      "https://kabushikihakushi.com/en/proverbs/egyptian-proverbs/",
+      "https://www.phrases.org.uk/meanings/all-that-glitters-is-not-gold.html"
+    ]
+  },
+  "explanation": "The fraud had to happen where the bales could be cut and resealed: the weight gain, the tallow seals and the chipped die all point to the customs house, and the clipped thread in Fadl's satchel breaks his denial. Sudden wealth is only a motive; the seals and filings are the proof."
+}

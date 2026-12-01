@@ -1,0 +1,98 @@
+{
+  "id": "mystery-037",
+  "title": "The Money Round",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the alley and the events are invented. Only the proverb is real folklore.",
+  "setting": "Harat al-Nasran, a made-up alley of workshops and coffee houses",
+  "intro": "Five craftsmen keep a money round: each pays in every month, and each takes the whole pot in turn. The night before Huda the weaver was to collect, the pot vanished from the locked chest in Bahlul the organizer's house. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "bahlul", "name": "Bahlul", "role": "The organizer", "blurb": "Collects the money and keeps the chest. Took the first pot himself." },
+    { "id": "huda", "name": "Huda", "role": "The weaver", "blurb": "Was to take this month's pot for her daughter's wedding." },
+    { "id": "sadeeq", "name": "Sadeeq", "role": "The potter", "blurb": "Next in line after Huda. Owes the kiln master for clay." },
+    { "id": "marzuqa", "name": "Marzuqa", "role": "The coffee keeper", "blurb": "Her coffee house is where the round meets and pays in." }
+  ],
+  "evidence": [
+    { "id": "chest", "title": "The money chest", "kind": "object", "glance": "An iron-bound chest, lock intact.",
+      "detail": "The lock was opened with its own key, not forced: no scratches, no bent hasp. Bahlul keeps the only key on a cord round his neck, or so he says." },
+    { "id": "keyhook", "title": "The key hook", "kind": "scene", "glance": "A hook by the kitchen door.",
+      "detail": "A second key hangs on the kitchen hook under a cloth, where Bahlul's late father kept it. The cloth is dusty but the key is bright, handled recently." },
+    { "id": "pledge", "title": "The broker's pledge slip", "kind": "receipt", "glance": "A pawn slip from the alley broker.",
+      "detail": "Three days before the theft, Bahlul pledged his brass trays for twenty dirhams, due back in a week. A man pledging his trays is a man cornered by a debt." },
+    { "id": "roundbook", "title": "The round's book", "kind": "diary", "glance": "The round's payment book.",
+      "detail": "Every member has paid every month, Bahlul's own pen recording it. This month's pot was complete: one hundred dirhams. Huda's turn is written and witnessed, then Sadeeq's." },
+    { "id": "lamp", "title": "The neighbor's lamp note", "kind": "letter", "glance": "A line from the neighbor woman.",
+      "detail": "The neighbor across the courtyard wrote: 'Your house lamp was lit late the night before Huda's day, though you told us all you were sleeping.' She thought it a kindness to mention." },
+    { "id": "clay", "title": "Sadeeq's kiln tally", "kind": "receipt", "glance": "The kiln master's clay tally.",
+      "detail": "Sadeeq owes the kiln master for clay, but the tally shows a payment plan agreed and kept. His debt presses him, but it does not corner him." }
+  ],
+  "questions": [
+    { "id": "bahlul-night", "characterId": "bahlul", "text": "Tell the court about the night the pot vanished.",
+      "answer": "I barred my door at dusk and slept. I woke at dawn, opened the chest to count the pot for Huda, and found it empty. I never lit a lamp that night; there was nothing to do in the dark." },
+    { "id": "bahlul-keys", "characterId": "bahlul", "text": "Who holds keys to the chest?",
+      "answer": "One key, on this cord round my neck, day and night. There is no other. There never was another." },
+    { "id": "bahlul-money", "characterId": "bahlul", "text": "How stands your own money these days?",
+      "answer": "Comfortable. I took the first pot, my workshop is busy, and I owe no man anything. Ask the broker if you doubt me." },
+    { "id": "huda-turn", "characterId": "huda", "text": "What did this pot mean to you?",
+      "answer": "My daughter's wedding, paid honestly, month by month. I never missed a payment. Now the pot is gone and the wedding is in God's hands." },
+    { "id": "huda-house", "characterId": "huda", "text": "Were you near Bahlul's house that night?",
+      "answer": "At my loom till the second watch, with my daughter and two neighbors drinking tea. They will say the same. I steal nothing; I weave." },
+    { "id": "huda-chest", "characterId": "huda", "text": "Did you know where the pot was kept?",
+      "answer": "Everyone in the round knew the chest in Bahlul's front room. Knowing where money is kept is not the same as taking it, or half the alley would be suspect." },
+    { "id": "sadeeq-debt", "characterId": "sadeeq", "text": "You owe the kiln master. Did you take the pot?",
+      "answer": "I owe, yes, and I pay on a plan the kiln master wrote himself. My turn comes next month, God willing. Why steal this month what is mine next month?" },
+    { "id": "sadeeq-night", "characterId": "sadeeq", "text": "Where were you that night?",
+      "answer": "Firing a kiln with my two apprentices. A kiln that night is like a child; you do not leave it. The kiln master came by and saw us." },
+    { "id": "sadeeq-bahlul", "characterId": "sadeeq", "text": "How has Bahlul seemed lately?",
+      "answer": "Quiet, and selling. I saw his brass trays in the broker's window, and Bahlul loves those trays like children. I wondered what he needed so badly." },
+    { "id": "marzuqa-meeting", "characterId": "marzuqa", "text": "Tell the court about the paying-in at your coffee house.",
+      "answer": "They pay in at my long table every month, and I witness the book. This month was complete, all five, one hundred dirhams. Bahlul counted it twice and carried it home." },
+    { "id": "marzuqa-talk", "characterId": "marzuqa", "text": "What talk did you hear that evening?",
+      "answer": "Bahlul joked that carrying the pot home made him a rich man for one night. It was a joke, but his eyes were not laughing. A man who jokes about holding money is often counting it." },
+    { "id": "marzuqa-broker", "characterId": "marzuqa", "text": "Do you know anything of Bahlul's debts?",
+      "answer": "The broker drinks here. He said Bahlul pledged his trays for twenty dirhams with a week to repay, and looked like a man chased. Trays, judge. His father's trays." }
+  ],
+  "verdicts": [
+    { "id": "bahlul", "text": "Bahlul, the organizer, took the pot himself" },
+    { "id": "huda", "text": "Huda, the weaver, took her pot early" },
+    { "id": "sadeeq", "text": "Sadeeq, the potter, took it for his clay debt" },
+    { "id": "thief", "text": "An outside thief forced the chest" }
+  ],
+  "reasons": [
+    { "id": "r-contradicted", "text": "His own account is contradicted: he said there was one key and no lamp lit, yet a handled spare key hangs in his kitchen and his lamp burned late." },
+    { "id": "r-motive", "text": "He had a motive: his father's trays were pledged with a week to repay." },
+    { "id": "r-next", "text": "The next in line gains by an emptied pot." },
+    { "id": "r-breakin", "text": "Locks can be picked without leaving marks." }
+  ],
+  "solution": {
+    "verdictId": "bahlul",
+    "reasonId": "r-contradicted",
+    "decisive": ["e:keyhook", "e:pledge", "q:bahlul-keys"],
+    "contradictions": [
+      { "id": "c-keys", "summary": "Bahlul swears there is one key only, on his neck, but a second key hangs in his kitchen, dusty cloth but bright metal, handled recently.",
+        "pairs": [["q:bahlul-keys", "e:keyhook"]] },
+      { "id": "c-comfort", "summary": "Bahlul says he owes no man anything and slept in the dark, but the broker's slip shows his trays pledged days before, and the neighbor saw his lamp lit late.",
+        "pairs": [["q:bahlul-money", "e:pledge"], ["q:bahlul-night", "e:lamp"]] }
+    ],
+    "truth": "Bahlul pledged his father's trays and could not redeem them, so he opened the chest with the spare kitchen key in the night and took the pot he was holding for Huda. The intact lock, the handled spare key and the late lamp break his account. Huda's witnesses and loom stand; Sadeeq's kiln watch and written payment plan stand; no outside thief leaves an untouched lock. The round's book shows the pot was complete when only Bahlul held it.",
+    "missed": {
+      "e:keyhook": "The spare key in the kitchen, bright from handling, breaks the one-key claim. Inspect the key hook.",
+      "e:pledge": "The pledge slip shows Bahlul cornered by a debt days before the theft. It answers his claim of comfort.",
+      "q:bahlul-keys": "Ask Bahlul who holds keys. His 'one key only' is what the kitchen hook disproves.",
+      "q:bahlul-money": "Ask Bahlul about his own money; his 'I owe no man' meets the broker's pledge slip.",
+      "q:bahlul-night": "His claim of sleeping in darkness meets the neighbor's lamp note. Asking about money works as a pair too.",
+      "e:lamp": "The neighbor's note of the late lamp contradicts the sleeping-in-the-dark account."
+    }
+  },
+  "proverb": {
+    "ar": "عصفور في اليد خير من عشرة على الشجرة",
+    "en": "A bird in the hand is worth ten on the tree.",
+    "note": "A famous Arabic proverb of contentment; Sayidaty magazine recounts its story and traces the idea to the Assyrian sage Ahiqar. Bahlul held one bird as the round's keeper and reached for ten on the tree.",
+    "sources": [
+      "https://www.sayidaty.net/%D8%A8%D9%84%D8%B3/%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%88%D9%81%D9%86%D9%88%D9%86/1837483-%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%AB%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B9%D8%B5%D9%81%D9%88%D8%B1-%D8%A8%D8%A7%D9%84%D9%8A%D8%AF-%D8%AE%D9%8A%D8%B1-%D9%85%D9%86-%D8%B9%D8%B4%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%AC%D8%B1%D8%A9"
+    ]
+  },
+  "explanation": "Trust placed the pot in one man's hands, and the case is read through his own words: the one-key claim against the kitchen key, the no-debt claim against the pledge slip, the dark house against the neighbor's lamp. Motives elsewhere dissolve under alibis; the broken claims remain."
+}

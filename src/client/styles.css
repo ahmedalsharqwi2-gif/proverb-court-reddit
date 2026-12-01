@@ -286,3 +286,31 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 .row-btn { display: flex; justify-content: space-between; width: 100%; text-align: left; padding: 10px 12px; margin: 6px 0; border-radius: 12px; border: 2px solid #d4b87a; background: #fff; color: #2b1a10; min-height: 44px; cursor: pointer; }
 .prog { background: rgba(255,255,255,.1); border-radius: 14px; padding: 10px 12px; margin: 10px 0; text-align: center; color: #fff3d6; }
 .newstamp { display: inline-block; animation: stampin .6s cubic-bezier(.2,1.4,.4,1) both; }
+
+/* V3 illustrated art layer */
+.hoot-sprite { flex: none; display: grid; place-items: end center; }
+.hoot-img { display: block; width: auto; height: auto; max-height: 150px; max-width: 120px; object-fit: contain; transform-origin: 50% 100%; filter: drop-shadow(0 6px 6px rgba(0,0,0,.35)); animation: hootpop .45s ease-out, hootbreathe 4.2s ease-in-out .5s infinite; }
+@keyframes hootpop { 0% { transform: scale(.82) translateY(10px); opacity: 0; } 70% { transform: scale(1.05); } 100% { transform: scale(1); opacity: 1; } }
+@keyframes hootbreathe { 0%,100% { transform: scale(1,1); } 50% { transform: scale(1.012,1.022); } }
+.avatar.has-portrait { background: #2a1620 !important; overflow: hidden; border: 2px solid #d9a441; box-shadow: 0 2px 6px rgba(0,0,0,.4); }
+.portrait-img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; display: block; }
+.prop-img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 4px 4px rgba(0,0,0,.35)); }
+.obj-art .prop-img { width: 84px; height: 84px; }
+.zoom-art .prop-img { width: 200px; height: 200px; margin: 0 auto; transition: transform .35s ease; }
+.zoom-art:hover .prop-img, .zoom-art:focus-within .prop-img, .zoom-art:active .prop-img { transform: scale(1.35); }
+.obj .prop-img { transition: transform .2s; } .obj:hover .prop-img { transform: translateY(-2px) rotate(-2deg); }
+.mys-stage { position: relative; margin: 0 -14px 6px; min-height: 190px; overflow: hidden; border-bottom: 2px solid #d9a441; background: #2b0c16; }
+.mys-stage .bg { position: absolute; inset: -4%; background: url(art/scene/courtroom.webp) center 30% / cover no-repeat; animation: kenburns 28s ease-in-out infinite alternate; }
+.mys-stage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(43,12,22,.15), rgba(43,12,22,.8)), radial-gradient(circle at 80% 0, rgba(255,214,130,.35), transparent 55%); animation: lightpulse 7s ease-in-out infinite alternate; }
+.mys-stage > .mys-hero { position: relative; z-index: 1; }
+@keyframes kenburns { from { transform: scale(1) translateX(-1%); } to { transform: scale(1.08) translateX(1.5%); } }
+@keyframes lightpulse { from { opacity: .85; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .hoot-img, .mys-stage .bg, .mys-stage::after { animation: none !important; } .zoom-art .prop-img { transition: none; } }
+
+.mys-stage { min-height: 250px; display: flex; align-items: flex-end; justify-content: center; }
+.mys-stage .mys-hero { flex-direction: column; align-items: center; text-align: center; padding: 8px 10px 12px; width: 100%; gap: 0; }
+.mys-stage .hoot-img { max-height: 118px; margin-bottom: -6px; }
+.mys-stage .mys-title { text-shadow: 0 2px 8px rgba(0,0,0,.8); }
+.mys-stage::after { background: linear-gradient(180deg, rgba(43,12,22,0) 30%, rgba(43,12,22,.85) 100%), radial-gradient(circle at 80% 0, rgba(255,214,130,.3), transparent 55%); }
+
+.newbadge { margin: 6px 0; font-weight: 700; color: #ffd36b; animation: fadeup .5s ease-out both; }

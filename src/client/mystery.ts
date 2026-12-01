@@ -1,4 +1,7 @@
 /** Court of Mysteries: investigation client. Talks only to /api/mystery/*; holds no answer keys. */
+import { ACHIEVEMENTS } from '../shared/progress';
+import { hootImg, portraitImg, portraitsFor, propImg } from './art';
+void 0;
 import { play, setMuted, isMuted, setAmbient, ambientOn, unlock } from './audio';
 import type {
   AskApi, HubApi, MysteryApi, MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, VerdictApi,
@@ -23,7 +26,9 @@ const ART: Record<string, string> = {
 const AVATAR: Record<string, [string, string]> = {
   sabri: ['#7a1f45', '#f2b431'], karim: ['#1f6f8b', '#ffd27a'], nadia: ['#8a4fb5', '#ffe3a0'], umm: ['#c26a1b', '#fff3d6'],
 };
-const svgArt = (kind: string, size = 110) => `<svg viewBox="0 0 200 190" width="${size}" height="${size * 0.95}" aria-hidden="true">${ART[kind] ?? ART.object}</svg>`;
+const hootSprite = (pose: string, size: number): HTMLElement => { const w = document.createElement('div'); w.className = 'hoot-sprite'; w.innerHTML = hootImg(pose, size); return w; };
+void 0;
+export const svgArtLegacy = (kind: string, size = 110) => `<svg viewBox="0 0 200 190" width="${size}" height="${size * 0.95}" aria-hidden="true">${ART[kind] ?? ART.object}</svg>`;
 
 async function post<T>(path: string, body: unknown): Promise<T> {
   const r = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
@@ -35,7 +40,7 @@ const rankedApi = (id: string): Api => ({ get: `/api/mystery/${id}`, ask: `/api/
 const personalApi: Api = { get: '/api/personal/state', ask: '/api/personal/ask', inspect: '/api/personal/inspect', verdict: '/api/personal/verdict' };
 
 export async function openMystery(h: H, id: string, onBack: () => void, api: Api = rankedApi(id)): Promise<void> {
-  const { el, ico, judge, root } = h;
+  const { el, ico, root } = h;
   const res = (await (await fetch(api.get)).json()) as MysteryApi;
   if (res.status !== 'ok') { root.replaceChildren(el('p', 'muted center', res.message)); return; }
   const m: PublicMystery = res.mystery;
@@ -49,6 +54,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   const support = new Set<Ref>();
   let phase: 'intro' | 'board' | 'verdict' | 'result' = reveal ? 'result' : (sess.notebook.length ? 'board' : 'intro');
   let note = '';
+  const portraits = portraitsFor(m.id, m.characters);
 
   const soundBtn = (): HTMLElement => soundButton(h);
   const head = (title: string): HTMLElement => {
@@ -61,6 +67,8 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   const avatar = (cid: string, size = 56): HTMLElement => {
     const [bg, fg] = AVATAR[cid] ?? ['#555', '#fff'];
     const a = el('span', 'avatar'); a.style.width = a.style.height = `${size}px`; a.style.background = bg; a.style.color = fg;
+    const pk = portraits[cid]; const who = m.characters.find((x) => x.id === cid);
+    if (pk) { a.classList.add('has-portrait'); a.innerHTML = portraitImg(pk, size, who ? `Portrait of ${who.name}` : ''); return a; }
     a.innerHTML = `<svg viewBox="0 0 24 24" width="${size * 0.62}" height="${size * 0.62}" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c0-4.6 3.8-7 8.5-7s8.5 2.4 8.5 7z"/></svg>`;
     return a;
   };
@@ -74,7 +82,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   function intro(): void {
     root.replaceChildren(head('Court of Mysteries'));
     const hero = el('section', 'mys-hero');
-    hero.append(judge('think', 110));
+    hero.append(hootSprite('hoot-welcome', 120));
     const t = el('div', 'mys-title'); t.append(el('small', null, m.subtitle), el('h1', null, m.title));
     hero.append(t); root.append(hero);
     const card = el('section', 'mys-card'); card.append(el('p', 'fic', m.fiction), el('p', null, m.intro), el('p', 'muted', `Setting: ${m.setting}.`));
@@ -137,7 +145,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     const g = el('div', 'obj-grid');
     m.evidence.forEach((e) => {
       const got = sess.notebook.find((n) => n.ref === `e:${e.id}`);
-      const b = el('button', 'obj' + (got ? ' seen' : '')); const art = el('span', 'obj-art'); art.innerHTML = svgArt(e.kind, 96);
+      const b = el('button', 'obj' + (got ? ' seen' : '')); const art = el('span', 'obj-art'); art.innerHTML = propImg(e.title, e.kind, 96, e.title, e.glance);
       b.append(art, el('strong', null, e.title), el('small', null, got ? 'Inspected' : e.glance));
       b.addEventListener('click', async () => {
         let entry = got;
@@ -151,7 +159,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
 
   function zoom(kind: string, title: string, entry: NotebookEntry): void {
     const ov = el('div', 'overlay'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', title);
-    const card = el('div', 'zoom'); const art = el('div', 'zoom-art'); art.innerHTML = svgArt(kind, 180);
+    const card = el('div', 'zoom'); const art = el('div', 'zoom-art'); art.innerHTML = propImg(title, kind, 180, title);
     const close = el('button', 'cta', 'Add to notebook'); close.addEventListener('click', () => { ov.remove(); render(); });
     card.append(art, el('h3', null, title), el('p', null, entry.text), close); ov.append(card); document.body.append(ov); close.focus();
   }
@@ -226,7 +234,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     const rv = reveal!; const b = rv.breakdown;
     root.replaceChildren(head('The ruling'));
     const hero = el('section', 'mys-result ' + (rv.verdictCorrect ? 'win' : 'lose'));
-    hero.append(judge(rv.verdictCorrect ? 'happy' : 'sad', 96));
+    hero.append(hootSprite(rv.verdictCorrect ? 'hoot-celebrate' : 'hoot-idea', 110));
     const stamp = el('div', 'stamp', rv.verdictCorrect ? 'CASE SOLVED' : 'NOT QUITE'); hero.append(stamp);
     hero.append(el('div', 'big-score', `${b.total}`), el('small', null, `out of 100  |  +${b.xp} XP`)); root.append(hero);
     if (rv.progress) {
@@ -234,8 +242,8 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       pg.append(el('strong', null, `${pr.rank}  |  ${pr.xp} XP`));
       const bar = el('div', 'rankbar'); const f = el('i'); f.style.width = `${Math.min(100, (100 * pr.into) / pr.span)}%`; bar.append(f); pg.append(bar);
       pg.append(el('small', null, pr.nextRank ? `${pr.span - pr.into} XP to ${pr.nextRank}` : 'Top rank reached'));
-      if (pr.newStamp) pg.append(el('p', 'newstamp', `New passport stamp: ${pr.newStamp.replace('mystery-', 'case ')}`));
-      pr.newAchievements.forEach((a) => pg.append(el('p', 'newstamp', `Achievement unlocked: ${a}`)));
+      if (pr.newStamp) pg.append(el('p', 'newbadge', `New passport stamp: ${m.title}`));
+      pr.newAchievements.forEach((a) => pg.append(el('p', 'newbadge', `Achievement unlocked: ${ACHIEVEMENTS.find((x) => x.id === a)?.name ?? a}`)));
       pg.append(el('small', null, `Daily streak: ${pr.streak}`)); root.append(pg);
     }
     const bd = el('section', 'mys-card'); bd.append(el('h3', null, 'Score breakdown'));
@@ -287,7 +295,7 @@ function stampSvg(id: string, name: string, earned: boolean, i: number): string 
 }
 
 export async function openHub(h: H): Promise<void> {
-  const { el, ico, judge, root } = h;
+  const { el, ico, root } = h;
   root.replaceChildren(el('p', 'muted center', 'Opening the courthouse...'));
   const res = (await (await fetch('/api/mystery/hub')).json()) as HubApi;
   if (res.status !== 'ok') { root.replaceChildren(el('p', 'muted center', res.message)); return; }
@@ -295,14 +303,14 @@ export async function openHub(h: H): Promise<void> {
   const bar = el('header', 'topbar'); const t = el('div', 'logo'); t.innerHTML = `<span class="logo-gavel">${ico('scales', 22)}</span><span>Court of Mysteries</span>`;
   const quick = el('button', 'back-btn', 'Quick Verdict'); quick.addEventListener('click', h.onExit);
   bar.append(t, soundButton(h), quick);
-  const hero = el('section', 'mys-hero'); hero.append(judge(res.profile.played ? 'happy' : 'think', 100));
+  const stage = el('section', 'mys-stage'); stage.append(el('div', 'bg')); const hero = el('section', 'mys-hero'); hero.append(hootSprite(res.profile.played ? 'hoot-hero' : 'hoot-welcome', 120));
   const hello = el('div', 'mys-title'); hello.append(el('small', null, res.profile.played ? `Welcome back, u/${res.username}` : 'Investigate. Deduce. Deliver justice.'), el('h1', null, res.profile.played ? 'The court is in session' : 'Welcome to the court')); hero.append(hello);
   const rank = el('section', 'prog'); rank.append(el('strong', null, `${res.rank.name}  |  ${res.profile.xp} XP`));
   const rb = el('div', 'rankbar'); const rf = el('i'); rf.style.width = `${Math.min(100, (100 * res.rank.into) / res.rank.span)}%`; rb.append(rf); rank.append(rb);
   rank.append(el('small', null, res.rank.next ? `${res.rank.span - res.rank.into} XP to ${res.rank.next}` : 'Top rank reached'));
   const chips = el('div', 'chips');
   [`Streak ${res.profile.streak}`, `Best streak ${res.profile.bestStreak}`, `Solved ${res.profile.solved}/${res.profile.played}`, `Best score ${res.profile.bestScore}`].forEach((x) => chips.append(el('span', 'chip', x))); rank.append(chips);
-  root.replaceChildren(bar, hero, rank);
+  stage.append(hero); root.replaceChildren(bar, stage, rank);
   const td = el('section', 'mys-card today'); td.append(el('small', null, `Today's mystery  |  ${res.date} UTC`), el('h3', null, res.today.title));
   td.append(el('p', 'muted', res.today.done ? `Verdict delivered. Score ${res.today.score}/100. One scored attempt per case.` : 'One scored attempt. Six questions. Free evidence.'));
   const go = el('button', 'cta', res.today.done ? 'See my ruling' : 'Enter the case'); go.addEventListener('click', () => { unlock(); play('doors'); void openMystery(h, res.today.id, back); }); td.append(go); root.append(td);

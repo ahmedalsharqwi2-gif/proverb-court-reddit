@@ -1,0 +1,98 @@
+{
+  "id": "mystery-032",
+  "title": "The Empty-Handed Homecoming",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the ports and the events are invented. Only the proverb is real folklore.",
+  "setting": "Two made-up ports, Cape Hermon and Silver Bay, on a busy spice coast",
+  "intro": "The merchant Jaber has come home from a two-month voyage with nothing but his cloak. He says corsairs took the whole cargo off Cape Hermon. His partner Amin, who paid for the voyage, wants the court to find the truth. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "jaber", "name": "Jaber", "role": "The returned merchant", "blurb": "Led the voyage. Came back on a passing coaster, saying he was robbed." },
+    { "id": "amin", "name": "Amin", "role": "The partner", "blurb": "Financed the cargo of cinnamon and dye. Stands to lose a fortune." },
+    { "id": "sitt", "name": "Sitt Rihan", "role": "The innkeeper", "blurb": "Kept the room where Jaber stayed his first night home." },
+    { "id": "katib", "name": "Katib", "role": "The harbor scribe", "blurb": "Copies every port register into the town's harbor book." }
+  ],
+  "evidence": [
+    { "id": "register", "title": "The Silver Bay register copy", "kind": "receipt", "glance": "A harbor office copy with a foreign stamp.",
+      "detail": "Silver Bay's register, copied by Katib: 'Boat of Jaber of this town, in with cinnamon and dye, cargo sold at open market, dues paid, out light in ballast.' Dated three weeks before Jaber's return." },
+    { "id": "belt", "title": "A salt-stiff money belt", "kind": "object", "glance": "A canvas belt the innkeeper found under a mattress.",
+      "detail": "The belt held Silver Bay bank notes to a large sum, stamped by the Silver Bay exchange. Sitt Rihan found it after Jaber left and kept it as pledge for his unpaid bill." },
+    { "id": "hull", "title": "The coast guard's boarding note", "kind": "letter", "glance": "A patrol note from the cape waters.",
+      "detail": "The coast patrol boarded Jaber's boat the week of the claimed attack and logged it 'trim and unmolested, crew at ease.' No corsair raid was reported anywhere on the coast that season." },
+    { "id": "cloak", "title": "Jaber's cloak", "kind": "object", "glance": "A travel-worn wool cloak.",
+      "detail": "The cloak is sea-worn but mended with fine foreign thread, and a Silver Bay barber's token is sewn in the hem, the kind given only with a full shave and bath, which a penniless castaway could not buy." },
+    { "id": "ledger", "title": "Amin's partnership ledger", "kind": "diary", "glance": "A ruled account book.",
+      "detail": "The partnership owed no one. The cargo was worth four hundred dirhams laid out by Amin, profits to be split half and half. Jaber's share of past voyages is marked paid in full." },
+    { "id": "chart", "title": "The voyage chart", "kind": "map", "glance": "A stained course chart.",
+      "detail": "The chart's course line runs straight to Silver Bay and home, pricked day by day in Jaber's own hand, with no detour into the corsair shallows where he says the attack happened." }
+  ],
+  "questions": [
+    { "id": "jaber-attack", "characterId": "jaber", "text": "Tell the court how the cargo was lost.",
+      "answer": "Corsairs boarded us in the third week, in the shallows off Cape Hermon. They took every bale and every coin and set us adrift. We were lucky to keep our lives." },
+    { "id": "jaber-money", "characterId": "jaber", "text": "Did you bring any money home?",
+      "answer": "Not a fals. I came back with the cloak on my back and the boots on my feet, as bare as the day I was born." },
+    { "id": "jaber-ports", "characterId": "jaber", "text": "What ports did you call at?",
+      "answer": "None after the attack, only open sea and God's mercy. Before it, only the usual wells for water. We never sold a pound of cargo anywhere." },
+    { "id": "amin-stake", "characterId": "amin", "text": "What did you risk on this voyage?",
+      "answer": "Four hundred dirhams of cargo, all mine. Jaber had skill but no capital. The split was half and half, as always between us." },
+    { "id": "amin-past", "characterId": "amin", "text": "How was Jaber on past voyages?",
+      "answer": "Profitable and punctual, three seasons running. That is why I ask the court and not a creditor. I want the truth more than the money." },
+    { "id": "amin-crew", "characterId": "amin", "text": "Where is the crew now?",
+      "answer": "Paid off, Jaber says, though he landed with nothing. The men scattered to other boats before I could question them." },
+    { "id": "sitt-room", "characterId": "sitt", "text": "Tell the court about Jaber's night at your inn.",
+      "answer": "He took my best room, ordered a bath, a barber, and a hot supper, and said he would settle after he had slept. He left before dawn without settling." },
+    { "id": "sitt-belt", "characterId": "sitt", "text": "What did you find after he left?",
+      "answer": "A money belt under the mattress, stiff with salt and stuffed with foreign bank notes. I kept it against his bill. A man with such a belt is no beggar." },
+    { "id": "sitt-talk", "characterId": "sitt", "text": "Did he say anything strange?",
+      "answer": "Only that his luck had turned and partners were worse than storms. I thought it a strange word from a man just robbed." },
+    { "id": "katib-register", "characterId": "katib", "text": "What does the harbor book say of Jaber's boat?",
+      "answer": "The Silver Bay copy came in on the monthly packet: his boat sold a full cargo there and left light. I copied it myself, stamp and all." },
+    { "id": "katib-patrol", "characterId": "katib", "text": "Any corsair reports that season?",
+      "answer": "None. The coast patrol logs every raid rumor, even lies. That season's page is blank but for one boarding: Jaber's own boat, logged trim and unmolested." },
+    { "id": "katib-trust", "characterId": "katib", "text": "Could a register copy be forged?",
+      "answer": "The stamp wax and the foreign clerk's flourish are on it. I have copied a thousand such. This one is true." }
+  ],
+  "verdicts": [
+    { "id": "jaber", "text": "Jaber sold the cargo and hid the money" },
+    { "id": "amin", "text": "Amin is inventing a loss to ruin Jaber" },
+    { "id": "crew", "text": "The crew took the cargo and left Jaber stranded" },
+    { "id": "corsairs", "text": "Corsairs took the cargo as Jaber says" }
+  ],
+  "reasons": [
+    { "id": "r-contradicted", "text": "His own account is contradicted: his boat sold the cargo at Silver Bay, and a penniless castaway does not hide a belt of foreign bank notes." },
+    { "id": "r-motive", "text": "He had a motive: half the profit was owed away, and a robbery story would keep it whole." },
+    { "id": "r-crew", "text": "The crew mutinied and sold the cargo themselves." },
+    { "id": "r-frame", "text": "The documents were forged to shift blame onto him." }
+  ],
+  "solution": {
+    "verdictId": "jaber",
+    "reasonId": "r-contradicted",
+    "decisive": ["e:register", "e:belt", "q:jaber-money"],
+    "contradictions": [
+      { "id": "c-sale", "summary": "Jaber says he never sold a pound of cargo anywhere, but the Silver Bay register records his boat selling the whole cargo there and leaving in ballast.",
+        "pairs": [["q:jaber-ports", "e:register"], ["q:jaber-attack", "e:register"]] },
+      { "id": "c-bare", "summary": "Jaber says he came home with not a fals, but the salt-stiff belt under his mattress held a large sum in Silver Bay notes, and his cloak carries a barber's token only money could buy.",
+        "pairs": [["q:jaber-money", "e:belt"], ["q:jaber-money", "e:cloak"]] }
+    ],
+    "truth": "Jaber sailed straight to Silver Bay, sold the cinnamon and dye at open market, and shipped home as a passenger with the proceeds in a money belt, meaning to keep the whole sum behind a corsair story. The register, the patrol's boarding note, and his own chart leave no raid. Amin's books show a clean partnership and nothing to gain by a false loss. No crew could sell cargo under its captain's own pricked course line.",
+    "missed": {
+      "e:register": "The Silver Bay register records the cargo sold and dues paid. It breaks the corsair story at its root.",
+      "e:belt": "The money belt under the mattress is Silver Bay money. Ask Jaber what he brought home, then weigh his answer against it.",
+      "q:jaber-money": "Jaber's claim of total poverty is what the belt and the barber's token contradict. Ask him about money.",
+      "q:jaber-ports": "Jaber's denial of any sale is set against the Silver Bay register. Asking about the attack works too.",
+      "q:jaber-attack": "The corsair tale fails against the register and the patrol note. Asking about ports works too.",
+      "e:cloak": "The barber's token in the hem is a small purchase a penniless man could not make. It supports the belt."
+    }
+  },
+  "proverb": {
+    "ar": "رجع بخفي حنين",
+    "en": "He came back empty-handed.",
+    "note": "A classical Arabic proverb recorded on Wikiquote's Arabic proverbs page, used of one who returns with nothing gained. Jaber wanted to look like its picture while his belt told another story.",
+    "sources": [
+      "https://en.wikiquote.org/wiki/Arabic_proverbs"
+    ]
+  },
+  "explanation": "Two of Jaber's claims fall apart: the register and patrol note show a sale, not a raid; and the hidden belt and barber's token show money, not poverty. A motive (keeping the partner's half) explains why, but it is the broken claims that prove who."
+}

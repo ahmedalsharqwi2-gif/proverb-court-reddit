@@ -1,0 +1,99 @@
+{
+  "id": "mystery-033",
+  "title": "The Wheat That Never Ripened",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the valley and the events are invented. Only the proverb is real folklore.",
+  "setting": "Qasr al-Nakhla, a made-up caravan town between a river valley and a high pass",
+  "intro": "In spring the broker Dib sold a hundred sacks of the valley's unharvested wheat to the miller Rawda, delivery at summer's end. When the caravan came down from the pass, half the sacks were chaff and sand. The caravan master says rain at the pass spoiled them. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "dib", "name": "Dib", "role": "The broker", "blurb": "Sold the unharvested wheat in spring. Paid the caravan master to bring it over the pass." },
+    { "id": "rawda", "name": "Rawda", "role": "The miller", "blurb": "Bought the hundred sacks sight unseen. Found half of them spoiled." },
+    { "id": "sayyah", "name": "Sayyah", "role": "The caravan master", "blurb": "Carried the wheat over the pass. Blames a storm at the summit." },
+    { "id": "farraj", "name": "Farraj", "role": "The pass watchman", "blurb": "Keeps the summit shelter and its weather slate. Sees every caravan that crosses." }
+  ],
+  "evidence": [
+    { "id": "sacks", "title": "The spoiled sacks", "kind": "object", "glance": "Fifty sacks of chaff and sand.",
+      "detail": "The spoiled sacks are stamped with the mark of the summit mill at the pass, not the valley's mark. The sand is red pass-sand, not the black river silt of the valley fields." },
+    { "id": "slate", "title": "The summit weather slate", "kind": "scene", "glance": "A slate nailed in the shelter.",
+      "detail": "Farraj's slate records every day of the crossing season: wind, fog, two light showers. No storm, no rain enough to wet a sack, on the night Sayyah's caravan crossed." },
+    { "id": "contract", "title": "The spring contract", "kind": "receipt", "glance": "A stamped sale contract.",
+      "detail": "Dib sold 'one hundred sacks of valley wheat, delivery at summer's end' for a price fixed in spring. Harvest was good, so the fixed price now favors Dib. Spoiled goods mean penalties that erase his profit." },
+    { "id": "millnote", "title": "The summit mill's note", "kind": "receipt", "glance": "A small mill tally from the pass.",
+      "detail": "The summit mill recorded a purchase: 'fifty sacks prime valley wheat, paid in silver, sold on to the northern villages.' The seller's mark on the note is Sayyah's caravan brand." },
+    { "id": "tarpaulins", "title": "The caravan's tarpaulins", "kind": "object", "glance": "Folded oilskins on the pack frames.",
+      "detail": "The tarpaulins are dry-rotted at the folds but unstained. Every camel in the train carried a sound oilskin; a storm crossing would have left them streaked with red mud." },
+    { "id": "letter", "title": "A letter to Dib", "kind": "letter", "glance": "A sealed note in Dib's strongbox.",
+      "detail": "A note from the northern factor: 'Your fifty sacks fetched a fine price here. Pity the other fifty turned to chaff.' It proves the good half went north, but not who sent it." }
+  ],
+  "questions": [
+    { "id": "dib-sale", "characterId": "dib", "text": "Why sell wheat before the harvest?",
+      "answer": "Spring prices were high and my purse was empty. Selling forward is honest trade; the risk was mine, and the harvest was good." },
+    { "id": "dib-penalty", "characterId": "dib", "text": "What do the spoiled sacks cost you?",
+      "answer": "Everything. Penalties under the contract, and my name in the market. I gained nothing from spoiled wheat and I never left the valley." },
+    { "id": "dib-seal", "characterId": "dib", "text": "How was the wheat sealed and loaded?",
+      "answer": "Sacked and stamped in my own yard with the valley mark, loaded by my porters, counted twice. One hundred good sacks went onto those camels." },
+    { "id": "rawda-count", "characterId": "rawda", "text": "What did you receive?",
+      "answer": "One hundred sacks, fifty of prime wheat and fifty of chaff and red sand. I paid for a hundred of wheat. Someone changed my grain on the road." },
+    { "id": "rawda-price", "characterId": "rawda", "text": "Was the price fair?",
+      "answer": "Fair in spring, dear by summer, cheap for whoever kept the good half. I want my wheat or my silver, and I want to know whose hand did this." },
+    { "id": "rawda-suspicion", "characterId": "rawda", "text": "Who do you suspect?",
+      "answer": "Everyone between the field and my millstone. I suspect no one by his face, only by his sacks. That is why I came to this court." },
+    { "id": "sayyah-storm", "characterId": "sayyah", "text": "What happened at the pass?",
+      "answer": "A storm caught us at the summit, the worst in years. Rain soaked the leeward sacks through the oilskins. I lost two camels saving the rest." },
+    { "id": "sayyah-stop", "characterId": "sayyah", "text": "Did you stop anywhere on the crossing?",
+      "answer": "Only at the summit shelter, one night, as every caravan does. No mill, no market. I traded nothing on that road." },
+    { "id": "sayyah-camels", "characterId": "sayyah", "text": "You say you lost two camels. Where?",
+      "answer": "On the descent, in the dark, over the edge. Their bones are in the ravine if the court sends a man to look. I grieve them more than the wheat." },
+    { "id": "farraj-weather", "characterId": "farraj", "text": "What weather did the crossing night bring?",
+      "answer": "Wind and a little fog. My slate has every day written, season by season. No storm crossed my summit that night, nor any night that month." },
+    { "id": "farraj-caravan", "characterId": "farraj", "text": "Describe Sayyah's crossing.",
+      "answer": "He reached the shelter after dusk with the full train, and he went down at first light with the full train. Every camel walked out on its own four legs. I counted them, as I count all." },
+    { "id": "farraj-mill", "characterId": "farraj", "text": "Is there a mill at the summit?",
+      "answer": "A small one, grinding for the northern villages. It buys grain when caravans sell. What it buys, it records, and its sacks carry its own mark." }
+  ],
+  "verdicts": [
+    { "id": "sayyah", "text": "Sayyah, the caravan master, swapped the sacks" },
+    { "id": "dib", "text": "Dib, the broker, shipped chaff from the start" },
+    { "id": "rawda", "text": "Rawda, the miller, is faking spoilage to dodge the price" },
+    { "id": "storm", "text": "A storm at the pass truly spoiled the wheat" }
+  ],
+  "reasons": [
+    { "id": "r-contradicted", "text": "His own account is contradicted: there was no storm, no camels were lost, and the good wheat was sold at the summit under his own brand." },
+    { "id": "r-motive", "text": "He had a motive: the northern villages pay silver for prime wheat, and spoiled sacks blame the weather." },
+    { "id": "r-broker", "text": "The broker loaded chaff to escape a bad bargain." },
+    { "id": "r-buyer", "text": "The buyer spoiled good sacks herself to void the contract." }
+  ],
+  "solution": {
+    "verdictId": "sayyah",
+    "reasonId": "r-contradicted",
+    "decisive": ["e:millnote", "q:farraj-caravan", "q:sayyah-storm"],
+    "contradictions": [
+      { "id": "c-storm", "summary": "Sayyah blames a summit storm for the spoiled sacks, but the watchman's weather slate records no storm that night or that month.",
+        "pairs": [["q:sayyah-storm", "e:slate"], ["q:sayyah-storm", "e:tarpaulins"]] },
+      { "id": "c-camels", "summary": "Sayyah says he lost two camels in the storm, but the watchman counted the full train arriving and leaving, and the summit mill's note carries Sayyah's own brand as seller of the good wheat.",
+        "pairs": [["q:sayyah-camels", "q:farraj-caravan"], ["q:sayyah-stop", "e:millnote"]] }
+    ],
+    "truth": "Sayyah sold fifty prime sacks to the summit mill under his caravan brand, refilled the count with the mill's chaff and red pass-sand, and blamed a storm that never happened. The watchman's slate and his counted camels break the storm and the losses. Dib sealed good sacks and had everything to lose by spoilage. Rawda received stamped summit sacks she never owned. The weather slate alone clears the sky.",
+    "missed": {
+      "e:millnote": "The summit mill's note names Sayyah's brand as seller of the good wheat. It is the trade that replaced the grain.",
+      "q:farraj-caravan": "Farraj counted the full train in and out. His count breaks the lost-camels story. Ask him to describe the crossing.",
+      "q:sayyah-storm": "Sayyah's storm story is what the weather slate disproves. Ask him what happened at the pass.",
+      "q:sayyah-camels": "The lost camels claim is tested against the watchman's count. Ask Sayyah where they were lost.",
+      "q:sayyah-stop": "Sayyah denies trading on the road; the mill note answers him. Asking about the storm works as a pair too.",
+      "e:slate": "The weather slate shows no storm. It is the sky's own testimony against the storm story.",
+      "e:tarpaulins": "Sound, unstained oilskins on every camel support the slate: no storm crossed that night."
+    }
+  },
+  "proverb": {
+    "ar": "لا تقول بُرّ لين توكيه",
+    "en": "Do not call it wheat until you have harvested it.",
+    "note": "An Arabic proverb recorded on Wikiquote's Arabic proverbs page: do not count a gain before it is in hand. The whole bargain, and the fraud that answered it, grew from selling grain not yet harvested.",
+    "sources": [
+      "https://en.wikiquote.org/wiki/Arabic_proverbs"
+    ]
+  },
+  "explanation": "The storm is the story to test. The weather slate, the unstained oilskins and the counted camels all say no storm; and the summit mill's note, carrying Sayyah's brand, shows where the good wheat went. Motive alone never convicts anyone: the mill note and the watchman's count do that."
+}

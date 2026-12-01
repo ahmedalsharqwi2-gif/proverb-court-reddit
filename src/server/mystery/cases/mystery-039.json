@@ -1,0 +1,98 @@
+{
+  "id": "mystery-039",
+  "title": "The Will in the Brazier",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the house and the events are invented. Only the proverb is real folklore.",
+  "setting": "Dar al-Simsim, a made-up merchant's house with a courtyard and a fig tree",
+  "intro": "Old Marzouk the merchant is dead, and the will he read aloud to his household a month ago is missing from its box. Without it, everything goes to his nephew Anis, and the servant girl Zainab, whom he raised, gets nothing. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "anis", "name": "Anis", "role": "The nephew", "blurb": "The nearest blood kin. Stood to inherit everything before the will." },
+    { "id": "zainab", "name": "Zainab", "role": "The ward", "blurb": "Raised in the house from childhood. The will gave her half." },
+    { "id": "katib2", "name": "Katib al-Suq", "role": "The notary", "blurb": "Wrote the will and keeps the draft. Old, sharp-eyed." },
+    { "id": "ummk", "name": "Umm Kamal", "role": "The cook", "blurb": "Rules the kitchen and the brazier. Misses nothing in that house." }
+  ],
+  "evidence": [
+    { "id": "draft", "title": "The notary's draft", "kind": "letter", "glance": "The notary's working draft of the will.",
+      "detail": "The draft shows the final will divided the estate: half to Anis, half to Zainab, with the fig courtyard to her alone. It was signed before two witnesses and sealed into the box." },
+    { "id": "brazier", "title": "The kitchen brazier", "kind": "scene", "glance": "A brass brazier of cold ash.",
+      "detail": "In the ash, an unburned corner of thick sealed paper with wax still clinging, and a strip of the notary's blue ribbon. Paper burned in a kitchen, not lost in a street." },
+    { "id": "sandal", "title": "A sandal print in wax", "kind": "object", "glance": "A print in spilled sealing wax by the box shelf.",
+      "detail": "A man's sandal print in soft wax dripped by the box shelf, size and worn heel matching the sandals Anis wears. The wax is from the box's own seal, broken and soft that week." },
+    { "id": "debtnote", "title": "The moneylender's note", "kind": "receipt", "glance": "A note from the suq moneylender.",
+      "detail": "Anis borrowed two hundred dirhams last spring against 'my certain inheritance, for my uncle favors me over all,' repayment due at the next date harvest. The note is signed with his own mark." },
+    { "id": "sleeve", "title": "A singed sleeve edge", "kind": "object", "glance": "A cloak with a singed cuff.",
+      "detail": "Anis's courtyard cloak has a freshly singed cuff edge, smelling of brazier smoke and sealing wax, though he says he has not stood near a fire all week." },
+    { "id": "witnesses", "title": "The witnesses' statement", "kind": "letter", "glance": "A statement from the two witnesses.",
+      "detail": "Both witnesses confirm they watched Marzouk sign the will and seal the box, and that he read it aloud to the household a month before he died. Both name its terms as the draft records them." }
+  ],
+  "questions": [
+    { "id": "anis-study", "characterId": "anis", "text": "When were you last in your uncle's study?",
+      "answer": "Before his illness began. After that the door stayed shut by his order, and I respected it. I never touched the box, may God strike me if I lie." },
+    { "id": "anis-promise", "characterId": "anis", "text": "What did your uncle promise you?",
+      "answer": "Everything, many times, before the whole family. 'You are my son,' he said. Blood is blood. Whatever any paper says, his heart was mine." },
+    { "id": "anis-money", "characterId": "anis", "text": "How stand your own affairs?",
+      "answer": "Well enough. I trade in dates and I owe no man. If some note says otherwise, it is paid or a forgery. Ask anyone in the suq about my name." },
+    { "id": "zainab-will", "characterId": "zainab", "text": "What did the will give you?",
+      "answer": "Half the estate and the fig courtyard, he read it aloud to us all. I asked him not to. I told him blood should not be angered for me. He said justice is not anger." },
+    { "id": "zainab-night", "characterId": "zainab", "text": "Where were you when the will vanished?",
+      "answer": "Nursing him through his last nights, with Umm Kamal. I never left his room. Ask the cook; she brought every bowl and carried every lamp." },
+    { "id": "zainab-gain", "characterId": "zainab", "text": "You gain by the will. Did you hide it?",
+      "answer": "Hide the paper that feeds me? If the will is lost, I lose everything and blood takes all. Whoever burned it burned my name, not his." },
+    { "id": "katib2-will", "characterId": "katib2", "text": "Is the draft true to the sealed will?",
+      "answer": "Word for word. I wrote both with this hand, and two witnesses watched the sealing. Half to the nephew, half to the girl, the courtyard to her. The old man was clear as spring water." },
+    { "id": "katib2-visit", "characterId": "katib2", "text": "Did anyone ask you about the will before the death?",
+      "answer": "Anis came in spring, all honey, asking whether a spoken promise outweighs a written will. I told him the written word stands. He left with his honey turned to gall." },
+    { "id": "katib2-ribbon", "characterId": "katib2", "text": "What seals the will box?",
+      "answer": "My blue ribbon and his ring in wax. Only my ribbon is that blue in this town, and what the court found in the brazier is my ribbon and my wax." },
+    { "id": "ummk-kitchen", "characterId": "ummk", "text": "Who came to your kitchen in those last days?",
+      "answer": "Zainab for the master's broth, morning and night, and Anis once, late, saying he came for coals for his cold room. His room has its own brazier, judge. I gave him the coals and counted my spoons after." },
+    { "id": "ummk-ash", "characterId": "ummk", "text": "Tell the court about the brazier ash.",
+      "answer": "The morning after the coals visit, my kitchen brazier was choked with thick paper ash, and ribbon in it. I cook lentils in that brazier, not papers. I kept the ash untouched and sent for the house steward." },
+    { "id": "ummk-character", "characterId": "ummk", "text": "How did the nephew take the will when it was read?",
+      "answer": "He smiled like a man biting a stone. After, he told the date dealers his inheritance was certain and near. A man spends coming money fastest." }
+  ],
+  "verdicts": [
+    { "id": "anis", "text": "Anis stole and burned the will" },
+    { "id": "zainab", "text": "Zainab hid the will to force a better share" },
+    { "id": "katib2", "text": "The notary falsified the draft against the true will" },
+    { "id": "lost", "text": "The will was simply lost in the house disorder" }
+  ],
+  "reasons": [
+    { "id": "r-contradicted", "text": "His own account is contradicted: he never entered the study, yet his sandal print stands in the box's wax; he owes no man, yet a lender holds his note against the inheritance." },
+    { "id": "r-motive", "text": "He had a motive: debts already spent against an inheritance the will cut in half." },
+    { "id": "r-ward", "text": "The ward gains most and could hide the paper." },
+    { "id": "r-draft", "text": "A draft is only a draft; the sealed will may have differed." }
+  ],
+  "solution": {
+    "verdictId": "anis",
+    "reasonId": "r-contradicted",
+    "decisive": ["e:sandal", "e:debtnote", "q:anis-study"],
+    "contradictions": [
+      { "id": "c-study", "summary": "Anis swears he never entered the study after the illness began, but his sandal print stands in the sealing wax by the box shelf, and the box's ribbon and wax ended in the brazier after his late coals visit.",
+        "pairs": [["q:anis-study", "e:sandal"], ["q:anis-study", "e:brazier"]] },
+      { "id": "c-affairs", "summary": "Anis says he owes no man and his affairs are well, but the moneylender's note in his own mark shows two hundred dirhams borrowed against the inheritance, due at harvest.",
+        "pairs": [["q:anis-money", "e:debtnote"], ["q:anis-promise", "e:debtnote"]] }
+    ],
+    "truth": "Anis spent his inheritance before it came, then learned the will halved it. He took the box, burned the will in the kitchen brazier on his coals visit, and left his print in the wax. The notary's draft and the witnesses fix the will's terms; the singed cuff and the ash fix the burning. Zainab gains only if the will lives, so hiding it is nonsense; a lost paper is a gift to Anis alone.",
+    "missed": {
+      "e:sandal": "The sandal print in the box's wax places Anis at the study shelf he swore he never entered.",
+      "e:debtnote": "The lender's note shows the inheritance already spent. It answers both his money claim and his promised-everything story.",
+      "q:anis-study": "Ask Anis when he last entered the study. His denial is what the wax print and the brazier ribbon break.",
+      "q:anis-money": "Ask about his affairs; the moneylender's note answers him.",
+      "e:brazier": "The brazier held the will's own ribbon and wax. The cook's account of the coals visit ties it to Anis.",
+      "q:anis-promise": "His 'uncle promised everything' meets the note where he himself calls the inheritance only certain."
+    }
+  },
+  "proverb": {
+    "ar": "بيشتري سمك في بحر",
+    "en": "Buying fish while it is still in the sea.",
+    "note": "A Levantine proverb recorded on the Jordanian proverbs collection: never buy or count on what you have not yet seen and hold. Anis sold and spent an inheritance still swimming, and the will he burned was the net that showed it.",
+    "sources": [
+      "http://jordanianproverbs.blogspot.com/2016/09/blog-post_1.html"
+    ]
+  },
+  "explanation": "The case reads as a study in counting unhatched gain: the debt note proves the spending, the wax print proves the study visit, and the brazier proves the burning. A spoken promise is the nephew's word; the draft and the two witnesses are the paper's word."
+}
