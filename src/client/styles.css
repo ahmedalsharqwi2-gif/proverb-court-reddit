@@ -420,3 +420,11 @@ details.info p { margin: 8px 0 0; }
 .map-pin.here { pointer-events: none; }
 @keyframes pinpulse { 0%,100% { box-shadow: 0 0 0 0 rgba(242,180,49,.7); } 50% { box-shadow: 0 0 0 10px rgba(242,180,49,0); } }
 @media (prefers-reduced-motion: reduce) { .map-frame.city { transition: none; } .map-pin.today .pin-dot { animation: none; } }
+.onb { background: #fff3d6; border-radius: 16px; padding: 18px 16px; margin: 12px 0; text-align: center; color: #2b1810; }
+.onb h2 { font-family: Georgia, serif; color: #6b1d3a; margin: 8px 0; }
+.onb p { text-align: left; margin: 8px 0; line-height: 1.45; }
+.onb .vprog { justify-content: center; margin: 12px 0; }
+.onb .cta { width: 100%; }
+.onb .vdot { color: #6b1d3a; border-color: #b9893a; }
+.onb .vdot.on { background: #f2b431; color: #3d0f22; }
+.onb .ghost { color: #6b1d3a; border: 2px solid #b9893a; background: transparent; margin-top: 10px; min-height: 44px; padding: 0 22px; border-radius: 22px; font-weight: 700; }

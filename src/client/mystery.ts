@@ -409,6 +409,49 @@ function savedPanel(h: H): HTMLElement {
   return d;
 }
 
+const ONBOARDING: Array<{ title: string; body: string[]; button: string; pose: string }> = [
+  { title: 'Order in the court!', pose: 'hoot-welcome', button: 'Show me around', body: ['Welcome, Investigator. I am Hoot, judge of this court. Every day a new case lands on my bench, and every case hides a proverb from somewhere in the world. Your job is to find out who did it, and to prove it.', 'This is fiction: the cases and people are invented.'] },
+  { title: 'Start at the map', pose: 'hoot-hint', button: 'Next', body: ['The city map is your home. Tap Spice Lane to travel to the bazaar and step into the merchant\'s shop where today\'s case began.', 'Take your time. There is no timer.'] },
+  { title: 'Look closely', pose: 'hoot-hint', button: 'Next', body: ['Touch the objects in the shop to inspect them. Inspecting is free and unlimited, so look at everything. Stuck? Tap Hint in the scene and I will point to an object you have not inspected yet.', 'Then question the witnesses. Each case lets you ask only a limited number of questions (usually 6), fewer than there are to ask. Choose well. Every case can be solved within its budget.'] },
+  { title: 'Pin it down', pose: 'hoot-notebook', button: 'Next', body: ['What you find goes into your notebook. Pin statements and objects to the deduction desk and connect them with strings.', 'Nothing is judged while you work. Even when you present evidence, it stays neutral until you give your verdict.'] },
+  { title: 'The verdict, in three steps', pose: 'hoot-hero', button: 'Next', body: ['1. Who did it? Pick one of the four.', '2. Why? Choose the reason that carries your verdict.', '3. Prove it. Cite up to 3 supports and up to 2 clashes, then deliver.', 'A daily case gets one scored attempt. A wrong verdict scores 0 for the verdict part, and there is no retry for score. Popularity is not proof: what other players pick does not make a verdict right. Evidence does.'] },
+  { title: 'After your first case', pose: 'hoot-celebrate', button: 'To the map', body: ['Solve your first case and Hoot points you to your own investigation. It is practice: pick cases in your own order at a gentle, standard or sharp tier. It gives no ranked XP and no streak.', 'Your progress is saved to your Reddit username.'] },
+];
+const ONB_KEY = 'dv-onboarded-v1';
+function onboardingSeen(): boolean { try { return localStorage.getItem(ONB_KEY) === '1'; } catch { return false; } }
+function showOnboarding(h: H, root: HTMLElement, done: () => void): void {
+  let i = 0;
+  const draw = (): void => {
+    const sc = ONBOARDING[i]!; const last = i === ONBOARDING.length - 1;
+    const wrap = h.el('section', 'onb'); wrap.append(hootSprite(sc.pose, 110), h.el('h2', null, sc.title));
+    sc.body.forEach((t) => wrap.append(h.el('p', null, t)));
+    const dots = h.el('div', 'vprog'); ONBOARDING.forEach((_, k) => dots.append(h.el('span', 'vdot' + (k === i ? ' on' : ''), String(k + 1)))); wrap.append(dots);
+    const nx = h.el('button', 'cta', sc.button); nx.addEventListener('click', () => { if (last) { try { localStorage.setItem(ONB_KEY, '1'); } catch { /* ignore */ } done(); } else { i += 1; draw(); } });
+    const sk = h.el('button', 'ghost', 'Skip'); sk.addEventListener('click', () => { try { localStorage.setItem(ONB_KEY, '1'); } catch { /* ignore */ } done(); });
+    wrap.append(nx); if (!last) wrap.append(sk);
+    root.replaceChildren(wrap);
+  };
+  draw();
+}
+
+const PANELS: Array<[string, string[]]> = [
+  ['Scoring (out of 100)', ['Your score is worked out on the server, out of 100.', 'Verdict (50): right verdict plus at least 2 decisive clues = 50. Right verdict with fewer = 25. Wrong verdict = 0.', 'Reasoning (15): give the right reason.', 'Clashes (15): shared across the case\'s real contradictions. Each wrong or repeated pair costs 4 points. The part never goes below 0.', 'Evidence (20): scaled by how many decisive items you cite. Each non-decisive item you cite takes away half an item. The part never goes below 0.', 'Popularity is not proof. A verdict is scored on the evidence, never on how many players chose it.']],
+  ['Support and clash', ['A support is something you found that backs your verdict: a witness statement or an object you inspected. Cite up to 3.', 'A clash is two things you found that cannot both be true: two statements, or a statement and an object. Cite up to 2 pairs. Pairs that are wrong or repeated cost points.']],
+  ['Nothing is judged until the verdict', ['Moments where you present evidence are neutral. Nothing you pin or present is marked right or wrong. All of it is judged when you deliver your verdict.']],
+  ['Questions, inspecting and hints', ['Inspecting objects is free and unlimited. Witness questions are limited per case (usually 6), fewer than are available, so you have to choose. Every case can be solved within its budget.', 'In a shop scene, the Hint button points to an object you have not inspected yet. It is free and does not change your score.']],
+  ['One attempt', ['There is no timer. A daily or ranked case has one scored attempt. A wrong verdict scores 0 for the verdict part, and there is no retry for score.']],
+  ['XP and ranks', ['In daily and ranked cases, your XP equals your case score. Ranks: Court Trainee 0, Junior Investigator 100, Senior Investigator 300, Court Judge 600, Cultural Judge 1000, High Judge 1600, Legend of Justice 2500.']],
+  ['Streak', ['Your streak counts consecutive UTC days on which you delivered a daily verdict. Replaying on the same day does not add to it. Miss a day and the streak resets to 1.']],
+  ['Passport and achievements', ['Each case has one stamp. You earn it once, with a correct verdict. This also works in personal investigations.', 'Achievements: First case. Sharp eye (found all the clashes). Clean sheet (a score of 100). Economy (90 or more with 4 questions or fewer). Three-day streak.']],
+  ['Personal investigation', ['Cases in your own order at a tier: gentle, standard or sharp. It is practice: no ranked XP, no streak, and it never appears on shared boards. Your assigned case stays the same after a refresh. Cases are chosen from your username, so players get different orders. Map districts open as you finish cases.', 'You may also choose a specialization, with a small practice-only perk: Investigator (the notebook shows how many clues you hold from each witness), Judge (the verdict screen shows a checklist), Explorer (districts open one solved case earlier), Strategist (shows questions left for each witness).']],
+  ['Votes and community picks', ['After you deliver a verdict on a daily case, you can see how other players voted. Popular is not the same as correct. With few votes it is not a trend.']],
+];
+function infoPanels(h: H): HTMLElement {
+  const box = h.el('section', 'mys-card'); box.append(h.el('h3', null, 'How scoring works'));
+  PANELS.forEach(([t, ps]) => { const d = h.el('details', 'info'); d.append(h.el('summary', null, t)); ps.forEach((p) => d.append(h.el('p', null, p))); box.append(d); });
+  return box;
+}
+
 function soundButton(h: H): HTMLElement {
   const b = h.el('button', 'snd'); b.type = 'button';
   const on = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
@@ -433,6 +476,7 @@ export async function openHub(h: H): Promise<void> {
   root.replaceChildren(el('p', 'muted center', 'Opening the courthouse...'));
   const res = (await (await fetch('/api/mystery/hub')).json()) as HubApi;
   if (res.status !== 'ok') { root.replaceChildren(el('p', 'muted center', res.message)); return; }
+  if (!res.profile.played && !onboardingSeen()) { showOnboarding(h, root, () => { void openHub(h); }); return; }
   const back = () => { void openHub(h); };
   const bar = el('header', 'topbar'); const t = el('div', 'logo'); t.innerHTML = `<span class="logo-gavel">${ico('scales', 22)}</span><span>The Court</span>`;
   const quick = el('button', 'back-btn', 'Quick Verdict'); quick.addEventListener('click', h.onExit);
@@ -485,7 +529,7 @@ export async function openHub(h: H): Promise<void> {
   const grid = el('div', 'stamps'); res.stamps.forEach((s, i) => { const c = el('div', 'stamp-cell' + (s.earned ? '' : ' locked')); c.innerHTML = stampSvg(s.id, s.name, s.earned, i); c.append(el('div', null, s.name)); grid.append(c); }); pp.append(grid); root.append(pp);
   const ac = el('section', 'mys-card'); ac.append(el('h3', null, 'Achievements'));
   res.achievements.forEach((a) => { const r = el('div', 'ach' + (a.earned ? '' : ' locked')); r.append(el('b', null, (a.earned ? 'Earned: ' : 'Locked: ') + a.name), el('small', null, a.desc)); ac.append(r); }); root.append(ac);
-  root.append(savedPanel(h));
+  root.append(infoPanels(h), savedPanel(h));
   const wk = el('section', 'mys-card'); wk.append(el('h3', null, 'This week'));
   wk.append(el('p', 'muted', res.weekly.total < 5 ? `Only ${res.weekly.total} verdict${res.weekly.total === 1 ? '' : 's'} delivered this week, so this board is tiny and not a trend.` : `${res.weekly.total} verdicts delivered this week.`));
   res.weekly.top.forEach((x, i) => wk.append(el('div', 'lb', `${i + 1}. u/${x.user}  ${x.score} points`))); root.append(wk);
