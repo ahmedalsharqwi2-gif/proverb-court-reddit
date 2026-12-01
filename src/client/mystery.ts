@@ -388,17 +388,20 @@ export async function openPersonal(h: H, onBack: () => void): Promise<void> {
   function mapScreen(): void {
     const b2 = el('header', 'topbar'); b2.append(el('div', 'logo', 'Map'), soundButton(h)); const bk = el('button', 'back-btn', 'Back'); bk.addEventListener('click', again); b2.append(bk);
     root.replaceChildren(b2, el('p', 'muted center', 'Regions open as you finish cases. A game map for practice mode, not a claim about where any proverb comes from.'));
-    const frame = el('div', 'map-frame'); const img = new Image(); img.src = 'art/map/world_map.webp'; img.alt = 'Illustrated map of six regions'; img.className = 'map-bg'; frame.append(img);
-    const info = el('section', 'mys-card map-info'); info.append(el('p', 'muted', 'Tap a region.'));
-    void fetch('art/map/layout.json').then((r) => r.json()).then((lay: { regions: Array<{ id: string; center_pct: { x: number; y: number }; icon: string; icon_locked: string }> }) => {
-      lay.regions.forEach((rg) => {
-        const d = w.map.find((x) => x.id === rg.id); if (!d) return;
-        const b = el('button', 'map-pin' + (d.open ? '' : ' locked')); b.style.left = `${rg.center_pct.x}%`; b.style.top = `${rg.center_pct.y}%`;
-        b.setAttribute('aria-label', d.open ? d.name : `Locked region, opens after ${d.unlockAt} solved cases`);
-        const ic = new Image(); ic.src = `art/map/${(d.open ? rg.icon : rg.icon_locked).replace('.png', '.webp')}`; ic.alt = ''; b.append(ic);
-        b.addEventListener('click', () => { play('paper'); info.replaceChildren(el('h3', null, d.open ? d.name : 'Locked region'), el('p', 'muted', d.open ? d.blurb : `Opens after ${d.unlockAt} solved case${d.unlockAt === 1 ? '' : 's'}.`), ...(d.open ? [el('p', null, d.cases.length ? `Solved here: ${d.cases.join(', ')}` : 'No case solved here yet.')] : [])); });
+    const frame = el('div', 'map-frame city'); const img = new Image(); img.src = 'art/city/city.webp'; img.alt = 'Painted city map with six districts around the courthouse'; img.className = 'map-bg'; frame.append(img);
+    const info = el('section', 'mys-card map-info'); info.append(el('p', 'muted', 'Tap a district.'));
+    void fetch('art/city/layout.json').then((r) => r.json()).then((lay: { regions: Record<string, { center: [number, number] }>; courthouse: { center: [number, number] } }) => {
+      w.map.forEach((d) => {
+        const rg = lay.regions[d.id]; if (!rg) return;
+        if (!d.open) { const fg = new Image(); fg.src = `art/city/fog_${d.id}.webp`; fg.alt = ''; fg.className = 'map-fog'; fg.setAttribute('aria-hidden', 'true'); frame.append(fg); }
+        const b = el('button', 'map-pin' + (d.open ? '' : ' locked')); b.style.left = `${rg.center[0]}%`; b.style.top = `${rg.center[1]}%`;
+        b.setAttribute('aria-label', d.open ? d.name : `Locked district, opens after ${d.unlockAt} solved cases`);
+        b.innerHTML = `<span class="pin-dot">${d.open ? ico('check', 16) : '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="#e8e8f0"/><path d="M8 11V8a4 4 0 018 0v3" fill="none" stroke="#e8e8f0" stroke-width="2.5"/></svg>'}</span><span class="pin-name">${d.open ? d.name : d.unlockAt + ' cases'}</span>`;
+        b.addEventListener('click', () => { play('paper'); info.replaceChildren(el('h3', null, d.open ? d.name : 'Locked district'), el('p', 'muted', d.open ? d.blurb : `Opens after ${d.unlockAt} solved case${d.unlockAt === 1 ? '' : 's'}.`), ...(d.open ? [el('p', null, d.cases.length ? `Solved here: ${d.cases.join(', ')}` : 'No case solved here yet.')] : [])); });
         frame.append(b);
       });
+      const ch = el('button', 'map-pin court'); ch.style.left = `${lay.courthouse.center[0]}%`; ch.style.top = `${lay.courthouse.center[1]}%`; ch.setAttribute('aria-label', 'The courthouse: back to your next case');
+      ch.innerHTML = '<span class="pin-dot">&#9878;&#xFE0E;</span><span class="pin-name">Courthouse</span>'; ch.addEventListener('click', () => { play('paper'); again(); }); frame.append(ch);
     });
     root.append(frame, info);
   }
