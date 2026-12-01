@@ -343,3 +343,21 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 .map-pin.locked .pin-dot { background: #3a3a46; border-color: #9aa; } .map-pin.court .pin-dot { background: #f2b431; color: #3d0f22; width: 40px; height: 40px; }
 @keyframes fogdrift { from { opacity: .85; transform: translateX(-1.5%); } to { opacity: 1; transform: translateX(1.5%); } }
 @media (prefers-reduced-motion: reduce) { .map-fog { animation: none; } }
+.scene-stage { position: relative; max-width: 380px; margin: 8px auto; border-radius: 14px; overflow: hidden; border: 2px solid #d9a441; }
+.scene-bg { display: block; width: 100%; height: auto; }
+.hot { position: absolute; transform: translate(-50%, -50%); width: 48px; height: 48px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.hot-ring { position: absolute; inset: 4px; border-radius: 50%; border: 2px solid #ffd36b; background: rgba(255,211,107,.18); box-shadow: 0 0 10px #ffd36b; animation: hotpulse 2.4s ease-in-out infinite; }
+.hot-art { position: relative; display: grid; place-items: center; } .hot-art img { width: 28px; height: 28px; filter: drop-shadow(0 1px 2px #000); }
+.hot.seen .hot-ring { border-color: #9bd8a6; background: rgba(155,216,166,.18); box-shadow: none; animation: none; }
+.hot.pulse .hot-ring { animation: hotflash .5s ease-in-out 5; border-width: 4px; }
+.hot:focus-visible { outline: 3px solid #fff; border-radius: 50%; }
+.hint-btn { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); min-height: 44px; padding: 0 16px; border-radius: 22px; border: 2px solid #f2b431; background: rgba(61,15,34,.9); color: #fff3d6; font-weight: 700; cursor: pointer; }
+.hint-btn:disabled { opacity: .6; }
+@keyframes hotpulse { 0%,100% { transform: scale(.92); opacity: .75; } 50% { transform: scale(1.06); opacity: 1; } }
+@keyframes hotflash { 0%,100% { transform: scale(1); } 50% { transform: scale(1.5); } }
+@media (prefers-reduced-motion: reduce) { .hot-ring, .hot.pulse .hot-ring { animation: none; } }
+
+.mys-nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); max-width: 420px; margin: 0 auto; background: linear-gradient(transparent, #3d0f22 28%); }
+.mys-nav ~ .foot { margin-bottom: 84px; }
+.hint-btn { bottom: auto; top: 10px; }
+.scene-stage { margin-bottom: 96px; }

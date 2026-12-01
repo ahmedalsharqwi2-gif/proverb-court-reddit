@@ -2,6 +2,7 @@
 const hash = (s: string) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h >>> 0; };
 
 const PROP_RULES: Array<[RegExp, string]> = [
+  [/\bshelf|shelves|dust|rectangle/i, 'magnifier'],
   [/footprint|\btracks?\b|\bprints?\b|\bmud/i, 'footprints'], [/padlock|lock\b|latch|bolt/i, 'padlock'], [/\bkey|keys\b/i, 'key'],
   [/clock|\bwatch\b|hourglass|\bbell\b/i, 'clock'], [/\bchest\b|\bbox\b|\bcrate\b|casket/i, 'chest'], [/scale|weigh|balance|weight/i, 'scales'],
   [/jar|pot|vat|ewer|jug|urn|bottle|lamp|oil/i, 'jar'], [/purse|pouch|coin|bag|sack|wallet/i, 'pouch'],

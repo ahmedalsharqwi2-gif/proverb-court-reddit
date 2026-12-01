@@ -144,26 +144,65 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     return box;
   }
 
+  let sceneMode = true;
+  const sprites: Record<string, string> = {};
+  const artFor = (id: string, title: string, kind: string, size: number, glance = ''): string => sprites[id] ? `<img class="prop-img" src="${sprites[id]}" alt="" width="${size}" height="${size}" decoding="async">` : propImg(title, kind, size, '', glance);
+  function sceneView(box: HTMLElement): void {
+    const stage = el('div', 'scene-stage'); box.append(stage);
+    void fetch(`art/scenes/${m.id}.json`).then((r) => (r.ok ? r.json() : null)).then((sc: { background: string; alt: string; spots: Array<{ id: string; x: number; y: number; sprite?: string }> } | null) => {
+      if (!sc) { sceneMode = false; render(); return; }
+      const img = new Image(); img.src = sc.background; img.alt = sc.alt; img.className = 'scene-bg'; stage.append(img);
+      const found = (id: string) => sess.notebook.some((n) => n.ref === `e:${id}`);
+      sc.spots.forEach((sp) => { if (sp.sprite) sprites[sp.id] = sp.sprite; });
+      sc.spots.forEach((sp) => {
+        const e = m.evidence.find((x) => x.id === sp.id); if (!e) return;
+        const b = el('button', 'hot' + (found(e.id) ? ' seen' : '')); b.style.left = `${sp.x}%`; b.style.top = `${sp.y}%`; b.dataset.id = e.id;
+        b.setAttribute('aria-label', `${e.title}. ${found(e.id) ? 'Inspected' : e.glance}`);
+        b.innerHTML = `<span class="hot-ring"></span><span class="hot-art">${artFor(e.id, e.title, e.kind, 30, e.glance)}</span>`;
+        b.addEventListener('click', async () => {
+          let entry = sess.notebook.find((n) => n.ref === `e:${e.id}`);
+          if (!entry) { const r = await post<AskApi>(api.inspect, { id: e.id }); if (r.status === 'ok') { sess = r.session; entry = r.entry; } }
+          if (entry) { play('flip'); zoom(e.kind, e.title, entry, e.id); }
+        });
+        stage.append(b);
+      });
+      const left = sc.spots.filter((sp) => !found(sp.id)).length;
+      const hint = el('button', 'hint-btn', left ? `Hint (${left} left to find)` : 'All objects found'); hint.disabled = !left;
+      hint.addEventListener('click', () => { const nx = sc.spots.find((sp) => !found(sp.id)); const t = nx && stage.querySelector(`.hot[data-id="${nx.id}"]`); if (t) { t.classList.add('pulse'); setTimeout(() => t.classList.remove('pulse'), 2400); } });
+      stage.append(hint);
+    });
+  }
+
   function evidence(): HTMLElement {
-    const box = el('div'); box.append(el('p', 'muted center', 'Inspecting evidence is free. Tap an object.'));
+    const box = el('div');
+    if (sceneMode) {
+      const tg = el('button', 'link', 'Show as a list'); tg.addEventListener('click', () => { sceneMode = false; render(); });
+      box.append(tg); sceneView(box); return box;
+    }
+    const back = el('button', 'link', 'Back to the room'); back.addEventListener('click', () => { sceneMode = true; render(); });
+    return listView(box, back);
+  }
+
+  function listView(box: HTMLElement, back?: HTMLElement): HTMLElement {
+    box.append(el('p', 'muted center', 'Inspecting evidence is free. Tap an object.')); if (back) box.append(back);
     const g = el('div', 'obj-grid');
     m.evidence.forEach((e) => {
       const got = sess.notebook.find((n) => n.ref === `e:${e.id}`);
-      const b = el('button', 'obj' + (got ? ' seen' : '')); const art = el('span', 'obj-art'); art.innerHTML = propImg(e.title, e.kind, 96, e.title, e.glance);
+      const b = el('button', 'obj' + (got ? ' seen' : '')); const art = el('span', 'obj-art'); art.innerHTML = artFor(e.id, e.title, e.kind, 96, e.glance);
       b.append(art, el('strong', null, e.title), el('small', null, got ? 'Inspected' : e.glance));
       b.addEventListener('click', async () => {
         let entry = got;
         if (!entry) { const r = await post<AskApi>(api.inspect, { id: e.id }); if (r.status === 'ok') { sess = r.session; entry = r.entry; } }
-        if (entry) { play('flip'); zoom(e.kind, e.title, entry); }
+        if (entry) { play('flip'); zoom(e.kind, e.title, entry, e.id); }
       });
       g.append(b);
     });
     box.append(g); return box;
   }
 
-  function zoom(kind: string, title: string, entry: NotebookEntry): void {
+  function zoom(kind: string, title: string, entry: NotebookEntry, id = ''): void {
     const ov = el('div', 'overlay'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', title);
-    const card = el('div', 'zoom'); const art = el('div', 'zoom-art'); art.innerHTML = propImg(title, kind, 180, title);
+    const card = el('div', 'zoom'); const art = el('div', 'zoom-art'); art.innerHTML = id ? artFor(id, title, kind, 180) : propImg(title, kind, 180, title);
     const close = el('button', 'cta', 'Add to notebook'); close.addEventListener('click', () => { ov.remove(); render(); });
     card.append(art, el('h3', null, title), el('p', null, entry.text), close); ov.append(card); document.body.append(ov); close.focus();
   }
@@ -199,7 +238,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     root.replaceChildren(head('Investigation'));
     const top = el('section', 'mys-bar'); top.append(el('strong', null, m.title), dots()); root.append(top);
     const guide = el('div', 'hoot-guide'); const gp = tab === 'people' ? 'hoot-thinking' : tab === 'evidence' ? 'hoot-examine' : 'hoot-writing';
-    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); root.append(guide);
+    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (!(tab === 'evidence' && sceneMode)) root.append(guide);
     if (note && tab !== 'people') root.append(el('p', 'warn', note));
     root.append(tab === 'people' ? people() : tab === 'evidence' ? evidence() : notebook());
     root.append(nav());
