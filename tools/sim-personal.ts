@@ -30,6 +30,7 @@ const dup = await call('sim_ann', '/api/personal/verdict', { verdictId: 'x', rea
 ok(dup.code !== 200, 'second verdict on the same case is rejected (no duplicate reward)');
 const ba = await call('sim_ann', '/api/mystery/hub');
 ok(ba.j.profile.xp === 0 && ba.j.weekly.total === 0, 'personal play adds no ranked XP or weekly board entries');
+for (const u of ['sim_ann', 'sim_bo']) await call(u, '/api/personal/decide', { choice: 'mercy' }); // next case now requires the story decision
 const na = (await call('sim_ann', '/api/personal/next', {})).j, nb = (await call('sim_bo', '/api/personal/next', {})).j;
 ok(na.mystery.id !== first.sim_ann, 'ann never gets the finished case again: ' + na.mystery.id);
 ok(nb.world.tier === 'standard' || nb.world.tier === 'gentle', 'bo tier after one bad score: ' + nb.world.tier);

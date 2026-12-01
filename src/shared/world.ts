@@ -2,7 +2,9 @@
  * Personal adventure state (versioned, per player). Pure functions only: the server stores the JSON in Redis,
  * the client only displays it. PERSONAL results never enter ranked boards.
  */
-export const WORLD_VERSION = 1;
+import { emptyStory, migrateStory } from './story.ts';
+import type { StoryState, SideKind } from './story.ts';
+export const WORLD_VERSION = 2;
 export const SPECIALIZATIONS = [
   { id: 'investigator', name: 'Investigator', perk: 'Practice only: the notebook shows how many clues you hold from each witness.' },
   { id: 'judge', name: 'Judge', perk: 'Practice only: the verdict screen shows a checklist of what a verdict must contain.' },
@@ -12,7 +14,7 @@ export const SPECIALIZATIONS = [
 export type SpecId = (typeof SPECIALIZATIONS)[number]['id'];
 
 export type Tier = 'gentle' | 'standard' | 'sharp';
-export type CaseRecord = { id: string; seed: number; tier: Tier; score: number | null; verdictCorrect: boolean | null; at: string };
+export type CaseRecord = { id: string; seed: number; tier: Tier; score: number | null; verdictCorrect: boolean | null; at: string; side?: SideKind };
 export type PlayerWorld = {
   v: number; spec: SpecId | null; tier: Tier; tierLocked: boolean;
   current: CaseRecord | null;           // persisted assignment: same on refresh/return
@@ -20,8 +22,9 @@ export type PlayerWorld = {
   flags: Record<string, boolean>;       // narrative decisions and relationships
   notebook: Record<string, string[]>;   // caseId -> saved note ids
   regions: string[];                    // unlocked map regions
+  story: StoryState;                    // decisions, relationships, side quests (see story.ts)
 };
-export const emptyWorld = (): PlayerWorld => ({ v: WORLD_VERSION, spec: null, tier: 'standard', tierLocked: false, current: null, history: [], flags: {}, notebook: {}, regions: ['old-city'] });
+export const emptyWorld = (): PlayerWorld => ({ v: WORLD_VERSION, spec: null, tier: 'standard', tierLocked: false, current: null, history: [], flags: {}, notebook: {}, regions: ['old-city'], story: emptyStory() });
 
 /** Load any stored shape (missing fields, older versions, garbage) into the current version without losing progress. */
 export function migrateWorld(raw: unknown): PlayerWorld {
@@ -36,6 +39,7 @@ export function migrateWorld(raw: unknown): PlayerWorld {
     flags: r.flags && typeof r.flags === 'object' ? r.flags : {},
     notebook: r.notebook && typeof r.notebook === 'object' ? r.notebook : {},
     regions: Array.isArray(r.regions) && r.regions.length ? r.regions : base.regions,
+    story: migrateStory(r.story),
     current: r.current && typeof r.current === 'object' ? r.current : null,
   };
 }
@@ -67,11 +71,12 @@ export const TIER_RULES: Record<Tier, { budgetDelta: number; hint: boolean; blur
  * Next personal case: never one already finished, deterministic for (user, history length), and stable
  * because the server stores it in `current`. Returns null when the pool is exhausted.
  */
-export function pickNext(user: string, w: PlayerWorld, pool: string[]): string | null {
+export function pickNext(user: string, w: PlayerWorld, pool: string[], prefer?: 'curated' | 'generated' | null): string | null {
   const done = new Set(w.history.map((h) => h.id));
-  const left = pool.filter((id) => !done.has(id));
+  let left = pool.filter((id) => !done.has(id));
+  if (prefer) { const pref = left.filter((id) => id.startsWith('gen:') === (prefer === 'generated')); if (pref.length) left = pref; }
   if (!left.length) return null;
-  return left[hash32(`${user}|next|${w.history.length}`) % left.length]!;
+  return left[hash32(`${user}|next|${w.history.length}|${prefer ?? ''}`) % left.length]!;
 }
 
 /** Old City map: districts open as personal cases are finished. A game map, not a claim about where a proverb comes from. */

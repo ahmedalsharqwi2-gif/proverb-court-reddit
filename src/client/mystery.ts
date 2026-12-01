@@ -547,8 +547,9 @@ export async function openHub(h: H): Promise<void> {
 }
 
 type DistrictV = { id: string; name: string; blurb: string; unlockAt: number; open: boolean; cases: string[] };
+type StoryV = { lean: string; mercy: number; firm: number; title: string | null; awaitingDecision: boolean; decided: string | null; offer: { kind: string; name: string; blurb: string } | null; side: { kind: string; name: string } | null; letter: { from: string; text: string } | null };
 type PersonalState = {
-  status: 'ok'; world: { spec: string | null; specs: ReadonlyArray<{ id: string; name: string; perk: string }>; tier: string; tierRule: { blurb: string }; finished: number; poolSize: number; exhausted: boolean; map: DistrictV[]; history: Array<{ id: string; title: string; score: number | null; tier: string }> };
+  status: 'ok'; world: { spec: string | null; specs: ReadonlyArray<{ id: string; name: string; perk: string }>; tier: string; tierRule: { blurb: string }; finished: number; story: StoryV; poolSize: number; exhausted: boolean; map: DistrictV[]; history: Array<{ id: string; title: string; score: number | null; tier: string }> };
   mystery?: { id: string; title: string }; session?: { done: boolean };
 } | { status: 'error'; message: string };
 
@@ -568,7 +569,7 @@ export async function openPersonal(h: H, onBack: () => void): Promise<void> {
   // stage: courtroom, Hoot, and the player card
   const stage = el('section', 'mys-stage'); stage.append(el('div', 'bg')); const hero = el('div', 'mys-hero');
   hero.append(hootSprite(w.history.length ? 'hoot-hero' : 'hoot-welcome', 120));
-  const t = el('div', 'mys-title'); t.append(el('small', null, w.spec ? `${w.spec[0]!.toUpperCase()}${w.spec.slice(1)}  |  ${TIER_LABEL[w.tier] ?? w.tier} tier` : 'Practice mode'), el('h1', null, w.history.length ? `${w.history.length} case${w.history.length === 1 ? '' : 's'} solved` : 'Your case file is open'));
+  const t = el('div', 'mys-title'); t.append(el('small', null, w.spec ? `${w.spec[0]!.toUpperCase()}${w.spec.slice(1)}  |  ${TIER_LABEL[w.tier] ?? w.tier} tier${w.story.title ? '  |  ' + w.story.title : ''}` : 'Practice mode'), el('h1', null, w.history.length ? `${w.history.length} case${w.history.length === 1 ? '' : 's'} solved` : 'Your case file is open'));
   hero.append(t); stage.append(hero); root.append(stage);
   const scored = w.history.filter((x) => x.score !== null); const avg = scored.length ? Math.round(scored.reduce((a, x) => a + (x.score ?? 0), 0) / scored.length) : null;
   const prof = el('section', 'mys-card stats');
@@ -577,7 +578,26 @@ export async function openPersonal(h: H, onBack: () => void): Promise<void> {
   if (res.mystery) {
     const cur = el('section', 'mys-card today'); cur.append(el('small', null, `Case ${w.finished + 1} of your adventure`), el('h3', null, res.mystery.title), el('p', 'muted', w.tierRule.blurb));
     const go = el('button', 'cta', res.session?.done ? 'See my ruling' : 'Enter your case'); go.addEventListener('click', () => { unlock(); play('doors'); void openMystery(h, res.mystery!.id, again, personalApi(w.spec)); }); cur.append(go);
-    if (res.session?.done) { const nx = el('button', 'ghost', 'Next case'); nx.addEventListener('click', async () => { await post('/api/personal/next', {}); again(); }); cur.append(nx); }
+    const sv = w.story;
+    if (sv.letter && !res.session?.done) { const lt = el('section', 'mys-card letter'); lt.append(el('small', null, `A letter from ${sv.letter.from}`), el('p', null, sv.letter.text)); root.append(lt); }
+    if (sv.side && !res.session?.done) cur.prepend(el('small', 'side-tag', `Side quest: ${sv.side.name}`));
+    if (res.session?.done) {
+      if (sv.awaitingDecision) {
+        const dc = el('div', 'decision'); dc.append(el('p', null, 'The ruling is made. How do you treat the people involved? This is remembered and changes your next case.'));
+        ([['mercy', 'Show mercy', 'Listen to their side and ask the court to be gentle.'], ['firm', 'Stay firm', 'Let the ruling stand as written.']] as const).forEach(([id, label, hint]) => {
+          const b = el('button', 'row-btn'); b.append(el('span', null, `${label}: ${hint}`), el('b', null, 'Choose')); b.addEventListener('click', async () => { await post('/api/personal/decide', { choice: id }); again(); }); dc.append(b);
+        });
+        cur.append(dc);
+      } else {
+        if (sv.decided) cur.append(el('p', 'muted', `You chose: ${sv.decided === 'mercy' ? 'mercy' : 'firmness'}.`));
+        if (sv.offer) {
+          const sq = el('div', 'decision'); sq.append(el('strong', null, sv.offer.name), el('p', 'muted', sv.offer.blurb));
+          const yes = el('button', 'cta', 'Take the side quest'); yes.addEventListener('click', async () => { await post('/api/personal/next', { side: true }); again(); });
+          const no = el('button', 'ghost', 'Not now'); no.addEventListener('click', async () => { await post('/api/personal/next', { side: false }); again(); });
+          sq.append(yes, no); cur.append(sq);
+        } else { const nx = el('button', 'ghost', 'Next case'); nx.addEventListener('click', async () => { await post('/api/personal/next', {}); again(); }); cur.append(nx); }
+      }
+    }
     root.append(cur);
   } else root.append(el('p', 'muted center', w.exhausted ? 'You have solved every case in the current pool. New cases are added over time.' : 'No case available.'));
   const mp = el('button', 'row-btn'); mp.append(el('span', null, 'Map of regions'), el('b', null, `${w.map.filter((d) => d.open).length} open`)); mp.addEventListener('click', () => { play('paper'); mapScreen(); }); root.append(mp);

@@ -435,3 +435,5 @@ details.info p { margin: 8px 0 0; }
 .who-top .avatar { grid-row: 1 / span 2; box-shadow: 0 0 0 3px #f2b431, 0 6px 14px rgba(0,0,0,.35); }
 .who-top .link { justify-self: start; grid-column: 2; }
 .who-top strong { font-size: 1.25rem; display: block; }
+.mys-card.letter{border-left:4px solid #c9a24a;background:#fbf3df;color:#4a2c1a}.mys-card.letter small{font-weight:700;letter-spacing:.04em}
+.decision{display:grid;gap:8px;margin-top:10px}.side-tag{display:block;color:#8a5a00;font-weight:700}
