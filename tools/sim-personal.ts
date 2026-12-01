@@ -28,6 +28,10 @@ ok(a.res.j.status === 'ok' && a.res.j.reveal.breakdown.total >= 85, `ann perfect
 ok(b.res.j.status === 'ok' && b.res.j.reveal.breakdown.total < a.res.j.reveal.breakdown.total, `bo wrong verdict scores lower: ${b.res.j.reveal?.breakdown.total}`);
 const dup = await call('sim_ann', '/api/personal/verdict', { verdictId: 'x', reasonId: 'y', support: [], contradictions: [] });
 ok(dup.code !== 200, 'second verdict on the same case is rejected (no duplicate reward)');
+const st2 = (await call('sim_ann', '/api/personal/state')).j;
+ok(st2.session?.done === true && !!st2.reveal, 'finished case reloads as done with its ruling (returning to the hub)');
+const again = await solve('sim_ann', 'perfect'); ok(again.res.code === 409, 'a second REAL verdict on a finished case is rejected (no duplicate reward)');
+ok((await call('sim_ann', '/api/personal/state')).j.world.finished === 1, 'history still has one entry');
 const ba = await call('sim_ann', '/api/mystery/hub');
 ok(ba.j.profile.xp === 0 && ba.j.weekly.total === 0, 'personal play adds no ranked XP or weekly board entries');
 for (const u of ['sim_ann', 'sim_bo']) await call(u, '/api/personal/decide', { choice: 'mercy' }); // next case now requires the story decision

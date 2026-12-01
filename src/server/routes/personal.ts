@@ -74,7 +74,7 @@ function storyView(w: PlayerWorld) {
 async function state(u: string, w: PlayerWorld) {
   const cur = w.current;
   const mc = cur ? caseOf(cur.id) : undefined;
-  const n = w.history.length;
+  const n = cur && cur.score !== null ? w.history.length - 1 : w.history.length; // a finished case keeps the index it was played under
   let session: MysterySession | undefined; let reveal: MysteryReveal | undefined;
   if (cur && mc) {
     const raw = await redis.get(kSess(u, cur.id, n));
@@ -117,6 +117,7 @@ async function step(c: Context, kind: 'ask' | 'inspect') {
   const w = await ensureCurrent(u, await loadWorld(u));
   const cur = w.current; const mc = cur && caseOf(cur.id);
   if (!cur || !mc) return c.json({ status: 'error', message: 'no active case' }, 404);
+  if (cur.score !== null) return c.json({ status: 'error', message: 'case already finished' }, 409);
   const body = await c.req.json<{ id?: string }>().catch(() => ({} as { id?: string }));
   if (typeof body.id !== 'string') return c.json({ status: 'error', message: 'id required' }, 400);
   const tc = tuned(mc, cur.tier); const n = w.history.length;
@@ -136,6 +137,7 @@ personal.post('/verdict', async (c) => {
   const w = await ensureCurrent(u, await loadWorld(u));
   const cur = w.current; const mc = cur && caseOf(cur.id);
   if (!cur || !mc) return c.json({ status: 'error', message: 'no active case' }, 404);
+  if (cur.score !== null) return c.json({ status: 'error', message: 'verdict already delivered' }, 409);
   const body = await c.req.json<VerdictRequest>().catch(() => null);
   if (!body || typeof body.verdictId !== 'string' || typeof body.reasonId !== 'string' || !Array.isArray(body.support) || !Array.isArray(body.contradictions))
     return c.json({ status: 'error', message: 'malformed verdict' }, 400);
