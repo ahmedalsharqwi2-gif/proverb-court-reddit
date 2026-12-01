@@ -6,3 +6,4 @@
 .share-line { margin: 4px 0; font-weight: 600; }
 .share-copy { margin-top: 14px; }
 .share-status { min-height: 1.2em; font-size: .85rem; color: var(--walnut); }
+.share-card .ghost { color: var(--walnut); background: rgba(0,0,0,.06); border-color: rgba(74,44,26,.35); }
