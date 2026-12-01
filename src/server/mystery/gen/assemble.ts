@@ -1,4 +1,4 @@
-// @ts-nocheck: vendored generator, strictness checked by tools/test-procedural.ts instead
+// @ts-nocheck: vendored generator, checked by tools/test-procedural.ts instead
 import { analyze, contentProblems, contradicts, validateCase, Rng } from './core.ts';
 import type { Model, MysteryCase, Ref, Src, Analysis } from './core.ts';
 
@@ -30,7 +30,7 @@ export function assemble(spec: Spec, rng: Rng, id: string, proverbs: Proverb[]):
   if (probe.minQ < 2) return { reject: 'needs fewer than 2 questions' };
   if (probe.decisive.length < 2 || probe.decisive.length > 4) return { reject: `decisive size ${probe.decisive.length}` };
   // contradictions: culprit claims against reliable facts
-  const claimSrcs = m.srcs.filter((s) => !s.reliable && s.claims.some((c) => c.s === m.culprit));
+  const claimSrcs = m.srcs.filter((s) => !s.reliable && spec.claimSummaries[s.ref]);
   const contras: MysteryCase['solution']['contradictions'] = [];
   for (const cs of claimSrcs) {
     const pairs: Array<[Ref, Ref]> = [];

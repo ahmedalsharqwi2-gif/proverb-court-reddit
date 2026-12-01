@@ -1,4 +1,4 @@
-// @ts-nocheck: vendored generator, strictness checked by tools/test-procedural.ts instead
+// @ts-nocheck: vendored generator, checked by tools/test-procedural.ts instead
 /** Template 2: Timeline Window. The loss happened inside a time window at the scene. Travel times decide who could have been there. */
 import { fmtTime, groupFacts, NAMES, Rng } from './core.ts';
 import type { Fact, Model } from './core.ts';

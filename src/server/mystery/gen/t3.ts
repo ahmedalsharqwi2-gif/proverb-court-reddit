@@ -1,4 +1,4 @@
-// @ts-nocheck: vendored generator, strictness checked by tools/test-procedural.ts instead
+// @ts-nocheck: vendored generator, checked by tools/test-procedural.ts instead
 /** Template 3: Trace Match. The wrongdoing left three physical traits. Exactly one suspect works with all three. */
 import { groupFacts, NAMES, Rng } from './core.ts';
 import type { Fact, Model } from './core.ts';

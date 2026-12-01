@@ -1,4 +1,4 @@
-// @ts-nocheck: vendored generator, strictness checked by tools/test-procedural.ts instead
+// @ts-nocheck: vendored generator, checked by tools/test-procedural.ts instead
 /** Seeded, rule-based, truth-first case generator core. No LLM, no network, no Math.random. */
 export type Ref = string;
 export type MysteryCase = {
@@ -35,7 +35,7 @@ export type Fact = { s: string; a: string; v: string };
 export type Con = { a: string; allowed: string[] };
 export type Src = { ref: Ref; reliable: boolean; facts: Fact[]; cons: Con[]; claims: Fact[]; note: string };
 export type Model = {
-  domain: 'attr' | 'time';
+  domain: 'attr' | 'time' | 'order' | 'sum';
   suspects: string[]; culprit: string;
   srcs: Src[];
   travel?: Record<string, Record<string, number>>; scene?: string;
@@ -49,11 +49,31 @@ function knowledge(m: Model, refs: Set<Ref>) {
   for (const s of m.srcs) if (s.reliable && refs.has(s.ref)) { facts.push(...s.facts); cons.push(...s.cons); }
   return { facts, cons };
 }
+function perms<T>(a: T[]): T[][] { if (a.length <= 1) return [a]; return a.flatMap((x, i) => perms([...a.slice(0, i), ...a.slice(i + 1)]).map((r) => [x, ...r])); }
+function okOrders(m: Model, K: { facts: Fact[] }): string[][] {
+  return perms(m.suspects).filter((o) => K.facts.every((f) => f.a !== 'before' || o.indexOf(f.s) < o.indexOf(f.v)));
+}
+const MEMO = new Map<string, Array<Record<string, number>>>();
+function okAssign(m: Model, K: { facts: Fact[] }): Array<Record<string, number>> {
+  const key = m.suspects.join(',') + '|' + K.facts.filter((f) => f.a === 'sum').map((f) => f.s + '=' + f.v).sort().join(';');
+  const hit = MEMO.get(key); if (hit) return hit; if (MEMO.size > 20000) MEMO.clear();
+  const res = okAssign0(m, K); MEMO.set(key, res); return res;
+}
+function okAssign0(m: Model, K: { facts: Fact[] }): Array<Record<string, number>> {
+  const out: Array<Record<string, number>> = []; const n = m.suspects.length; const idx = new Array(n).fill(1);
+  const rec = (i: number, cur: Record<string, number>) => {
+    if (i === n) { if (K.facts.every((f) => f.a !== 'sum' || f.s.split(',').reduce((t, x) => t + cur[x], 0) === Number(f.v))) out.push({ ...cur }); return; }
+    for (let v = 1; v <= 9; v++) { cur[m.suspects[i]] = v; rec(i + 1, cur); }
+  };
+  void idx; rec(0, {}); return out;
+}
 function consistent(m: Model, K: { facts: Fact[]; cons: Con[] }, s: string): boolean {
   if (m.domain === 'attr') {
     for (const c of K.cons) for (const f of K.facts) if (f.s === s && f.a === c.a && !c.allowed.includes(f.v)) return false;
     return true;
   }
+  if (m.domain === 'order') { const rc = K.cons.find((x) => x.a === 'rank'); if (!rc) return true; const os = okOrders(m, K); return os.some((o) => rc.allowed.includes(String(o.indexOf(s)))); }
+  if (m.domain === 'sum') { const sc = K.cons.find((x) => x.a === 'short'); if (!sc) return true; const as = okAssign(m, K); return as.some((a) => a[s] === Number(sc.allowed[0])); }
   const w = K.cons.find((c) => c.a === 'window'); if (!w) return true;
   const [P, w0, w1] = [w.allowed[0], Number(w.allowed[1]), Number(w.allowed[2])];
   const seen = K.facts.filter((f) => f.s === s && f.a === 'seen').map((f) => parseSeen(f.v));
@@ -62,6 +82,8 @@ function consistent(m: Model, K: { facts: Fact[]; cons: Con[] }, s: string): boo
 }
 function linked(m: Model, K: { facts: Fact[]; cons: Con[] }, s: string): boolean {
   if (m.domain === 'attr') return K.cons.some((c) => K.facts.some((f) => f.s === s && f.a === c.a && c.allowed.includes(f.v)));
+  if (m.domain === 'order') { const rc = K.cons.find((x) => x.a === 'rank'); if (!rc) return false; const os = okOrders(m, K); return os.length > 0 && os.every((o) => rc.allowed.includes(String(o.indexOf(s)))); }
+  if (m.domain === 'sum') { const sc = K.cons.find((x) => x.a === 'short'); if (!sc) return false; const as = okAssign(m, K); return as.length > 0 && as.every((a) => a[s] === Number(sc.allowed[0])); }
   const w = K.cons.find((c) => c.a === 'window'); if (!w) return false;
   const [P, w0, w1] = [w.allowed[0], Number(w.allowed[1]), Number(w.allowed[2])];
   return K.facts.some((f) => { if (f.s !== s || f.a !== 'seen') return false; const x = parseSeen(f.v); return tr(m, x.p, P) <= 10 && x.t >= w0 - 10 && x.t <= w1 + 10; });
@@ -75,8 +97,10 @@ export function solves(m: Model, refs: Set<Ref>): boolean {
 }
 /** Is a claim (an unreliable statement) genuinely contradicted by a reliable finding? */
 export function contradicts(m: Model, claim: Fact, f: Fact): boolean {
+  if (m.domain === 'order') return claim.a === 'before' && f.a === 'before' && claim.s === f.v && claim.v === f.s;
   if (claim.s !== f.s || claim.a !== f.a) return false;
   if (m.domain === 'attr') return claim.v !== f.v;
+  if (m.domain === 'sum') return claim.v !== f.v;
   const a = parseSeen(claim.v), b = parseSeen(f.v);
   return a.p !== b.p ? Math.abs(a.t - b.t) < tr(m, a.p, b.p) : false;
 }

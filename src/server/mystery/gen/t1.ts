@@ -1,4 +1,4 @@
-// @ts-nocheck: vendored generator, strictness checked by tools/test-procedural.ts instead
+// @ts-nocheck: vendored generator, checked by tools/test-procedural.ts instead
 /** Template 1: Means and Presence. The culprit held a key AND was at the scene. Others each fail one test. */
 import { groupFacts, NAMES, Rng } from './core.ts';
 import type { Fact, Model, Src } from './core.ts';

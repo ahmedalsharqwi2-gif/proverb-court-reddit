@@ -25,7 +25,11 @@ function h32(s: string): string { let h = 2166136261; for (let i = 0; i < s.leng
 /** Ids for one player: seeds are namespaced by a hash of the player so two players get different generated cases. */
 export function proceduralIds(user: string): string[] {
   const k = h32(user); const ids: string[] = [];
-  for (let i = 0; i < PROCEDURAL_PER_TEMPLATE; i++) for (const t of TEMPLATE_IDS) ids.push(`gen:${t}:${k}-${i}`);
+  // Some templates reject many seeds: keep walking seeds until each template has PER_TEMPLATE cases that really generate.
+  for (const t of TEMPLATE_IDS) {
+    let got = 0;
+    for (let i = 0; i < 400 && got < PROCEDURAL_PER_TEMPLATE; i++) { const id = `gen:${t}:${k}-${i}`; if (proceduralCase(id)) { ids.push(id); got++; } }
+  }
   return ids;
 }
 const cache = new Map<string, MysteryCase | null>();
