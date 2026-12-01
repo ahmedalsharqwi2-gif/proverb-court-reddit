@@ -1,0 +1,250 @@
+{
+  "id": "mystery-045",
+  "title": "The Clock That Drank the Dawn",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The port and its people are invented. Only the proverb is real folklore.",
+  "setting": "Qaryat al-Miyah, an invented river port where a brass water clock on the customs tower times the berthing of the grain barges",
+  "intro": "The port's water clock allots the dawn berths, and a berth at dawn is half a cargo sold. Three mornings running, the clock has run short, and each time the barge of Fwaz took the first slot while Tadrus's barge, booked ahead, found its hour drunk away. The clock-keeper swears by his vessel; the harbormaster blames the river's silt. Someone cut time itself. You may ask six questions in all. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "hammad",
+      "name": "Hammad",
+      "role": "The harbormaster",
+      "blurb": "Keeps the berthing ledger and the fees. Wants the quarrel settled before the convoy arrives."
+    },
+    {
+      "id": "lunja",
+      "name": "Lunja",
+      "role": "The clock-keeper",
+      "blurb": "Tends the brass vessel and its drip. His family's honor is the clock's name."
+    },
+    {
+      "id": "tadrus",
+      "name": "Tadrus",
+      "role": "The cheated barge owner",
+      "blurb": "Booked the dawn berth three days running and lost it three days running."
+    },
+    {
+      "id": "fwaz",
+      "name": "Fwaz",
+      "role": "The rival barge owner",
+      "blurb": "Took the dawn berth each time the clock ran short. Says luck is a cargo like any other."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "vessel",
+      "title": "The brass vessel",
+      "kind": "object",
+      "glance": "The clock's outflow pot on the customs tower.",
+      "detail": "A second bore hole, fresh and bright, low on the vessel's side, plugged with river wax. Bored with a fine awl, not cracked by age: extra water out, extra hours gone."
+    },
+    {
+      "id": "waxplug",
+      "title": "The wax in the reeds",
+      "kind": "object",
+      "glance": "A thumb of river wax among the reeds below the tower.",
+      "detail": "Wax matching the plug, dropped from above, carrying a whorl of brass dust in its face. Whoever worked the hole plugged and unplugged it between mornings."
+    },
+    {
+      "id": "berthledger",
+      "title": "The berthing ledger",
+      "kind": "document",
+      "glance": "Hammad's book of slots and fees.",
+      "detail": "Tadrus booked the dawn slot three days ahead, three times. Fwaz booked nothing ahead; he simply stood ready at the rope each short morning and paid the fee in exact coin."
+    },
+    {
+      "id": "skifftar",
+      "title": "Fwaz's skiff",
+      "kind": "object",
+      "glance": "A small tarred skiff tied under the tower.",
+      "detail": "Fresh tar on the thwart, and bright brass filings stuck in the tar. Brass filings like the bore hole's burrs, in tar still soft."
+    },
+    {
+      "id": "measuringrod",
+      "title": "Lunja's measuring rod",
+      "kind": "object",
+      "glance": "The notched rod that reads the vessel.",
+      "detail": "True and unworn, and the vessel's own old marks agree with it. The clock's making is honest; only its wound is new."
+    },
+    {
+      "id": "netmender",
+      "title": "The net-mender's stall",
+      "kind": "place",
+      "glance": "The mender's pitch upriver where Fwaz says he passed the nights.",
+      "detail": "The net-mender's tally shows Fwaz's nets came in at dusk and left before the second watch all three nights, half-mended, with the rest paid for but never collected."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hammad-bookings",
+      "characterId": "hammad",
+      "text": "What does your ledger say about the dawn slot?",
+      "answer": "Tadrus booked fair and early, three times. Fwaz stood ready each short morning as if he knew the hour would fall to him. I keep slots, not souls, but it reads badly."
+    },
+    {
+      "id": "hammad-fees",
+      "characterId": "hammad",
+      "text": "Who profits from a short clock?",
+      "answer": "The man at the rope when the water runs out. Three times that was Fwaz, with exact coin in his fist. Coin counted before a bargain is a strange habit."
+    },
+    {
+      "id": "hammad-tower",
+      "characterId": "hammad",
+      "text": "Who can reach the vessel at night?",
+      "answer": "The keeper, and any quiet man in a small boat: the tower's water stair is open to the river for the washing of it. I have asked for a lock since the flood."
+    },
+    {
+      "id": "lunja-vessel",
+      "characterId": "lunja",
+      "text": "Is your vessel sound?",
+      "answer": "My grandfather poured it and my father reamed it true. I read it twice a night. It kept the hours of this port before any of us drew breath."
+    },
+    {
+      "id": "lunja-readings",
+      "characterId": "lunja",
+      "text": "What did your night readings show?",
+      "answer": "Level true at dusk, drunk low by the second watch, three nights running. Silt does not drink on a schedule. I said so to the harbormaster and was told to clean the pot."
+    },
+    {
+      "id": "lunja-enemies",
+      "characterId": "lunja",
+      "text": "Who has quarreled with the clock?",
+      "answer": "Every barge man at some low water or other. Lately Fwaz called my vessel a thirsty old woman, in the hearing of the whole quay, when Tadrus took a slot from him in autumn."
+    },
+    {
+      "id": "tadrus-loss",
+      "characterId": "tadrus",
+      "text": "What did the short mornings cost you?",
+      "answer": "The dawn buyers, three days running, and the price of my grain against men who sold first. I booked by the book and lost by the clock."
+    },
+    {
+      "id": "tadrus-proof",
+      "characterId": "tadrus",
+      "text": "Why do you say the clock was cut and not slow?",
+      "answer": "Because it failed only at dawn, only against my berth, and healed itself by noon each day. A sick clock is sick all day. This one kept a man's working hours."
+    },
+    {
+      "id": "tadrus-fwaz",
+      "characterId": "tadrus",
+      "text": "What passed between you and Fwaz before this?",
+      "answer": "Autumn's quarrel over a slot, hard words, nothing more. He said the river owed him. I told him the river owes nobody."
+    },
+    {
+      "id": "fwaz-nights",
+      "characterId": "fwaz",
+      "text": "Where were you those three nights?",
+      "answer": "Upriver with my nets at the mender's, the whole night through. A man's luck turns; mine turned. That is not a crime in any port on this river."
+    },
+    {
+      "id": "fwaz-readiness",
+      "characterId": "fwaz",
+      "text": "How were you ready at the rope each short morning?",
+      "answer": "I rise early and keep my barge dressed. Readiness is work, not witchcraft. Should a man be punished for standing where luck lands?"
+    },
+    {
+      "id": "fwaz-brass",
+      "characterId": "fwaz",
+      "text": "When did you last work brass on your skiff?",
+      "answer": "I am a barge man, not a smith. There is no brass work on my boat and no brass on my hands. Tar, yes, every spring, as every hull on this river carries."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "lunja",
+      "text": "Lunja sold the clock's hours to the highest bidder"
+    },
+    {
+      "id": "fwaz",
+      "text": "Fwaz bored the second hole himself, to steal the dawn berth he lost fairly in autumn"
+    },
+    {
+      "id": "hammad",
+      "text": "Hammad rigged the slots to raise the fees and blamed the river"
+    },
+    {
+      "id": "silt",
+      "text": "No hand is at fault; the river's silt and an aging pot drank the hours"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "Fwaz's account is contradicted twice over: he says he passed the whole nights upriver, yet the mender's tally sends him away before the second watch; he says there is no brass on his hands, yet fresh brass filings sit in the soft tar of his skiff, matching the bore hole's burrs."
+    },
+    {
+      "id": "r-timing",
+      "text": "The clock failed only at dawn and only against Tadrus's booked berth; a sickness that keeps a rival's working hours is not a sickness."
+    },
+    {
+      "id": "r-keeper",
+      "text": "The keeper alone touched the vessel nightly; where there is a keeper there is a door for suspicion."
+    },
+    {
+      "id": "r-river",
+      "text": "Rivers silt and pots age; the cheapest explanation is mud, and mud needs no trial."
+    }
+  ],
+  "solution": {
+    "verdictId": "fwaz",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:vessel",
+      "e:skifftar",
+      "q:fwaz-nights"
+    ],
+    "contradictions": [
+      {
+        "id": "c-nights",
+        "summary": "Fwaz swears he passed the whole nights upriver at the mender's, but the mender's tally sends his half-mended nets away before the second watch all three nights, paid for and never collected.",
+        "pairs": [
+          [
+            "q:fwaz-nights",
+            "e:netmender"
+          ],
+          [
+            "q:fwaz-nights",
+            "q:hammad-tower"
+          ]
+        ]
+      },
+      {
+        "id": "c-brass",
+        "summary": "Fwaz swears there is no brass work on his boat and no brass on his hands, but bright brass filings matching the bore hole's burrs sit in the still-soft tar of his skiff's thwart.",
+        "pairs": [
+          [
+            "q:fwaz-brass",
+            "e:skifftar"
+          ],
+          [
+            "q:fwaz-brass",
+            "e:waxplug"
+          ]
+        ]
+      }
+    ],
+    "truth": "Fwaz never forgave the slot he lost fairly in autumn, so he made the clock his partner. On three nights he left his nets half-mended, came downriver to the open water stair, bored a second hole low in the vessel, and plugged it with river wax between mornings, drinking Tadrus's booked hours and standing ready at the rope with exact coin. The fresh bore, the wax in the reeds, the filings in his tar and the mender's tally all keep better time than his oath. He tried to cut time like a sword, and time cut him back.",
+    "missed": {
+      "e:vessel": "The second bore hole is the wound itself: fresh, fine and deliberate, plugged between mornings.",
+      "e:skifftar": "Brass filings in soft tar tie his own boat to the boring. Tar keeps what the hand forgets.",
+      "q:fwaz-nights": "His whole-night alibi breaks on the mender's tally and the open water stair.",
+      "q:fwaz-brass": "His no-brass oath fails against the filings in his tar and the brass dust in the dropped wax.",
+      "e:netmender": "Half-mended nets abandoned before the second watch, three nights running, put him on the river when the hours were drunk.",
+      "q:hammad-tower": "The open water stair answers how: any quiet man in a small boat could reach the vessel.",
+      "e:waxplug": "The dropped wax carries brass dust from the work and matches the plug: the hole was opened and shut by a hand, not the river."
+    }
+  },
+  "proverb": {
+    "ar": "الوقت كالسيف إن لم تقطعه قطعك",
+    "en": "Time is like a sword: if you do not cut it, it cuts you.",
+    "note": "A widely used Arabic folk proverb about time's sharp edge. Fwaz thought to cut the port's hours to his own length, and the same edge took his berth, his coin and his word.",
+    "sources": [
+      "https://en.wikiquote.org/wiki/Arabic_proverbs",
+      "https://www.almaany.com/ar/dict/ar-ar/%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D9%83%D8%A7%D9%84%D8%B3%D9%8A%D9%81-%D8%A7%D9%86-%D9%84%D9%85-%D8%AA%D9%82%D8%B7%D8%B9%D9%87-%D9%82%D8%B7%D8%B9%D9%83/"
+    ]
+  },
+  "explanation": "The fresh bore hole and the plugged wax prove the clock was cut, not sick; the mender's tally and the filings in Fwaz's tar put his hands and his boat on the tower stair. A man who steals hours leaves filings where others leave footprints."
+}

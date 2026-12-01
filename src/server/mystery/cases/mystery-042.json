@@ -1,0 +1,250 @@
+{
+  "id": "mystery-042",
+  "title": "The Will Written in Tomorrow's Ink",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The town, the quarter and the people are invented. Only the proverb is real folklore.",
+  "setting": "Marsa al-Qanadil, an invented harbor town of rope-makers and chandlers on the western shore",
+  "intro": "The old chandler Bahlul is dead, and two nephews stand over his shop. Tammam, who worked the counter for nine years, says his uncle promised him the shop aloud, as old men do. Zohair, who sailed away and came home for the funeral, unfolds a written will leaving everything to him, witnessed by the ink-seller Marzouk. One paper cannot be both true and false. You may ask six questions in all. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "tammam",
+      "name": "Tammam",
+      "role": "The nephew who stayed",
+      "blurb": "Kept the chandler's shop nine years. Says the shop was promised to him by spoken word."
+    },
+    {
+      "id": "zohair",
+      "name": "Zohair",
+      "role": "The nephew who sailed",
+      "blurb": "Left years ago to work the convoy ships. Returned for the funeral carrying a written will."
+    },
+    {
+      "id": "marzouk",
+      "name": "Marzouk",
+      "role": "The ink-seller",
+      "blurb": "Witnessed the will. Boasts of a new blue-black ink no other shop in town carries."
+    },
+    {
+      "id": "nafisa",
+      "name": "Sitt Nafisa",
+      "role": "The neighbor",
+      "blurb": "Lived opposite the shop forty years. Heard the old man talk about what would happen after him."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "willpaper",
+      "title": "The will itself",
+      "kind": "document",
+      "glance": "A folded sheet with a wax seal.",
+      "detail": "The writing wobbles at the ends of words, where Bahlul's hand was always steadiest, and runs ruler-straight through the middles, where his palsy shook worst. It is a copy of a signature, not a signature."
+    },
+    {
+      "id": "inksample",
+      "title": "The ink on the will",
+      "kind": "object",
+      "glance": "The writing is a deep blue-black.",
+      "detail": "The will is written in the new Tunisian blue-black that only Marzouk sells. Bahlul's own letters are all in the brown shop ink he mixed himself."
+    },
+    {
+      "id": "harborlog",
+      "title": "The harbormaster's ledger",
+      "kind": "document",
+      "glance": "The port's docking register.",
+      "detail": "The ship carrying Marzouk's first crate of Tunisian ink docked on 20 Rajab. The will is dated 12 Rajab, eight days before that ink existed in this town."
+    },
+    {
+      "id": "letter",
+      "title": "Bahlul's letter to his sister",
+      "kind": "document",
+      "glance": "An old family letter, kept in the shop chest.",
+      "detail": "Whole phrases of the will are lifted from this letter, word for word. The letter lived in the shop chest that Zohair had opened the week after the funeral."
+    },
+    {
+      "id": "sealwax",
+      "title": "The wax seal",
+      "kind": "object",
+      "glance": "Red wax over the fold.",
+      "detail": "The seal was pressed twice: an old, cold pressing from Bahlul's ring, and a second pressing over fresh wax laid on top of the first."
+    },
+    {
+      "id": "debtchit",
+      "title": "Marzouk's paid debt",
+      "kind": "document",
+      "glance": "A moneylender's chit, torn once and kept.",
+      "detail": "Marzouk owed forty dinars to the moneylender. The chit is stamped settled on 25 Rajab, days after the will was shown, paid by a hand the moneylender would not name."
+    }
+  ],
+  "questions": [
+    {
+      "id": "tammam-promise",
+      "characterId": "tammam",
+      "text": "What exactly did your uncle promise you?",
+      "answer": "Last winter, before Sitt Nafisa, he said: the shop stays with the one who kept it warm. No paper, his word was his paper. I never thought to make him write it."
+    },
+    {
+      "id": "tammam-chest",
+      "characterId": "tammam",
+      "text": "Who had keys to the shop chest?",
+      "answer": "My uncle and I only. After the funeral I found the chest open and the family letters stirred, but nothing taken that I could see."
+    },
+    {
+      "id": "tammam-zohair",
+      "characterId": "tammam",
+      "text": "When did Zohair last write to your uncle?",
+      "answer": "Never, not once in the years he was away. Then he arrives with paper in his hand and a witness behind him like a tail."
+    },
+    {
+      "id": "zohair-return",
+      "characterId": "zohair",
+      "text": "When did you return to Marsa al-Qanadil?",
+      "answer": "In time. That is all that matters. A man does not clock his grief like a harbormaster."
+    },
+    {
+      "id": "zohair-witness",
+      "characterId": "zohair",
+      "text": "How was the will witnessed?",
+      "answer": "My uncle called Marzouk to the shop, read it aloud, signed, and sealed it before him. Ask Marzouk. He saw it all."
+    },
+    {
+      "id": "zohair-ring",
+      "characterId": "zohair",
+      "text": "Where were you on 12 Rajab, the date on the will?",
+      "answer": "Here, sitting with my uncle. I remember the day. Do you ask a son to account for sitting with his own blood?"
+    },
+    {
+      "id": "marzouk-ink",
+      "characterId": "marzouk",
+      "text": "Tell the court about your new ink.",
+      "answer": "Tunisian blue-black, the finest, and it reached me days before the signing, praise God. Bahlul admired it at my stall. His own shop ink was mud beside it."
+    },
+    {
+      "id": "marzouk-debt",
+      "characterId": "marzouk",
+      "text": "Is it true you owed the moneylender forty dinars?",
+      "answer": "God provides for the honest. My debts are settled and my conscience with them. I do not see what a man's purse has to do with another man's will."
+    },
+    {
+      "id": "marzouk-witness",
+      "characterId": "marzouk",
+      "text": "Describe the signing you witnessed.",
+      "answer": "On the 12th, in the shop, Bahlul signed with his own shop ink, a hand steady as a ruler's edge, and pressed his ring once in the wax. I wrote my name beneath as witness."
+    },
+    {
+      "id": "nafisa-promise",
+      "characterId": "nafisa",
+      "text": "What did Bahlul say about the shop's future?",
+      "answer": "On my own bench he said it, last winter: the shop stays with the one who kept it warm, meaning Tammam. He said written paper is for strangers, and we were not strangers."
+    },
+    {
+      "id": "nafisa-night",
+      "characterId": "nafisa",
+      "text": "Did you see anything after the funeral?",
+      "answer": "A late lamp in the shop two nights running, and Marzouk's donkey at the shutter. I thought they were taking stock for the inheritance."
+    },
+    {
+      "id": "nafisa-hand",
+      "characterId": "nafisa",
+      "text": "How was Bahlul's hand in his last years?",
+      "answer": "It danced, God rest him. The middle of every word wobbled like a boat, but he always finished a word firm. I watched him sign a hundred receipts."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "tammam",
+      "text": "Tammam invented the spoken promise to keep a shop that was never his"
+    },
+    {
+      "id": "zohair",
+      "text": "Zohair forged the will, and Marzouk sold it his ink and his witness"
+    },
+    {
+      "id": "marzouk",
+      "text": "Marzouk forged the will alone, hoping to sell the favor to whoever won"
+    },
+    {
+      "id": "genuine",
+      "text": "The will is genuine and Tammam's grief is doing the talking"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "The forgery is contradicted by time itself: the ink on the will reached this port after the will's own date, and the witness describes a steady hand the dead man never had."
+    },
+    {
+      "id": "r-money",
+      "text": "Follow the money: Marzouk's forty dinars were settled days after the will surfaced, paid by a hand no one would name."
+    },
+    {
+      "id": "r-envy",
+      "text": "Zohair always envied the shop, and envy is enough explanation for any paper."
+    },
+    {
+      "id": "r-grief",
+      "text": "This is a family quarrel swollen by grief, and the court should leave both papers alone."
+    }
+  ],
+  "solution": {
+    "verdictId": "zohair",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:harborlog",
+      "e:debtchit",
+      "q:marzouk-ink"
+    ],
+    "contradictions": [
+      {
+        "id": "c-ink",
+        "summary": "Marzouk says his new ink reached him days before the signing, yet the harbormaster's ledger shows the ink ship docking eight days after the will's date; and he describes shop ink while the will carries his own blue-black.",
+        "pairs": [
+          [
+            "q:marzouk-ink",
+            "e:harborlog"
+          ],
+          [
+            "q:marzouk-witness",
+            "e:inksample"
+          ]
+        ]
+      },
+      {
+        "id": "c-hand",
+        "summary": "Marzouk describes Bahlul's hand as steady as a ruler's edge, but Nafisa watched the old man's palsy wobble through the middle of every word, and the will itself wobbles exactly where Bahlul never did.",
+        "pairs": [
+          [
+            "q:marzouk-witness",
+            "q:nafisa-hand"
+          ],
+          [
+            "q:marzouk-witness",
+            "e:willpaper"
+          ]
+        ]
+      }
+    ],
+    "truth": "Bahlul promised the shop to Tammam by spoken word before Sitt Nafisa, and wrote nothing. Zohair came home to nothing, opened the shop chest, and built a will out of his uncle's old letter. Marzouk supplied the paper, the new ink, the witness name and the second pressing of the seal, and his forty dinars were paid for the service. The ink ship's date and the borrowed signature are the two ends of the rope that hangs them: a man who digs a pit of paper for his brother signs his own fall at the bottom of it.",
+    "missed": {
+      "e:harborlog": "The ledger dates the ink ship eight days after the will. A will cannot be written in ink that has not arrived.",
+      "e:debtchit": "Marzouk's forty dinars were settled days after the will surfaced. A paid witness leaves a receipt even when he tears it.",
+      "q:marzouk-ink": "Marzouk's own boast puts his ink in town before the signing; the harbor ledger puts it after. His pride is the clock that catches him.",
+      "q:marzouk-witness": "His steady-hand story fails against everyone who watched Bahlul write, and his shop-ink story fails against the blue-black on the page.",
+      "q:nafisa-hand": "Nafisa's account of the palsy is the measure of the signature: the wobble sits in the wrong place on the will.",
+      "e:inksample": "The will is written in an ink Bahlul never owned. Follow the ink to the only stall that sells it.",
+      "e:willpaper": "The wobble at the ends of words and the lifted phrases mark a copied signature built from the old letter."
+    }
+  },
+  "proverb": {
+    "ar": "اللي يحفر لأخوه حفرة يقع فيها",
+    "en": "Whoever digs a pit for his brother falls into it.",
+    "note": "A widely used Egyptian folk proverb about schemes that swallow their maker. Zohair dug a pit of paper for his brother, and the date on his own ink is the edge he trips over.",
+    "sources": [
+      "https://kabushikihakushi.com/en/proverbs/egyptian-proverbs/",
+      "https://www.almaany.com/ar/dict/ar-ar/%D8%AD%D9%81%D8%B1/"
+    ]
+  },
+  "explanation": "The will falls apart three ways: the ink came to port after its date, the signature wobbles where Bahlul's hand never did, and the witness's debt was paid on schedule. The spoken promise stands on Nafisa's bench, and the written one sinks with the ship that carried its ink."
+}

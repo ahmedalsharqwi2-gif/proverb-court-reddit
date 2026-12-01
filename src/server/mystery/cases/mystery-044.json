@@ -1,0 +1,249 @@
+{
+  "id": "mystery-044",
+  "title": "The Cauldron That Came Back Lighter",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The lane and its people are invented. Only the proverb is real folklore.",
+  "setting": "Haret al-Sabbaghin, an invented dyers' lane where neighbors borrow across the roofline as easily as salt",
+  "intro": "Umm Kamel lent her neighbor Ragab her red copper cauldron for his daughter's wedding, the cauldron her own mother carried to this lane. What came back hangs in her kitchen now: same shape, same dents, but lighter in the hand and dull where her copper shone. Ragab swears he returned what he borrowed. Between the two houses stand the boy who carried it and the smith who works the corner. You may ask six questions in all. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "ummkamel",
+      "name": "Umm Kamel",
+      "role": "The lender",
+      "blurb": "A dyer. The cauldron was her mother's, and she knows its weight the way she knows her own children."
+    },
+    {
+      "id": "ragab",
+      "name": "Ragab",
+      "role": "The borrower",
+      "blurb": "Her neighbor of twenty years. Borrowed the cauldron for the wedding and swears he returned it whole."
+    },
+    {
+      "id": "shahata",
+      "name": "Shahata",
+      "role": "Ragab's son",
+      "blurb": "Carried the cauldron back across the roof. Has not met Umm Kamel's eye since."
+    },
+    {
+      "id": "abusteit",
+      "name": "Abu Steit",
+      "role": "The corner coppersmith",
+      "blurb": "Mends and makes pots at the lane's mouth. Keeps a ledger of every job, paid and unpaid."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cauldron",
+      "title": "The returned cauldron",
+      "kind": "object",
+      "glance": "A broad cooking cauldron hanging in Umm Kamel's kitchen.",
+      "detail": "Same shape and dents as the lent one, but tin-lined sheet copper, a third lighter, with the dents hammered in from outside to imitate wear. A copy, not the cauldron."
+    },
+    {
+      "id": "smithledger",
+      "title": "Abu Steit's job ledger",
+      "kind": "document",
+      "glance": "The smith's grease-marked book of jobs.",
+      "detail": "An entry, the week of the wedding: 'copy a broad cauldron, tin-line it, hurry job, cash down', the customer named only as 'the father from the dyers' lane'. Paid double for silence and speed."
+    },
+    {
+      "id": "crackedcopper",
+      "title": "The cracked copper in the smith's scrap",
+      "kind": "object",
+      "glance": "A pile of old copper behind the smith's bench.",
+      "detail": "Under the scrap sits a heavy red-copper cauldron with a fresh crack up its side, its inside still stained with Umm Kamel's madder dye. The original, traded to the smith against the copy."
+    },
+    {
+      "id": "roofline",
+      "title": "The roofline between the houses",
+      "kind": "place",
+      "glance": "The short roof path between the two kitchens.",
+      "detail": "A scatter of dried beans and a long scrape mark on the parapet where something heavy slipped from a boy's shoulder the night of the wedding."
+    },
+    {
+      "id": "dyestain",
+      "title": "The madder stain",
+      "kind": "object",
+      "glance": "A red stain on the returned cauldron's handle.",
+      "detail": "The stain sits on top of the tin lining, dabbed there to match the old cauldron's worn handle. Real dye soaks years deep; this came from a brush."
+    },
+    {
+      "id": "weddingbread",
+      "title": "The wedding bread account",
+      "kind": "document",
+      "glance": "The baker's chit for the wedding.",
+      "detail": "The wedding was cooked at the baker's oven in borrowed pots after all, because 'the big cauldron was spoiled'. Whatever happened to the cauldron happened before the wedding meal."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ummkamel-cauldron",
+      "characterId": "ummkamel",
+      "text": "How do you know this is not your cauldron?",
+      "answer": "I lifted that pot since I was a girl. My mother's copper sits in the arms a certain way, heavy and warm. This thing is a guest wearing her coat."
+    },
+    {
+      "id": "ummkamel-loan",
+      "characterId": "ummkamel",
+      "text": "Why lend so dear a thing at all?",
+      "answer": "Twenty years Ragab's roof and mine share one rain. A neighbor is a second door on your house. That is why this hurts past the copper."
+    },
+    {
+      "id": "ummkamel-return",
+      "characterId": "ummkamel",
+      "text": "How was it returned?",
+      "answer": "Shahata brought it after dark, set it down fast, and was gone before I could offer him a date. The boy used to eat half my plate before leaving."
+    },
+    {
+      "id": "ragab-swears",
+      "characterId": "ragab",
+      "text": "Did you return what you borrowed?",
+      "answer": "By the neighbor's right between us, I returned what she lent. If the pot changed its nature in my house, let the court look at my house and find one thing out of place."
+    },
+    {
+      "id": "ragab-wedding",
+      "characterId": "ragab",
+      "text": "Was the cauldron used at the wedding?",
+      "answer": "The wedding ate well, and that is what a wedding is for. Pots and cooking are women's business and the baker's; I paid the bills and greeted the guests."
+    },
+    {
+      "id": "ragab-smith",
+      "characterId": "ragab",
+      "text": "When did you last deal with Abu Steit?",
+      "answer": "Years ago, a mended kettle. A smith is for the lane, not for one man. I keep my dealings small and my doors open."
+    },
+    {
+      "id": "shahata-carry",
+      "characterId": "shahata",
+      "text": "Tell the court about carrying the cauldron back.",
+      "answer": "I carried it over the roof and gave it back. It was heavy, that is all I remember. Heavy pots all feel the same to a back."
+    },
+    {
+      "id": "shahata-night",
+      "characterId": "shahata",
+      "text": "Why did you return it after dark?",
+      "answer": "The wedding work ran late and my father said a debt sleeps badly, return it tonight. I ran. I did not stop to weigh it, why would I weigh it?"
+    },
+    {
+      "id": "shahata-drop",
+      "characterId": "shahata",
+      "text": "Did anything happen to the cauldron at the wedding?",
+      "answer": "Happened? Nothing happened. Beans spill, pots are pots. Ask my father, he knows the house better than I do."
+    },
+    {
+      "id": "abusteit-job",
+      "characterId": "abusteit",
+      "text": "What jobs did you take around the wedding?",
+      "answer": "Usual mending, and one hurry job I will not speak of unless the court orders my ledger open. A smith's silence is part of his price, but a court outranks a customer."
+    },
+    {
+      "id": "abusteit-copy",
+      "characterId": "abusteit",
+      "text": "Can a copied cauldron fool its owner?",
+      "answer": "A week, maybe a month, while memory sleeps. Then the hand learns the difference, because I can copy a shape but not twenty years of cooking. Copper keeps time like a face."
+    },
+    {
+      "id": "abusteit-scrap",
+      "characterId": "abusteit",
+      "text": "What heavy copper came through your shop lately?",
+      "answer": "A broad old pot with a crack, traded against work. Good metal under the damage, the kind they poured before the war. It sits in my scrap because melting a thing like that is a sin even for cash."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "ummkamel",
+      "text": "Umm Kamel swapped the pots herself to shame a neighbor she tired of"
+    },
+    {
+      "id": "ragab",
+      "text": "Ragab had the cracked cauldron copied and returned the copy, to hide what the wedding broke"
+    },
+    {
+      "id": "shahata",
+      "text": "Shahata stole the good copper and sold it; the copy was his own doing"
+    },
+    {
+      "id": "mistake",
+      "text": "No one is at fault; two cauldrons were honestly confused between the houses"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "Ragab's account is contradicted by his own lane: he says the cauldron came and went untouched, yet the baker cooked the wedding in borrowed pots because 'the big cauldron was spoiled', and the smith's ledger holds a hurry copy job, cash down, from a father of the dyers' lane."
+    },
+    {
+      "id": "r-metal",
+      "text": "Follow the metal: the true cauldron sits cracked in the smith's scrap, and a tin-lined copy hangs in the kitchen. The swap has exactly one customer."
+    },
+    {
+      "id": "r-boy",
+      "text": "The boy's guilt is written on his face, and a blushing boy explains everything."
+    },
+    {
+      "id": "r-oldwoman",
+      "text": "Old owners tire of old things; a complaint about weight is an easy way to make a neighbor pay."
+    }
+  ],
+  "solution": {
+    "verdictId": "ragab",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:smithledger",
+      "e:crackedcopper",
+      "q:ragab-wedding"
+    ],
+    "contradictions": [
+      {
+        "id": "c-spoiled",
+        "summary": "Ragab claims the cauldron passed through his house untouched, but the baker's chit shows the wedding was cooked in borrowed pots because the big cauldron was spoiled before the meal, and a scrape and spilled beans mark where it fell on the roofline.",
+        "pairs": [
+          [
+            "q:ragab-wedding",
+            "e:weddingbread"
+          ],
+          [
+            "q:ragab-wedding",
+            "e:roofline"
+          ]
+        ]
+      },
+      {
+        "id": "c-smith",
+        "summary": "Ragab says he has not dealt with the smith in years, yet the smith's ledger holds a hurry copy job from a father of the dyers' lane that wedding week, and the cracked original sits in the smith's scrap with Umm Kamel's dye still inside it.",
+        "pairs": [
+          [
+            "q:ragab-smith",
+            "e:smithledger"
+          ],
+          [
+            "q:ragab-smith",
+            "e:crackedcopper"
+          ]
+        ]
+      }
+    ],
+    "truth": "At the wedding the great cauldron slipped and cracked up its side, and Ragab, twenty years a neighbor, chose pride over the door across the roofline. He carried the cracked copper to Abu Steit, paid double for a fast tin-lined copy and the smith's silence, and sent the boy over the roof after dark with the imitation. He meant to confess when the shame cooled; the copy was meant to buy time, not the cauldron. But a copy buys nothing: the baker's borrowed pots, the smith's ledger and the madder-stained original in the scrap pile tell the story his oath tried to keep inside his own house.",
+    "missed": {
+      "e:smithledger": "The hurry copy job, cash down, from a father of the dyers' lane, is the purchase order of the deception.",
+      "e:crackedcopper": "The true cauldron sits in the smith's scrap with the madder still inside it. The original never left the lane.",
+      "q:ragab-wedding": "His talk of bills and guests dodges the cooking; the baker's chit answers what he would not.",
+      "q:ragab-smith": "His years-ago claim breaks on the ledger's wedding-week entry.",
+      "e:weddingbread": "A wedding that cooked in borrowed pots proves the cauldron was spoiled before the meal, inside Ragab's house.",
+      "e:roofline": "The scrape and spilled beans mark where the heavy pot slipped from a shoulder the night of the wedding."
+    }
+  },
+  "proverb": {
+    "ar": "اختر الجار قبل الدار",
+    "en": "Choose the neighbor before the house.",
+    "note": "A proverb Egyptians use in the form 'the neighbor before the house', meaning a good neighbor outranks the dwelling itself. Ragab kept the house's pride and spent the neighbor, and the court's price is twenty years of shared rain.",
+    "sources": [
+      "https://www.youm7.com/story/2017/5/26/%D8%A7%D8%B9%D8%B1%D9%81-%D8%A3%D8%B5%D9%84-%D8%A7%D9%84%D9%85%D8%AB%D9%84-%D8%A7%D9%84%D8%AC%D8%A7%D8%B1-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/3244973",
+      "https://ar.wikiquote.org/wiki/%D8%A3%D9%85%D8%AB%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9"
+    ]
+  },
+  "explanation": "The spoiled cauldron is proved by the baker's borrowed pots and the roofline scrape; the swap is proved by the smith's ledger and the cracked original in his scrap. Ragab's pride could afford double for a copy but not one honest knock on his neighbor's door."
+}

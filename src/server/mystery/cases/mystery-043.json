@@ -1,0 +1,250 @@
+{
+  "id": "mystery-043",
+  "title": "The Twelve Missing Ardebbs",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The village and its people are invented. Only the proverb is real folklore.",
+  "setting": "Kafr al-Nakhl, an invented palm village whose diwan keeps a common seed-grain store for the spring sowing",
+  "intro": "Kafr al-Nakhl keeps its seed grain in one granary, and four men share the duty of it: the headman, the storekeeper, the scribe and the night watchman. At the spring measuring, the store is short twelve ardebbs, enough to sow four families' fields. Each man of the four says the duty was everyone's, and everyone's duty is nobody's shame. Someone fed a caravan with the village's sowing. You may ask six questions in all. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "shawish",
+      "name": "Shawish",
+      "role": "The headman",
+      "blurb": "Leads the diwan. Held one of the two keys and answers for the store to the district."
+    },
+    {
+      "id": "barakat",
+      "name": "Barakat",
+      "role": "The storekeeper",
+      "blurb": "Keeps the second key and the tally-sticks. Measured the grain in autumn and out in spring."
+    },
+    {
+      "id": "qandil",
+      "name": "Qandil",
+      "role": "The diwan scribe",
+      "blurb": "Writes the council minutes and the ration ledger. Noticed something in winter and said nothing."
+    },
+    {
+      "id": "fakhrani",
+      "name": "Fakhrani",
+      "role": "The night watchman",
+      "blurb": "Walks the village after dark. Sleeps badly, hears everything, and owes nobody a favor."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "tallysticks",
+      "title": "The tally-sticks",
+      "kind": "object",
+      "glance": "Two split sticks notched for each ardebb of grain.",
+      "detail": "The storekeeper's stick has notches recut with a fresh knife: twelve notches shaved shallower so the autumn count reads smaller than the scribe's copy of it."
+    },
+    {
+      "id": "doorseal",
+      "title": "The granary door seal",
+      "kind": "object",
+      "glance": "A clay seal over the door's latch-string.",
+      "detail": "The seal was broken and re-pressed with a bare thumb instead of the council's copper stamp. The thumb whorl is pressed deep, by a hand in no hurry."
+    },
+    {
+      "id": "receipt",
+      "title": "The caravan receipt",
+      "kind": "document",
+      "glance": "A grain seller's chit from the Friday market.",
+      "detail": "A drover's receipt for twelve ardebbs of palm-village grain, paid at the Friday market to 'B. of Kafr al-Nakhl', the week the well road was open."
+    },
+    {
+      "id": "newplow",
+      "title": "Barakat's new plow",
+      "kind": "object",
+      "glance": "A fine new plow in Barakat's yard.",
+      "detail": "A new iron-shod plow, bought in winter, on a storekeeper's wage. Barakat's own field is too small to need it."
+    },
+    {
+      "id": "rationledger",
+      "title": "The ration ledger",
+      "kind": "document",
+      "glance": "The scribe's book of measures in and out.",
+      "detail": "Qandil's ledger matches his copy of the tally-sticks. The shortfall is not in the writing; it entered at the stick, after the autumn count."
+    },
+    {
+      "id": "chaffsample",
+      "title": "Grain from the drover's sack",
+      "kind": "object",
+      "glance": "A handful of market grain.",
+      "detail": "Grain from the sack the drover sold on carries the same mix of black chaff as the village store, a mix no other village on the well road has."
+    }
+  ],
+  "questions": [
+    {
+      "id": "shawish-duty",
+      "characterId": "shawish",
+      "text": "Who watched the store this winter?",
+      "answer": "All four of us, that is the custom. A store watched by everyone is watched by no one, and I told the diwan so in autumn."
+    },
+    {
+      "id": "shawish-keys",
+      "characterId": "shawish",
+      "text": "Who held the two keys?",
+      "answer": "Mine never left my sash. Barakat's hangs at his belt, and I have seen it off his belt only when he sleeps, which a storekeeper does like other men."
+    },
+    {
+      "id": "shawish-plow",
+      "characterId": "shawish",
+      "text": "What do you know of Barakat's new plow?",
+      "answer": "He told the diwan his wife's brother in the market town owed him a debt and paid it in iron. A plow is a strange coin, but who am I to count another man's luck?"
+    },
+    {
+      "id": "barakat-sticks",
+      "characterId": "barakat",
+      "text": "Your tally-stick reads twelve light. Explain it.",
+      "answer": "Wood shrinks and knives slip. The count was true when I cut it in autumn, with Qandil writing beside me. Ask the wood, not me."
+    },
+    {
+      "id": "barakat-week",
+      "characterId": "barakat",
+      "text": "Did you leave the village the week the well road opened?",
+      "answer": "Not a step. My field, my mosque, my house. A storekeeper is a tree; he does not walk to market."
+    },
+    {
+      "id": "barakat-seal",
+      "characterId": "barakat",
+      "text": "When did you last lock the granary?",
+      "answer": "The evening before the measuring, and the seal sat whole under my eye. If it was opened, it was opened before I came, by hands that had no key."
+    },
+    {
+      "id": "qandil-copy",
+      "characterId": "qandil",
+      "text": "Does your ledger match the storekeeper's stick?",
+      "answer": "My ledger matches my winter copy of the sticks, the one I keep folded in the minutes. The stick that hangs now is twelve notches shy of what I copied."
+    },
+    {
+      "id": "qandil-silence",
+      "characterId": "qandil",
+      "text": "You noticed the shortfall in winter. Why the silence?",
+      "answer": "Suspicion is not a number, and I am paid to write numbers. I copied, I folded, I waited for the measuring to speak. Now it has spoken."
+    },
+    {
+      "id": "qandil-market",
+      "characterId": "qandil",
+      "text": "Did you go to the Friday market that week?",
+      "answer": "I did not, but the whole village heard the drover's boy boasting he bought palm-village grain off a man with a new plow and an old argument with money."
+    },
+    {
+      "id": "fakhrani-night",
+      "characterId": "fakhrani",
+      "text": "What did you see on your rounds that week?",
+      "answer": "A lamp inside the granary near midnight, twice, and the door opening and shutting slow, like a man closing his own house. I thought it was the storekeeper counting late, and minded my lantern."
+    },
+    {
+      "id": "fakhrani-donkey",
+      "characterId": "fakhrani",
+      "text": "Did anything leave the village at night?",
+      "answer": "A loaded donkey on the well road before dawn, walking heavy and coming back light. The driver kept his head wrapped, but his donkey wore Barakat's brass forehead bell, which rings like a cracked pot."
+    },
+    {
+      "id": "fakhrani-seal",
+      "characterId": "fakhrani",
+      "text": "Was the seal whole on your rounds?",
+      "answer": "Whole at dusk, and the door sat quiet. Whatever was done to it was done while the village slept, and re-done before the roosters."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "shawish",
+      "text": "Shawish skimmed the store and hid behind the shared duty"
+    },
+    {
+      "id": "barakat",
+      "text": "Barakat sold the twelve ardebbs to the caravan and shaved his tally-stick to cover it"
+    },
+    {
+      "id": "qandil",
+      "text": "Qandil doctored the books and let the granary take the blame"
+    },
+    {
+      "id": "allfour",
+      "text": "No one man is at fault; the shared duty itself lost the grain"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "Barakat's account is contradicted on both ends: he says he never left the village, yet his donkey's bell walked the well road loaded and came back light; he says the seal sat whole under his eye, yet it was broken and re-pressed by a thumb, not a stamp."
+    },
+    {
+      "id": "r-money",
+      "text": "Follow the money: a new plow on a storekeeper's wage, paid in the same weeks a drover bought twelve ardebbs of palm-village grain."
+    },
+    {
+      "id": "r-custom",
+      "text": "The custom of shared watch is to blame, and the village should change the custom, not accuse a man."
+    },
+    {
+      "id": "r-scribe",
+      "text": "The scribe sat on what he knew all winter; a silent pen is as guilty as a long knife."
+    }
+  ],
+  "solution": {
+    "verdictId": "barakat",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:tallysticks",
+      "e:receipt",
+      "q:fakhrani-donkey"
+    ],
+    "contradictions": [
+      {
+        "id": "c-road",
+        "summary": "Barakat swears he never left the village that week, but the watchman heard his donkey's brass bell on the well road, loaded out and light back, and a drover's receipt paid twelve ardebbs to B. of Kafr al-Nakhl.",
+        "pairs": [
+          [
+            "q:barakat-week",
+            "q:fakhrani-donkey"
+          ],
+          [
+            "q:barakat-week",
+            "e:receipt"
+          ]
+        ]
+      },
+      {
+        "id": "c-seal",
+        "summary": "Barakat says the seal sat whole under his eye at the last locking, yet the clay was broken and re-pressed by a bare thumb, and the watchman saw a lamp inside the granary near midnight, twice.",
+        "pairs": [
+          [
+            "q:barakat-seal",
+            "e:doorseal"
+          ],
+          [
+            "q:barakat-seal",
+            "q:fakhrani-night"
+          ]
+        ]
+      }
+    ],
+    "truth": "The duty belonged to four men, so Barakat decided the grain belonged to him. He opened the granary at night with his own key, broke the seal and pressed it back with his thumb, carried twelve ardebbs down the well road on his brass-belled donkey, and sold them to the caravan drover. Then he shaved twelve notches shallower on his tally-stick, trusting that a store watched by everyone would be blamed on no one. The scribe's folded copy, the watchman's ears and the recut wood together are worth more than all four men's silence.",
+    "missed": {
+      "e:tallysticks": "The recut notches place the theft after the autumn count, in the storekeeper's own keeping, on the storekeeper's own stick.",
+      "e:receipt": "The drover's receipt prices the twelve ardebbs and initials the seller. The market keeps better books than the diwan.",
+      "q:fakhrani-donkey": "The brass forehead bell names the donkey, and the donkey names its owner, walking heavy out and light back.",
+      "q:barakat-week": "His never-left-the-village oath cracks against the bell on the well road and the market receipt.",
+      "q:barakat-seal": "His whole-seal account fails against the thumb-pressed clay and the midnight lamp.",
+      "e:doorseal": "A bare thumb re-pressed the seal: someone opened the door who had no stamp, only a key.",
+      "q:fakhrani-night": "The midnight lamp inside the granary, twice, marks a man at home in the dark with his own key."
+    }
+  },
+  "proverb": {
+    "ar": "من كثرة الرعيان ضاعت الغنم",
+    "en": "When the shepherds multiply, the sheep are lost.",
+    "note": "A folk proverb used across Egypt and the Arab world about shared duty becoming no duty at all. In Kafr al-Nakhl, four shepherds watched the store, and the one with the key grazed on it.",
+    "sources": [
+      "https://en.wikiquote.org/wiki/Arabic_proverbs",
+      "https://www.albayan.ae/culture-art/heritage/2021-11-10-1.4293644"
+    ]
+  },
+  "explanation": "The recut tally-stick and the scribe's winter copy fix the theft inside Barakat's keeping; the donkey's bell, the midnight lamp and the market receipt walk it to his door. The proverb's warning is the whole case: when everyone watches, only the thief is paying attention."
+}

@@ -1,0 +1,250 @@
+{
+  "id": "mystery-046",
+  "title": "The Stones That Walked Three Cubits",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The village and its people are invented. Only the proverb is real folklore.",
+  "setting": "Nagaa al-Baqar, an invented hamlet whose common pasture is bounded by boundary stones older than any living man",
+  "intro": "Two floods ago the diwan let the grazier Shalabi cut grass on a strip of the common pasture, 'until the flood, the strip by the sycamore.' He is still there. Worse, the boundary stones have crept three cubits into the common land, a hand's width a season, and Shalabi now farms the strip and calls it his inheritance. The diwan's own silence fed him. But silence did not move the stones. You may ask six questions in all. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "shalabi",
+      "name": "Shalabi",
+      "role": "The grazier",
+      "blurb": "Keeps twenty goats and a temper. Holds the diwan's reed-paper grant and reads it generously."
+    },
+    {
+      "id": "ouda",
+      "name": "Sheikh Ouda",
+      "role": "The diwan elder",
+      "blurb": "Signed the grant two floods ago. Let the matter sleep, and the sleeping matter grew teeth."
+    },
+    {
+      "id": "ghazal",
+      "name": "Ghazal",
+      "role": "The shepherd boy",
+      "blurb": "Grazes the east flock. Sleeps in the field hut and hears the night better than the day."
+    },
+    {
+      "id": "hagras",
+      "name": "Hagras",
+      "role": "The surveyor",
+      "blurb": "Walks boundaries for three villages. Keeps the old ditch-lines in his head and his cord-book."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "movedstones",
+      "title": "The boundary stones",
+      "kind": "object",
+      "glance": "Five river stones along the strip's edge.",
+      "detail": "Three stones sit in fresh-dug pits, their old sockets empty behind them. The buried faces are still dark and wet; the lichen that coats the other stones has not had one season to grow."
+    },
+    {
+      "id": "grantpaper",
+      "title": "The reed-paper grant",
+      "kind": "document",
+      "glance": "The diwan's folded reed-paper.",
+      "detail": "It grants cutting, not land: 'grass for his goats until the flood, the strip by the sycamore, the stones untouched.' Signed by Ouda and two witnesses, two floods past."
+    },
+    {
+      "id": "donkeytracks",
+      "title": "Tracks by the stone line",
+      "kind": "place",
+      "glance": "Soft ground along the boundary.",
+      "detail": "Donkey tracks and a sledge's drag marks run from Shalabi's pen to each moved socket, pressed over the morning dew: the work of three separate nights."
+    },
+    {
+      "id": "oldditch",
+      "title": "The old ditch-line",
+      "kind": "place",
+      "glance": "A shallow green line in the common field.",
+      "detail": "The true boundary ditch still shows as a greener seam three cubits inside what Shalabi now plows, matching Hagras's cord-book exactly."
+    },
+    {
+      "id": "councilminutes",
+      "title": "The diwan minutes",
+      "kind": "document",
+      "glance": "The village book of meetings.",
+      "detail": "Twice the strip was raised, and twice the diwan wrote 'let it rest until the flood settles matters.' The flood came and went; the entry was never revisited."
+    },
+    {
+      "id": "plowshare",
+      "title": "Shalabi's plowshare",
+      "kind": "object",
+      "glance": "A plowshare leaning in Shalabi's yard.",
+      "detail": "Its edge is fresh-chipped by stone, the chips bright, and grey stone dust sits in the share's seam. Plowing cuts roots, not five river stones."
+    }
+  ],
+  "questions": [
+    {
+      "id": "shalabi-grant",
+      "characterId": "shalabi",
+      "text": "What does your paper grant you?",
+      "answer": "The strip, as good as given, for my service at the flood bank. Words like 'until' and 'grass' are lawyer's rain; the diwan owed me and the diwan knew it."
+    },
+    {
+      "id": "shalabi-stones",
+      "characterId": "shalabi",
+      "text": "Did the boundary stones move?",
+      "answer": "Stones do not walk. The line is where it always was, and if old men remember it elsewhere, memory is the worst surveyor in the world."
+    },
+    {
+      "id": "shalabi-nights",
+      "characterId": "shalabi",
+      "text": "Where is your donkey at night?",
+      "answer": "Penned, where else? My gate is tied and my sleep is deep. I am not a man who creeps about his own strip in the dark like a fox."
+    },
+    {
+      "id": "ouda-grant",
+      "characterId": "ouda",
+      "text": "What did the diwan intend by the grant?",
+      "answer": "Grass for his goats until the flood, for his work on the bank. Nothing more was written because nothing more was meant. I will not pretend now that we were generous."
+    },
+    {
+      "id": "ouda-silence",
+      "characterId": "ouda",
+      "text": "Why did the diwan let the matter sleep?",
+      "answer": "A quarrel is a fire and we had floods to mind. We said let it rest, and it did not rest; it grew. That is the village's own sin, and I carry my share of it."
+    },
+    {
+      "id": "ouda-inheritance",
+      "characterId": "ouda",
+      "text": "Is the strip Shalabi's inheritance?",
+      "answer": "He inherited a plow and debts from his father, and this strip is neither. The common land has one heir, and that is the village."
+    },
+    {
+      "id": "ghazal-nights",
+      "characterId": "ghazal",
+      "text": "What did you hear from the field hut?",
+      "answer": "Stone on stone in the night, three nights across two seasons, and a donkey coughing. I told myself it was the djinn and pulled the blanket over my ears."
+    },
+    {
+      "id": "ghazal-lantern",
+      "characterId": "ghazal",
+      "text": "Did you see who worked at the stones?",
+      "answer": "A lantern swinging low by the line, and a man bent double dragging something on a sledge. I could not swear to a face in the dark, only that he wore a donkey's bell quieted with cloth."
+    },
+    {
+      "id": "ghazal-fear",
+      "characterId": "ghazal",
+      "text": "Why not tell the diwan?",
+      "answer": "I am twelve and he is Shalabi. His goats eat where they like and his temper follows them. A boy's word against a man with a paper is a reed against a door."
+    },
+    {
+      "id": "hagras-line",
+      "characterId": "hagras",
+      "text": "Where is the true boundary?",
+      "answer": "Where the ditch runs green, three cubits inside his plowing, as my cord-book has it and my father's before me. Stones can walk; a ditch cannot."
+    },
+    {
+      "id": "hagras-stones",
+      "characterId": "hagras",
+      "text": "Were the stones moved by water or by hand?",
+      "answer": "By hand, and a patient one. A flood tumbles stones flat and far. These were lifted, carried three cubits, and set upright in fresh pits, lichen side out, like a man dressing a lie in old clothes."
+    },
+    {
+      "id": "hagras-seasons",
+      "characterId": "hagras",
+      "text": "When was the moving done?",
+      "answer": "In three bites, a stone a season, always after the diwan had quarreled and chosen silence. He counted on the village swallowing small bites, and the village obliged him."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "shalabi",
+      "text": "Shalabi moved the stones a season at a time, farming the diwan's silence into a claim"
+    },
+    {
+      "id": "ouda",
+      "text": "Ouda quietly sold the strip and let the stones take the blame"
+    },
+    {
+      "id": "hagras",
+      "text": "Hagras drew the line wrong long ago, and the error only now surfaced"
+    },
+    {
+      "id": "flood",
+      "text": "The floods moved the stones, and no hand is to blame"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-contradicted",
+      "text": "Shalabi's account is contradicted on the ground and in the dark: he says stones do not walk, yet three sit in fresh pits with sockets empty behind them; he says his donkey is penned at night, yet tracks, drag marks and a cloth-quieted bell cross the dew from his pen to each socket."
+    },
+    {
+      "id": "r-paper",
+      "text": "The reed-paper grants grass until the flood, nothing more; every cubit beyond the ditch is the village's, whatever the stones now say."
+    },
+    {
+      "id": "r-council",
+      "text": "The diwan's own silence is the true culprit; punish the meeting, not the man."
+    },
+    {
+      "id": "r-boy",
+      "text": "A boy's night fancies and a surveyor's pride are thin rope to hang a neighbor's name on."
+    }
+  ],
+  "solution": {
+    "verdictId": "shalabi",
+    "reasonId": "r-contradicted",
+    "decisive": [
+      "e:movedstones",
+      "e:oldditch",
+      "q:ghazal-nights"
+    ],
+    "contradictions": [
+      {
+        "id": "c-stones",
+        "summary": "Shalabi says stones do not walk and the line is where it always was, yet three stones stand in fresh pits with lichen unworn and old sockets empty, and the true ditch-line runs three cubits inside his plowing.",
+        "pairs": [
+          [
+            "q:shalabi-stones",
+            "e:movedstones"
+          ],
+          [
+            "q:shalabi-stones",
+            "e:oldditch"
+          ]
+        ]
+      },
+      {
+        "id": "c-donkey",
+        "summary": "Shalabi says his donkey is penned at night and he sleeps deep, but the shepherd boy heard stone on stone and a cloth-quieted donkey bell, and tracks with sledge marks run from Shalabi's pen to each moved socket, pressed over the morning dew.",
+        "pairs": [
+          [
+            "q:shalabi-nights",
+            "e:donkeytracks"
+          ],
+          [
+            "q:shalabi-nights",
+            "q:ghazal-lantern"
+          ]
+        ]
+      }
+    ],
+    "truth": "The grant gave Shalabi grass until the flood, and the diwan's silence gave him an idea. Each season, after the village quarreled and chose quiet, he took his donkey and sledge to the line by night, lifted one stone, and set it three cubits deeper into the common land, lichen side out. Then he plowed the stolen strip and called the walking stones his inheritance. The fresh pits, the greener ditch, the tracks over the dew and the boy's blanket-muffled nights all answer his oath. The village kept silent for him, and he walked in with his donkey.",
+    "missed": {
+      "e:movedstones": "Fresh pits, empty sockets and unworn lichen: the stones were moved within the season, by a hand that dressed the lie in old clothes.",
+      "e:oldditch": "The ditch cannot walk. The greener seam three cubits inside his plowing is the true line, and the cord-book agrees.",
+      "q:ghazal-nights": "Stone on stone in the night and a coughing donkey, three nights across two seasons: the boy heard the boundary being stolen.",
+      "q:shalabi-stones": "His stones-do-not-walk oath fails against the fresh pits and the ditch-line.",
+      "q:shalabi-nights": "His penned-donkey oath fails against the tracks, the drag marks and the quieted bell.",
+      "e:donkeytracks": "Tracks and sledge marks from his pen to each socket, over the morning dew, date the work to three separate nights.",
+      "q:ghazal-lantern": "A low lantern and a man dragging a sledge with a cloth-muffled donkey bell: the method, seen by the only witness the night allowed."
+    }
+  },
+  "proverb": {
+    "ar": "سكتناله دخل بحماره",
+    "en": "We kept silent for him, and he came in with his donkey.",
+    "note": "A living Egyptian folk proverb: give silence to a greedy man and he takes it as a door left open. The diwan's silence was the door; the donkey, the sledge and the walking stones were Shalabi's way through it.",
+    "sources": [
+      "https://arz.wikipedia.org/wiki/%D9%84%D9%8A%D8%B3%D8%AA%D8%A9_%D8%A7%D9%84%D8%A7%D9%85%D8%AB%D8%A7%D9%84_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%87",
+      "https://talkinarabic.com/egyptian/arabic-proverbs/"
+    ]
+  },
+  "explanation": "The fresh pits and the greener ditch prove the stones walked; the dew-crossed tracks and the boy's nights name the walker. The grant's own words bound him to grass until the flood, and everything beyond the ditch goes back to the village that fed him its silence."
+}
