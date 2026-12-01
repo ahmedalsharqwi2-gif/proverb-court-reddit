@@ -1,6 +1,6 @@
 /** The Mystery of the Missing Merchant's Chest. Original fiction written for Daily Verdict.
  *  SERVER ONLY: contains the hidden solution. Never import from src/client. */
-import type { MysteryCase } from './engine';
+import type { MysteryCase } from './engine.ts';
 
 export const MERCHANT_CHEST: MysteryCase = {
   id: 'mystery-001',

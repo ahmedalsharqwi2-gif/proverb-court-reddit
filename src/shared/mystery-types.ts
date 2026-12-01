@@ -57,8 +57,26 @@ export type MysteryReveal = {
   missedLeads: string[];
   genuineContradictions: string[];
   /** Real counts from players who finished this case. Popularity is not correctness. */
+  progress?: ProgressInfo;
   community?: { total: number; distribution: Record<string, number>; top: Array<{ user: string; score: number }> };
 };
+
+export type ProgressInfo = {
+  xp: number; rank: string; nextRank: string | null; into: number; span: number;
+  newStamp: string | null; newAchievements: string[]; streak: number;
+};
+export type HubApi =
+  | {
+      status: 'ok'; date: string; username: string;
+      today: { id: string; title: string; done: boolean; score: number | null };
+      archive: Array<{ id: string; title: string; done: boolean; score: number | null }>;
+      profile: { xp: number; played: number; solved: number; perfect: number; streak: number; bestStreak: number; bestScore: number };
+      rank: { name: string; next: string | null; into: number; span: number };
+      stamps: Array<{ id: string; name: string; earned: boolean }>;
+      achievements: Array<{ id: string; name: string; desc: string; earned: boolean }>;
+      weekly: { total: number; top: Array<{ user: string; score: number }> };
+    }
+  | { status: 'error'; message: string };
 
 export type MysteryApi =
   | { status: 'ok'; mystery: PublicMystery; session: MysterySession; reveal?: MysteryReveal }

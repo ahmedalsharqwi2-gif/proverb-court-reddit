@@ -1,0 +1,99 @@
+{
+  "id": "mystery-007",
+  "title": "The Ferryman's Tally",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the river landing and the events are invented. Only the proverb is real folklore.",
+  "setting": "A made-up river landing with a granary on the near bank and a coffee house on the far one",
+  "intro": "The merchants' guild keeps its grain in a granary by the river. This morning six sacks are gone, and drag marks run from the yard to the water stairs. The night guard says he spent the whole evening across the river at the coffee house and crossed back on the last ferry. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "bassem", "name": "Master Bassem", "role": "The guild master", "blurb": "Keeps the guild's granary. Reported the missing sacks at sunrise." },
+    { "id": "anis", "name": "Anis", "role": "The night guard", "blurb": "Guards the granary yard from the first watch. Asked leave last night to cross the river." },
+    { "id": "ferial", "name": "Ferial", "role": "The coffee-house keeper", "blurb": "Keeps the coffee house on the far bank. Remembers every seat and every cup." },
+    { "id": "ragab", "name": "Ragab", "role": "The ferryman", "blurb": "Runs the ferry until the third bell and tallies every crossing in his book." }
+  ],
+  "evidence": [
+    { "id": "ferrylog", "title": "The ferry tally", "kind": "diary", "glance": "The ferryman's crossing book.",
+      "detail": "First watch: two crossings. Second watch: one man to the near bank, hooded. Third bell, last ferry: one man to the near bank, empty-handed, no staff. The ferry runs until the third bell and not a minute after." },
+    { "id": "staff", "title": "The staff in the reeds", "kind": "object", "glance": "A walking staff standing in the reed beds.",
+      "detail": "The night guard's staff, guild-stamped on the grip, its iron ferrule white with fresh yard mud. It stood in the reeds beside the hidden sacks." },
+    { "id": "reeds", "title": "The reed beds", "kind": "scene", "glance": "Six grain sacks stashed in the reeds on the near bank.",
+      "detail": "The missing sacks, hidden standing in the reeds a short walk from the water stairs, mud on them matching the granary yard's white mud. Hidden to be retrieved, not carried off." },
+    { "id": "yard", "title": "The granary yard", "kind": "scene", "glance": "The granary yard, bar down, door open.",
+      "detail": "The yard bar lifted from inside, no break anywhere, and white-mud drag marks from the granary door to the water stairs. Whoever moved the sacks had the yard and took his time." },
+    { "id": "coffeebill", "title": "The coffee-house tally", "kind": "receipt", "glance": "The coffee keeper's slate for the evening.",
+      "detail": "One seat held from the first watch to the third bell, two coffees paid. Between the second watch and the third bell the seat held only a cloak; the cup went cold untouched." },
+    { "id": "bellboard", "title": "The river-gate bell board", "kind": "scene", "glance": "The painted board of watches and bells.",
+      "detail": "First watch: evening opens. Second watch: midway. Third bell: the river gate closes and the ferry ties up. The whole landing tells its time by these bells." }
+  ],
+  "questions": [
+    { "id": "bassem-loss", "characterId": "bassem", "text": "State the loss.",
+      "answer": "Six sacks of the guild's grain, gone between the first watch and sunrise. The yard bar was lifted, not broken, and the guard was on leave." },
+    { "id": "bassem-leave", "characterId": "bassem", "text": "Why was the guard off duty?",
+      "answer": "He asked leave at the first watch: his mother is ill across the river, he said, and he would sit near her at the coffee house and return on the last ferry. I granted it; a man does not refuse a sick mother." },
+    { "id": "bassem-bells", "characterId": "bassem", "text": "Explain the bells to the court.",
+      "answer": "First watch, second watch, third bell and the river sleeps. Every soul on the landing tells time by them; the board is painted on the gate." },
+    { "id": "anis-crossing", "characterId": "anis", "text": "How many times did you cross the river last night?",
+      "answer": "Once, judge: out at the first watch to sit by my mother, and back on the last ferry at the third bell. One crossing each way, no more." },
+    { "id": "anis-seat", "characterId": "anis", "text": "Did you leave the coffee house at all?",
+      "answer": "Never. I sat from the first watch to the third bell without rising; my cloak never left the seat." },
+    { "id": "anis-mother", "characterId": "anis", "text": "How is your mother?",
+      "answer": "Ill, judge, and better for my coming. A son's leave is short when the river is wide." },
+    { "id": "ferial-gap", "characterId": "ferial", "text": "Describe his evening in your house.",
+      "answer": "A seat taken at the first watch, two coffees paid. From the second watch to the third bell the seat held a cloak and a cold cup, and no man under them. He came back with the third bell, paid, and went to the ferry." },
+    { "id": "ferial-bill", "characterId": "ferial", "text": "Show me the tally for that seat.",
+      "answer": "Here: one seat, first watch to third bell, two coffees. The slate does not say the seat was empty; my eyes say that." },
+    { "id": "ferial-closing", "characterId": "ferial", "text": "When do you close?",
+      "answer": "At the third bell, like the ferry. The river sets my hours as it sets his." },
+    { "id": "ragab-last", "characterId": "ragab", "text": "Describe the last crossing.",
+      "answer": "One man to the near bank at the third bell, empty-handed, no staff. I tally every crossing, judge; the book is on the board." },
+    { "id": "ragab-second", "characterId": "ragab", "text": "And the second-watch crossing?",
+      "answer": "One man to the near bank, hooded against the wind. Many hood in the night wind; I tally crossings, not faces." },
+    { "id": "ragab-hours", "characterId": "ragab", "text": "When does the ferry stop?",
+      "answer": "At the third bell, and not a minute after; after that a man needs a skiff and good friends. The book says who crossed and when." }
+  ],
+  "verdicts": [
+    { "id": "v-anis", "text": "Anis the night guard took the sacks during his leave" },
+    { "id": "v-boatmen", "text": "A boat crew landed and carried the sacks off by water" },
+    { "id": "v-bassem", "text": "Master Bassem skimmed his own guild's grain" },
+    { "id": "v-thieves", "text": "River thieves took the sacks toward the far bank" }
+  ],
+  "reasons": [
+    { "id": "r-tally", "text": "The ferry tallied two crossings he denies, the coffee seat held only a cloak for half the evening, and his own guild-stamped staff stood white with yard mud beside the hidden sacks." },
+    { "id": "r-boat", "text": "Grain goes missing by water; a boat crew is the natural suspect." },
+    { "id": "r-master", "text": "The keeper of a store is always the first suspect for its loss." },
+    { "id": "r-river", "text": "River thieves work this reach; everyone on the landing says so." }
+  ],
+  "solution": {
+    "verdictId": "v-anis",
+    "reasonId": "r-tally",
+    "decisive": ["e:ferrylog", "e:staff", "q:ferial-gap"],
+    "contradictions": [
+      { "id": "c-crossing", "summary": "The guard says he crossed once each way, but the ferry tally shows an extra second-watch crossing to the near bank that he denies.",
+        "pairs": [["q:anis-crossing", "e:ferrylog"]] },
+      { "id": "c-seat", "summary": "He says he never left his seat, but the coffee keeper watched the seat hold only a cloak from the second watch to the third bell.",
+        "pairs": [["q:anis-seat", "e:coffeebill"], ["q:anis-seat", "q:ferial-gap"]] }
+    ],
+    "truth": "The leave was real and so was the coffee house: a seat taken at the first watch, a cloak left to hold it. At the second watch he crossed back hooded, lifted the yard bar he had the right to lift, dragged six sacks to the water stairs and stood them in the reeds to retrieve later, leaving his guild-stamped staff in the mud. He returned to his cold cup with the third bell and crossed openly on the last ferry, empty-handed. The tally counted both crossings; the cloak kept no seat.",
+    "missed": {
+      "e:ferrylog": "The ferry tally shows an extra second-watch crossing to the near bank. Inspect it.",
+      "e:staff": "The guard's guild-stamped staff stood in the reeds, white with yard mud. Inspect it.",
+      "q:ferial-gap": "Ask the coffee keeper about his evening: the seat held only a cloak for half of it.",
+      "q:anis-crossing": "His one-crossing claim is what the ferry tally tests. Ask him how many times he crossed.",
+      "q:anis-seat": "His never-left-my-seat claim is what the coffee tally and the keeper's eyes test. Ask him.",
+      "e:coffeebill": "The slate shows a paid seat and a cold cup; with the keeper's account it fixes the empty hours."
+    }
+  },
+  "proverb": {
+    "ar": "الكدب ملوش رجلين",
+    "en": "A lie has no legs.",
+    "note": "Egyptian colloquial proverb: a false account cannot carry its teller far; it falls over at the first check. Here the account fell over twice, once against the ferry tally and once against a cold cup of coffee.",
+    "sources": [
+      "El Watan News (Egyptian press), piece titled with the proverb: https://www.elwatannews.com/news/details/720963",
+      "Dostor (Egyptian press), on the proverbs of the Egyptian alley: https://www.dostor.org/3200177"
+    ]
+  },
+  "explanation": "His evening splits in two. The coffee house fixes one half: a paid seat, a cloak, a cold cup from the second watch to the third bell. The ferry tally fixes the other: an extra crossing to the near bank at the second watch that he denies. The reeds finish it: the sacks stashed a short walk from the stairs, and his own guild-stamped staff standing white with yard mud beside them. No boat crew landed; no thief crossed to the far bank; the grain never left the near shore."
+}

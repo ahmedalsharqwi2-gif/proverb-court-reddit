@@ -1,0 +1,99 @@
+{
+  "id": "mystery-005",
+  "title": "The Missing Wedding Earrings",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the house and the events are invented. Only the proverb is real folklore.",
+  "setting": "A made-up family house in an old city, the night before a wedding",
+  "intro": "The wedding is at noon and the bride's gold crescent earrings, family pieces lent by her mother, are gone from their sandalwood box. The henna singing filled the house last night, and the family points at the hired cook from another quarter. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "aziza", "name": "Sitt Aziza", "role": "The bride's mother", "blurb": "The earrings are hers, lent to her daughter for the wedding. She reported the loss herself." },
+    { "id": "widad", "name": "Widad", "role": "A kinswoman of the bride", "blurb": "Guest in the house for the wedding week. Asked to borrow the earrings last Eid and was refused." },
+    { "id": "dalal", "name": "Dalal", "role": "The hired cook", "blurb": "From another quarter; came for the feast and slept in the kitchen. The family blames her first." },
+    { "id": "mahrusa", "name": "Mahrusa", "role": "The doorkeeper", "blurb": "Independent witness. Kept the courtyard door through the whole night of singing." }
+  ],
+  "evidence": [
+    { "id": "box", "title": "The sandalwood box", "kind": "object", "glance": "The bride's jewel box, open and empty.",
+      "detail": "No scratches on the latch, nothing else in the room disturbed. Whoever opened it knew where it lived and handled it gently. Only the household and its guests knew the room." },
+    { "id": "thread", "title": "The thread in the latch", "kind": "object", "glance": "Something caught in the box latch.",
+      "detail": "A purple silk thread, freshly torn, caught in the latch: it parted from a sleeve the night the box was opened, not before." },
+    { "id": "cuff", "title": "The guest-room dress", "kind": "object", "glance": "A purple silk dress hanging in the guest room.",
+      "detail": "The kinswoman's purple dress: the right cuff freshly torn, threads still bright, a short length of purple silk missing." },
+    { "id": "ticket", "title": "The pawnbroker's ticket", "kind": "receipt", "glance": "A ticket the broker sent over when he heard of the loss.",
+      "detail": "The quarter's pawnbroker holds 'two gold crescent earrings, pledged at dawn, redeemable within ten days'. The earrings are recoverable; the pledge was made at dawn on the wedding day." },
+    { "id": "bill", "title": "The silk merchant's letter", "kind": "letter", "glance": "A dunning letter in the guest's bundle.",
+      "detail": "The silk merchant to the kinswoman: her account is due this week, in full, 'or the matter goes to the court'. The sum matches the pawn pledge closely." },
+    { "id": "knives", "title": "The cook's box", "kind": "object", "glance": "The cook's box of knives and spice tins, searched with her leave.",
+      "detail": "Knives, spice tins, a change of clothes and three copper coins. No gold, no jewelry, nothing of the house's. The cook offered the search herself." }
+  ],
+  "questions": [
+    { "id": "aziza-box", "characterId": "aziza", "text": "Who knew where the earrings were kept?",
+      "answer": "The sandalwood box in my daughter's room; the household knows it, and the guests of the wedding week. I lent them to my daughter with my own hands." },
+    { "id": "aziza-eid", "characterId": "aziza", "text": "Did anyone ever ask to borrow them?",
+      "answer": "At Eid, one of the family asked, and I refused; they are wedding pieces. It was said and finished, or so I thought." },
+    { "id": "aziza-night", "characterId": "aziza", "text": "Walk me through the night of the singing.",
+      "answer": "Singing until late, then I saw the singers off at the door with the doorkeeper, and slept. At morning my daughter opened the box to dress, and screamed." },
+    { "id": "widad-dress", "characterId": "widad", "text": "Your dress cuff is torn. When did that happen?",
+      "answer": "Days ago, on a nail in the guest-room door. I have been meaning to mend it." },
+    { "id": "widad-night", "characterId": "widad", "text": "Where were you from the last song to the morning prayer?",
+      "answer": "Asleep in the guest room, judge, from the last song to the prayer. I never rose all night." },
+    { "id": "widad-eid", "characterId": "widad", "text": "Tell me about the Eid refusal.",
+      "answer": "I asked, I was refused, I made my peace with it. A woman does not carry a jewel quarrel from Eid to a wedding." },
+    { "id": "dalal-night", "characterId": "dalal", "text": "Where were you all night?",
+      "answer": "In the kitchen, judge, from the afternoon to the morning: the feast does not cook itself. The doorkeeper brought my water herself; I never crossed the courtyard." },
+    { "id": "dalal-blame", "characterId": "dalal", "text": "You are the first they blamed. What do you say?",
+      "answer": "In every house the hired hands eat the blame first. I say: search my box, judge, and ask the door who crossed the courtyard." },
+    { "id": "dalal-box", "characterId": "dalal", "text": "Will you let the court search your things?",
+      "answer": "With my blessing. My box is knives and spices and three copper coins; a cook's fortune walks on two feet and leaves with her." },
+    { "id": "mahrusa-dawn", "characterId": "mahrusa", "text": "Who passed your door between the last song and the prayer?",
+      "answer": "The mistress stood with me seeing the singers off. The cook never left the kitchen; I carried her water myself. But one woman of the house went out veiled toward the broker's alley at dawn, and came back before the prayer. A veil is a veil, judge; I know the walks of this house and that walk belonged to it." },
+    { "id": "mahrusa-gate", "characterId": "mahrusa", "text": "Was the gate ever left open?",
+      "answer": "Barred from the last song to the dawn, and barred after. Nobody came in; one went out and returned." },
+    { "id": "mahrusa-party", "characterId": "mahrusa", "text": "Any quarrels during the singing?",
+      "answer": "Laughter and drums all night, judge. If this house has quarrels, they keep quieter than its parties." }
+  ],
+  "verdicts": [
+    { "id": "v-widad", "text": "Widad took the earrings and pledged them at dawn" },
+    { "id": "v-dalal", "text": "Dalal the hired cook took them" },
+    { "id": "v-thief", "text": "A sneak thief slipped in during the singing" },
+    { "id": "v-aziza", "text": "Sitt Aziza hid them herself to test the groom's family" }
+  ],
+  "reasons": [
+    { "id": "r-thread", "text": "Her dress thread is fresh in the box latch, her cuff is freshly torn, and a woman of the house went to the broker's alley at dawn while the cook never left the kitchen." },
+    { "id": "r-blame", "text": "The hired hand from another quarter is always blamed first; follow that." },
+    { "id": "r-party", "text": "A crowded party is a thief's cover; someone slipped in with the singers." },
+    { "id": "r-test", "text": "The mother gains a broken wedding and a lesson for the groom's family." }
+  ],
+  "solution": {
+    "verdictId": "v-widad",
+    "reasonId": "r-thread",
+    "decisive": ["e:thread", "e:cuff", "q:mahrusa-dawn"],
+    "contradictions": [
+      { "id": "c-cuff", "summary": "The kinswoman says her cuff tore days ago on a door nail, but the box latch holds a freshly torn purple thread, and her dress is missing that exact silk.",
+        "pairs": [["q:widad-dress", "e:thread"], ["q:widad-dress", "e:cuff"]] },
+      { "id": "c-dawn", "summary": "She says she slept from the last song to the prayer, but the doorkeeper saw a woman of the house go out veiled to the broker's alley at dawn; the mistress was at the door and the cook never left the kitchen.",
+        "pairs": [["q:widad-night", "q:mahrusa-dawn"], ["q:widad-night", "e:ticket"]] }
+    ],
+    "truth": "The silk merchant's bill came due in wedding week, and the sandalwood box was upstairs. The kinswoman opened it during the singing, tore her cuff in the latch, and at dawn went veiled to the broker's alley and pledged the earrings, planning to pay the merchant and redeem them before the bride dressed. The cook's box held knives and three copper coins. The house knew the truth within its own ranks and pointed across the courtyard anyway.",
+    "missed": {
+      "e:thread": "A freshly torn purple thread in the box latch. Inspect it.",
+      "e:cuff": "The purple dress in the guest room is missing exactly that silk from a fresh tear. Inspect it.",
+      "q:mahrusa-dawn": "Ask the doorkeeper about the dawn: one woman of the house went out veiled, and everyone else is accounted for.",
+      "q:widad-dress": "Her account of the torn cuff is what the thread tests. Ask her about the dress.",
+      "q:widad-night": "Her claim of sleeping all night is what the dawn sighting and the pawn ticket test. Ask her about the night.",
+      "e:ticket": "The pawnbroker holds the earrings, pledged at dawn. The earrings are recoverable and the hour is damning."
+    }
+  },
+  "proverb": {
+    "ar": "أنا وأخويا على ابن عمي، وأنا وابن عمي على الغريب",
+    "en": "My brother and I against our cousin; my cousin and I against the outsider.",
+    "note": "A well-known Arabic proverb about family solidarity closing ranks against the outside. The case shows its shadow side: the house closed ranks and blamed the hired cook before asking one question, while the truth sat inside the ranks.",
+    "sources": [
+      "Al-Masry Al-Youm (Egyptian press), article on the family-solidarity saying: https://www.almasryalyoum.com/news/details/34762",
+      "Al-Ahram (Egyptian press), 'blood and kinship ties in folk proverbs': https://gate.ahram.org.eg/daily/NewsPrint/614449.aspx"
+    ]
+  },
+  "explanation": "The physical chain is short: a fresh purple thread in the box latch, and a fresh tear in the kinswoman's purple cuff missing exactly that silk. The human chain is shorter: the doorkeeper accounted for the mistress and the cook, leaving one woman of the house for the veiled dawn walk to the broker's alley. The cook is cleared twice, by her own searched box and by the door. Blaming the hired hand first is the oldest reflex in any house; evidence is slower and fairer."
+}

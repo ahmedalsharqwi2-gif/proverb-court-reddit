@@ -1,0 +1,99 @@
+{
+  "id": "mystery-006",
+  "title": "The Dues Box at the Noon Market",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the market and the events are invented. Only the proverb is real folklore.",
+  "setting": "The Cloth Market, a made-up covered market in an old city",
+  "intro": "Market dues went missing between the second and third bell, and the whole market points at the spice peddler from across the river, who sat by the collectors' bench at an hour no local man would choose, counting his coins into little heaps. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "qasab", "name": "Master Qasab", "role": "Head of the market", "blurb": "Keeps the dues box and its red wax seal. Reported the loss himself." },
+    { "id": "fikri", "name": "Fikri", "role": "The dues clerk", "blurb": "Writes the register and walks the box from bench to strongroom. Posted this week's collection notice." },
+    { "id": "suleiman", "name": "Suleiman", "role": "The visiting peddler", "blurb": "A spice seller from across the river, new in this market since the first bell. His ways are not the market's ways." },
+    { "id": "hasan", "name": "Hasan", "role": "The gate watchman", "blurb": "Independent witness. Watched the bench between the bells, as he has for twenty years." }
+  ],
+  "evidence": [
+    { "id": "bench", "title": "The collectors' bench", "kind": "scene", "glance": "The bench where dues are paid, a coin heap still on it.",
+      "detail": "On the bench: small coins counted out in heaps of ten, undisturbed since noon. The peddler's stall fee, laid out and waiting to be paid, not taken." },
+    { "id": "notice", "title": "The collection notice", "kind": "letter", "glance": "This week's notice on the market board.",
+      "detail": "'By order of the head of market, dues this week are collected at mid-morning, not at noon.' The head's seal on it is a clumsy copy: the crescent in the wax leans the wrong way." },
+    { "id": "register", "title": "The dues register", "kind": "diary", "glance": "The clerk's register of collections.",
+      "detail": "The noon column is rewritten: an erased total underneath, a smaller total over it in fresher ink. Merchants' marks for the noon dues still fill the lines." },
+    { "id": "satchel", "title": "The peddler's satchel", "kind": "object", "glance": "The visitor's satchel, opened with his leave.",
+      "detail": "Spice samples, a clean shirt, and a sealed letter from his town's guild introducing him and asking the market to excuse his customs: in his town, stall dues are paid at noon, in counted heaps." },
+    { "id": "pouch", "title": "The clerk's money pouch", "kind": "object", "glance": "The clerk's own pouch, heavier than a clerk's wage explains.",
+      "detail": "Full of market coin, and in the seam of the lining: crumbs of red sealing wax, the wax of the dues-box seal, as from coins scooped in a hurry." },
+    { "id": "bellboard", "title": "The bell board", "kind": "scene", "glance": "The market bell and its painted schedule.",
+      "detail": "First bell, opening. Second bell, mid-morning rest. Third bell, noon dues and midday closing. Every merchant in the market reads it; a visitor reads it twice and still misses his hour." }
+  ],
+  "questions": [
+    { "id": "qasab-order", "characterId": "qasab", "text": "Did you order the collection moved to mid-morning?",
+      "answer": "No such order left my mouth. Noon dues at the third bell, as every year. If a notice says otherwise, the seal on it is not mine." },
+    { "id": "qasab-box", "characterId": "qasab", "text": "How is the dues box handled?",
+      "answer": "Sealed with my red wax at the bench, walked to the strongroom by my clerk, opened by the two of us together. That is the custom." },
+    { "id": "qasab-visitor", "characterId": "qasab", "text": "What did you make of the visiting peddler?",
+      "answer": "A man sitting by the dues bench at the wrong hour with his coins in heaps: in this market that looks like one thing. I say what it looked like, judge; looks are not findings." },
+    { "id": "fikri-notice", "characterId": "fikri", "text": "Who ordered the collection moved to mid-morning?",
+      "answer": "The head of market ordered it. I only posted what I was given, as I always do." },
+    { "id": "fikri-take", "characterId": "fikri", "text": "How was the noon take?",
+      "answer": "Light, judge. Merchants pay late in a slow week; the register shows what little came in." },
+    { "id": "fikri-wage", "characterId": "fikri", "text": "What does a dues clerk earn here?",
+      "answer": "A clerk's wage, judge, and no more. The market pays for writing, not for thinking." },
+    { "id": "suleiman-custom", "characterId": "suleiman", "text": "Why were you at the bench at that hour?",
+      "answer": "In my town the guild collects at noon, in counted heaps, and a man waits at the bench with his fee ready. I waited to pay, judge, with my fee counted out. Your bench stood empty and your bells are not our bells." },
+    { "id": "suleiman-letter", "characterId": "suleiman", "text": "Can you show who sent you?",
+      "answer": "My guild's letter, sealed, in my satchel. It says who I am and asks the market to excuse customs that are not its own." },
+    { "id": "suleiman-bells", "characterId": "suleiman", "text": "Did you read the bell board?",
+      "answer": "Twice, judge, and still missed my hour. Where I come from the second bell is the dues bell; here it is the rest bell. A man reads your board in his own town's voice." },
+    { "id": "hasan-bench", "characterId": "hasan", "text": "What did you see at the bench between the bells?",
+      "answer": "The visitor counting his coins into little heaps and waiting, peaceful as prayer. The clerk came and went twice with the box, which is once more than other days." },
+    { "id": "hasan-box", "characterId": "hasan", "text": "When did the box leave the bench?",
+      "answer": "At mid-morning, earlier than other days, on the strength of the new notice. I thought the head had his reasons." },
+    { "id": "hasan-gate", "characterId": "hasan", "text": "Who passed the gate that morning?",
+      "answer": "Every soul in the market, judge, and none of them ran. A slow morning with a fast rumor at the end of it." }
+  ],
+  "verdicts": [
+    { "id": "v-fikri", "text": "Fikri the clerk forged the schedule and skimmed the noon dues" },
+    { "id": "v-suleiman", "text": "Suleiman the visitor took the box" },
+    { "id": "v-qasab", "text": "Master Qasab skimmed his own market" },
+    { "id": "v-merchants", "text": "The merchants held back their dues on purpose" }
+  ],
+  "reasons": [
+    { "id": "r-notice", "text": "The collection was moved on a forged order, the register's noon column was rewritten smaller, and the box's red wax sits in the clerk's own pouch; the visitor only followed his own town's custom and waited to pay." },
+    { "id": "r-oddhour", "text": "A man at the dues bench at an hour no local would choose is a man up to something." },
+    { "id": "r-head", "text": "The head keeps the seal and the strongroom; the head keeps the money too." },
+    { "id": "r-slowweek", "text": "A slow week explains a light take better than a forged notice does." }
+  ],
+  "solution": {
+    "verdictId": "v-fikri",
+    "reasonId": "r-notice",
+    "decisive": ["e:notice", "e:register", "q:qasab-order"],
+    "contradictions": [
+      { "id": "c-notice", "summary": "The clerk says the head of market ordered the collection moved, but the head denies any such order and the notice carries a clumsy copied seal.",
+        "pairs": [["q:fikri-notice", "q:qasab-order"], ["q:fikri-notice", "e:notice"]] },
+      { "id": "c-take", "summary": "The clerk says the noon take was light because merchants pay late, but the register's noon column is erased and rewritten smaller, and his own pouch holds crumbs of the box's red sealing wax.",
+        "pairs": [["q:fikri-take", "e:register"], ["q:fikri-take", "e:pouch"]] }
+    ],
+    "truth": "The clerk wrote the notice himself, copied the seal badly, and moved the collection to mid-morning so the noon column would be his to rewrite. He took the box from the bench early, skimmed the take, and let the register remember a smaller noon. Into his trap walked a visitor who pays dues at noon in counted heaps, as his town has always done, and the market mistook an honest man for a finding. The heaps of ten still wait on the bench.",
+    "missed": {
+      "e:notice": "The notice's seal is a clumsy copy. Inspect it.",
+      "e:register": "The noon column is erased and rewritten smaller. Inspect the register.",
+      "q:qasab-order": "Ask the head of market whether he ordered the change; his denial breaks the clerk's story.",
+      "q:fikri-notice": "The clerk's claim about who ordered the change is what the seal and the head's answer test. Ask him.",
+      "q:fikri-take": "His 'light take' story is what the rewritten column and the waxy pouch test. Ask him about the noon take.",
+      "e:pouch": "The clerk's pouch holds crumbs of the box's red sealing wax. Inspect it."
+    }
+  },
+  "proverb": {
+    "ar": "اللي ما يعرفك يجهلك",
+    "en": "One who has not learned you misreads your worth.",
+    "note": "Egyptian colloquial proverb: someone who does not really know you will judge you wrongly. The market misread a visitor's honest custom as guilt because it did not know him; the finding came from paper and wax, not from strangeness.",
+    "sources": [
+      "Toratheyat (Arabic heritage network), entry on the proverb: http://toratheyat.com/t-17256.html",
+      "Maqola, entry glossing the proverb ('he who has not come to know you is ignorant of your worth'): https://maqola.net/quotes/51361"
+    ]
+  },
+  "explanation": "The visitor is cleared by his own things: a guild letter explaining the noon-heaps custom, and a stall fee counted out on the bench, waiting to be paid. The clerk is convicted by his: a forged notice with a badly copied seal, a noon column erased and rewritten smaller, and his own pouch holding crumbs of the box's red wax. The head of market reported the loss and denied the order; the merchants' marks still fill the noon lines. An unfamiliar custom is not a finding."
+}

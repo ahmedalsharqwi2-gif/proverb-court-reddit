@@ -1,0 +1,99 @@
+{
+  "id": "mystery-003",
+  "title": "The Lantern Maker's Two Stories",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the street and the events are invented. Only the proverb is real folklore.",
+  "setting": "Lantern Row, a made-up canal-side street of workshops dressing for the festival of lights",
+  "intro": "The festival of lights is in three days and the Pine Inn has no lanterns. Hana the innkeeper commissioned twenty from the lantern maker of Lantern Row and paid half up front, two months ago. First he told her the night rain ruined the finished lanterns through his roof. Pressed, he changed the story: a courier lost them on the mountain road. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "hana", "name": "Hana", "role": "The innkeeper", "blurb": "Keeps the Pine Inn. Commissioned twenty festival lanterns and paid half up front." },
+    { "id": "kamal", "name": "Kamal", "role": "The lantern maker", "blurb": "One workshop on Lantern Row. Three months behind on his rice bill." },
+    { "id": "tariq", "name": "Tariq", "role": "The courier", "blurb": "Carries every parcel on the Row and logs each one. His log is his honor." },
+    { "id": "sulayman", "name": "Sulayman", "role": "The tile-mender", "blurb": "Repaired the roofs of Lantern Row before the rains. Walks his work after every storm." }
+  ],
+  "evidence": [
+    { "id": "commission", "title": "The commission chit", "kind": "letter", "glance": "A brush-written order chit with a pine-crest seal.",
+      "detail": "Twenty festival lanterns with the pine crest. Half the price paid two months ago, the balance on delivery, due before the festival. The maker's mark is on it." },
+    { "id": "roof", "title": "The workshop roof", "kind": "scene", "glance": "The workshop roof, old tiles with newer ones set in.",
+      "detail": "Rows of new dark tiles a month old, tight after the storm. No leak, and no water-stain on the drying racks beneath. Rain has not entered this workshop all season." },
+    { "id": "log", "title": "The courier's log", "kind": "diary", "glance": "The courier's tall log book, ruled in neat columns.",
+      "detail": "The week in question lists six parcels on the whole street, none from the lantern workshop. The workshop's only entry all season is a month old: lamp-oil tins for the capital road. A lost parcel would itself be a line, with compensation paid; there is no such line." },
+    { "id": "knot", "title": "The lanterns at the Willow Inn", "kind": "object", "glance": "Twenty new lanterns glowing under the eaves across the canal.",
+      "detail": "Every bamboo frame is tied with the same double-loop cord knot the lantern maker of the Row ties, a knot no other maker on the street uses." },
+    { "id": "ash", "title": "The brazier scrap", "kind": "letter", "glance": "Paper ash in the workshop brazier.",
+      "detail": "Half-burned in the brazier: a scrap of the maker's day-book in his own hand, reading '...received in full, twenty lanterns, the Willow Inn'. The rest is ash." },
+    { "id": "purse", "title": "The rice receipt", "kind": "receipt", "glance": "A rice merchant's stamped receipt on the workbench.",
+      "detail": "The lantern maker paid fifteen ryo off his rice bill two months ago, in the same week the innkeeper's fifteen-ryo advance came in. The advance never became bamboo and paper." }
+  ],
+  "questions": [
+    { "id": "hana-commission", "characterId": "hana", "text": "Show me the commission.",
+      "answer": "Here is the chit: twenty lanterns, pine crest, half paid two months ago, due before the festival. His mark is on it." },
+    { "id": "hana-stories", "characterId": "hana", "text": "Tell me exactly how his account changed.",
+      "answer": "The first excuse was rain through the roof. When I offered to bring a tile-mender to look, he laughed and said no, the lanterns had already gone with the courier and were lost on the mountain road. Two stories in one sitting, judge." },
+    { "id": "hana-rival", "characterId": "hana", "text": "Who else would want twenty festival lanterns this week?",
+      "answer": "Any inn without them. The Willow Inn across the canal hung new lanterns yesterday, fine ones, though I will not accuse a neighbor of what I cannot show." },
+    { "id": "kamal-rain", "characterId": "kamal", "text": "The rain story. When exactly did it happen?",
+      "answer": "The storm twelve nights ago. The roof let the rain straight onto the drying racks. Ruined, all twenty; I threw the paper out myself." },
+    { "id": "kamal-courier", "characterId": "kamal", "text": "And the courier story. When did the parcel leave?",
+      "answer": "With the courier, the week before last, twenty lanterns wrapped in straw. The mountain road in the rain; anything can happen on the mountain road." },
+    { "id": "kamal-advance", "characterId": "kamal", "text": "Where is the innkeeper's advance now?",
+      "answer": "Spent on bamboo and paper, as advances are. A craftsman puts the money into the work." },
+    { "id": "tariq-log", "characterId": "tariq", "text": "Show me the log for the week in question.",
+      "answer": "Here, judge: six parcels on the whole street that week, none from the lantern workshop. My hand does not forget a parcel." },
+    { "id": "tariq-road", "characterId": "tariq", "text": "Could a parcel be lost on the mountain road in rain?",
+      "answer": "Carts slip, once in a season. But a lost parcel is written in the log too, with the compensation paid. There is no such line." },
+    { "id": "tariq-willow", "characterId": "tariq", "text": "Any deliveries to the Willow Inn lately?",
+      "answer": "Not mine to carry. What hangs at the Willow Inn I saw like everyone else: new lanterns, two days ago." },
+    { "id": "sulayman-repair", "characterId": "sulayman", "text": "When did you repair the workshop roof?",
+      "answer": "A month ago, before the rains: new tiles, new underlay. Charged a fair price and still waiting on half of it, if the court collects what is owed." },
+    { "id": "sulayman-storm", "characterId": "sulayman", "text": "Could the storm twelve nights ago have opened it again?",
+      "answer": "That storm took tiles off the temple barn, not off my work. Look at the roof, judge, and count the new tiles in the old." },
+    { "id": "sulayman-brazier", "characterId": "sulayman", "text": "Anything odd at the workshop when you last passed?",
+      "answer": "His brazier burned two evenings running, and no lantern maker fires a brazier in the warm nights we have had. Paper ash on the wind, if the court cares." }
+  ],
+  "verdicts": [
+    { "id": "v-kamal", "text": "Kamal sold Hana's lanterns to the Willow Inn" },
+    { "id": "v-weather", "text": "The storm genuinely ruined the lanterns" },
+    { "id": "v-tariq", "text": "Tariq the courier lost or took the parcel" },
+    { "id": "v-willow", "text": "The Willow Inn took the lanterns without paying" }
+  ],
+  "reasons": [
+    { "id": "r-stories", "text": "Both of his accounts fail against documents: a sound roof and a log with no parcel; his own knot and his own day-book put the lanterns at the Willow Inn, paid in full." },
+    { "id": "r-courier", "text": "Parcels vanish on mountain roads all the time; the courier is the weak link." },
+    { "id": "r-storm", "text": "The storm was real and severe; water damage is the simplest account." },
+    { "id": "r-profit", "text": "The Willow Inn needed lanterns and ended up with them; follow who profits." }
+  ],
+  "solution": {
+    "verdictId": "v-kamal",
+    "reasonId": "r-stories",
+    "decisive": ["e:roof", "e:log", "e:ash"],
+    "contradictions": [
+      { "id": "c-roof", "summary": "The maker says the storm came through his roof and ruined the lanterns, but the roof was rebuilt a month before the rains and is watertight, with no water-stain on the racks.",
+        "pairs": [["q:kamal-rain", "e:roof"], ["q:hana-stories", "e:roof"]] },
+      { "id": "c-log", "summary": "He says twenty lanterns left with the courier and were lost on the road, but the courier's log shows no parcel from the workshop that week, or any week this season.",
+        "pairs": [["q:kamal-courier", "e:log"]] }
+    ],
+    "truth": "The advance went to the rice merchant the week it arrived, and when delivery came due there was nothing left to finish honest work with. So the maker sold the twenty pine-crest lanterns across the canal, took the Willow Inn's coin, and reached for a story. The rain story died on a sound roof; the courier story died in a tidy log; and the truth was already hanging in plain sight across the canal, tied with his own double-loop knot. The Willow Inn paid in full, by his own day-book; the broken word was his.",
+    "missed": {
+      "e:roof": "The roof was rebuilt a month before the rains and shows no leak. It ends the rain story.",
+      "e:log": "The courier's log has no parcel from the workshop that week, or any week. It ends the courier story.",
+      "e:ash": "The brazier scrap records the sale in the maker's own hand: 'received in full, twenty lanterns, the Willow Inn'.",
+      "q:kamal-rain": "Ask him about the rain and set his dates against the roof.",
+      "q:hana-stories": "The innkeeper heard both stories in one sitting; her account also tests the roof.",
+      "q:kamal-courier": "His courier story gives you dates to test against the log. Ask him when the parcel left."
+    }
+  },
+  "proverb": {
+    "ar": "وعد الحر دين عليه",
+    "en": "An honorable man's word is a debt upon him.",
+    "note": "A traditional Arabic saying, widely used as a proverb about keeping one's word: a person of honor treats what he undertook as something owed. It also circulates in religious literature; its everyday use is the proverbial one.",
+    "sources": [
+      "Youm7 (Egyptian press), column titled with the saying: https://www.youm7.com/story/2012/1/11/%D9%86%D8%B1%D9%85%D9%8A%D9%86-%D9%83%D8%AD%D9%8A%D9%84%D8%A9-%D8%AA%D9%83%D8%AA%D8%A8-%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1-%D8%AF%D9%8A%D9%86-%D8%B9%D9%84%D9%8A%D9%87/575090",
+      "Al-Bilad (Saudi press) archive, article titled with the saying: https://archive.albiladdaily.com/articles/%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%ad%d8%b1-%d8%af%d9%8a%d9%86-%d8%b9%d9%84%d9%8a%d9%87/"
+    ]
+  },
+  "explanation": "Each of the maker's two accounts collapses against a document: the roof is sound, and the courier's log holds no parcel. The sale is documented twice more, by the signature knot across the canal and by the half-burned day-book scrap. The advance spent on the rice bill explains the pressure, but pressure is not proof; the proof is that every story he told fails, and the lanterns hang where his own hand says he was paid for them."
+}

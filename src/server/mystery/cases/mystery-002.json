@@ -1,0 +1,100 @@
+{
+  "id": "mystery-002",
+  "title": "The Missing Savings Pool",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the courtyard and the events are invented. Only the proverb is real folklore.",
+  "setting": "Saffron Alley, a made-up shared courtyard with a bakehouse in an old city",
+  "intro": "For six months the families of Saffron Alley have paid into a savings pool, kept by Umm Karim the baker in a box hidden in her bakehouse. This was payout week, and the box stands empty in the woodpile. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "ummkarim", "name": "Umm Karim", "role": "The baker", "blurb": "Keeper of the pool money. Bakes before sunrise, sells at the front all morning." },
+    { "id": "fathy", "name": "Fathy", "role": "The delivery boy", "blurb": "Carries sacks and bread baskets for the bakehouse. Sleeps on a mat behind the oven." },
+    { "id": "nabaweya", "name": "Nabaweya", "role": "A neighbor", "blurb": "Helps stack flour on delivery day. Borrowed from the pool last month and left a note in the box." },
+    { "id": "saneya", "name": "Aunt Saneya", "role": "The washerwoman", "blurb": "Independent witness. At the courtyard tap before sunrise, sees everything." }
+  ],
+  "evidence": [
+    { "id": "hiding", "title": "The hiding place", "kind": "scene", "glance": "Flour sacks in the bakehouse corner, one pulled slightly forward.",
+      "detail": "The box lived behind the third sack, invisible from the door. Only three people in the world knew the spot: the baker, the neighbor who stacks, and the boy who carries the sacks." },
+    { "id": "print", "title": "The spilled flour", "kind": "scene", "glance": "A burst handful of flour on the clay floor by the sacks.",
+      "detail": "Pressed in the spill, one clear sandal print: broad toe, and a crescent-shaped patch on the right heel." },
+    { "id": "tally", "title": "The tally chit", "kind": "diary", "glance": "A creased chit the baker keeps in her apron.",
+      "detail": "Forty-seven coins, and a line in the baker's own hand: the box also held one folded paper, a borrower's note. The whole alley knew the coin total. The paper was a secret of two." },
+    { "id": "box", "title": "The empty box", "kind": "object", "glance": "The pool box, found among the firewood.",
+      "detail": "Empty, and wiped clean inside and out, set behind the oven near the delivery boy's sleeping mat. Whoever hid it took time to tidy it." },
+    { "id": "sandal", "title": "Sandals by the tap", "kind": "object", "glance": "A pair of worn sandals drying on the tap stone.",
+      "detail": "The right heel carries a crescent-shaped leather patch, and pale dust clings in the seams. The courtyard knows its own: this is the pair that dries by the delivery boy's mat." },
+    { "id": "drainpaper", "title": "The paper in the drain", "kind": "letter", "glance": "A damp paper the children fished from the lane drain.",
+      "detail": "The neighbor's note for the twenty she borrowed, unfolded and smoothed flat as if read in a hurry, then dropped. The twenty it records was never cancelled." }
+  ],
+  "questions": [
+    { "id": "karim-hiding", "characterId": "ummkarim", "text": "Who knew where the box was hidden?",
+      "answer": "Behind the third flour sack. Myself, the neighbor who stacks with me, and the boy who carries the sacks in. Nobody else in the world." },
+    { "id": "karim-contents", "characterId": "ummkarim", "text": "What was in the box, exactly?",
+      "answer": "Forty-seven coins, and one folded paper: a note for the twenty that was borrowed last month. The alley knew the total; the folded paper nobody knew of but two." },
+    { "id": "karim-morning", "characterId": "ummkarim", "text": "Walk me through your morning.",
+      "answer": "Baking before sunrise, two coins into the box at dawn, then selling at the front. The washerwoman was at the tap; the baskets went out; the new flour came mid-morning." },
+    { "id": "fathy-sacks", "characterId": "fathy", "text": "Did you go near the flour sacks that morning?",
+      "answer": "Never. Out with the baskets before sunrise, deliveries until mid-morning. The sacks I only touch on stacking day." },
+    { "id": "fathy-paper", "characterId": "fathy", "text": "What do you know about the box's contents?",
+      "answer": "Coins for the payout, everyone knows that. And I tell you plainly: I never unfolded anything. Why does everyone keep asking me about papers?" },
+    { "id": "fathy-rounds", "characterId": "fathy", "text": "Which houses did you deliver to?",
+      "answer": "The barber, the two widows by the gate, the schoolmaster. They took their bread, all of them. Ask them." },
+    { "id": "nabaweya-note", "characterId": "nabaweya", "text": "Tell me about the note in the box.",
+      "answer": "Twenty coins for my son's medicine, my mark on it, folded twice. The baker and I knew of it, nobody else. I say it in front of the whole courtyard; I am not ashamed of borrowing for medicine." },
+    { "id": "nabaweya-timing", "characterId": "nabaweya", "text": "When did you arrive that morning?",
+      "answer": "Mid-morning, with the new flour. The box was already found by then; half the alley stood in the courtyard." },
+    { "id": "nabaweya-son", "characterId": "nabaweya", "text": "How is your son?",
+      "answer": "Better, praise be. The medicine did its work." },
+    { "id": "saneya-washing", "characterId": "saneya", "text": "What did you see at the tap that morning?",
+      "answer": "At dawn, the usual: the oven glowing, the baskets going out. The strange thing came later, after the bread rounds: someone at my tap scrubbing his arms to the elbows, and the water went white. I was wringing sheets, judge; I did not raise my eyes to see whose." },
+    { "id": "saneya-others", "characterId": "saneya", "text": "Did any stranger cross the courtyard at dawn?",
+      "answer": "None. The gate was never empty that morning, and a strange face in this alley is a dropped coin: everybody looks." },
+    { "id": "saneya-woodpile", "characterId": "saneya", "text": "Did you see anyone near the woodpile?",
+      "answer": "I saw the box found there, after. Who crouched by it earlier, the woodpile keeps to itself." }
+  ],
+  "verdicts": [
+    { "id": "v-fathy", "text": "Fathy, the delivery boy, took the pool money" },
+    { "id": "v-nabaweya", "text": "Nabaweya took the coins to erase her twenty-coin debt" },
+    { "id": "v-stranger", "text": "A stranger slipped in from the lane" },
+    { "id": "v-ummkarim", "text": "Umm Karim hid the pool from her own alley" }
+  ],
+  "reasons": [
+    { "id": "r-paper", "text": "Only three people knew the hiding place, the flour kept his sandal print, and he protested about a paper nobody had mentioned." },
+    { "id": "r-debt", "text": "A borrower's note was in the box; taking coins and note together would cancel the debt." },
+    { "id": "r-gate", "text": "The paper in the lane drain means someone carried the box out through the gate." },
+    { "id": "r-keeper", "text": "The keeper is always the first suspect; she staged it to keep the payout." }
+  ],
+  "solution": {
+    "verdictId": "v-fathy",
+    "reasonId": "r-paper",
+    "decisive": ["e:print", "q:fathy-paper", "q:saneya-washing"],
+    "contradictions": [
+      { "id": "c-print", "summary": "The delivery boy says he never went near the sacks that morning, but the spilled flour holds a crescent-patched sandal print, and the patched sandals drying by the tap are his.",
+        "pairs": [["q:fathy-sacks", "e:print"], ["q:fathy-sacks", "e:sandal"]] },
+      { "id": "c-paper", "summary": "He insists, unasked, that he never unfolded any paper. But the folded note was a secret of two, it was found opened and read in the drain, and he already knew a paper existed.",
+        "pairs": [["q:fathy-paper", "e:tally"], ["q:fathy-paper", "e:drainpaper"]] }
+    ],
+    "truth": "The payout was heavy and the baskets were light. The delivery boy took the box from behind the sacks, stepped in the spilled flour, counted the coins behind the oven, read a folded note that meant nothing to him and dropped it in the drain, then hid the wiped box by his own sleeping mat. The neighbor gains nothing: her note survives and her debt still stands. No stranger crossed a crowded gate looking for a hiding place only three people knew. The baker added two coins at dawn and reported the loss herself.",
+    "missed": {
+      "e:print": "The spilled flour by the sacks holds the print of a crescent-patched sandal. Inspect it.",
+      "q:fathy-paper": "Ask the delivery boy about the contents: he protests about a paper that nobody mentioned.",
+      "q:saneya-washing": "The washerwoman saw someone scrub white off his arms at the tap after the bread rounds. Ask her what the tap saw.",
+      "q:fathy-sacks": "His claim that he never went near the sacks is what the flour print tests. Ask him about the sacks.",
+      "e:sandal": "The patched sandals by the tap belong by the delivery boy's mat. They are the other half of the flour print.",
+      "e:tally": "The tally shows the folded paper was a secret of two. That secrecy is what makes his protest decisive.",
+      "e:drainpaper": "The note was found opened and read in the drain: the box-opener's work."
+    }
+  },
+  "proverb": {
+    "ar": "اللي على راسه بطحة يحسس عليها",
+    "en": "Whoever has a scab on his scalp keeps feeling it.",
+    "note": "Egyptian colloquial proverb: the one who did wrong thinks every remark is about him and gives himself away. The folk story told with it: a village headman, asked about a stolen chicken, announced that the culprit had a feather on his crown, and the man gave himself away by reaching up. The case turns on a protest about a paper nobody mentioned.",
+    "sources": [
+      "Egyptian Arabic Wikipedia, article on the proverb (meaning and folk story): https://arz.wikipedia.org/wiki/اللى_على_راسه_بطحه_يحسس_عليها",
+      "Masrawy (Egyptian press) on the 'feather on his crown' variant and its story: https://www.masrawy.com/howa_w_hya/relationship/details/2022/6/7/2238476/-%D8%B9%D9%84%D9%89-%D8%B1%D8%A7%D8%B3%D9%87-%D8%B1%D9%8A%D8%B4%D8%A9-%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D9%88%D8%B1%D8%A7%D8%A1-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%85%D8%AB%D9%84-"
+    ]
+  },
+  "explanation": "Two threads convict him. The physical: a crescent-patched print in the spilled flour, and the patched sandals drying by his mat, after the washerwoman saw someone scrubbing white off his arms. The verbal: he denied unfolding a paper whose very existence was a secret of two. The neighbor's debt survives intact, which no debt-eraser would allow; no stranger knew the hiding place; the keeper reported the loss herself."
+}

@@ -1,6 +1,7 @@
 /** Court of Mysteries: investigation client. Talks only to /api/mystery/*; holds no answer keys. */
+import { play, setMuted, isMuted, setAmbient, ambientOn, unlock } from './audio';
 import type {
-  AskApi, MysteryApi, MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, VerdictApi,
+  AskApi, HubApi, MysteryApi, MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, VerdictApi,
 } from '../shared/mystery-types';
 
 type H = {
@@ -29,7 +30,7 @@ async function post<T>(path: string, body: unknown): Promise<T> {
   return (await r.json()) as T;
 }
 
-export async function openMystery(h: H, id = 'mystery-001'): Promise<void> {
+export async function openMystery(h: H, id: string, onBack: () => void): Promise<void> {
   const { el, ico, judge, root } = h;
   const res = (await (await fetch(`/api/mystery/${id}`)).json()) as MysteryApi;
   if (res.status !== 'ok') { root.replaceChildren(el('p', 'muted center', res.message)); return; }
@@ -45,11 +46,12 @@ export async function openMystery(h: H, id = 'mystery-001'): Promise<void> {
   let phase: 'intro' | 'board' | 'verdict' | 'result' = reveal ? 'result' : (sess.notebook.length ? 'board' : 'intro');
   let note = '';
 
+  const soundBtn = (): HTMLElement => soundButton(h);
   const head = (title: string): HTMLElement => {
     const b = el('header', 'topbar');
-    const back = el('button', 'back-btn', 'Back'); back.type = 'button'; back.addEventListener('click', h.onExit);
+    const back = el('button', 'back-btn', 'Back'); back.type = 'button'; back.addEventListener('click', onBack);
     const t = el('div', 'logo'); t.innerHTML = `<span class="logo-gavel">${ico('scales', 22)}</span><span>${title}</span>`;
-    b.append(t, back); return b;
+    b.append(t, soundBtn(), back); return b;
   };
 
   const avatar = (cid: string, size = 56): HTMLElement => {
@@ -76,7 +78,7 @@ export async function openMystery(h: H, id = 'mystery-001'): Promise<void> {
     const who = el('div', 'cast');
     m.characters.forEach((c) => { const r = el('div', 'cast-row'); r.append(avatar(c.id, 44)); const d = el('div'); d.append(el('strong', null, `${c.name}, ${c.role.toLowerCase()}`), el('small', null, c.blurb)); r.append(d); who.append(r); });
     root.append(who);
-    const go = el('button', 'cta', 'Open the case file'); go.addEventListener('click', () => { phase = 'board'; render(); }); root.append(go);
+    const go = el('button', 'cta', 'Open the case file'); go.addEventListener('click', () => { play('doors'); phase = 'board'; render(); }); root.append(go);
   }
 
   function nav(): HTMLElement {
@@ -118,7 +120,7 @@ export async function openMystery(h: H, id = 'mystery-001'): Promise<void> {
       b.addEventListener('click', async () => {
         b.disabled = true;
         const r = await post<AskApi>(`/api/mystery/${m.id}/ask`, { id: q.id });
-        if (r.status === 'ok') { sess = r.session; } else { note = r.message; }
+        if (r.status === 'ok') { sess = r.session; play('paper'); } else { note = r.message; }
         render();
       });
       box.append(b);
@@ -136,7 +138,7 @@ export async function openMystery(h: H, id = 'mystery-001'): Promise<void> {
       b.addEventListener('click', async () => {
         let entry = got;
         if (!entry) { const r = await post<AskApi>(`/api/mystery/${m.id}/inspect`, { id: e.id }); if (r.status === 'ok') { sess = r.session; entry = r.entry; } }
-        if (entry) zoom(e.kind, e.title, entry);
+        if (entry) { play('flip'); zoom(e.kind, e.title, entry); }
       });
       g.append(b);
     });
@@ -210,7 +212,7 @@ export async function openMystery(h: H, id = 'mystery-001'): Promise<void> {
     go.addEventListener('click', async () => {
       go.disabled = true;
       const r = await post<VerdictApi>(`/api/mystery/${m.id}/verdict`, { verdictId, reasonId, support: [...support], contradictions: clashes });
-      if (r.status === 'ok') { sess = r.session; reveal = r.reveal; phase = 'result'; } else note = r.message;
+      if (r.status === 'ok') { sess = r.session; reveal = r.reveal; phase = 'result'; play('gavel'); setTimeout(() => { play(r.reveal.verdictCorrect ? 'correct' : 'incorrect'); if (r.reveal.progress?.newStamp) setTimeout(() => play('stamp'), 700); if (r.reveal.progress?.newAchievements.length) setTimeout(() => play('achievement'), 1200); }, 450); } else note = r.message;
       render(); window.scrollTo({ top: 0 });
     });
     row.append(go, back); root.append(row);
@@ -223,6 +225,15 @@ export async function openMystery(h: H, id = 'mystery-001'): Promise<void> {
     hero.append(judge(rv.verdictCorrect ? 'happy' : 'sad', 96));
     const stamp = el('div', 'stamp', rv.verdictCorrect ? 'CASE SOLVED' : 'NOT QUITE'); hero.append(stamp);
     hero.append(el('div', 'big-score', `${b.total}`), el('small', null, `out of 100  |  +${b.xp} XP`)); root.append(hero);
+    if (rv.progress) {
+      const pg = el('div', 'prog'); const pr = rv.progress;
+      pg.append(el('strong', null, `${pr.rank}  |  ${pr.xp} XP`));
+      const bar = el('div', 'rankbar'); const f = el('i'); f.style.width = `${Math.min(100, (100 * pr.into) / pr.span)}%`; bar.append(f); pg.append(bar);
+      pg.append(el('small', null, pr.nextRank ? `${pr.span - pr.into} XP to ${pr.nextRank}` : 'Top rank reached'));
+      if (pr.newStamp) pg.append(el('p', 'newstamp', `New passport stamp: ${pr.newStamp.replace('mystery-', 'case ')}`));
+      pr.newAchievements.forEach((a) => pg.append(el('p', 'newstamp', `Achievement unlocked: ${a}`)));
+      pg.append(el('small', null, `Daily streak: ${pr.streak}`)); root.append(pg);
+    }
     const bd = el('section', 'mys-card'); bd.append(el('h3', null, 'Score breakdown'));
     const line = (l: string, v: number, mx: number, n?: string) => { const r = el('div', 'bd'); const top = el('div', 'bd-top'); top.append(el('span', null, l), el('b', null, `${v} / ${mx}`)); const bar = el('div', 'bd-bar'); const f = el('i'); f.style.width = `${(100 * v) / mx}%`; bar.append(f); r.append(top, bar); if (n) r.append(el('small', null, n)); bd.append(r); };
     line('Verdict', b.verdict, b.verdictMax, b.verdictNote);
@@ -233,7 +244,10 @@ export async function openMystery(h: H, id = 'mystery-001'): Promise<void> {
     rv.genuineContradictions.forEach((g) => tr.append(el('p', 'clue', g))); root.append(tr);
     if (rv.missedLeads.length) { const ml = el('section', 'mys-card'); ml.append(el('h3', null, 'Leads you missed')); rv.missedLeads.forEach((x) => ml.append(el('p', null, x))); root.append(ml); }
     const pv = el('section', 'mys-card proverb'); pv.append(el('h3', null, 'The proverb'), el('p', 'ar', rv.proverb.ar), el('p', null, `"${rv.proverb.en}"`), el('small', null, rv.proverb.note));
-    rv.proverb.sources.forEach((u) => { const a = el('a', 'src', new URL(u).hostname); a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer'; pv.append(a); }); root.append(pv);
+    rv.proverb.sources.forEach((u) => {
+      const m = /https?:\/\/\S+/.exec(u); const label = u.replace(/https?:\/\/\S+/, '').replace(/[:\s]+$/, '') || 'Source';
+      if (m) { const a = el('a', 'src', label); a.href = m[0]; a.target = '_blank'; a.rel = 'noopener noreferrer'; pv.append(a); } else pv.append(el('small', null, u));
+    }); root.append(pv);
     if (rv.community) {
       const c = rv.community; const cm = el('section', 'mys-card'); cm.append(el('h3', null, 'The community'));
       cm.append(el('p', 'muted', c.total < 5 ? `Only ${c.total} verdict${c.total === 1 ? '' : 's'} so far, too few to read as a trend. Popularity is not proof.` : 'Popular is not the same as correct.'));
@@ -241,11 +255,65 @@ export async function openMystery(h: H, id = 'mystery-001'): Promise<void> {
       if (c.top.length) { cm.append(el('h4', null, 'Top scores')); c.top.forEach((x, i) => cm.append(el('div', 'lb', `${i + 1}. u/${x.user}  ${x.score}`))); }
       root.append(cm);
     }
-    const ex = el('button', 'cta', 'Back to the courthouse'); ex.addEventListener('click', h.onExit); const w = el('div', 'foot'); w.append(ex); root.append(w);
+    const ex = el('button', 'cta', 'Back to the courthouse'); ex.addEventListener('click', onBack); const w = el('div', 'foot'); w.append(ex); root.append(w);
   }
 
   function render(): void {
     if (phase === 'intro') intro(); else if (phase === 'board') board(); else if (phase === 'verdict') verdict(); else result();
   }
   render();
+}
+
+
+function soundButton(h: H): HTMLElement {
+  const b = h.el('button', 'snd'); b.type = 'button';
+  const paint = () => { b.textContent = isMuted() ? 'Sound off' : 'Sound on'; b.setAttribute('aria-pressed', String(!isMuted())); b.setAttribute('aria-label', isMuted() ? 'Turn sound on' : 'Mute sound'); };
+  b.style.padding = '0 10px'; paint();
+  b.addEventListener('click', () => { unlock(); setMuted(!isMuted()); paint(); });
+  return b;
+}
+
+const STAMP_KIND: Record<string, string> = { 'mystery-001': 'object', 'mystery-002': 'scene', 'mystery-003': 'letter', 'mystery-004': 'diary' };
+const STAMP_HUE = ['#7a1f45', '#1f6f8b', '#8a4fb5', '#c26a1b', '#3b8c6b', '#b5403a'];
+/** Original passport stamp: double ring, case emblem, notched edge. */
+function stampSvg(id: string, name: string, earned: boolean, i: number): string {
+  const c = earned ? STAMP_HUE[i % STAMP_HUE.length]! : '#8a7a68';
+  const art = ART[STAMP_KIND[id] ?? 'object'] ?? '';
+  return `<svg viewBox="0 0 200 200" width="84" height="84" role="img" aria-label="${earned ? 'Stamp earned: ' : 'Locked stamp: '}${name}"><circle cx="100" cy="100" r="92" fill="#fff3d6" stroke="${c}" stroke-width="6" stroke-dasharray="3 7"/><circle cx="100" cy="100" r="78" fill="none" stroke="${c}" stroke-width="5"/><g transform="translate(40 36) scale(.6)" opacity="${earned ? 1 : .35}" color="${c}">${art}</g><path d="M40 160h120" stroke="${c}" stroke-width="4"/><text x="100" y="180" text-anchor="middle" font-size="15" font-weight="800" fill="${c}" font-family="Georgia,serif">${earned ? 'SOLVED' : 'LOCKED'}</text></svg>`;
+}
+
+export async function openHub(h: H): Promise<void> {
+  const { el, ico, judge, root } = h;
+  root.replaceChildren(el('p', 'muted center', 'Opening the courthouse...'));
+  const res = (await (await fetch('/api/mystery/hub')).json()) as HubApi;
+  if (res.status !== 'ok') { root.replaceChildren(el('p', 'muted center', res.message)); return; }
+  const back = () => { void openHub(h); };
+  const bar = el('header', 'topbar'); const t = el('div', 'logo'); t.innerHTML = `<span class="logo-gavel">${ico('scales', 22)}</span><span>Court of Mysteries</span>`;
+  const quick = el('button', 'back-btn', 'Quick Verdict'); quick.addEventListener('click', h.onExit);
+  bar.append(t, soundButton(h), quick);
+  const hero = el('section', 'mys-hero'); hero.append(judge(res.profile.played ? 'happy' : 'think', 100));
+  const hello = el('div', 'mys-title'); hello.append(el('small', null, res.profile.played ? `Welcome back, u/${res.username}` : 'Investigate. Deduce. Deliver justice.'), el('h1', null, res.profile.played ? 'The court is in session' : 'Welcome to the court')); hero.append(hello);
+  const rank = el('section', 'prog'); rank.append(el('strong', null, `${res.rank.name}  |  ${res.profile.xp} XP`));
+  const rb = el('div', 'rankbar'); const rf = el('i'); rf.style.width = `${Math.min(100, (100 * res.rank.into) / res.rank.span)}%`; rb.append(rf); rank.append(rb);
+  rank.append(el('small', null, res.rank.next ? `${res.rank.span - res.rank.into} XP to ${res.rank.next}` : 'Top rank reached'));
+  const chips = el('div', 'chips');
+  [`Streak ${res.profile.streak}`, `Best streak ${res.profile.bestStreak}`, `Solved ${res.profile.solved}/${res.profile.played}`, `Best score ${res.profile.bestScore}`].forEach((x) => chips.append(el('span', 'chip', x))); rank.append(chips);
+  root.replaceChildren(bar, hero, rank);
+  const td = el('section', 'mys-card today'); td.append(el('small', null, `Today's mystery  |  ${res.date} UTC`), el('h3', null, res.today.title));
+  td.append(el('p', 'muted', res.today.done ? `Verdict delivered. Score ${res.today.score}/100. One scored attempt per case.` : 'One scored attempt. Six questions. Free evidence.'));
+  const go = el('button', 'cta', res.today.done ? 'See my ruling' : 'Enter the case'); go.addEventListener('click', () => { unlock(); play('doors'); void openMystery(h, res.today.id, back); }); td.append(go); root.append(td);
+  if (res.archive.length) {
+    const ar = el('section', 'mys-card'); ar.append(el('h3', null, 'Earlier cases'));
+    res.archive.forEach((a) => { const b = el('button', 'row-btn'); b.append(el('span', null, a.title), el('b', null, a.done ? `${a.score}/100` : 'Not played')); b.addEventListener('click', () => { void openMystery(h, a.id, back); }); ar.append(b); });
+    root.append(ar);
+  }
+  const pp = el('section', 'mys-card'); pp.append(el('h3', null, 'Cultural passport'), el('p', 'muted', 'Solve a case correctly to earn its stamp.'));
+  const grid = el('div', 'stamps'); res.stamps.forEach((s, i) => { const c = el('div', 'stamp-cell' + (s.earned ? '' : ' locked')); c.innerHTML = stampSvg(s.id, s.name, s.earned, i); c.append(el('div', null, s.name)); grid.append(c); }); pp.append(grid); root.append(pp);
+  const ac = el('section', 'mys-card'); ac.append(el('h3', null, 'Achievements'));
+  res.achievements.forEach((a) => { const r = el('div', 'ach' + (a.earned ? '' : ' locked')); r.append(el('b', null, (a.earned ? 'Earned: ' : 'Locked: ') + a.name), el('small', null, a.desc)); ac.append(r); }); root.append(ac);
+  const wk = el('section', 'mys-card'); wk.append(el('h3', null, 'This week'));
+  wk.append(el('p', 'muted', res.weekly.total < 5 ? `Only ${res.weekly.total} verdict${res.weekly.total === 1 ? '' : 's'} delivered this week, so this board is tiny and not a trend.` : `${res.weekly.total} verdicts delivered this week.`));
+  res.weekly.top.forEach((x, i) => wk.append(el('div', 'lb', `${i + 1}. u/${x.user}  ${x.score} points`))); root.append(wk);
+  const snd = el('section', 'mys-card'); const amb = el('button', 'row-btn'); const paintA = () => { amb.replaceChildren(el('span', null, 'Courtroom ambience (quiet loop)'), el('b', null, ambientOn() ? 'On' : 'Off')); };
+  paintA(); amb.addEventListener('click', () => { unlock(); setAmbient(!ambientOn()); paintA(); }); snd.append(amb); root.append(snd);
 }

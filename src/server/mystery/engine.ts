@@ -18,6 +18,8 @@ export type MysteryCase = {
   };
   proverb: { ar: string; en: string; note: string; sources: string[] };
   explanation: string;
+  /** Passport stamp earned by a correct verdict. Defaults to the case id and title. */
+  stamp?: { id: string; name: string };
 };
 
 export const SCORING = { verdict: 50, unsupportedVerdict: 25, reason: 15, contradictions: 15, evidence: 20, minDecisiveForVerdict: 2 } as const;
@@ -148,15 +150,15 @@ export function deliver(c: MysteryCase, s: MysterySession, req: VerdictRequest):
     contradictionsFound: foundGroups.size, contradictionsTotal: sol.contradictions.length,
     decisiveFound, decisiveTotal: sol.decisive.length, xp: total,
   };
-  const missedLeads = [...sol.decisive, ...sol.contradictions.flatMap((k) => k.pairs.flat())]
-    .filter((r, i, a) => a.indexOf(r) === i && !known.has(r))
-    .filter((r) => {
-      // alternatives: an unasked key question is only "missed" if neither key question was asked
-      if (r === 'q:karim-key' && known.has('q:sabri-key')) return false;
-      if (r === 'q:sabri-key' && known.has('q:karim-key')) return false;
-      return true;
-    })
-    .map((r) => sol.missed[r] ?? '').filter(Boolean);
+  // Missed leads, derived from structure: decisive refs never discovered, plus for each contradiction the player
+  // could not complete, the refs of the cheapest pair they still lacked. A completed pair of any alternative counts as found.
+  const missedRefs: string[] = sol.decisive.filter((r) => !known.has(r));
+  for (const k of sol.contradictions) {
+    if (k.pairs.some((pr) => pr.every((r) => known.has(r)))) continue;
+    const cheapest = [...k.pairs].sort((x, y) => x.filter((r) => !known.has(r)).length - y.filter((r) => !known.has(r)).length)[0];
+    for (const r of cheapest ?? []) if (!known.has(r)) missedRefs.push(r);
+  }
+  const missedLeads = missedRefs.filter((r, i, a) => a.indexOf(r) === i).map((r) => sol.missed[r] ?? '').filter(Boolean);
   const reveal: MysteryReveal = {
     breakdown, verdictCorrect,
     correctVerdict: c.verdicts.find((v) => v.id === sol.verdictId)!,

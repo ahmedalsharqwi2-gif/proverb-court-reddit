@@ -78,3 +78,12 @@ test('missed leads explain what the player skipped', () => {
   assert.ok(r.ok);
   if (r.ok) assert.ok(r.reveal.missedLeads.length >= 3);
 });
+
+test('missed leads derive from pair structure: any completed alternative counts as found', () => {
+  const viaKarim = deliver(C, play(['karim-home', 'umm-dawn', 'karim-key'], ['receipt']), { verdictId: 'karim', reasonId: 'r-contradicted', support: [], contradictions: [] });
+  const viaSabri = deliver(C, play(['karim-home', 'umm-dawn', 'sabri-key'], ['receipt']), { verdictId: 'karim', reasonId: 'r-contradicted', support: [], contradictions: [] });
+  assert.ok(viaKarim.ok && viaSabri.ok);
+  if (viaKarim.ok && viaSabri.ok) { assert.deepEqual(viaKarim.reveal.missedLeads, []); assert.deepEqual(viaSabri.reveal.missedLeads, []); }
+  const none = deliver(C, play(['karim-home', 'umm-dawn']), { verdictId: 'karim', reasonId: 'r-contradicted', support: [], contradictions: [] });
+  assert.ok(none.ok); if (none.ok) assert.ok(none.reveal.missedLeads.length >= 1);
+});

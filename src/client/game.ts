@@ -1,5 +1,5 @@
 import './styles.css';
-import { openMystery } from './mystery';
+import { openHub } from './mystery';
 import { CASES } from '../shared/content';
 import { caseForDay, utcMidnight, DAY_MS } from '../shared/rotation';
 import type {
@@ -205,7 +205,7 @@ function judge(mood: Mood, size = 120): HTMLElement {
     <circle cx="76" cy="92" r="21" fill="#fff"/><circle cx="124" cy="92" r="21" fill="#fff"/>
     <circle cx="76" cy="92" r="23" fill="none" stroke="#f2b431" stroke-width="4"/><circle cx="124" cy="92" r="23" fill="none" stroke="#f2b431" stroke-width="4"/>
     <path d="M99 92 h2" stroke="#f2b431" stroke-width="4"/>
-    ${eyes}${brows}${tear}
+    <g class="eyes">${eyes}</g>${brows}${tear}
     <path d="M90 112 l10 18 l10 -18z" fill="#f2b431" stroke="#c98a12" stroke-width="2" stroke-linejoin="round"/>
     <g class="mini-gavel"><rect x="150" y="150" width="34" height="16" rx="4" fill="#4a2c1a" transform="rotate(-35 167 158)"/><rect x="158" y="160" width="7" height="40" rx="3" fill="#7a4a24" transform="rotate(-35 167 158)"/></g>
   </svg>`;
@@ -595,7 +595,7 @@ function renderReveal(rv: Extract<RevealResponse, { status: 'ok' }>): void {
 function launchMystery(): void {
   st.mystery = true;
   root.innerHTML = '';
-  void openMystery({ el, ico, judge, root, onExit: () => { st.mystery = false; render(); } });
+  void openHub({ el, ico, judge, root, onExit: () => { st.mystery = false; render(); } });
 }
 
 function render(): void {

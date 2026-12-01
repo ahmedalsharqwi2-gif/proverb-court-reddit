@@ -1,0 +1,250 @@
+{
+  "id": "mystery-004",
+  "title": "The Sixteen Chests of First-Flush Tea",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the canal and the events are invented. Only the proverb is real folklore.",
+  "setting": "Lock Gate Landing, a made-up canal toll station outside an old trading city",
+  "intro": "A canal dispute, judge. Sixteen chests of first-flush tea went down the canal from the merchant's warehouse to the buyer's scale. Every chest weighs full, and every chest is five jin short of tea. The merchant blames the porters and the damp; the buyer wants her tea or her coin. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    {
+      "id": "mansur",
+      "name": "Mansur",
+      "role": "The tea merchant",
+      "blurb": "Shipped the sixteen chests from his warehouse, sealed with his own wax."
+    },
+    {
+      "id": "latifa",
+      "name": "Latifa",
+      "role": "The buyer",
+      "blurb": "Paid in full on delivery. Found the tea short in every chest and brought the complaint."
+    },
+    {
+      "id": "amin",
+      "name": "Amin",
+      "role": "The toll clerk",
+      "blurb": "Keeps the toll book at Lock Gate Landing. Weighs every cargo that passes his gate."
+    },
+    {
+      "id": "badran",
+      "name": "Badran",
+      "role": "The porter chief",
+      "blurb": "His crew carried the chests and slept beside them at the rest-house."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "toll",
+      "title": "The toll book",
+      "kind": "diary",
+      "glance": "The toll clerk's cargo book, ruled and stamped.",
+      "detail": "Departure entry: sixteen chests, eight hundred jin, the morning they left. The arrival tally at the buyer's scale: the same sixteen chests, the same eight hundred jin. Nothing grew lighter on the road."
+    },
+    {
+      "id": "scales",
+      "title": "The delivery weighing",
+      "kind": "scene",
+      "glance": "The buyer's courtyard, chests open beside a beam scale.",
+      "detail": "Each chest hits the beam at its full marked weight, yet the tea inside falls short by about five jin. Something heavy rides in these chests where tea should be."
+    },
+    {
+      "id": "falsebottom",
+      "title": "One opened chest",
+      "kind": "object",
+      "glance": "A chest with its lining lifted for the court.",
+      "detail": "Under the tea, a second bottom panel: fresh saw kerfs on the wood, and beneath the panel a bed of river stones in straw, gray clay still on them."
+    },
+    {
+      "id": "bill",
+      "title": "The carpenter's bill",
+      "kind": "receipt",
+      "glance": "A bill on the merchant's desk, stamped paid.",
+      "detail": "From the carpenter to the merchant: 'sixteen reinforced chest bottoms, as ordered', dated and paid the week before shipping."
+    },
+    {
+      "id": "stones",
+      "title": "The warehouse yard",
+      "kind": "scene",
+      "glance": "A yard behind the merchant's warehouse, straw in the corners.",
+      "detail": "A heap of smooth river stones and loose straw by the back wall, with gray clay on them: the same clay, the same straw and the same stones as the chest lining."
+    },
+    {
+      "id": "manifest",
+      "title": "The shipping manifest",
+      "kind": "letter",
+      "glance": "The cargo manifest that traveled with the chests.",
+      "detail": "In the merchant's own hand: 'first-flush tea, full weight, sixteen chests'. A fine sheet of writing over a bed of stones."
+    }
+  ],
+  "questions": [
+    {
+      "id": "mansur-porters",
+      "characterId": "mansur",
+      "text": "Where do you say the tea went?",
+      "answer": "It left my warehouse full weight, judge. Porters pilfer on the road; it is the oldest trick on the canal. Ask the porter chief where his men slept."
+    },
+    {
+      "id": "mansur-damp",
+      "characterId": "mansur",
+      "text": "Could the loss be natural?",
+      "answer": "Tea shrinks with damp, every trader knows it. A wet season takes its share, and the buyer knows this as well as I do."
+    },
+    {
+      "id": "mansur-chests",
+      "characterId": "mansur",
+      "text": "Tell me about your chests.",
+      "answer": "The standard tea chest, same as every merchant's on the canal. I have shipped them for years and no court has ever looked inside one."
+    },
+    {
+      "id": "latifa-complaint",
+      "characterId": "latifa",
+      "text": "State your complaint.",
+      "answer": "Sixteen chests, full weight on my scale, and five jin of tea missing from each. What weighs like tea and is not tea? That is what the court must answer."
+    },
+    {
+      "id": "latifa-seals",
+      "characterId": "latifa",
+      "text": "In what state did the chests reach you?",
+      "answer": "Sealed with the merchant's own wax, every one, and unbroken when they reached me. I checked each seal myself before my men cut them, for the court's sake and mine."
+    },
+    {
+      "id": "latifa-payment",
+      "characterId": "latifa",
+      "text": "Have you paid for the shipment?",
+      "answer": "In full, on delivery, as agreed. I do not haggle after a bargain is sealed."
+    },
+    {
+      "id": "amin-toll",
+      "characterId": "amin",
+      "text": "What does the toll book say?",
+      "answer": "Sixteen chests, eight hundred jin, the morning they left my gate. The book does not forget, judge; weight is toll, and toll is written."
+    },
+    {
+      "id": "amin-road",
+      "characterId": "amin",
+      "text": "What lies between the gate and the city?",
+      "answer": "One night's journey, two rest-houses, and no report of trouble on that reach this season."
+    },
+    {
+      "id": "amin-rules",
+      "characterId": "amin",
+      "text": "Do you inspect cargoes?",
+      "answer": "Weight is toll; tea is the merchant's affair. My stamp is on the weight, not on what makes it."
+    },
+    {
+      "id": "badran-handling",
+      "characterId": "badran",
+      "text": "How did your crew handle the chests?",
+      "answer": "Sixteen sealed chests. Sealed when we took them, sealed when we gave them, and my men slept beside them at the rest-house. I vouch for my crew with my name."
+    },
+    {
+      "id": "badran-signs",
+      "characterId": "badran",
+      "text": "How would a pilfered chest look?",
+      "answer": "A broken seal or a sprung nail, judge; there is no third way into a nailed chest. Show me one broken seal and I will answer for it."
+    },
+    {
+      "id": "badran-crew",
+      "characterId": "badran",
+      "text": "Who are your men?",
+      "answer": "Eight men, all with me three seasons, all from my own quarter. I know their mothers."
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "v-mansur",
+      "text": "Mansur shipped false-bottomed chests: stones where tea should be"
+    },
+    {
+      "id": "v-porters",
+      "text": "The porters pilfered the tea on the road"
+    },
+    {
+      "id": "v-damp",
+      "text": "The tea shrank with damp; no wrong was done"
+    },
+    {
+      "id": "v-latifa",
+      "text": "Latifa tampered after delivery to force a discount"
+    }
+  ],
+  "reasons": [
+    {
+      "id": "r-weights",
+      "text": "The chests weighed the same at both ends and the seals were unbroken, so nothing left them on the road; the missing tea was never in them, and the false bottoms and the carpenter's bill show where the weight went."
+    },
+    {
+      "id": "r-porters",
+      "text": "Porters pilfer; the road is the obvious place for tea to vanish."
+    },
+    {
+      "id": "r-damp",
+      "text": "A wet season shrinks tea; trade has natural losses and this is one."
+    },
+    {
+      "id": "r-buyer",
+      "text": "The buyer gains by claiming short weight and forcing money back."
+    }
+  ],
+  "solution": {
+    "verdictId": "v-mansur",
+    "reasonId": "r-weights",
+    "decisive": [
+      "e:falsebottom",
+      "e:bill",
+      "q:amin-toll"
+    ],
+    "contradictions": [
+      {
+        "id": "c-pilfer",
+        "summary": "The merchant says porters pilfered the tea on the road, but the toll book shows the chests weighed the same at both ends, and the seals reached the buyer unbroken.",
+        "pairs": [
+          [
+            "q:mansur-porters",
+            "e:toll"
+          ],
+          [
+            "q:mansur-porters",
+            "q:badran-handling"
+          ]
+        ]
+      },
+      {
+        "id": "c-standard",
+        "summary": "He says his chests are the standard tea chest, yet his desk holds a paid bill for sixteen reinforced bottoms, and an opened chest shows a fresh false bottom over river stones.",
+        "pairs": [
+          [
+            "q:mansur-chests",
+            "e:bill"
+          ],
+          [
+            "q:mansur-chests",
+            "e:falsebottom"
+          ]
+        ]
+      }
+    ],
+    "truth": "The tea never left the warehouse: the chests went out heavy with river stones bedded in straw under fresh false bottoms, sealed with the merchant's own wax and written over with a fine manifest. The road took nothing, as the toll book proves; the damp took nothing, as the full weight proves; the buyer cut open seals she had checked and paid in full. The stones, the straw and the gray clay wait in his own yard, and the carpenter has already been paid for sixteen reinforced bottoms.",
+    "missed": {
+      "e:falsebottom": "One opened chest shows a fresh second bottom over river stones. Inspect it.",
+      "e:bill": "The carpenter's bill for sixteen reinforced bottoms was paid the week before shipping. It answers the 'standard chests' claim.",
+      "q:amin-toll": "Ask the toll clerk: the chests weighed the same at both ends, so nothing was taken on the road.",
+      "q:mansur-porters": "His pilferage claim gives you the theory the toll book and the seals destroy. Ask him where the tea went.",
+      "q:badran-handling": "The porter chief vouches for sealed chests end to end; his account stands in for the toll book.",
+      "e:toll": "The toll book records the same weight at departure and arrival: nothing grew lighter on the road.",
+      "q:mansur-chests": "His 'standard chests' claim is what the carpenter's bill and the false bottom test. Ask him about the chests."
+    }
+  },
+  "proverb": {
+    "ar": "الطمع يقل ما جمع",
+    "en": "Greed lessens what was gathered.",
+    "note": "Egyptian colloquial proverb: the one who reaches for more than his share ends up losing what he had. The merchant had a full-price bargain in hand; reaching past it cost him the tea, the price and his name on the canal.",
+    "sources": [
+      "3ammiya (Egyptian Arabic dictionary), entry for the proverb with meaning: https://3ammiya.com/en/word/%D8%A7%D9%84%D8%B7%D9%85%D8%B9%20%D9%8A%D9%82%D9%84%20%D9%85%D8%A7%20%D8%AC%D9%85%D8%B9",
+      "Nahwalhadaf magazine (Arabic press), piece titled with the proverb: https://www.nahwalhadaf.com/117/11524/%D8%A7%D9%84%D8%B7%D9%85%D8%B9-%D9%8A%D9%82%D9%84-%D9%85%D8%A7-%D8%AC%D9%8F%D9%85%D8%B9/"
+    ]
+  },
+  "explanation": "The road is innocent: the toll book shows the same weight at both ends, and the buyer checked unbroken seals. Damp is innocent too: wet tea shrinks, but the chests still weigh full, so weight was substituted, not lost. The substitution is documented in the merchant's own hand and workshop: a paid bill for sixteen reinforced bottoms, a fresh false panel over river stones, and a matching heap of stones and clay in his yard."
+}
