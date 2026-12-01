@@ -124,6 +124,8 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       });
       box.append(g); return box;
     }
+    loadScene();
+    if (sceneData?.witnesses?.[who]) return encounter(sceneData);
     const c = m.characters.find((x) => x.id === who)!;
     const top = el('div', 'who-top'); top.append(avatar(who, 54)); const d = el('div'); d.append(el('strong', null, c.name), el('small', null, c.role)); top.append(d);
     const bk = el('button', 'link', 'All people'); bk.addEventListener('click', () => { who = ''; render(); }); top.append(bk); box.append(top);
@@ -145,8 +147,56 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   }
 
   let sceneMode = true;
+  type SceneData = { background: string; alt: string; spots: Array<{ id: string; x: number; y: number; sprite?: string }>; witnesses?: Record<string, string> };
+  let sceneData: SceneData | null | undefined;
+  const loadScene = (): void => { if (sceneData !== undefined) return; sceneData = null; void fetch(`art/scenes/${m.id}.json`).then((r) => (r.ok ? r.json() : null)).then((sc: SceneData | null) => { sceneData = sc; if (sc?.witnesses && who) render(); }).catch(() => { /* grid fallback */ }); };
+  let presenting: '' | 'pick' | { ev: Ref } = '';
   const sprites: Record<string, string> = {};
   const artFor = (id: string, title: string, kind: string, size: number, glance = ''): string => sprites[id] ? `<img class="prop-img" src="${sprites[id]}" alt="" width="${size}" height="${size}" decoding="async">` : propImg(title, kind, size, '', glance);
+  function encounter(sc: SceneData): HTMLElement {
+    const c = m.characters.find((x) => x.id === who)!; const base = sc.witnesses![who]!;
+    const mine = m.questions.filter((q) => q.characterId === who);
+    const answered = mine.map((q) => sess.notebook.find((n) => n.ref === `q:${q.id}`)).filter((x): x is NotebookEntry => !!x);
+    const last = answered[answered.length - 1];
+    const box = el('div', 'enc');
+    const stage = el('div', 'enc-stage'); const bg = new Image(); bg.src = sc.background; bg.alt = ''; bg.className = 'enc-bg'; stage.append(bg);
+    const pose = last ? 'thoughtful' : 'neutral';
+    const ch = new Image(); ch.src = `art/witness/${base}_${pose}.webp`; ch.alt = `${c.name}, ${c.role}`; ch.className = 'enc-char'; stage.append(ch);
+    const name = el('div', 'enc-name'); name.append(el('strong', null, c.name), el('small', null, c.role)); stage.append(name);
+    const bk = el('button', 'enc-back', 'All people'); bk.addEventListener('click', () => { who = ''; presenting = ''; render(); }); stage.append(bk);
+    box.append(stage);
+    const say = el('div', 'enc-say'); say.setAttribute('aria-live', 'polite');
+    say.append(el('p', null, note ? note : last ? last.text : c.blurb)); box.append(say);
+    if (presenting === 'pick') {
+      const pk = el('section', 'enc-ask'); pk.append(el('strong', null, 'Present which evidence?'));
+      const ev = sess.notebook.filter((n) => n.ref.startsWith('e:'));
+      if (!ev.length) pk.append(el('p', 'muted', 'Find something in the room first.'));
+      ev.forEach((n) => { const b = el('button', 'ask', n.label); b.addEventListener('click', () => { presenting = { ev: n.ref }; render(); }); pk.append(b); });
+      const x = el('button', 'link', 'Cancel'); x.addEventListener('click', () => { presenting = ''; render(); }); pk.append(x); box.append(pk); return box;
+    }
+    if (presenting && typeof presenting === 'object') {
+      const evRef = presenting.ev; const pk = el('section', 'enc-ask'); pk.append(el('strong', null, `Which of ${c.name}'s statements might clash with "${labelOf(evRef)}"?`));
+      if (!answered.length) pk.append(el('p', 'muted', 'Ask a question first.'));
+      answered.forEach((n) => { const b = el('button', 'ask', n.text.length > 90 ? n.text.slice(0, 88) + '...' : n.text); b.addEventListener('click', () => {
+        if (clashes.some((p) => p.includes(evRef) && p.includes(n.ref))) note = 'Already on your list of possible clashes.';
+        else if (clashes.length >= m.maxContradictions) note = `You can cite at most ${m.maxContradictions} clashes. Remove one in the notebook first.`;
+        else { clashes.push([evRef, n.ref]); note = `${c.name} listens and says nothing. You note it down as a possible clash. It is only judged when you deliver your verdict.`; }
+        presenting = ''; render(); }); pk.append(b); });
+      const x = el('button', 'link', 'Cancel'); x.addEventListener('click', () => { presenting = ''; render(); }); pk.append(x); box.append(pk); return box;
+    }
+    const qs = el('section', 'enc-ask');
+    mine.forEach((q) => {
+      if (answered.some((n) => n.ref === `q:${q.id}`)) return;
+      const b = el('button', 'ask', q.text); b.disabled = sess.questionsLeft <= 0 || sess.done; b.append(el('small', null, sess.questionsLeft > 0 ? 'Costs 1 question' : 'No questions left'));
+      b.addEventListener('click', async () => { b.disabled = true; note = ''; const r = await post<AskApi>(api.ask, { id: q.id }); if (r.status === 'ok') { sess = r.session; play('paper'); } else note = r.message; render(); });
+      qs.append(b);
+    });
+    if (!qs.children.length) qs.append(el('p', 'muted', `You have asked ${c.name} everything.`));
+    const pr = el('button', 'present', 'Present evidence'); pr.addEventListener('click', () => { note = ''; presenting = 'pick'; render(); }); qs.append(pr);
+    box.append(qs); return box;
+  }
+
+
   function sceneView(box: HTMLElement): void {
     const stage = el('div', 'scene-stage'); box.append(stage);
     void fetch(`art/scenes/${m.id}.json`).then((r) => (r.ok ? r.json() : null)).then((sc: { background: string; alt: string; spots: Array<{ id: string; x: number; y: number; sprite?: string }> } | null) => {
@@ -238,7 +288,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     root.replaceChildren(head('Investigation'));
     const top = el('section', 'mys-bar'); top.append(el('strong', null, m.title), dots()); root.append(top);
     const guide = el('div', 'hoot-guide'); const gp = tab === 'people' ? 'hoot-thinking' : tab === 'evidence' ? 'hoot-examine' : 'hoot-writing';
-    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (!(tab === 'evidence' && sceneMode)) root.append(guide);
+    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (!(tab === 'evidence' && sceneMode) && !(tab === 'people' && who && sceneData?.witnesses?.[who])) root.append(guide);
     if (note && tab !== 'people') root.append(el('p', 'warn', note));
     root.append(tab === 'people' ? people() : tab === 'evidence' ? evidence() : notebook());
     root.append(nav());
