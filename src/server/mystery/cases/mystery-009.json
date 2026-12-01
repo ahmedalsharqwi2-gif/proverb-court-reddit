@@ -1,0 +1,100 @@
+{
+  "id": "mystery-009",
+  "title": "The Half-Rate Saffron",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the market and the events are invented. Only the proverb is real folklore.",
+  "setting": "A made-up spice market with a testing bench at the old spice hall",
+  "intro": "A spice dispute, judge. Hanan the cook bought an ounce of saffron from a traveling seller at half the going rate, and her pilaf bled red instead of breathing gold. The seller swears his saffron is royal. The old spice hall will test it before the court. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "hanan", "name": "Hanan", "role": "The buyer", "blurb": "Cooks for a great house. Bought the ounce at half the going rate and wants her silver back." },
+    { "id": "azmi", "name": "Azmi", "role": "The traveling seller", "blurb": "Pitches his mat on the spice row this season. Swears his saffron is royal, from his own village harvest." },
+    { "id": "nafisa", "name": "Sitt Nafisa", "role": "The spice hall mistress", "blurb": "Independent expert. Tests saffron at the hall's bench for any buyer who asks, for a copper." },
+    { "id": "marzouk", "name": "Marzouk", "role": "The dye-maker", "blurb": "Keeps the dye vats at the row's end. Logs every measure of dye he sells." }
+  ],
+  "evidence": [
+    { "id": "water", "title": "The two bowls", "kind": "scene", "glance": "Two bowls of warm water on the testing bench.",
+      "detail": "The test, done before the court: the hall's true saffron colors its water gold, slowly, over a full minute. The bought ounce bleeds red into the water in a single breath." },
+    { "id": "threads", "title": "The threads under the lens", "kind": "object", "glance": "A pinch of the bought ounce under the bench lens.",
+      "detail": "Flat ribbon threads, uniform, without the trumpet-shaped tip of a saffron stigma. Safflower petals, cut and curled." },
+    { "id": "jar", "title": "The seller's jar", "kind": "object", "glance": "The seller's own display jar, fetched from his mat.",
+      "detail": "Layered: a finger of true saffron on top, for the pinch a buyer is offered to smell, and dyed safflower beneath, all the way down." },
+    { "id": "dye", "title": "The dye-maker's ledger", "kind": "diary", "glance": "The dye ledger, open at last week.",
+      "detail": "An entry from last week: one measure of red dye, sold to a traveling seller of the spice row, paid in small silver." },
+    { "id": "husks", "title": "Behind the seller's mat", "kind": "scene", "glance": "The ground behind the seller's pitch.",
+      "detail": "Safflower husks and curled petal ends swept into the seam of the wall, where a broom cannot quite reach." },
+    { "id": "board", "title": "The hall's rate board", "kind": "scene", "glance": "The spice hall's painted board of going rates.",
+      "detail": "Saffron heads the board, the dearest line on it by far. The bought ounce went at half that line. Half rate for the dearest spice on the board is a finding, not a bargain." }
+  ],
+  "questions": [
+    { "id": "hanan-purchase", "characterId": "hanan", "text": "Describe the purchase.",
+      "answer": "An ounce at half the going rate, judge. He let me smell the pinch from the top of his jar, and the smell was honest. The pilaf says the jar was not." },
+    { "id": "hanan-rate", "characterId": "hanan", "text": "Did half the going rate not make you wonder?",
+      "answer": "It made me buy, judge; that is the truth of it. A cook's silver is counted twice before it is spent once." },
+    { "id": "hanan-complaint", "characterId": "hanan", "text": "What do you ask of the court?",
+      "answer": "My silver back, and the mat off the row before another kitchen buys its pilaf red." },
+    { "id": "azmi-royal", "characterId": "azmi", "text": "What saffron is this you sell?",
+      "answer": "Royal saffron, judge, from my own village harvest, trumpet tips and all. I would not sell my village's name short." },
+    { "id": "azmi-dye", "characterId": "azmi", "text": "Have you ever bought dye in this market?",
+      "answer": "Never, judge. I deal in spices, not dyes. Ask anyone on the row." },
+    { "id": "azmi-rate", "characterId": "azmi", "text": "Why sell at half the going rate?",
+      "answer": "A traveler undercuts the hall; that is how a mat wins a row. My harvest lets me sell thin and live." },
+    { "id": "nafisa-test", "characterId": "nafisa", "text": "How does the hall test saffron?",
+      "answer": "Warm water, judge, and patience. True saffron gives its gold slowly, a full minute, and the thread keeps its shape. Dyed petals bleed red in a breath and go limp." },
+    { "id": "nafisa-lens", "characterId": "nafisa", "text": "What does the lens show?",
+      "answer": "A saffron stigma flares at its tip like a little trumpet. What came to my bench this morning is flat ribbon, cut and curled. Safflower, judge, and dye." },
+    { "id": "nafisa-interest", "characterId": "nafisa", "text": "Do you gain by condemning his saffron?",
+      "answer": "A copper for the test, judge, the same as I charge a bride's mother. The bench is the bench; the bowls do not know whose mat is shamed." },
+    { "id": "marzouk-ledger", "characterId": "marzouk", "text": "What does your ledger say for last week?",
+      "answer": "One measure of red dye, judge, to a traveling seller of the spice row, small silver. I log every measure; dye walks out of here on more than cloth." },
+    { "id": "marzouk-dye", "characterId": "marzouk", "text": "What does red dye do to safflower?",
+      "answer": "Makes a bride of it, judge, for one washing. In warm water the dye leaves first and the petal stays behind." },
+    { "id": "marzouk-custom", "characterId": "marzouk", "text": "Who buys dye from you?",
+      "answer": "Weavers, mostly, and tanners, and once a season a man I would rather not name to his face. The ledger names him by his trade." }
+  ],
+  "verdicts": [
+    { "id": "v-azmi", "text": "Azmi sold dyed safflower as saffron, by design" },
+    { "id": "v-nafisa", "text": "Sitt Nafisa rigged the test to drive a rival off the row" },
+    { "id": "v-hanan", "text": "Hanan swapped the saffron to claim her silver back" },
+    { "id": "v-mistake", "text": "An honest mistake: safflower sold for saffron by error" }
+  ],
+  "reasons": [
+    { "id": "r-test", "text": "The water bleeds red in a breath, the threads are flat safflower without trumpet tips, and his own jar is layered: true saffron on top for the smelling pinch, dyed safflower all the way down." },
+    { "id": "r-rival", "text": "The hall hates a cheap mat; a rigged bowl would clear the row nicely." },
+    { "id": "r-swap", "text": "The buyer gains a free ounce if the court refunds her." },
+    { "id": "r-error", "text": "Safflower and saffron travel together; a sack could be mixed in error." }
+  ],
+  "solution": {
+    "verdictId": "v-azmi",
+    "reasonId": "r-test",
+    "decisive": ["e:water", "e:jar", "e:dye"],
+    "contradictions": [
+      { "id": "c-royal", "summary": "The seller swears royal saffron with trumpet tips, but the bench bowls show a dye that bleeds in a breath, and the lens shows flat safflower ribbons with no trumpet tip.",
+        "pairs": [["q:azmi-royal", "e:water"], ["q:azmi-royal", "e:threads"]] },
+      { "id": "c-dye", "summary": "He swears he never bought dye in this market, but the dye-maker's ledger logs a measure of red dye to a traveling seller of the spice row, and safflower husks lie swept behind his own mat.",
+        "pairs": [["q:azmi-dye", "e:dye"], ["q:azmi-dye", "e:husks"]] }
+    ],
+    "truth": "The jar tells the whole design: true saffron on top for the pinch a buyer smells, dyed safflower beneath for the ounce she carries home. The dye came from the row's own vats, logged in small silver; the husks behind the mat are his broom's confession. The bench's bowls and lens condemn the threads, not the man who held the jar, and they repeat their verdict before the court for a copper. The buyer's only wrong was arithmetic.",
+    "missed": {
+      "e:water": "The two bowls: true saffron gives gold slowly; the bought ounce bleeds red in a breath. Inspect the test.",
+      "e:jar": "The seller's own jar is layered: true saffron on top, dyed safflower beneath. Inspect it.",
+      "e:dye": "The dye-maker's ledger logs red dye sold to a traveling seller of the spice row. Inspect it.",
+      "q:azmi-royal": "His royal-saffron oath is what the bowls and the lens test. Ask him what he sells.",
+      "q:azmi-dye": "His never-bought-dye oath is what the ledger and the husks test. Ask him about dye.",
+      "e:threads": "Under the lens: flat ribbons, no trumpet tips. Inspect the threads.",
+      "e:husks": "Safflower husks swept into the wall seam behind his mat. Inspect the ground."
+    }
+  },
+  "proverb": {
+    "ar": "الغالي تمنه فيه",
+    "en": "What is dear has its worth in it.",
+    "note": "Egyptian colloquial proverb: the expensive thing earns its price through its quality. The dearest line on the hall's board was never going to sell at half rate; the difference was paid in red water and a ruined pilaf.",
+    "sources": [
+      "Al-Masry Al-Youm (Egyptian press), meanings of famous folk proverbs, entry on الغالي تمنه فيه: https://www.almasryalyoum.com/news/details/3547402",
+      "Jordanian Ministry of Culture, intangible cultural heritage portal, on Egyptian folk proverbs: https://ich.gov.jo/node/52113"
+    ]
+  },
+  "explanation": "The test is physical and repeatable: gold slowly against red in a breath, trumpet tips against flat ribbons. The design is in the jar itself, layered for the smelling pinch. The dye ledger and the husks behind the mat place the materials in his hands, and the half rate did the rest: the dearest spice on the board does not sell thin. The buyer erred in arithmetic, not in cooking."
+}

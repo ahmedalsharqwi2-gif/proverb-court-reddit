@@ -1,0 +1,100 @@
+{
+  "id": "mystery-008",
+  "title": "The Parcel That Never Left",
+  "subtitle": "The Court of Mysteries",
+  "fiction": "A fictional case written for this game. The people, the stalls and the events are invented. Only the proverb is real folklore.",
+  "setting": "A made-up row of stalls between the spice row and the oil seller's awning",
+  "intro": "A rushed morning, a shouted accusation. Merchant Rashwan sent three parcels to a client by the porter's cart; two arrived. He stands in court calling the porter a thief before the whole row. The porter demands his good name back. Four people can tell you something. You may ask six questions in all, so choose them with care. Evidence is free to inspect.",
+  "questionBudget": 6,
+  "maxSupport": 3,
+  "maxContradictions": 2,
+  "characters": [
+    { "id": "rashwan", "name": "Rashwan", "role": "The merchant", "blurb": "Sent three parcels of silver spoons to a client in the morning rush. Accuses the porter." },
+    { "id": "sallam", "name": "Sallam", "role": "The porter", "blurb": "Pulled the cart to the client's gate. Counts his loads by rope loops, not by memory." },
+    { "id": "zaytouni", "name": "Zaytouni", "role": "The oil merchant", "blurb": "Keeps the stall next to Rashwan's. Chalks everything that passes his awning on his board." },
+    { "id": "ummsaleh", "name": "Umm Saleh", "role": "The coffee seller", "blurb": "Independent witness. Sits at her brazier across from both stalls all morning, every morning." }
+  ],
+  "evidence": [
+    { "id": "manifest", "title": "The loading manifest", "kind": "letter", "glance": "The merchant's morning list, written in a hurry.",
+      "detail": "Three parcels written down, but only two ticked as loaded. The third line carries no tick; the morning ended before the checking did." },
+    { "id": "docket", "title": "The delivery docket", "kind": "receipt", "glance": "The client's gate docket, signed.",
+      "detail": "The client's gatekeeper signed for two parcels and no more, at the third hour. The docket was written at the gate, not in the shop." },
+    { "id": "board", "title": "The oil merchant's board", "kind": "scene", "glance": "A chalk board at the oil seller's awning.",
+      "detail": "Among the morning's chalked entries: 'one box, spoons, left at the awning, unclaimed, set aside sealed'. Chalked at the first hour, before any accusation." },
+    { "id": "box", "title": "The box behind the oil jars", "kind": "object", "glance": "A parcel standing behind the oil jars, dust already settling.",
+      "detail": "The third parcel: sealed with Rashwan's own wax, unopened, the spoons inside. It never left the row of stalls." },
+    { "id": "loops", "title": "The cart's rope loops", "kind": "object", "glance": "The porter's cart, rope coiled on the rail.",
+      "detail": "The porter ties one loop per parcel and unties one per delivery. The coil came back with two loops' wear, not three; two parcels rode, two were delivered." },
+    { "id": "slate", "title": "The shop boy's slate", "kind": "diary", "glance": "A slate by the shop door, half erased.",
+      "detail": "The loading list scribbled and smudged: three written, the third struck through and rewritten, the marks of a morning done at a run." }
+  ],
+  "questions": [
+    { "id": "rashwan-three", "characterId": "rashwan", "text": "How do you know three parcels went onto the cart?",
+      "answer": "I wrote three on the list and the morning was a storm, judge. I saw the cart go off loaded. Three went out of my shop; two arrived. Where is the third?" },
+    { "id": "rashwan-accuse", "characterId": "rashwan", "text": "Why do you accuse the porter?",
+      "answer": "The parcel was in his keeping between my door and the client's gate. Who else stood between? A man answers for what rides on his cart." },
+    { "id": "rashwan-rush", "characterId": "rashwan", "text": "Describe the morning.",
+      "answer": "Three clients, one porter, a boy who cannot count, and the hour running. I shouted the loading myself, or I think I did." },
+    { "id": "sallam-loops", "characterId": "sallam", "text": "How many parcels did you carry?",
+      "answer": "Two, judge. I tie one loop a parcel; two loops went on, two came off at the gate. My rope keeps my count better than any man's memory, mine included." },
+    { "id": "sallam-route", "characterId": "sallam", "text": "Did you stop anywhere on the way?",
+      "answer": "Nowhere. Spice row to the client's gate at the third hour, straight. Ask the gatekeeper; he signed for what I brought." },
+    { "id": "sallam-name", "characterId": "sallam", "text": "What do you want from this court?",
+      "answer": "My name back, judge, said out loud in the same row where it was taken. A porter's name is his cart, his rope and his bread." },
+    { "id": "zaytouni-board", "characterId": "zaytouni", "text": "What is this chalked entry about a box?",
+      "answer": "A box stood at my awning from the first hour, left in the rush. I chalked it and set it behind my jars, sealed as it came. I chalk what passes; chalk does not steal." },
+    { "id": "zaytouni-whose", "characterId": "zaytouni", "text": "Did you know whose box it was?",
+      "answer": "The wax is the merchant's own, as the court can see. I waited for someone to come asking; someone came accusing instead." },
+    { "id": "zaytouni-morning", "characterId": "zaytouni", "text": "Describe the loading from your side.",
+      "answer": "A storm of a morning, parcels and shouting. Parcels came out, a parcel stood at my awning, the cart went off. I sell oil, judge; I do not count other men's spoons." },
+    { "id": "ummsaleh-loading", "characterId": "ummsaleh", "text": "What did the loading look like from your brazier?",
+      "answer": "Parcels came out of the shop at a run. One was set down by the oil awning when the shouting started, and there it stayed when the cart rolled. I poured coffee through all of it." },
+    { "id": "ummsaleh-porter", "characterId": "ummsaleh", "text": "Did the porter stop his cart anywhere?",
+      "answer": "Not that morning, judge. He went past my brazier at a walk, loaded, and came back light. He did not so much as take a coffee." },
+    { "id": "ummsaleh-custom", "characterId": "ummsaleh", "text": "Is a rushed morning unusual on this row?",
+      "answer": "Every morning is a rushed morning on this row, judge. Only the shouting changes its subject." }
+  ],
+  "verdicts": [
+    { "id": "v-nobody", "text": "No theft happened: the parcel never left the row of stalls" },
+    { "id": "v-sallam", "text": "Sallam the porter took the third parcel" },
+    { "id": "v-zaytouni", "text": "Zaytouni the oil merchant took the box" },
+    { "id": "v-boy", "text": "The shop boy sold the parcel on the side" }
+  ],
+  "reasons": [
+    { "id": "r-neverleft", "text": "The parcel was set down at the oil awning in the morning's hurry and kept there sealed; the manifest ticks two, the gate docket signs two, the rope shows two, and the 'stolen' box sits unopened with the wax intact." },
+    { "id": "r-keeping", "text": "The parcel rode on his cart; a man answers for what rides on his cart." },
+    { "id": "r-chalk", "text": "The oil merchant held the box all morning; possession is nine parts of suspicion." },
+    { "id": "r-boy", "text": "The shop boy struck out the third line on his slate; he knows where it went." }
+  ],
+  "solution": {
+    "verdictId": "v-nobody",
+    "reasonId": "r-neverleft",
+    "decisive": ["e:box", "e:manifest", "q:ummsaleh-loading"],
+    "contradictions": [
+      { "id": "c-loaded", "summary": "The merchant is sure three parcels went onto the cart, but his own manifest ticks only two, and the client's gate signed for exactly two.",
+        "pairs": [["q:rashwan-three", "e:manifest"], ["q:rashwan-three", "e:docket"]] },
+      { "id": "c-stolen", "summary": "The accusation says the parcel was taken from the cart on the way, but the box stands sealed and unopened behind the oil jars, chalked on the oil merchant's board before any accusation.",
+        "pairs": [["q:rashwan-accuse", "e:box"], ["q:rashwan-accuse", "e:board"]] }
+    ],
+    "truth": "No thief walked this row that morning. In the storm of the loading, one parcel was set down by the oil awning and the cart rolled with two. The oil merchant chalked it, sealed it away, and waited. The porter's rope, the manifest's ticks and the gate docket all count two. What was stolen that morning was a man's good name, taken in one shout, and the court returns it in another.",
+    "missed": {
+      "e:box": "The third parcel stands behind the oil jars, sealed and unopened. Inspect it.",
+      "e:manifest": "The merchant's own manifest ticks only two parcels as loaded. Inspect it.",
+      "q:ummsaleh-loading": "Ask the coffee seller what the loading looked like: one parcel stayed by the oil awning.",
+      "q:rashwan-three": "His certainty about three parcels is what his manifest and the docket test. Ask him how he knows.",
+      "q:rashwan-accuse": "His accusation rests on the parcel being on the cart; the sealed box answers it. Ask him why he accuses.",
+      "e:docket": "The client's gatekeeper signed for two parcels at the gate. Inspect the docket.",
+      "e:board": "The oil merchant chalked the unclaimed box before any accusation. Inspect the board."
+    }
+  },
+  "proverb": {
+    "ar": "في التأني السلامة وفي العجلة الندامة",
+    "en": "In deliberation, safety; in haste, regret.",
+    "note": "A classical Arabic proverb, widely used. An hour of checking would have found the box behind the oil jars; the haste of one morning cost a porter his name in front of his whole row, and the regret that follows is the proverb's.",
+    "sources": [
+      "Al-Madina (Saudi press), article on the proverb: https://www.al-madina.com/article/840792/%D9%85%D9%86%D8%AA%D8%AF%D9%89/%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%A3%D9%86%D9%8A-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D9%88%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D9%86%D8%AF%D8%A7%D9%85%D8%A9",
+      "e3arabi, entry with translation ('In caution there is safety, in haste repentance'): https://e3arabi.com/%D8%A7%D9%84%D8%A2%D8%AF%D8%A7%D8%A8/%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%A3%D9%86%D9%8A-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D9%88%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D9%86%D8%AF%D8%A7%D9%85%D8%A9-in-cau/"
+    ]
+  },
+  "explanation": "Every counter in the case counts two: the manifest's ticks, the gate docket, the rope loops. The third parcel never rode at all: it stood sealed at the oil awning from the first hour, chalked on an honest board before any accusation. The porter is cleared by arithmetic and by wax; the oil merchant by the chalk he wrote before it mattered. The case had no thief, only a rushed morning and a loud accusation."
+}
