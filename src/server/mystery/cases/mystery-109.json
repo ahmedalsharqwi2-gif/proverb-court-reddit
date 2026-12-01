@@ -1,0 +1,240 @@
+{
+ "id": "mystery-109",
+ "title": "The Leaked Festival Theme",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Baram House, a made-up guesthouse in a small Korean harbor town, home of the autumn lantern festival committee",
+ "intro": "The festival's theme was a close secret until announcement, a short phrase only four people could have carried out. That evening the rival town across the bay posted the very same phrase as its own. The committee wants to know who let it out. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "minho",
+   "name": "Minho",
+   "role": "The lodger",
+   "blurb": "Rents the small room next to the chairwoman's study at Baram House."
+  },
+  {
+   "id": "soyeon",
+   "name": "Soyeon",
+   "role": "The festival chairwoman",
+   "blurb": "Kept the theme secret and raised the alarm when it leaked."
+  },
+  {
+   "id": "taeho",
+   "name": "Taeho",
+   "role": "The gardener",
+   "blurb": "Tends the courtyard under the committee office window."
+  },
+  {
+   "id": "yuna",
+   "name": "Yuna",
+   "role": "The committee secretary",
+   "blurb": "Typed the only minutes that hold the theme."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "minutes",
+   "title": "The committee minutes",
+   "kind": "document",
+   "glance": "The typed minutes of the last committee meeting, marked confidential.",
+   "detail": "The theme phrase 'Lanterns on the water' appears once, marked confidential. A cabinet log at the foot shows the single printed copy was signed out to no one and never left the office."
+  },
+  {
+   "id": "rival",
+   "title": "The rival town's poster",
+   "kind": "photograph",
+   "glance": "A photograph of the rival town's festival page, posted late that evening.",
+   "detail": "Their announcement carries the exact phrase 'Lanterns on the water', posted at 11:20 that evening, an hour before Baram House's committee had planned its own reveal."
+  },
+  {
+   "id": "chatlog",
+   "title": "Messages from the lodger's phone",
+   "kind": "document",
+   "glance": "A printout from Minho's phone, handed over after the leak came out.",
+   "detail": "At 10:40 that evening his phone sent the exact phrase to a member of the rival town's committee, followed by the line 'as agreed, the rest after the holiday'."
+  },
+  {
+   "id": "kiosk",
+   "title": "The harbor kiosk receipt",
+   "kind": "receipt",
+   "glance": "A coffee receipt from the harbor kiosk, found in Minho's coat.",
+   "detail": "Timestamped 10:35 that evening, paid by card in Minho's name, for one coffee at the harbor kiosk, a ten-minute walk from Baram House."
+  },
+  {
+   "id": "nursery",
+   "title": "The nursery delivery slip",
+   "kind": "receipt",
+   "glance": "A signed delivery slip from the plant nursery in the next town.",
+   "detail": "Taeho signed for a delivery of shrubs at the nursery at 10:15 that morning, and the slip notes loading help until 11:00. The committee's morning meeting touched the theme only after half past ten."
+  },
+  {
+   "id": "cinema",
+   "title": "The cinema ticket stub",
+   "kind": "document",
+   "glance": "A ticket stub from the town cinema, kept in Yuna's diary.",
+   "detail": "A stub for the 7:30 showing that evening, seat B14, with the diary note 'loved it' in Yuna's hand. The showing ran past ten."
+  }
+ ],
+ "questions": [
+  {
+   "id": "minho-sleep",
+   "characterId": "minho",
+   "text": "When did you turn in that evening?",
+   "answer": "By nine. I was tired, and I noticed nothing after that."
+  },
+  {
+   "id": "minho-contact",
+   "characterId": "minho",
+   "text": "Do you know anyone on the rival town's committee?",
+   "answer": "No one. I have never messaged any of them."
+  },
+  {
+   "id": "minho-wall",
+   "characterId": "minho",
+   "text": "How is the wall between your room and the study?",
+   "answer": "Thin. You can make out voices. I keep my radio on, so I miss most of it."
+  },
+  {
+   "id": "soyeon-spoke",
+   "characterId": "soyeon",
+   "text": "When did you last say the theme aloud?",
+   "answer": "Once only, in my study, on the phone to our co-chair, just before ten that evening."
+  },
+  {
+   "id": "soyeon-copy",
+   "characterId": "soyeon",
+   "text": "Who else had the theme in writing?",
+   "answer": "Only the minutes copy, locked in Yuna's cabinet at the office."
+  },
+  {
+   "id": "soyeon-lodger",
+   "characterId": "soyeon",
+   "text": "Who was in the house that evening?",
+   "answer": "Myself and the lodger. His room shares a wall with my study."
+  },
+  {
+   "id": "taeho-morning",
+   "characterId": "taeho",
+   "text": "Were you in the courtyard during the morning meeting?",
+   "answer": "Until ten, pruning the far beds. Then I drove to the nursery in the next town."
+  },
+  {
+   "id": "taeho-hear",
+   "characterId": "taeho",
+   "text": "Could you make out the meeting from the beds?",
+   "answer": "Voices, nothing clear. The window was open, but I was at the far beds."
+  },
+  {
+   "id": "taeho-window",
+   "characterId": "taeho",
+   "text": "Was the office window open?",
+   "answer": "Yes, the room gets stuffy. It stays open all morning."
+  },
+  {
+   "id": "yuna-copy",
+   "characterId": "yuna",
+   "text": "Where is the printed copy of the minutes?",
+   "answer": "Locked in my cabinet. The log shows it never left the office."
+  },
+  {
+   "id": "yuna-evening",
+   "characterId": "yuna",
+   "text": "Where were you that evening?",
+   "answer": "At the cinema, the 7:30 showing. My stub is in my diary."
+  },
+  {
+   "id": "yuna-typing",
+   "characterId": "yuna",
+   "text": "Who saw the minutes besides you?",
+   "answer": "No one. I typed them alone, printed one copy, and locked it away."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "minho",
+   "text": "Minho caught the theme through his wall and sold it to the rival town"
+  },
+  {
+   "id": "soyeon",
+   "text": "Soyeon leaked her own theme to stir up interest"
+  },
+  {
+   "id": "taeho",
+   "text": "Taeho caught the theme from the courtyard and passed it on"
+  },
+  {
+   "id": "yuna",
+   "text": "Yuna copied the minutes for the rival town"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-wall",
+   "text": "The lodger said he turned in by nine and knew no one on the rival committee, but a kiosk receipt put him out at 10:35 and his own phone sent the exact theme phrase to a rival member at 10:40."
+  },
+  {
+   "id": "r-self",
+   "text": "It was her theme and her phone call, so the chairwoman must have let it out herself."
+  },
+  {
+   "id": "r-window",
+   "text": "The gardener worked under the open office window while the committee met, so he could have caught the theme."
+  },
+  {
+   "id": "r-copy",
+   "text": "The secretary typed the only minutes holding the theme, so she could have copied it."
+  }
+ ],
+ "solution": {
+  "verdictId": "minho",
+  "reasonId": "r-wall",
+  "decisive": [
+   "e:chatlog",
+   "e:rival",
+   "q:minho-sleep"
+  ],
+  "contradictions": [
+   {
+    "id": "c-sleep",
+    "summary": "Minho says he turned in by nine and noticed nothing after that, but the harbor kiosk receipt is timestamped 10:35 that evening, paid by his card.",
+    "pairs": [
+     [
+      "q:minho-sleep",
+      "e:kiosk"
+     ]
+    ]
+   },
+   {
+    "id": "c-contact",
+    "summary": "Minho says he has never messaged anyone on the rival committee, but his phone sent the exact theme phrase to a rival member at 10:40 that evening.",
+    "pairs": [
+     [
+      "q:minho-contact",
+      "e:chatlog"
+     ]
+    ]
+   }
+  ],
+  "truth": "The theme was said aloud once, in Soyeon's study just before ten. Minho was awake in the next room, caught the exact phrase through the thin wall, and sent it to a member of the rival committee at 10:40, with 'as agreed' after it. He had bought coffee at the harbor kiosk at 10:35. Taeho had left for the nursery before the theme came up in the morning meeting, and the slip puts him in the next town from 10:15. Yuna's single printed copy never left her cabinet, and her cinema stub covers her evening. Soyeon raised the alarm the moment she saw the rival poster.",
+  "missed": {
+   "e:chatlog": "Minho's phone sent the exact theme phrase to a rival committee member at 10:40.",
+   "e:rival": "The rival poster carries the exact theme phrase, posted at 11:20 that evening.",
+   "q:minho-sleep": "Ask the lodger when he turned in; the kiosk receipt can answer him.",
+   "q:minho-contact": "Ask if he knows the rival committee; his phone can answer him.",
+   "e:kiosk": "The kiosk receipt puts the lodger out at 10:35, not asleep by nine."
+  }
+ },
+ "proverb": {
+  "ar": "낮말은 새가 듣고 밤말은 쥐가 듣는다",
+  "en": "Day words are heard by birds, and night words by mice.",
+  "note": "A Korean proverb. Wiktionary gives the literal sense: what is said travels, picked up by the birds in daylight and by the mice after dark, so take care who might be listening. The Sendai Korean Education Institute page gives the same reading: be careful, because someone may be listening wherever you speak. No origin story is used.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/%EB%B0%A4%EB%A7%90%EC%9D%80_%EC%A5%90%EA%B0%80_%EB%93%A3%EA%B3%A0_%EB%82%AE%EB%A7%90%EC%9D%80_%EC%83%88%EA%B0%80_%EB%93%A3%EB%8A%94%EB%8B%A4",
+   "https://sendai.kankoku.or.kr/bbs/board.php?bo_table=bd03&wr_id=67"
+  ]
+ },
+ "explanation": "A secret spoken once, behind one thin wall, reached the rival town within two hours. The chairwoman said it once, in her study. The lodger was awake next door, sent the exact phrase to the rival committee, then claimed he had been asleep and knew none of them. The gardener and the secretary each have paper that clears them: a nursery slip from the next town, and a locked cabinet beside a cinema stub."
+}

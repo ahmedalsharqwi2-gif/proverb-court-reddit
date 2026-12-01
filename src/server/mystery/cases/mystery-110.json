@@ -1,0 +1,239 @@
+{
+ "id": "mystery-110",
+ "title": "The Prize Fruitcake",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Lower Wexcombe, a made-up English village holding its autumn fair, famous for the fruitcake contest",
+ "intro": "The fair's fruitcake contest ended in scandal: the winning cake was shop work, not home baking, and the prize was struck through within the hour. Someone entered a bought cake as their own. Four people stood close to that cake. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "mabel",
+   "name": "Mabel",
+   "role": "The market baker",
+   "blurb": "Won first prize with her fruitcake and runs a stall on the market square."
+  },
+  {
+   "id": "reggie",
+   "name": "Reggie",
+   "role": "The fair steward",
+   "blurb": "Logged every entry and sealed the boxes at the entries tent."
+  },
+  {
+   "id": "edith",
+   "name": "Edith",
+   "role": "The head judge",
+   "blurb": "Awarded the prize, then struck it through after the judging."
+  },
+  {
+   "id": "stan",
+   "name": "Stan",
+   "role": "The rival baker",
+   "blurb": "Took second prize and has competed against Mabel for years."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "cake",
+   "title": "The prize fruitcake",
+   "kind": "object",
+   "glance": "A photograph of the winning fruitcake beside the judge's card, one slice cut.",
+   "detail": "The slice shows an even crumb and peel cut in thin strips, a style the judge's note calls 'shop work, not farmhouse', identical to the sample from Hartley's bakery in the next town."
+  },
+  {
+   "id": "receipt",
+   "title": "The Hartley's receipt",
+   "kind": "receipt",
+   "glance": "A till receipt from Hartley's bakery, found folded in Mabel's market apron.",
+   "detail": "One large fruitcake, paid in cash at 9:05 on the morning of the fair. The till operator's initials are on the slip."
+  },
+  {
+   "id": "rota",
+   "title": "The market stall rota",
+   "kind": "register",
+   "glance": "The market square rota for the morning of the fair.",
+   "detail": "Mabel signed in at her own stall from 8:00 to 11:00. Stan signed in at the demonstration tent from 9:00 to 1:00, where he gave two baking talks."
+  },
+  {
+   "id": "entrybook",
+   "title": "The steward's entry book",
+   "kind": "register",
+   "glance": "The fair's entry book for the fruitcake contest.",
+   "detail": "Mabel's cake was logged at 11:20, the box tied with blue twine and sealed in front of her. A note in Reggie's hand reads 'sealed at the table, not opened since'."
+  },
+  {
+   "id": "twine",
+   "title": "The blue twine",
+   "kind": "object",
+   "glance": "A photograph of the entry box twine beside a spool from Mabel's stall.",
+   "detail": "The box is tied with bright blue twine, the same dye lot and twist as the spool Mabel uses to wrap customers' parcels at her stall. The entries tent stocks only plain string."
+  },
+  {
+   "id": "judgecard",
+   "title": "The judge's card",
+   "kind": "document",
+   "glance": "The head judge's scoring card for the contest.",
+   "detail": "First prize went to Mabel's entry at 2:30, then a struck-through note at 3:10 reads 'compared with Hartley's sample at the tasting bench; award withdrawn'. Edith's initials close both entries."
+  }
+ ],
+ "questions": [
+  {
+   "id": "mabel-baking",
+   "characterId": "mabel",
+   "text": "Where were you on the morning of the fair?",
+   "answer": "At home, baking my entry from seven. A fruitcake cannot be rushed."
+  },
+  {
+   "id": "mabel-bought",
+   "characterId": "mabel",
+   "text": "Did you buy anything at Hartley's that week?",
+   "answer": "Nothing. Everything I enter, I bake myself."
+  },
+  {
+   "id": "mabel-oven",
+   "characterId": "mabel",
+   "text": "How is your oven?",
+   "answer": "Old, but it behaves. It has baked every cake I have entered."
+  },
+  {
+   "id": "reggie-seal",
+   "characterId": "reggie",
+   "text": "Could anyone open an entry box after drop-off?",
+   "answer": "No. I seal each box at the table in front of the entrant and log it."
+  },
+  {
+   "id": "reggie-mabel",
+   "characterId": "reggie",
+   "text": "What did Mabel hand you?",
+   "answer": "A tin box tied with blue twine, at 11:20. Heavier than most. I sealed it and logged it."
+  },
+  {
+   "id": "reggie-string",
+   "characterId": "reggie",
+   "text": "What do you tie boxes with at the tent?",
+   "answer": "Plain string from the tent stock. Some entrants arrive with their own tied already."
+  },
+  {
+   "id": "edith-taste",
+   "characterId": "edith",
+   "text": "How did the fraud come out?",
+   "answer": "At the tasting bench. The crumb was shop work, so I cut a Hartley's sample beside it. Identical."
+  },
+  {
+   "id": "edith-know",
+   "characterId": "edith",
+   "text": "Had you met the winner before judging?",
+   "answer": "Only at prize-giving, after my card was already written."
+  },
+  {
+   "id": "edith-struck",
+   "characterId": "edith",
+   "text": "Why strike the award?",
+   "answer": "The rule is home baking. A bought cake cannot hold a prize."
+  },
+  {
+   "id": "stan-morning",
+   "characterId": "stan",
+   "text": "Where were you that morning?",
+   "answer": "At the demonstration tent from nine, giving talks to a crowd."
+  },
+  {
+   "id": "stan-cake",
+   "characterId": "stan",
+   "text": "Was your own entry home baked?",
+   "answer": "Every crumb. The judges tasted it beside the rest."
+  },
+  {
+   "id": "stan-gain",
+   "characterId": "stan",
+   "text": "Did you stand to gain from her fall?",
+   "answer": "Second prize moves up when first is struck, yes. But I bake, I do not scheme."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "mabel",
+   "text": "Mabel entered a shop-bought cake as her own baking"
+  },
+  {
+   "id": "reggie",
+   "text": "Reggie swapped a bought cake into Mabel's box"
+  },
+  {
+   "id": "edith",
+   "text": "Edith knew the cake was bought and judged it the winner anyway"
+  },
+  {
+   "id": "stan",
+   "text": "Stan planted a bought cake to shame Mabel"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-receipt",
+   "text": "Mabel said she baked everything and bought nothing at Hartley's, but a Hartley's receipt for a large fruitcake, timed that morning, was folded in her apron, and the market rota shows her at her stall, not at home baking."
+  },
+  {
+   "id": "r-swap",
+   "text": "The steward handled every box, so he could have swapped the cake before sealing."
+  },
+  {
+   "id": "r-judge",
+   "text": "The head judge awarded the prize, so she must have known the cake was bought."
+  },
+  {
+   "id": "r-plant",
+   "text": "The rival baker stood to take the prize when she fell, so he must have planted the cake."
+  }
+ ],
+ "solution": {
+  "verdictId": "mabel",
+  "reasonId": "r-receipt",
+  "decisive": [
+   "e:receipt",
+   "e:rota",
+   "q:mabel-bought"
+  ],
+  "contradictions": [
+   {
+    "id": "c-bought",
+    "summary": "Mabel says she bought nothing at Hartley's and bakes everything she enters, but the Hartley's receipt for one large fruitcake, paid in cash at 9:05 that morning, was folded in her market apron.",
+    "pairs": [
+     [
+      "q:mabel-bought",
+      "e:receipt"
+     ]
+    ]
+   },
+   {
+    "id": "c-baking",
+    "summary": "Mabel says she was at home baking from seven, but the market rota shows her signed in at her own stall from 8:00 to 11:00.",
+    "pairs": [
+     [
+      "q:mabel-baking",
+      "e:rota"
+     ]
+    ]
+   }
+  ],
+  "truth": "Mabel's oven gave out the week of the fair. Rather than miss the contest she bought a large fruitcake at Hartley's at 9:05, worked her stall until 11:00, then re-boxed the bought cake in her own tin, tied it with her stall's blue twine, and entered it at 11:20. The prize held for forty minutes, until Edith cut a slice beside Hartley's sample at the tasting bench and struck the award. Reggie sealed the box in front of her and never opened it; Stan was giving talks at the demonstration tent; Edith exposed the fraud herself.",
+  "missed": {
+   "e:receipt": "The Hartley's receipt, timed 9:05 that morning, was in Mabel's apron.",
+   "e:rota": "The rota puts Mabel at her market stall from 8:00, not at home baking.",
+   "q:mabel-bought": "Ask Mabel about Hartley's; the receipt can answer her.",
+   "q:mabel-baking": "Ask Mabel where she was that morning; the rota can answer her.",
+   "e:cake": "The slice matches Hartley's shop work, not farmhouse baking."
+  }
+ },
+ "proverb": {
+  "ar": "The proof of the pudding is in the eating",
+  "en": "The proof of the pudding is in the eating.",
+  "note": "An English proverb. Cambridge gives the current sense: something can only be judged by trying it, using it or experiencing it. Wordhistories.net records the saying in this fuller form from the 1600s, with 'proof' in the old sense of test. Used here in the Cambridge sense only.",
+  "sources": [
+   "https://dictionary.cambridge.org/us/dictionary/english/proof-of-pudding-is-in-the-eating"
+  ]
+ },
+ "explanation": "A prize that lasted forty minutes. The winning cake was shop work, and the paper trail points one way: a till receipt in the winner's apron, a market rota where her baking morning should be, and her own stall's twine on the box. Her claims of baking from seven and of buying nothing failed against the rota and the receipt. The steward, the judge and the rival each have records that clear them."
+}

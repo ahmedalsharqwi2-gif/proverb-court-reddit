@@ -1,0 +1,240 @@
+{
+ "id": "mystery-108",
+ "title": "The Cracked Wedding Plates of Ranpur",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Ranpur, a made-up pottery town where potters rent time in a shared kiln built beside the clay market",
+ "intro": "Potter Rohan fired two hundred glazed plates for a large wedding order. When the kiln was opened on Wednesday, almost all of them were cracked. Rohan told the buyers the kiln was faulty, the clay was bad, and the inspector's certificate worthless, and demanded that someone pay for the loss. The town council has asked for the truth. Four people are involved. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "rohan",
+   "name": "Rohan",
+   "role": "The potter",
+   "blurb": "Fired the wedding plates on Tuesday night. Holds the controller's override key as the booking potter."
+  },
+  {
+   "id": "anil",
+   "name": "Anil",
+   "role": "The kiln builder",
+   "blurb": "Built the shared kiln two years ago and maintains it."
+  },
+  {
+   "id": "divya",
+   "name": "Divya",
+   "role": "The clay supplier",
+   "blurb": "Sold Rohan the clay lot and sells to most potters in town."
+  },
+  {
+   "id": "farah",
+   "name": "Farah",
+   "role": "The kiln inspector",
+   "blurb": "Certified the kiln in March and tests it each spring."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "cones",
+   "title": "The test firing cones",
+   "kind": "document",
+   "glance": "A report on a test firing of the shared kiln.",
+   "detail": "Cones placed at nine points in the chamber on the last test firing all bent within ten degrees of each other. Anil's report notes no hot spot at the back or anywhere else. The inspector countersigned."
+  },
+  {
+   "id": "chart",
+   "title": "The firing temperature chart",
+   "kind": "document",
+   "glance": "The paper chart from the kiln's temperature recorder for Tuesday night.",
+   "detail": "The chart shows a very steep climb: three hundred and eighty degrees in the first hour, then a flat line, then another jump. The controller's mode light is recorded as MANUAL from the first minute. The slow program recommended for glazed plates allows about one hundred degrees an hour at that stage."
+  },
+  {
+   "id": "key-log",
+   "title": "The controller key log",
+   "kind": "register",
+   "glance": "The kiln house's log of who opened the controller's manual panel.",
+   "detail": "Only the booking potter's key opens the manual panel. The panel was opened on Tuesday at nine at night, closed again at five in the morning, and the log is signed with the key number issued to the booking potter for that night."
+  },
+  {
+   "id": "sunday",
+   "title": "Sunday's firing record",
+   "kind": "register",
+   "glance": "The kiln house's record of the previous firing.",
+   "detail": "On Sunday another potter fired a full load in the same kiln with the same clay lot, using the slow program. Of one hundred and eighty pieces, one hundred and seventy-nine came out whole."
+  },
+  {
+   "id": "clay",
+   "title": "The clay lot test",
+   "kind": "document",
+   "glance": "A one-page test report on the clay lot.",
+   "detail": "The lot sold on Friday shrinks six percent on drying and fires clean at the temperatures used here. Four other potters bought from the same lot that week and none reported a crack."
+  },
+  {
+   "id": "cert",
+   "title": "The kiln certificate",
+   "kind": "document",
+   "glance": "The inspector's certificate and her spring test sheet.",
+   "detail": "The kiln was certified in March after a full test and has been fired twenty-two times since with no failures recorded. The sheet is stamped by the town council."
+  }
+ ],
+ "questions": [
+  {
+   "id": "rohan-program",
+   "characterId": "rohan",
+   "text": "How did you fire the plates?",
+   "answer": "The usual slow program. I set the controller, checked the gauge and left it running."
+  },
+  {
+   "id": "rohan-kiln",
+   "characterId": "rohan",
+   "text": "What was wrong with the kiln?",
+   "answer": "It heats unevenly. There are hot spots at the back, and that is where most of the plates broke."
+  },
+  {
+   "id": "rohan-clay",
+   "characterId": "rohan",
+   "text": "What about the clay?",
+   "answer": "Bad lot, I would say. The supplier cuts corners."
+  },
+  {
+   "id": "anil-build",
+   "characterId": "anil",
+   "text": "How was the kiln built?",
+   "answer": "To the council's specification, tested with cones at nine points, and signed off."
+  },
+  {
+   "id": "anil-hot",
+   "characterId": "anil",
+   "text": "Is there a hot spot at the back?",
+   "answer": "None. The last test showed an even chamber. Anyone can check the cone report."
+  },
+  {
+   "id": "anil-key",
+   "characterId": "anil",
+   "text": "Who can open the manual panel?",
+   "answer": "Only the potter who has booked the kiln for the night, with the key number issued to them."
+  },
+  {
+   "id": "divya-clay",
+   "characterId": "divya",
+   "text": "What was in the clay lot?",
+   "answer": "The same lot I sold four other potters that week. It is tested every Friday."
+  },
+  {
+   "id": "divya-test",
+   "characterId": "divya",
+   "text": "What does it shrink?",
+   "answer": "Six percent. It fires clean at normal temperatures."
+  },
+  {
+   "id": "divya-rohan",
+   "characterId": "divya",
+   "text": "Did he complain at the time?",
+   "answer": "No. He took the lot and paid. He first complained after the firing."
+  },
+  {
+   "id": "farah-cert",
+   "characterId": "farah",
+   "text": "When did you certify the kiln?",
+   "answer": "In March, after a full test. It has fired twenty-two times since without a failure."
+  },
+  {
+   "id": "farah-sunday",
+   "characterId": "farah",
+   "text": "How did Sunday's firing go?",
+   "answer": "One hundred and eighty pieces and one cracked. The same kiln, the same clay."
+  },
+  {
+   "id": "farah-fault",
+   "characterId": "farah",
+   "text": "Could the kiln be at fault?",
+   "answer": "I see no sign of it. The records say the schedule was the difference."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "rohan",
+   "text": "Rohan ran a firing far too fast and blamed his equipment"
+  },
+  {
+   "id": "anil",
+   "text": "Anil built the kiln badly"
+  },
+  {
+   "id": "divya",
+   "text": "Divya sold a bad lot of clay"
+  },
+  {
+   "id": "farah",
+   "text": "Farah certified a faulty kiln"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-chart",
+   "text": "The potter said he ran the slow program, and that the kiln has a hot spot, but the chart shows a manual steep climb on his own key, the cones show no hot spot, and the same kiln and clay fired a full load whole on Sunday."
+  },
+  {
+   "id": "r-build",
+   "text": "The kiln was built by Anil, so any fault in it is his."
+  },
+  {
+   "id": "r-clay",
+   "text": "The clay was the main material, so it is the clay supplier's fault."
+  },
+  {
+   "id": "r-cert",
+   "text": "The inspector certified it, so she answers for the failure."
+  }
+ ],
+ "solution": {
+  "verdictId": "rohan",
+  "reasonId": "r-chart",
+  "decisive": [
+   "e:chart",
+   "e:cones",
+   "q:rohan-program"
+  ],
+  "contradictions": [
+   {
+    "id": "c-prog",
+    "summary": "Rohan says he used the usual slow program and left it running, but the chart shows a manual-mode firing, a steep climb of 380 degrees in the first hour, opened on his own key.",
+    "pairs": [
+     [
+      "q:rohan-program",
+      "e:chart"
+     ]
+    ]
+   },
+   {
+    "id": "c-hot",
+    "summary": "Rohan says the kiln has hot spots at the back, but the cone report shows nine points within ten degrees of each other, and Sunday's full load came out whole in the same kiln.",
+    "pairs": [
+     [
+      "q:rohan-kiln",
+      "e:cones"
+     ]
+    ]
+   }
+  ],
+  "truth": "Rohan was behind on the wedding order and had a second kiln booking the next night. On Tuesday he switched the controller to manual and drove the temperature up quickly to save hours. The plates cracked from the thermal shock. When the kiln was opened, he told the buyers the kiln, the clay and the certificate were at fault. Anil's kiln is even, Divya's clay fired clean for four other potters and in Sunday's firing, and Farah's certificate stands with twenty-two clean firings.",
+  "missed": {
+   "e:chart": "The chart shows a manual steep climb on Tuesday night.",
+   "e:cones": "The cone report shows no hot spots in the kiln.",
+   "q:rohan-program": "Ask the potter how he fired; the chart can answer him.",
+   "q:rohan-kiln": "Ask him about the kiln; the cone report can answer him.",
+   "e:sunday": "The same kiln and clay gave 179 sound pieces out of 180 on Sunday."
+  }
+ },
+ "proverb": {
+  "ar": "नाच न जाने आँगन टेढ़ा",
+  "en": "One who cannot dance says the yard is crooked.",
+  "note": "A Hindi proverb (lokokti), naach na jaane aangan tedha. Muhavare.com and Muhavare Lokoktiyan Kosh both list it with the meaning of blaming the means or circumstances to hide one's own lack of skill. No origin story is used.",
+  "sources": [
+   "https://muhavare.com/naach-na-jaane-aangan-tedha/",
+   "https://muhavarelokoktiyan.com/lokoktiyan/naach-na-aave-aangan-tedha/"
+  ]
+ },
+ "explanation": "The potter blamed everything he could point at: the kiln, the clay and the certificate. Each one cleared itself on paper, and the one thing that did not was his own manual firing on his own key. His slow-program claim failed against the chart, and his hot-spot claim failed against the cone report and Sunday's whole load."
+}

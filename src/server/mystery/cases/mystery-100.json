@@ -13,7 +13,7 @@
    "id": "gamila",
    "name": "Gamila",
    "role": "The honey-cake baker",
-   "blurb": "Her stall is the favourite to win. She entered cakes in the judging."
+   "blurb": "Her stall is the favorite to win. She entered cakes in the judging."
   },
   {
    "id": "sherif",
@@ -47,7 +47,7 @@
    "title": "The chemist's sales book",
    "kind": "register",
    "glance": "A page of the chemist's sales book from the evening before the fair.",
-   "detail": "At five on Friday evening, a strong purgative herb in a large measure was sold to a customer who signed with the licence number of stall seven, the honey-cake stall at the end of the row. The chemist writes that the customer wore a flour-dusted apron and paid in cash."
+   "detail": "At five on Friday evening, a strong purgative herb in a large measure was sold to a customer who signed with the license number of stall seven, the honey-cake stall at the end of the row. The chemist writes that the customer wore a flour-dusted apron and paid in cash."
   },
   {
    "id": "plan",
@@ -173,11 +173,11 @@
  "reasons": [
   {
    "id": "r-aid",
-   "text": "The end-stall baker fell ill at ten to one, before any judging began, and a large measure of the herb was bought on Friday under the licence of stall seven, though he claimed he was well all day and never used the chemist."
+   "text": "The end-stall baker fell ill at ten to one, before any judging began, and a large measure of the herb was bought on Friday under the license of stall seven, though he claimed he was well all day and never used the chemist."
   },
   {
    "id": "r-fav",
-   "text": "The favourite to win has the most at stake, so she did it."
+   "text": "The favorite to win has the most at stake, so she did it."
   },
   {
    "id": "r-steward",
@@ -209,7 +209,7 @@
    },
    {
     "id": "c-buy",
-    "summary": "Sherif says he never bought anything from the chemist, but a large measure of the strong herb was sold on Friday evening, signed with the licence of stall seven, which is his stall.",
+    "summary": "Sherif says he never bought anything from the chemist, but a large measure of the strong herb was sold on Friday evening, signed with the license of stall seven, which is his stall.",
     "pairs": [
      [
       "q:sherif-senna",
@@ -218,10 +218,10 @@
     ]
    }
   ],
-  "truth": "Sherif had lost to Gamila twice and meant to spoil this year's judging. On Friday he bought a large measure of the purgative herb on his stall's licence, and at noon, with the judges at lunch, he walked in the open back of the tent and stirred it into the rose syrup. He could not leave it alone: he tried a spoon of the syrup to check it had no smell, and by ten to one he was in the first-aid tent. At ten past three the judges and the steward fell ill from the same jug. Gamila was at a wedding until a quarter to three, Dina arrived at half past two and was ill herself, and the chemist's shop was sealed by the guild all day.",
+  "truth": "Sherif had lost to Gamila twice and meant to spoil this year's judging. On Friday he bought a large measure of the purgative herb on his stall's license, and at noon, with the judges at lunch, he walked in the open back of the tent and stirred it into the rose syrup. He could not leave it alone: he tried a spoon of the syrup to check it had no smell, and by ten to one he was in the first-aid tent. At ten past three the judges and the steward fell ill from the same jug. Gamila was at a wedding until a quarter to three, Dina arrived at half past two and was ill herself, and the chemist's shop was sealed by the guild all day.",
   "missed": {
    "e:aid-log": "A baker from the end of the row was in the first-aid tent at ten to one.",
-   "e:chemist": "A large measure of the herb was bought on Friday with the licence of stall seven.",
+   "e:chemist": "A large measure of the herb was bought on Friday with the license of stall seven.",
    "q:sherif-well": "Ask the rival baker how he felt; the first-aid log can answer him.",
    "q:sherif-senna": "Ask him about the chemist; the sales book can answer him.",
    "e:plan": "Stall seven is Sherif's and stands right beside the judges' tent."

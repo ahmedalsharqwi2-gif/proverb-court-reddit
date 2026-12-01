@@ -1,0 +1,240 @@
+{
+ "id": "mystery-104",
+ "title": "The Open Tide Gate of Laguna Dorada",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the lagoon and the events are invented. Only the proverb is real folklore.",
+ "setting": "Laguna Dorada, a made-up coastal lagoon with oyster beds, a tide gate and a night hut for the gate operator",
+ "intro": "On Tuesday morning the oyster beds of Laguna Dorada were a loss. A storm surge had come over the lagoon at twenty past one in the night, and the tide gate that should have been shut before it was found standing open. Brackish flood water killed most of the season's stock. The operator says he shut it on time. The owner wants to know who is to blame. Four people were involved. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "rafael",
+   "name": "Rafael",
+   "role": "The gate operator",
+   "blurb": "Works the night shift in the hut beside the tide gate. Must wind the gate shut before a surge."
+  },
+  {
+   "id": "camila",
+   "name": "Camila",
+   "role": "The farm owner",
+   "blurb": "Owns the oyster beds and employs the operator."
+  },
+  {
+   "id": "joaquin",
+   "name": "Joaquin",
+   "role": "The neighboring grower",
+   "blurb": "Has the next farm along the lagoon and has offered to buy Camila's beds."
+  },
+  {
+   "id": "paloma",
+   "name": "Paloma",
+   "role": "The coast inspector",
+   "blurb": "Inspects the lagoon's gate and the beds twice a year."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "winch",
+   "title": "The winch turn counter",
+   "kind": "object",
+   "glance": "A mechanical counter on the tide gate's winch.",
+   "detail": "The counter reads 4,812 turns when read at ten on Monday night by the inspector's sealed card, and 4,812 when read on Tuesday morning. Closing the gate takes about sixty turns, so the counter would have moved if the gate had been wound. The gate sat open all night."
+  },
+  {
+   "id": "radio",
+   "title": "The harbor radio log",
+   "kind": "register",
+   "glance": "The harbor patrol's night radio log.",
+   "detail": "The patrol called the lagoon hut at one in the morning and again at ten past one to warn of the surge, and logged 'no answer' both times. The next reply came at half past four, when the operator called back himself."
+  },
+  {
+   "id": "tide",
+   "title": "The tide and surge table",
+   "kind": "document",
+   "glance": "The harbor authority's table for Monday night.",
+   "detail": "High water with a storm surge was forecast for twenty past one. The gate had to be wound shut by ten past one at the latest. The warning had been issued at nine the evening before."
+  },
+  {
+   "id": "hospital",
+   "title": "The hospital admission slip",
+   "kind": "receipt",
+   "glance": "A stamped admission slip from the city hospital.",
+   "detail": "Camila took her mother to the city hospital at eleven on Monday night, with the duty nurse signing her in. She was in the waiting hall until six in the morning."
+  },
+  {
+   "id": "market",
+   "title": "The night market receipts",
+   "kind": "receipt",
+   "glance": "A bundle of receipts from the wholesale fish market.",
+   "detail": "Joaquin sold at the wholesale fish market in the city from eleven on Monday night until five in the morning, with a stall receipt every half hour and a market official's stamp."
+  },
+  {
+   "id": "train",
+   "title": "Paloma's train ticket",
+   "kind": "receipt",
+   "glance": "A train ticket and a hotel receipt.",
+   "detail": "Paloma finished her inspection of the beds at ten on Monday night, left the lagoon at twenty to eleven and took the last train to the capital, where a hotel clerk checked her in at one in the morning."
+  }
+ ],
+ "questions": [
+  {
+   "id": "rafael-gate",
+   "characterId": "rafael",
+   "text": "Did you close the tide gate?",
+   "answer": "Yes, at one o'clock sharp. I wound it shut myself and logged it. It must have failed."
+  },
+  {
+   "id": "rafael-awake",
+   "characterId": "rafael",
+   "text": "Were you awake all night?",
+   "answer": "The whole night. I watched the water from the hut door and I heard the radio, loud and clear."
+  },
+  {
+   "id": "rafael-radio",
+   "characterId": "rafael",
+   "text": "Did the patrol call you?",
+   "answer": "I answered every call. Perhaps the radio is faulty."
+  },
+  {
+   "id": "camila-where",
+   "characterId": "camila",
+   "text": "Where were you on Monday night?",
+   "answer": "At the city hospital with my mother, from eleven until six."
+  },
+  {
+   "id": "camila-gate",
+   "characterId": "camila",
+   "text": "Who runs the gate?",
+   "answer": "The night operator. He has done it for years and I trust him."
+  },
+  {
+   "id": "camila-sell",
+   "characterId": "camila",
+   "text": "Did you plan to sell the beds?",
+   "answer": "Joaquin has asked many times. I always said no."
+  },
+  {
+   "id": "joaquin-where",
+   "characterId": "joaquin",
+   "text": "Where were you on Monday night?",
+   "answer": "Selling at the wholesale fish market in the city until five in the morning."
+  },
+  {
+   "id": "joaquin-offer",
+   "characterId": "joaquin",
+   "text": "Do you want her beds?",
+   "answer": "I have offered, yes, a fair price. I would never wreck them."
+  },
+  {
+   "id": "joaquin-gate",
+   "characterId": "joaquin",
+   "text": "Do you have access to the gate?",
+   "answer": "No. The hut and the winch are locked and only the operator and the inspector have keys."
+  },
+  {
+   "id": "paloma-where",
+   "characterId": "paloma",
+   "text": "Where were you on Monday night?",
+   "answer": "I left the lagoon at twenty to eleven and took the last train to the capital."
+  },
+  {
+   "id": "paloma-gate",
+   "characterId": "paloma",
+   "text": "What was the gate like at ten?",
+   "answer": "Open, as it always is in the evening. The operator was to close it before the surge."
+  },
+  {
+   "id": "paloma-fault",
+   "characterId": "paloma",
+   "text": "Is the gate mechanism reliable?",
+   "answer": "The winch is sound. I sealed the counter card at ten."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "rafael",
+   "text": "Rafael did not close the gate in time"
+  },
+  {
+   "id": "camila",
+   "text": "Camila left the gate open on purpose"
+  },
+  {
+   "id": "joaquin",
+   "text": "Joaquin opened the gate to ruin the beds"
+  },
+  {
+   "id": "paloma",
+   "text": "Paloma left the gate open after her inspection"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-radio",
+   "text": "The operator claimed he wound the gate at one and was awake and hearing the radio, but the winch counter did not move and the patrol logged no answer to two warnings."
+  },
+  {
+   "id": "r-buyer",
+   "text": "The neighbor wanted to buy the beds, so he ruined them to get a lower price."
+  },
+  {
+   "id": "r-owner",
+   "text": "The owner is responsible for the gate, so the loss is hers."
+  },
+  {
+   "id": "r-inspect",
+   "text": "The inspector saw the gate open last, so she should have closed it."
+  }
+ ],
+ "solution": {
+  "verdictId": "rafael",
+  "reasonId": "r-radio",
+  "decisive": [
+   "e:winch",
+   "e:radio",
+   "q:rafael-gate"
+  ],
+  "contradictions": [
+   {
+    "id": "c-gate",
+    "summary": "Rafael says he wound the gate shut at one o'clock, but the winch counter stood at 4,812 turns on Monday night and on Tuesday morning, so it was never wound.",
+    "pairs": [
+     [
+      "q:rafael-gate",
+      "e:winch"
+     ]
+    ]
+   },
+   {
+    "id": "c-awake",
+    "summary": "Rafael says he was awake all night and answered every call, but the harbor patrol logged no answer at one and ten past one, and the next reply came at half past four.",
+    "pairs": [
+     [
+      "q:rafael-awake",
+      "e:radio"
+     ]
+    ]
+   }
+  ],
+  "truth": "Rafael had worked the night shift for years, and on Monday he was tired. He sat down in the hut after the inspector left and dozed. Warned at nine, he never wound the gate, and he missed both radio calls. At half past four he woke to the radio, saw the damage and wrote a log entry that he had closed the gate at one. Camila was at the hospital with her mother, Joaquin was at the fish market with receipts every half hour, and Paloma was on a train to the capital.",
+  "missed": {
+   "e:winch": "The winch counter did not move, so the gate was never wound.",
+   "e:radio": "The patrol logged no answer at one and ten past one.",
+   "q:rafael-gate": "Ask the operator whether he closed the gate; the winch counter can answer him.",
+   "q:rafael-awake": "Ask if he was awake; the radio log can answer him.",
+   "e:tide": "The gate had to be closed by ten past one."
+  }
+ },
+ "proverb": {
+  "ar": "Camarón que se duerme se lo lleva la corriente",
+  "en": "The shrimp that falls asleep is carried off by the current.",
+  "note": "A Spanish-language proverb. Enciclopedia Significados and Los-Proverbios.com both give it and explain that someone who is careless, relaxes or is not alert to circumstances will lose out. Neither page gives a source story and none is used here.",
+  "sources": [
+   "https://www.significados.com/camaron-que-se-duerme-se-lo-lleva-la-corriente/",
+   "https://los-proverbios.com/camaron-que-se-duerme-se-lo-lleva-la-cor.html"
+  ]
+ },
+ "explanation": "Nobody sabotaged the lagoon. A tired man missed his one task and then wrote a false entry to hide it. His claim of closing the gate failed against a counter, and his claim of being awake failed against a radio log. The owner, the neighbor and the inspector each have a record of being elsewhere."
+}

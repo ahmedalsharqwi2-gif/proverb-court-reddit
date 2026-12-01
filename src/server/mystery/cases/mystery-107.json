@@ -1,0 +1,240 @@
+{
+ "id": "mystery-107",
+ "title": "The Vase That Arrived Broken",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the port and the events are invented. Only the proverb is real folklore.",
+ "setting": "Port Kerasun, a made-up trading port with a customs shed, a courier depot and a row of shops selling imported ceramics",
+ "intro": "Shopkeeper Selin ordered a large blue-and-white vase from overseas. On Tuesday she told the courier company it arrived shattered, sent a photo of the shards and demanded a full refund of nine hundred euros. The courier and the seller each say the claim cannot be right. A neutral adjudicator must say who is responsible. Four people handled the vase. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "selin",
+   "name": "Selin",
+   "role": "The shopkeeper",
+   "blurb": "Ordered the vase for her shop and filed the damage claim."
+  },
+  {
+   "id": "emre",
+   "name": "Emre",
+   "role": "The courier driver",
+   "blurb": "Drove the vase from the customs shed to Selin's shop on Tuesday morning."
+  },
+  {
+   "id": "hakan",
+   "name": "Hakan",
+   "role": "The packer at the seller",
+   "blurb": "Packed the vase in the overseas workshop and photographed it."
+  },
+  {
+   "id": "leyla",
+   "name": "Leyla",
+   "role": "The customs inspector",
+   "blurb": "Opened the crate for inspection on Monday and resealed it."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "customs",
+   "title": "The customs inspection record",
+   "kind": "document",
+   "glance": "A customs inspection form with a photograph.",
+   "detail": "On Monday afternoon the crate was opened and the vase lifted out, photographed whole and weighed at 4.2 kilos, matching the packer's weight. It was packed back in its wood shavings and the crate was resealed at four with the inspector's stamp. The inspector's office retains a bag of the fill from every opened crate."
+  },
+  {
+   "id": "fill-bag",
+   "title": "The bag of wood shavings",
+   "kind": "object",
+   "glance": "A sealed bag of packing fill in the customs office.",
+   "detail": "Fill from this crate, bagged at four on Monday by the inspector's office. It is clean, with no ceramic dust and no chips. The packer's wax tag is intact in it."
+  },
+  {
+   "id": "slip",
+   "title": "The delivery slip",
+   "kind": "receipt",
+   "glance": "The courier's delivery slip.",
+   "detail": "Signed by Selin at five past ten on Tuesday. The box is ticked 'contents checked on delivery, good condition' in her own hand, with her mark. The claim was filed at half past eleven."
+  },
+  {
+   "id": "logger",
+   "title": "The truck's shock log",
+   "kind": "register",
+   "glance": "The courier's shock sensor print-out for Tuesday morning.",
+   "detail": "No knock above one and a tenth gravity on the whole trip from the customs shed to the shop. The crate was secured upright and the sensor was running."
+  },
+  {
+   "id": "pack",
+   "title": "The packer's record",
+   "kind": "document",
+   "glance": "The overseas workshop's packing sheet and photograph.",
+   "detail": "The vase wrapped in three layers, boxed, then double-crated with wood shavings, photographed and weighed at 4.2 kilos before dispatch."
+  },
+  {
+   "id": "sweep",
+   "title": "The waste collector's tag",
+   "kind": "receipt",
+   "glance": "A tag from the municipal waste collector.",
+   "detail": "On Tuesday at four in the afternoon the collector picked up a bag from Selin's shop marked 'glazed ceramic, broken', containing blue-and-white shards. Selin signed the tag."
+  }
+ ],
+ "questions": [
+  {
+   "id": "selin-damage",
+   "characterId": "selin",
+   "text": "How did you find the vase?",
+   "answer": "Shattered. The crate arrived sealed with the customs stamp, so it must have broken in transit."
+  },
+  {
+   "id": "selin-slip",
+   "characterId": "selin",
+   "text": "Did you check the contents when you signed?",
+   "answer": "No. I signed only for the box. I opened it later and found the damage."
+  },
+  {
+   "id": "selin-price",
+   "characterId": "selin",
+   "text": "How much was it worth?",
+   "answer": "Nine hundred euros, a fair price. I need the refund."
+  },
+  {
+   "id": "emre-trip",
+   "characterId": "emre",
+   "text": "How was the trip?",
+   "answer": "Smooth. The crate was secured upright and I drove carefully. The sensor was on."
+  },
+  {
+   "id": "emre-slip",
+   "characterId": "emre",
+   "text": "What did the customer say at the door?",
+   "answer": "She signed at five past ten, said fine and I left."
+  },
+  {
+   "id": "emre-crate",
+   "characterId": "emre",
+   "text": "Did the crate look damaged?",
+   "answer": "No. Sealed, with the customs stamp."
+  },
+  {
+   "id": "hakan-pack",
+   "characterId": "hakan",
+   "text": "How did you pack it?",
+   "answer": "Three layers, boxed, then crated with wood shavings. Photographed and weighed."
+  },
+  {
+   "id": "hakan-weight",
+   "characterId": "hakan",
+   "text": "What was the weight?",
+   "answer": "4.2 kilos. I record it every time."
+  },
+  {
+   "id": "hakan-fault",
+   "characterId": "hakan",
+   "text": "Could it have broken in the crate?",
+   "answer": "Not with that packing. I have shipped hundreds."
+  },
+  {
+   "id": "leyla-open",
+   "characterId": "leyla",
+   "text": "Did you open the crate?",
+   "answer": "On Monday afternoon. The vase was whole and I resealed it at four."
+  },
+  {
+   "id": "leyla-fill",
+   "characterId": "leyla",
+   "text": "What happens to the packing material?",
+   "answer": "My office bags a sample of the fill from every crate. Sometimes it proves useful."
+  },
+  {
+   "id": "leyla-photo",
+   "characterId": "leyla",
+   "text": "Do you photograph what you inspect?",
+   "answer": "Always. The form needs a photo and a weight."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "selin",
+   "text": "Selin broke the vase herself and filed a false claim"
+  },
+  {
+   "id": "emre",
+   "text": "Emre's truck damaged the vase in transit"
+  },
+  {
+   "id": "hakan",
+   "text": "Hakan packed the vase badly"
+  },
+  {
+   "id": "leyla",
+   "text": "Leyla damaged the vase during the inspection"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-slip",
+   "text": "The vase was whole at customs and arrived with no shocks logged, the shopkeeper signed for it checked and in good condition, and she said she signed only for the box, while a bag of shards left her shop that afternoon."
+  },
+  {
+   "id": "r-truck",
+   "text": "The courier handled the crate last, so he is the one who broke it."
+  },
+  {
+   "id": "r-pack",
+   "text": "The packer is responsible for the packing, so the loss is his."
+  },
+  {
+   "id": "r-customs",
+   "text": "The inspector is the only one who took the vase out of the crate, so she damaged it."
+  }
+ ],
+ "solution": {
+  "verdictId": "selin",
+  "reasonId": "r-slip",
+  "decisive": [
+   "e:slip",
+   "e:customs",
+   "q:selin-slip"
+  ],
+  "contradictions": [
+   {
+    "id": "c-sign",
+    "summary": "Selin says she signed only for the box and opened it later, but the delivery slip is ticked 'contents checked, good condition' in her own hand at five past ten.",
+    "pairs": [
+     [
+      "q:selin-slip",
+      "e:slip"
+     ]
+    ]
+   },
+   {
+    "id": "c-transit",
+    "summary": "Selin says the vase broke in transit inside a sealed crate, but customs photographed and weighed it whole on Monday and the truck's shock log shows no knock on Tuesday.",
+    "pairs": [
+     [
+      "q:selin-damage",
+      "e:customs"
+     ]
+    ]
+   }
+  ],
+  "truth": "Selin signed that the vase was fine, and nothing happened to it afterwards but her own hands. It was whole at customs on Monday and the truck's shock sensor logged nothing on Tuesday. She broke it herself, probably by accident, after signing, and thought a refund claim would cover the loss. The collector's tag shows the shards left her shop that same afternoon. Hakan packed it with a weighed record, Emre drove it carefully, and Leyla's office had bagged the packing fill, which carried no chips and no dust.",
+  "missed": {
+   "e:slip": "Selin signed the slip as contents checked and in good condition.",
+   "e:customs": "Customs photographed and weighed the vase whole on Monday.",
+   "q:selin-slip": "Ask the shopkeeper whether she checked the contents; the signed slip can answer her.",
+   "q:selin-damage": "Ask her how it broke; the customs photo can answer her.",
+   "e:sweep": "A bag of shards left her shop on Tuesday afternoon."
+  }
+ },
+ "proverb": {
+  "ar": "Sakla samanı, gelir zamanı",
+  "en": "Keep the straw, its time will come.",
+  "note": "A Turkish proverb. The Turkish Language Association's dictionary (sozluk.gov.tr) glosses it as said of a thing that seems unnecessary now but may be needed later. A Hurriyet explainer based on the same dictionary repeats the sense: whatever we own may someday be needed. No origin story is used.",
+  "sources": [
+   "https://sozluk.gov.tr/kelime/sakla%20saman%C4%B1%2C%20gelir%20zaman%C4%B1",
+   "https://www.hurriyet.com.tr/egitim/sakla-samani-gelir-zamani-atasozunun-anlami-ve-ornek-cumle-icinde-kullanimi-tdk-41753508"
+  ]
+ },
+ "explanation": "Nobody checks the packing fill unless something goes wrong. Here a customs office that bags a sample from every crate gave the case its quiet proof: clean fill with no dust. The shopkeeper's claim of signing only for the box fails against her own tick, and her claim of transit damage fails against a photo, a weight and a shock log. The courier, the packer and the inspector each have records that clear them."
+}

@@ -1,0 +1,239 @@
+{
+ "id": "mystery-106",
+ "title": "The Short Oak Beam",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the yard and the events are invented. Only the proverb is real folklore.",
+ "setting": "Lindqvist Yard, a made-up lakeside boatyard that builds wooden ferries from seasoned oak",
+ "intro": "The yard's next ferry needed a single oak keel beam, four meters eighty long, from a tree that took the yard two years to find. On Wednesday morning the beam was sawn to the wrong length, almost a meter short, and cannot be used. The owners want to know who is to blame. Four people had to do with that beam. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "anton",
+   "name": "Anton",
+   "role": "The joiner",
+   "blurb": "Sawed the keel beam on Wednesday morning with the yard's big saw."
+  },
+  {
+   "id": "dasha",
+   "name": "Dasha",
+   "role": "The draftswoman",
+   "blurb": "Drew the keel plan and gave it to the joiner on Monday."
+  },
+  {
+   "id": "mikhail",
+   "name": "Mikhail",
+   "role": "The yard foreman",
+   "blurb": "Assigns the jobs and signs the saw log."
+  },
+  {
+   "id": "katya",
+   "name": "Katya",
+   "role": "The plan checker",
+   "blurb": "Checks every dimension on a plan before it goes to the shop."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "plan",
+   "title": "The keel plan",
+   "kind": "document",
+   "glance": "The plan for the keel beam, as drawn and signed.",
+   "detail": "The beam length is written 4.80 meters in Dasha's neat hand and countersigned by the plan checker, with the Monday date. A margin note says 'oak, one piece, no joins'. The figure is clear and not written over."
+  },
+  {
+   "id": "notebook",
+   "title": "The joiner's notebook page",
+   "kind": "document",
+   "glance": "A page from Anton's pocket notebook for Wednesday.",
+   "detail": "A line reads 'keel beam 4.08' in Anton's own hand, with the plan's drawing number beside it. There is no second line and no tick for a recheck. The next line is a note about lunch."
+  },
+  {
+   "id": "saw-log",
+   "title": "The saw's job log",
+   "kind": "register",
+   "glance": "The big saw's automatic log for Wednesday morning.",
+   "detail": "The beam was clamped at 10:12, the first cut started at 10:14 and the saw stopped at 10:16 with the length set at 4.08 meters. The setting was entered by hand on the panel at 10:13."
+  },
+  {
+   "id": "beam",
+   "title": "The sawn beam",
+   "kind": "object",
+   "glance": "A photograph of the beam on the floor with a tape beside it.",
+   "detail": "The beam is sawn clean at 4.08 meters. The tape in the photograph is held against the end. The end grain shows a fresh straight saw mark and no earlier trial mark anywhere on the beam."
+  },
+  {
+   "id": "supplier",
+   "title": "Mikhail's supplier slip",
+   "kind": "receipt",
+   "glance": "A stamped delivery slip from the timber supplier in the next town.",
+   "detail": "Mikhail collected a load of planking from the supplier on Wednesday morning, signed in at 9:30 and signed out at noon. The supplier's town is an hour's drive from the yard."
+  },
+  {
+   "id": "sick",
+   "title": "Katya's doctor's note",
+   "kind": "document",
+   "glance": "A note from the lake clinic.",
+   "detail": "Katya was seen at the clinic on Wednesday morning with a fever and sent home until Friday. The note is dated and stamped at 8:40 that morning."
+  }
+ ],
+ "questions": [
+  {
+   "id": "anton-copy",
+   "characterId": "anton",
+   "text": "What length did the plan give?",
+   "answer": "Four meters eight, written 4.08. I copied it exactly as printed."
+  },
+  {
+   "id": "anton-check",
+   "characterId": "anton",
+   "text": "Did you recheck before sawing?",
+   "answer": "Twice, and I took my time. I never rush with oak this good."
+  },
+  {
+   "id": "anton-who",
+   "characterId": "anton",
+   "text": "Who set the length on the saw?",
+   "answer": "I did, by hand on the panel, like always. The beam was clamped by then."
+  },
+  {
+   "id": "dasha-plan",
+   "characterId": "dasha",
+   "text": "What did you write on the plan?",
+   "answer": "Four meters eighty, in clear figures, and the checker countersigned it."
+  },
+  {
+   "id": "dasha-copy",
+   "characterId": "dasha",
+   "text": "Did you also give the joiner a copy?",
+   "answer": "The plan itself, on Monday. I never wrote the figure again anywhere else."
+  },
+  {
+   "id": "dasha-sign",
+   "characterId": "dasha",
+   "text": "Who checked your plan?",
+   "answer": "Katya, who checks every dimension. She signed it on Monday."
+  },
+  {
+   "id": "mikhail-where",
+   "characterId": "mikhail",
+   "text": "Where were you on Wednesday morning?",
+   "answer": "At the supplier's in the next town for planking, from before half past nine until noon."
+  },
+  {
+   "id": "mikhail-job",
+   "characterId": "mikhail",
+   "text": "Did you assign the joiner?",
+   "answer": "Yes. It was his job, with the plan in his hand."
+  },
+  {
+   "id": "mikhail-log",
+   "characterId": "mikhail",
+   "text": "Do you check the saw log?",
+   "answer": "Afterwards. I sign it. I was not there when it ran."
+  },
+  {
+   "id": "katya-check",
+   "characterId": "katya",
+   "text": "Did you check the keel plan?",
+   "answer": "Yes. 4.80 meters, signed on Monday."
+  },
+  {
+   "id": "katya-where",
+   "characterId": "katya",
+   "text": "Where were you on Wednesday morning?",
+   "answer": "At the clinic with a fever from eight, then sent home."
+  },
+  {
+   "id": "katya-copy",
+   "characterId": "katya",
+   "text": "Did you see the figure written anywhere else?",
+   "answer": "No. Only on the plan. I do not check anything after the plan leaves me."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "anton",
+   "text": "Anton sawed the beam to the wrong length from a misread figure"
+  },
+  {
+   "id": "dasha",
+   "text": "Dasha drew the wrong length on the plan"
+  },
+  {
+   "id": "mikhail",
+   "text": "Mikhail ordered the saw run at the wrong length"
+  },
+  {
+   "id": "katya",
+   "text": "Katya passed a wrong plan"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-note",
+   "text": "The joiner said he copied the plan exactly and checked twice, but the plan reads 4.80 and his own notebook reads 4.08, and the saw log shows two minutes from clamping to sawing."
+  },
+  {
+   "id": "r-draw",
+   "text": "The plan was the starting point, so the draftswoman's figure must have been wrong."
+  },
+  {
+   "id": "r-foreman",
+   "text": "The foreman assigned the job and signs the log, so he is responsible."
+  },
+  {
+   "id": "r-checker",
+   "text": "The checker is the last to see a plan, so any error passed through her."
+  }
+ ],
+ "solution": {
+  "verdictId": "anton",
+  "reasonId": "r-note",
+  "decisive": [
+   "e:plan",
+   "e:notebook",
+   "q:anton-copy"
+  ],
+  "contradictions": [
+   {
+    "id": "c-copy",
+    "summary": "Anton says he copied the plan exactly as printed, but the plan reads 4.80 meters and the notebook line in his own hand reads 4.08.",
+    "pairs": [
+     [
+      "q:anton-copy",
+      "e:plan"
+     ]
+    ]
+   },
+   {
+    "id": "c-check",
+    "summary": "Anton says he rechecked twice and took his time, but the saw log shows the beam clamped at 10:12, the length set at 10:13 and the saw running at 10:14.",
+    "pairs": [
+     [
+      "q:anton-check",
+      "e:saw-log"
+     ]
+    ]
+   }
+  ],
+  "truth": "Dasha wrote 4.80 and Katya signed it. Anton jotted the figure down on Wednesday and swapped two digits, and he set 4.08 on the saw panel at 10:13 without a glance at the plan or a second line in the notebook. The saw ran at 10:14 and the beam was short before the first coffee. He then told everyone he had copied the plan and checked twice. Mikhail was an hour's drive away with a signed slip, and Katya was in a clinic with a fever.",
+  "missed": {
+   "e:plan": "The plan reads 4.80 meters, clearly written and countersigned.",
+   "e:notebook": "The joiner's own notebook line reads 4.08 with no recheck.",
+   "q:anton-copy": "Ask the joiner what the plan said; the plan itself can answer him.",
+   "q:anton-check": "Ask if he rechecked; the saw log can answer him.",
+   "e:saw-log": "The saw ran two minutes after the length was set."
+  }
+ },
+ "proverb": {
+  "ar": "Семь раз отмерь, один раз отрежь",
+  "en": "Measure seven times, cut once.",
+  "note": "A Russian proverb. Frazeologia.ru explains it as a call to think everything through carefully before doing anything, and Dslov.ru (a dictionary of Russian proverbs) gives the same sense, a call for careful thought and caution before the act. No origin story is used.",
+  "sources": [
+   "https://www.frazeologia.ru/poslovitsa/s/semi-raz-otmeri-odin-raz-otreji"
+  ]
+ },
+ "explanation": "One wrong figure cost a two-year search for a tree. The plan was right and checked. The beam was short because the joiner copied the number badly and sawed it in two minutes. His claim of copying exactly failed against the plan, and his claim of checking twice failed against the saw log. The draftswoman, the foreman and the checker each have paper that clears them."
+}

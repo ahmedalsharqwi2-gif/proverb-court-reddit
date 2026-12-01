@@ -1,0 +1,240 @@
+{
+ "id": "mystery-103",
+ "title": "The Missing Salt Crates of Ziwa Mpya",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Ziwa Mpya, a made-up lakeside town whose trading cooperative keeps a salt store behind the weighbridge",
+ "intro": "On Friday morning the cooperative found its salt store half empty. Twelve crates, each close to eighty kilos, were gone, and the padlock was not forced. A load like that takes more than one person and a cart. The cooperative has four suspects and wants the one who arranged it. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "tendai",
+   "name": "Tendai",
+   "role": "The storekeeper",
+   "blurb": "Keeps the ledger and one of the two keys to the salt store. Has had a bad back since last year."
+  },
+  {
+   "id": "kofi",
+   "name": "Kofi",
+   "role": "The night watchman",
+   "blurb": "Holds the other key and walks the lake road from dusk to dawn."
+  },
+  {
+   "id": "amara",
+   "name": "Amara",
+   "role": "The salt trader",
+   "blurb": "Buys salt from the cooperative every month and sells it at the far market."
+  },
+  {
+   "id": "wanjiru",
+   "name": "Wanjiru",
+   "role": "The ox-cart driver",
+   "blurb": "Hauls goods for the cooperative with her cart and two oxen."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "pay-slip",
+   "title": "A day-laborer's pay slip",
+   "kind": "receipt",
+   "glance": "A pay slip from the cooperative's casual labor book.",
+   "detail": "A strong young porter with a handcart was paid cash for two hours of lifting at the weighbridge after closing on Thursday, signed for by the store clerk's mark, for 'moving stock'. The porter says he lifted crates onto a boat at the jetty."
+  },
+  {
+   "id": "gate-log",
+   "title": "The lake gate tally",
+   "kind": "register",
+   "glance": "The gate warden's tally of carts leaving town by the lake road.",
+   "detail": "On Thursday night a handcart with a heavy load under a tarp was tallied out of the lake gate at twenty to eight, with the cooperative store clerk walking beside it. The warden notes the clerk said he was taking goods to the jetty."
+  },
+  {
+   "id": "rounds",
+   "title": "The watchman's round slate",
+   "kind": "register",
+   "glance": "The slate where the night watchman chalks his rounds.",
+   "detail": "Eleven rounds chalked on Thursday night, each punched at the jetty clock, and none longer than a normal walk. At twenty to eight the watchman was at the far end of the lake road, helping with a stuck ferry gate, with the ferryman's signature."
+  },
+  {
+   "id": "ferry",
+   "title": "Amara's ferry ticket",
+   "kind": "receipt",
+   "glance": "A stamped ferry ticket and a market receipt.",
+   "detail": "Amara crossed the lake on the Thursday morning ferry and sold at the far market until late, with market stall receipts and the ferry master's stamp for the last crossing back on Friday at noon."
+  },
+  {
+   "id": "wheelwright",
+   "title": "The wheelwright's repair slip",
+   "kind": "receipt",
+   "glance": "A repair receipt from the wheelwright's yard.",
+   "detail": "Wanjiru's ox-cart was in the wheelwright's yard from Wednesday until Saturday with a cracked axle and one wheel off. The wheelwright and his apprentice signed it."
+  },
+  {
+   "id": "clinic",
+   "title": "The clinic card",
+   "kind": "document",
+   "glance": "A medical card from the town clinic.",
+   "detail": "The store clerk was treated for a slipped disc last year and told by the doctor not to lift more than ten kilos. The card says he returns every spring for a check."
+  }
+ ],
+ "questions": [
+  {
+   "id": "tendai-alone",
+   "characterId": "tendai",
+   "text": "Did you have any help closing the store on Thursday?",
+   "answer": "None. I closed up alone at six, locked the padlock and went straight home."
+  },
+  {
+   "id": "tendai-home",
+   "characterId": "tendai",
+   "text": "Did you leave your house again that night?",
+   "answer": "No. I stayed in all evening. I never went near the lake road."
+  },
+  {
+   "id": "tendai-back",
+   "characterId": "tendai",
+   "text": "Could you lift crates yourself?",
+   "answer": "Not with my back. The doctor says ten kilos at most."
+  },
+  {
+   "id": "kofi-where",
+   "characterId": "kofi",
+   "text": "Where were you on Thursday night?",
+   "answer": "On my rounds. I chalk each one and punch the clock. At twenty to eight I was at the far end of the lake road."
+  },
+  {
+   "id": "kofi-key",
+   "characterId": "kofi",
+   "text": "Who has keys to the salt store?",
+   "answer": "Two keys. I have one and the storekeeper has the other."
+  },
+  {
+   "id": "kofi-see",
+   "characterId": "kofi",
+   "text": "Did you see anyone on the lake road?",
+   "answer": "Only the ferryman at the stuck gate. It was quiet."
+  },
+  {
+   "id": "amara-where",
+   "characterId": "amara",
+   "text": "Where were you on Thursday?",
+   "answer": "Across the lake selling salt. I came back on the Friday noon ferry."
+  },
+  {
+   "id": "amara-buy",
+   "characterId": "amara",
+   "text": "How much do you buy from the store?",
+   "answer": "Four crates a month, paid at the weighbridge. Never twelve."
+  },
+  {
+   "id": "amara-store",
+   "characterId": "amara",
+   "text": "Have you a key to the store?",
+   "answer": "No. I only pick up what I have paid for, from the clerk."
+  },
+  {
+   "id": "wanjiru-where",
+   "characterId": "wanjiru",
+   "text": "Where was your cart on Thursday?",
+   "answer": "In the wheelwright's yard with a broken axle since Wednesday."
+  },
+  {
+   "id": "wanjiru-haul",
+   "characterId": "wanjiru",
+   "text": "Did anyone ask you to haul salt?",
+   "answer": "No. If they had, I could not. My cart was out of use."
+  },
+  {
+   "id": "wanjiru-oxen",
+   "characterId": "wanjiru",
+   "text": "Where were your oxen?",
+   "answer": "In my own field, resting with the cart out of use."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "tendai",
+   "text": "Tendai arranged the removal of the salt crates"
+  },
+  {
+   "id": "kofi",
+   "text": "Kofi took the salt crates on his night round"
+  },
+  {
+   "id": "amara",
+   "text": "Amara bought and took the extra crates without paying"
+  },
+  {
+   "id": "wanjiru",
+   "text": "Wanjiru hauled the crates with her cart"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-help",
+   "text": "The storekeeper said he closed alone and stayed home, but he was tallied through the lake gate beside a heavy handcart at twenty to eight, and the labor book shows a porter paid on his mark for lifting after closing."
+  },
+  {
+   "id": "r-key",
+   "text": "The watchman holds the other key and walks the road, so he took it."
+  },
+  {
+   "id": "r-trade",
+   "text": "The trader knows the salt trade best and gains most, so she did it."
+  },
+  {
+   "id": "r-oxen",
+   "text": "The carter is the only one who owns the means to haul so much, so she did it."
+  }
+ ],
+ "solution": {
+  "verdictId": "tendai",
+  "reasonId": "r-help",
+  "decisive": [
+   "e:pay-slip",
+   "e:gate-log",
+   "q:tendai-alone"
+  ],
+  "contradictions": [
+   {
+    "id": "c-alone",
+    "summary": "Tendai says he closed up alone and had no help, but the labor book shows a porter with a handcart paid on his mark for two hours of lifting after closing on Thursday.",
+    "pairs": [
+     [
+      "q:tendai-alone",
+      "e:pay-slip"
+     ]
+    ]
+   },
+   {
+    "id": "c-home",
+    "summary": "Tendai says he stayed home all evening and never went near the lake road, but the gate warden tallied a heavy handcart out at twenty to eight with the store clerk walking beside it.",
+    "pairs": [
+     [
+      "q:tendai-home",
+      "e:gate-log"
+     ]
+    ]
+   }
+  ],
+  "truth": "Tendai knew twelve crates were more than he could move with his back, so he hired a young porter for two hours after closing and paid him cash on his own mark. They loaded the handcart under a tarp and walked it through the lake gate at twenty to eight toward a waiting boat at the jetty. The porter lifted and Tendai held the key and the ledger, and told the porter it was ordinary stock moving. Kofi was across town at a stuck ferry gate with a signature, Amara was across the lake, and Wanjiru's cart had no axle.",
+  "missed": {
+   "e:pay-slip": "A porter was paid on the store clerk's mark for lifting after closing.",
+   "e:gate-log": "The gate warden tallied a heavy handcart out with the clerk beside it.",
+   "q:tendai-alone": "Ask the storekeeper whether he had help; the labor book can answer him.",
+   "q:tendai-home": "Ask where he went that night; the gate tally can answer him.",
+   "e:clinic": "The clerk cannot lift more than ten kilos, so someone else did the lifting."
+  }
+ },
+ "proverb": {
+  "ar": "Kidole kimoja hakivunji chawa",
+  "en": "One finger cannot kill a louse.",
+  "note": "A Swahili proverb from East Africa, kidole kimoja hakivunji chawa, which the University of Illinois's Swahili proverb collection (entry 1256, under the heading Cooperation) renders as 'a single finger does not kill a louse', with the sense that cooperation is needed. SwahiliSchool lists it among 15 Swahili proverbs with an explanation. No origin story is used.",
+  "sources": [
+   "https://swahiliproverbs.afrst.illinois.edu/cooperation.html",
+   "https://swahilischool.com/swahili-proverbs/"
+  ]
+ },
+ "explanation": "Twelve crates cannot go by one man alone, and a man with a ten-kilo limit knew it. The storekeeper's own claim of working alone fell at the first test, a hired porter on his mark, and his claim of staying home failed at the second, the lake gate tally. The watchman, the trader and the carter each have a record of being elsewhere."
+}

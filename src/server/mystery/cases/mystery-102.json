@@ -1,0 +1,240 @@
+{
+ "id": "mystery-102",
+ "title": "Two Violins, Two Rooms",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the city and the events are invented. Only the proverb is real folklore.",
+ "setting": "Linden Conservatory, a made-up music school in a river city, with a concert hall, a stage manager's office and two instrument rooms on different floors",
+ "intro": "During the Saturday concert, someone went for the school's two most valuable violins, one kept in Room A on the ground floor and one in Room B on the second. A guard found the first violin dropped on the second-floor landing and the alarm sounding in Room B. The second violin was still in its case. Nothing left the building. The school wants to know who tried for both. Four people were in the building. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "viktor",
+   "name": "Viktor",
+   "role": "The stage manager",
+   "blurb": "Runs the concert backstage and carries a master card for the instrument rooms."
+  },
+  {
+   "id": "oluwaseun",
+   "name": "Oluwaseun",
+   "role": "The cellist",
+   "blurb": "Plays in the first half of the concert and is on stage for most of it."
+  },
+  {
+   "id": "marta",
+   "name": "Marta",
+   "role": "The front desk concierge",
+   "blurb": "Checks in guests at the lobby desk during every concert."
+  },
+  {
+   "id": "tomas",
+   "name": "Tomas",
+   "role": "The night cleaner",
+   "blurb": "Cleans the corridors during concerts with a card for the cleaning closets only."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "door-log",
+   "title": "The card lock log",
+   "kind": "register",
+   "glance": "The electronic log for the two instrument rooms on Saturday evening.",
+   "detail": "Room A was opened with master card number 3 at 8:34 pm and Room B at 8:41 pm. The Room B alarm sounded at 8:43 when the case was touched. Card number 3 was issued to the stage manager. The cleaner's card opens only the cleaning closets and appears on no instrument room."
+  },
+  {
+   "id": "landing",
+   "title": "The guard's incident note",
+   "kind": "document",
+   "glance": "The note written by the security guard after the alarm.",
+   "detail": "At 8:43 the guard found the first violin in its open case on the second-floor landing, dropped and slightly cracked on the scroll, and heard the alarm in Room B. The second violin was still in its case in Room B, untouched. The thief had gone."
+  },
+  {
+   "id": "cues",
+   "title": "The concert cue sheet",
+   "kind": "document",
+   "glance": "The lighting and curtain cue sheet for Saturday.",
+   "detail": "Cues 38 to 42, from 8:30 until 8:50, were called by the assistant stage manager, who writes on the sheet that the stage manager was out of the booth and the assistant took over the headset."
+  },
+  {
+   "id": "video",
+   "title": "The concert video",
+   "kind": "receipt",
+   "glance": "The school's recording of the first half.",
+   "detail": "The cellist is on stage playing from 8:10 pm until the interval at 9:05, in view of the audience and camera the whole time, in the cello section of the orchestra."
+  },
+  {
+   "id": "lobby",
+   "title": "The lobby sign-in book",
+   "kind": "register",
+   "glance": "The front desk guest book with the camera time stamps.",
+   "detail": "The concierge checked in guests continuously from 7:30 until 9:00 pm, signing each page, with the lobby camera showing her at the desk the whole time, and a queue of guests at 8:40."
+  },
+  {
+   "id": "clean",
+   "title": "The cleaner's shift sheet",
+   "kind": "register",
+   "glance": "The cleaner's time sheet with the cleaning closet card entries.",
+   "detail": "Tomas worked the third-floor corridors from 8:15 until 9:30, opening only cleaning closets with his own card, and the supervisor signed that he was on the top floor, two floors above Room B, when the alarm sounded."
+  }
+ ],
+ "questions": [
+  {
+   "id": "viktor-desk",
+   "characterId": "viktor",
+   "text": "Where were you during the concert?",
+   "answer": "At the lighting desk in the booth for the whole first half. I never left the headset."
+  },
+  {
+   "id": "viktor-card",
+   "characterId": "viktor",
+   "text": "Did you use your master card that evening?",
+   "answer": "It never left my lanyard and I did not enter either instrument room. I had no reason to."
+  },
+  {
+   "id": "viktor-value",
+   "characterId": "viktor",
+   "text": "Do you know the violins' value?",
+   "answer": "Of course. The school insured them for a great deal. Everyone knows."
+  },
+  {
+   "id": "oluwaseun-where",
+   "characterId": "oluwaseun",
+   "text": "Where were you during the concert?",
+   "answer": "On stage playing cello from ten past eight until the interval."
+  },
+  {
+   "id": "oluwaseun-rooms",
+   "characterId": "oluwaseun",
+   "text": "Do you go to the instrument rooms?",
+   "answer": "Only before and after rehearsals, with a booking."
+  },
+  {
+   "id": "oluwaseun-see",
+   "characterId": "oluwaseun",
+   "text": "Did you see anyone strange?",
+   "answer": "I was playing in front of an audience. I saw only the conductor."
+  },
+  {
+   "id": "marta-where",
+   "characterId": "marta",
+   "text": "Where were you during the concert?",
+   "answer": "At the front desk all evening, checking in guests."
+  },
+  {
+   "id": "marta-see",
+   "characterId": "marta",
+   "text": "Who went up the stairs?",
+   "answer": "Staff and musicians. I could not tell you a time without the book."
+  },
+  {
+   "id": "marta-card",
+   "characterId": "marta",
+   "text": "Do you carry a card for the rooms?",
+   "answer": "No. Only the stage manager and the head of music."
+  },
+  {
+   "id": "tomas-where",
+   "characterId": "tomas",
+   "text": "Where were you at a quarter to nine?",
+   "answer": "Cleaning the third-floor corridors. My supervisor was with me."
+  },
+  {
+   "id": "tomas-card",
+   "characterId": "tomas",
+   "text": "What does your card open?",
+   "answer": "Cleaning closets only. It cannot open the instrument rooms."
+  },
+  {
+   "id": "tomas-hear",
+   "characterId": "tomas",
+   "text": "Did you hear the alarm?",
+   "answer": "Yes, from two floors up. I did not go down. I am not allowed."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "viktor",
+   "text": "Viktor tried to take both violins with his master card"
+  },
+  {
+   "id": "oluwaseun",
+   "text": "Oluwaseun slipped away from the stage and tried for both"
+  },
+  {
+   "id": "marta",
+   "text": "Marta left the desk and tried for both violins"
+  },
+  {
+   "id": "tomas",
+   "text": "Tomas used the cleaning closets to reach both rooms"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-card",
+   "text": "The stage manager said he was at the lighting desk and never used his card, but the lock log shows his master card on both rooms at 8:34 and 8:41, and the cue sheet shows him out of the booth while the assistant ran the headset."
+  },
+  {
+   "id": "r-key",
+   "text": "The cleaner has access to the third floor and stairs, so he used it to reach the rooms."
+  },
+  {
+   "id": "r-stage",
+   "text": "The cellist knew the violins and the building best, so he did it."
+  },
+  {
+   "id": "r-desk",
+   "text": "The concierge sees everyone who enters the building, so she is the one who let the thief in."
+  }
+ ],
+ "solution": {
+  "verdictId": "viktor",
+  "reasonId": "r-card",
+  "decisive": [
+   "e:door-log",
+   "e:cues",
+   "q:viktor-desk"
+  ],
+  "contradictions": [
+   {
+    "id": "c-desk",
+    "summary": "Viktor says he was at the lighting desk for the whole first half, but the cue sheet shows the assistant called cues 38 to 42 from 8:30 until 8:50 with the stage manager out of the booth.",
+    "pairs": [
+     [
+      "q:viktor-desk",
+      "e:cues"
+     ]
+    ]
+   },
+   {
+    "id": "c-card",
+    "summary": "Viktor says his master card never left his lanyard and he entered neither room, but the lock log shows master card number 3, issued to him, opening Room A at 8:34 and Room B at 8:41.",
+    "pairs": [
+     [
+      "q:viktor-card",
+      "e:door-log"
+     ]
+    ]
+   }
+  ],
+  "truth": "Viktor wanted both violins while the whole school was watching the stage. At 8:30 he handed the headset to his assistant, used his master card on Room A and took the first violin, then went up to Room B with it. The Room B alarm sounded when he touched the second case, and in his hurry he dropped the first violin on the landing and ran. He got neither. Oluwaseun was on camera playing, Marta was at the desk with a queue, and Tomas was two floors up with a supervisor.",
+  "missed": {
+   "e:door-log": "Master card number 3, issued to the stage manager, opened both rooms.",
+   "e:cues": "The stage manager was out of the booth from 8:30 until 8:50.",
+   "q:viktor-desk": "Ask him where he was; the cue sheet can answer him.",
+   "q:viktor-card": "Ask about his card; the lock log can answer him.",
+   "e:landing": "The first violin was dropped on the landing and the second was untouched."
+  }
+ },
+ "proverb": {
+  "ar": "二兎を追う者は一兎をも得ず",
+  "en": "He who chases two hares catches neither.",
+  "note": "A Japanese proverb, nito o ou mono wa itto mo ezu. The TKG Japanese-English Learner's Dictionary gives it as 'he who chases two hares catches neither; don't try to do two things at once', and Wiktionary gives the literal sense 'he who runs after two hares does not catch even one'. No origin story is used.",
+  "sources": [
+   "https://www.tkgje.jp/entries/26500/26553_nitowooumonohaittowomoezu.html",
+   "https://en.wiktionary.org/wiki/%E4%BA%8C%E5%85%8E%E3%82%92%E8%BF%BD%E3%81%86%E8%80%85%E3%81%AF%E4%B8%80%E5%85%8E%E3%82%92%E3%82%82%E5%BE%97%E3%81%9A"
+  ]
+ },
+ "explanation": "Going for two prizes at once is how this thief ended with neither. The stage manager's cover story was one thing he could not hold up: a cue sheet with his assistant on the headset and a lock log with his own card. The cellist, the concierge and the cleaner each have a record that puts them elsewhere."
+}

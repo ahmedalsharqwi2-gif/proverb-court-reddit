@@ -1,0 +1,240 @@
+{
+ "id": "mystery-105",
+ "title": "The Pledge for the Old Bridge",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Borgo Sereno, a made-up hill village raising money to repair its stone bridge, with a fund kept at the village bank branch",
+ "intro": "At the harvest fair, wine merchant Matteo stood up and pledged five thousand euros to the bridge fund. On Monday the fund's statement showed it was five thousand short of the amount the committee had counted on, and the repair contract cannot be signed. Matteo says he has paid. The committee must say what happened to the money. Four people are involved. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "matteo",
+   "name": "Matteo",
+   "role": "The wine merchant",
+   "blurb": "Made the five-thousand-euro pledge at the fair in front of the whole village."
+  },
+  {
+   "id": "giulia",
+   "name": "Giulia",
+   "role": "The fund treasurer",
+   "blurb": "Keeps the fund's books and has the committee's bank access."
+  },
+  {
+   "id": "chiara",
+   "name": "Chiara",
+   "role": "The donor",
+   "blurb": "A baker who pledged two thousand euros at the same fair."
+  },
+  {
+   "id": "lorenzo",
+   "name": "Lorenzo",
+   "role": "The stonemason",
+   "blurb": "Will do the repair once the contract is signed."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "statement",
+   "title": "The fund's bank statement",
+   "kind": "document",
+   "glance": "The bank's statement for the fund for the fortnight after the fair.",
+   "detail": "Credits: two thousand euros from the baker on the Thursday and eleven small gifts from villagers. No credit of any size from the wine merchant. The balance matches the treasurer's book to the cent."
+  },
+  {
+   "id": "receipt",
+   "title": "Matteo's payment receipt",
+   "kind": "receipt",
+   "glance": "A receipt Matteo showed the committee on his phone.",
+   "detail": "A banking app screen reading 'transfer of 5,000 euros to the Bridge Fund, scheduled for Friday'. The status line says 'scheduled', and there is no confirmation number from the receiving bank."
+  },
+  {
+   "id": "bank-log",
+   "title": "The bank's channel log",
+   "kind": "register",
+   "glance": "The bank's log of actions on the merchant's own account.",
+   "detail": "The scheduled transfer to the Bridge Fund was created on Friday morning from his registered phone and cancelled on Saturday at 9:14 am from the same phone. The cancellation is logged against his own login and security code."
+  },
+  {
+   "id": "audit",
+   "title": "The treasurer's audit sheet",
+   "kind": "document",
+   "glance": "A sheet signed by the independent auditor.",
+   "detail": "Every deposit and withdrawal for the fund was reconciled with the bank statement on Monday. The treasurer made no withdrawal. The sheet is signed and stamped by the auditor."
+  },
+  {
+   "id": "pledges",
+   "title": "The pledge book",
+   "kind": "register",
+   "glance": "The committee's pledge book from the fair.",
+   "detail": "Matteo's pledge of five thousand and the baker's pledge of two thousand are written side by side. The baker's line is ticked 'paid, Thursday'. The merchant's is not ticked."
+  },
+  {
+   "id": "quote",
+   "title": "The stonemason's quote",
+   "kind": "document",
+   "glance": "A quote for the repair, with payment terms.",
+   "detail": "The mason will be paid in three stages, each after work, and no payment is due before the contract is signed. He has not invoiced the fund."
+  }
+ ],
+ "questions": [
+  {
+   "id": "matteo-paid",
+   "characterId": "matteo",
+   "text": "Did you pay the pledge?",
+   "answer": "Yes, five thousand by bank transfer on Friday. I have the receipt on my phone."
+  },
+  {
+   "id": "matteo-cancel",
+   "characterId": "matteo",
+   "text": "Did you change the transfer afterwards?",
+   "answer": "No. I sent it and never touched it again."
+  },
+  {
+   "id": "matteo-fair",
+   "characterId": "matteo",
+   "text": "Why did you pledge so much?",
+   "answer": "The bridge matters to every business here. I meant every word I said at the fair."
+  },
+  {
+   "id": "giulia-book",
+   "characterId": "giulia",
+   "text": "What does the fund's book show?",
+   "answer": "Two thousand from the baker and eleven small gifts. Nothing from the merchant."
+  },
+  {
+   "id": "giulia-draw",
+   "characterId": "giulia",
+   "text": "Have you withdrawn anything?",
+   "answer": "Not a cent. The auditor reconciled it on Monday."
+  },
+  {
+   "id": "giulia-ask",
+   "characterId": "giulia",
+   "text": "Did you ask the merchant about it?",
+   "answer": "Yes, on Monday. He showed me his phone and said it was paid."
+  },
+  {
+   "id": "chiara-paid",
+   "characterId": "chiara",
+   "text": "Did you pay your pledge?",
+   "answer": "Yes, two thousand on Thursday, straight into the fund."
+  },
+  {
+   "id": "chiara-see",
+   "characterId": "chiara",
+   "text": "What did you see of the merchant's pledge?",
+   "answer": "I heard it at the fair. I have not seen the money."
+  },
+  {
+   "id": "chiara-account",
+   "characterId": "chiara",
+   "text": "Do you have access to the fund?",
+   "answer": "No. I only pay in. I have no access to the books."
+  },
+  {
+   "id": "lorenzo-pay",
+   "characterId": "lorenzo",
+   "text": "Have you been paid?",
+   "answer": "Nothing. The contract is not signed and the terms are stage payments."
+  },
+  {
+   "id": "lorenzo-fund",
+   "characterId": "lorenzo",
+   "text": "Do you have access to the fund?",
+   "answer": "No. I only send an invoice after each stage."
+  },
+  {
+   "id": "lorenzo-merchant",
+   "characterId": "lorenzo",
+   "text": "Did the merchant speak to you?",
+   "answer": "Once, at the fair, about the pledge. He said he would pay on Friday."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "matteo",
+   "text": "Matteo never paid and cancelled the transfer"
+  },
+  {
+   "id": "giulia",
+   "text": "Giulia took the pledged money from the fund"
+  },
+  {
+   "id": "chiara",
+   "text": "Chiara withheld her pledge"
+  },
+  {
+   "id": "lorenzo",
+   "text": "Lorenzo took an advance from the fund"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-log",
+   "text": "The merchant said he paid and never touched the transfer, but his receipt only says scheduled, and the bank log shows he cancelled it from his own phone the next morning, with no credit on the statement."
+  },
+  {
+   "id": "r-books",
+   "text": "The treasurer keeps the books, so the missing money is hers."
+  },
+  {
+   "id": "r-baker",
+   "text": "The baker's pledge was ticked, so the baker must have taken the other."
+  },
+  {
+   "id": "r-mason",
+   "text": "The stonemason stands to gain the money, so he took it early."
+  }
+ ],
+ "solution": {
+  "verdictId": "matteo",
+  "reasonId": "r-log",
+  "decisive": [
+   "e:statement",
+   "e:bank-log",
+   "q:matteo-paid"
+  ],
+  "contradictions": [
+   {
+    "id": "c-paid",
+    "summary": "Matteo says he paid five thousand by transfer on Friday, but the fund's statement carries no credit from him, and his receipt reads only 'scheduled'.",
+    "pairs": [
+     [
+      "q:matteo-paid",
+      "e:statement"
+     ]
+    ]
+   },
+   {
+    "id": "c-touch",
+    "summary": "Matteo says he never touched the transfer after sending it, but the bank log shows it cancelled from his own phone and security code on Saturday at 9:14 am.",
+    "pairs": [
+     [
+      "q:matteo-cancel",
+      "e:bank-log"
+     ]
+    ]
+   }
+  ],
+  "truth": "Matteo stood up at the fair and named a sum, and the village applauded. On Friday he scheduled the transfer and showed nobody anything but the screen. On Saturday morning, thinking again about the sum, he cancelled it. When the committee asked he showed the 'scheduled' receipt as if it were proof of payment. The treasurer's books reconcile with the bank, the baker paid on Thursday and the stonemason has no right to anything yet.",
+  "missed": {
+   "e:statement": "The fund's statement has no credit from the merchant.",
+   "e:bank-log": "The bank log shows the transfer was cancelled from his own phone.",
+   "q:matteo-paid": "Ask the merchant if he paid; the statement can answer him.",
+   "q:matteo-cancel": "Ask whether he changed the transfer; the bank log can answer him.",
+   "e:receipt": "The receipt says only 'scheduled'."
+  }
+ },
+ "proverb": {
+  "ar": "Tra il dire e il fare c'è di mezzo il mare",
+  "en": "Between saying and doing lies the sea.",
+  "note": "An Italian proverb. Sapere.it (Virgilio) explains it as one thing being to speak and another to act, and Wiktionary glosses it as many unpredictable events may happen between saying and doing. No origin story is used.",
+  "sources": [
+   "https://sapere.virgilio.it/proverbi/tra-il-dire-e-il-fare-c-e-di-mezzo-il-mare-4373",
+   "https://en.wiktionary.org/wiki/tra_il_dire_e_il_fare_c%27%C3%A8_di_mezzo_il_mare"
+  ]
+ },
+ "explanation": "A promise in front of a crowd is easy, and the transfer behind it is a separate act that can be undone. The merchant's claim of payment failed against the bank statement, and his claim of never touching the transfer failed against the bank's own log. The treasurer, the baker and the stonemason each have papers that clear them."
+}

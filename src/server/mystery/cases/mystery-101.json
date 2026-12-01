@@ -1,0 +1,240 @@
+{
+ "id": "mystery-101",
+ "title": "The Map With an Extra Signature",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the city and the events are invented. Only the proverb is real folklore.",
+ "setting": "Port Verano, a made-up harbor city where the Verano Auction House sells antique maps from its catalog room",
+ "intro": "A hand-colored survey map of the Verano coast was the star of Wednesday's auction. An hour before the sale, the buyer's expert found a surveyor's signature in the corner that sits on top of the paper's surface, as if added last week. The map itself is old and genuine, but the lot is now withdrawn and the owner is furious. Someone added that signature. Four people handled the map. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "leandro",
+   "name": "Leandro",
+   "role": "The catalog clerk",
+   "blurb": "Writes the lot descriptions and has the card for the catalog room. Paid a bonus on high prices."
+  },
+  {
+   "id": "priya",
+   "name": "Priya",
+   "role": "The consignor",
+   "blurb": "Owns the map. Brought it to the auction house on Monday."
+  },
+  {
+   "id": "tomasz",
+   "name": "Tomasz",
+   "role": "The framer",
+   "blurb": "Mounted the map for display on Monday."
+  },
+  {
+   "id": "ingrid",
+   "name": "Ingrid",
+   "role": "The conservator",
+   "blurb": "Checks every lot's condition before it is shown."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "lab",
+   "title": "The lab note on the signature",
+   "kind": "document",
+   "glance": "A one-page note from the auction house's testing lab.",
+   "detail": "The map is on old rag paper with faded iron-gall ink, as expected. The signature in the corner is in a modern synthetic dye ink that sits on top of the surface sizing and has not soaked in. The intake photograph from Monday shows that corner blank."
+  },
+  {
+   "id": "key-log",
+   "title": "The catalog room key log",
+   "kind": "register",
+   "glance": "The electronic log of the catalog room's card lock.",
+   "detail": "On Tuesday the room was opened by Leandro's card at six in the evening and locked behind him at ten past six. It was opened by his card again at twelve minutes past nine at night and locked at twenty to ten. No other card opened it after the evening staff left at half past six."
+  },
+  {
+   "id": "tray-pen",
+   "title": "The pen from the clerk's tray",
+   "kind": "object",
+   "glance": "A fountain pen found in the clerk's desk tray during the search.",
+   "detail": "A fine-nibbed fountain pen loaded with a synthetic dye ink in the same blue-black shade the lab reports on the added signature. A scrap of tracing paper under it carries a practice copy of a signature in a similar hand."
+  },
+  {
+   "id": "trip",
+   "title": "Priya's flight stamps",
+   "kind": "receipt",
+   "glance": "A passport page and a boarding pass.",
+   "detail": "Priya left on a business trip on Monday afternoon and was stamped in at a conference abroad on Monday evening. She returned on Friday. She has not been in the city since Monday afternoon."
+  },
+  {
+   "id": "shift",
+   "title": "The mural site sheet",
+   "kind": "register",
+   "glance": "A time sheet from a city hall wall-painting job.",
+   "detail": "Tomasz worked at the city hall hallway mural on Tuesday from five in the afternoon until eleven at night. The site foreman and two painters signed his hours."
+  },
+  {
+   "id": "workshop",
+   "title": "The evening workshop register",
+   "kind": "register",
+   "glance": "A sign-in sheet from an adult-education class.",
+   "detail": "Ingrid taught a paper-repair workshop on Tuesday night from seven until ten, with fourteen students signing the register and the school caretaker signing her out at ten past ten."
+  }
+ ],
+ "questions": [
+  {
+   "id": "leandro-touch",
+   "characterId": "leandro",
+   "text": "Did you handle the map at all?",
+   "answer": "Only to measure it and photograph it on Monday. I never put ink or a pen near it. That is the conservator's business."
+  },
+  {
+   "id": "leandro-late",
+   "characterId": "leandro",
+   "text": "Were you in the catalog room on Tuesday night?",
+   "answer": "No. I left with everyone at half past six and the room is locked after that. I was home all evening."
+  },
+  {
+   "id": "leandro-bonus",
+   "characterId": "leandro",
+   "text": "How are you paid?",
+   "answer": "A salary plus a small share of each sale price. I like a good result, like everyone."
+  },
+  {
+   "id": "priya-where",
+   "characterId": "priya",
+   "text": "Where were you on Tuesday?",
+   "answer": "Abroad at a conference, since Monday. I came back on Friday."
+  },
+  {
+   "id": "priya-sign",
+   "characterId": "priya",
+   "text": "Did the map have a signature when you brought it?",
+   "answer": "None that I could see. My family always said the surveyor never signed his work."
+  },
+  {
+   "id": "priya-value",
+   "characterId": "priya",
+   "text": "What did you expect for it?",
+   "answer": "A fair price. I would never ruin a map to raise it."
+  },
+  {
+   "id": "tomasz-where",
+   "characterId": "tomasz",
+   "text": "Where were you on Tuesday night?",
+   "answer": "On a wall-painting job at city hall until eleven, with the whole crew."
+  },
+  {
+   "id": "tomasz-map",
+   "characterId": "tomasz",
+   "text": "What did you do with the map?",
+   "answer": "Mounted it on Monday. I handle paper with clean cotton gloves and never write on anything."
+  },
+  {
+   "id": "tomasz-key",
+   "characterId": "tomasz",
+   "text": "Do you have a card for the catalog room?",
+   "answer": "No. Only staff cards open it. I knock and wait."
+  },
+  {
+   "id": "ingrid-where",
+   "characterId": "ingrid",
+   "text": "Where were you on Tuesday night?",
+   "answer": "Teaching my paper-repair class from seven until ten. Fourteen students saw me."
+  },
+  {
+   "id": "ingrid-check",
+   "characterId": "ingrid",
+   "text": "What did your condition check find?",
+   "answer": "Old paper, faded ink, small stains and nothing else. I checked it on Monday evening."
+  },
+  {
+   "id": "ingrid-pen",
+   "characterId": "ingrid",
+   "text": "Do you use modern ink on lots?",
+   "answer": "Never. Not a drop. We use only dry brushes and pencil marks on the mounts."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "leandro",
+   "text": "Leandro added the signature to raise the price"
+  },
+  {
+   "id": "priya",
+   "text": "Priya added the signature before consigning it"
+  },
+  {
+   "id": "tomasz",
+   "text": "Tomasz added the signature while mounting it"
+  },
+  {
+   "id": "ingrid",
+   "text": "Ingrid added the signature during her condition check"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-key",
+   "text": "The clerk said he never used a pen on the map and was home on Tuesday night, but his card opened the catalog room at twelve past nine and a pen with the matching modern ink was in his tray."
+  },
+  {
+   "id": "r-owner",
+   "text": "The owner gains most from a high price, so she added it."
+  },
+  {
+   "id": "r-frame",
+   "text": "The framer handled the map closely and could easily have added it."
+  },
+  {
+   "id": "r-cons",
+   "text": "The conservator is the only one trained to work on the paper, so she did it."
+  }
+ ],
+ "solution": {
+  "verdictId": "leandro",
+  "reasonId": "r-key",
+  "decisive": [
+   "e:key-log",
+   "e:tray-pen",
+   "q:leandro-touch"
+  ],
+  "contradictions": [
+   {
+    "id": "c-pen",
+    "summary": "Leandro says he never put ink or a pen near the map, but a pen loaded with the same modern dye ink, and a practice copy of a signature, were in his own desk tray.",
+    "pairs": [
+     [
+      "q:leandro-touch",
+      "e:tray-pen"
+     ]
+    ]
+   },
+   {
+    "id": "c-night",
+    "summary": "Leandro says he left at half past six and was home all evening, but his own card opened the catalog room at twelve past nine on Tuesday night.",
+    "pairs": [
+     [
+      "q:leandro-late",
+      "e:key-log"
+     ]
+    ]
+   }
+  ],
+  "truth": "The map was good enough as it was. Leandro, who earns a share of each sale, thought a surveyor's name would send the price up. He practiced the signature on tracing paper, let himself into the catalog room at twelve past nine on Tuesday and wrote it in the corner with a modern ink. He wanted a better lot and handed the buyer's expert the proof that the lot had been altered. Priya was abroad, Tomasz was on a mural job with a signed time sheet, and Ingrid was teaching fourteen students.",
+  "missed": {
+   "e:key-log": "The key log shows the clerk's card opening the room at twelve past nine on Tuesday.",
+   "e:tray-pen": "A pen with the matching modern ink was in the clerk's tray.",
+   "q:leandro-touch": "Ask the clerk whether he touched the map; the pen in his tray can answer him.",
+   "q:leandro-late": "Ask where he was on Tuesday night; the key log can answer him.",
+   "e:lab": "The signature is modern dye ink on top of the surface."
+  }
+ },
+ "proverb": {
+  "ar": "画蛇添足",
+  "en": "Draw legs on a snake.",
+  "note": "A Chinese four-character idiom (chengyu), huà shé tiān zú, literally 'draw a snake and add feet'. The Chinese dictionary Zdic and the Taiwan Ministry of Education's Dictionary of Chinese Idioms (成語典) both list it and explain it as spoiling something by adding what is not needed. No origin story is used or verified here.",
+  "sources": [
+   "https://zdic.net/hans/%E7%94%BB%E8%9B%87%E6%B7%BB%E8%B6%B3",
+   "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=23&la=0&webMd=2"
+  ]
+ },
+ "explanation": "The map was already good. The clerk's extra signature is what exposed the lot: a modern ink on top of old paper that a test would reveal. The solution rests on two of his own claims, no pen and home all evening, against a pen in his tray and a card log. The framer, the owner and the conservator each have a record of being elsewhere."
+}
