@@ -397,6 +397,18 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
 }
 
 
+/** Plain-language explainer: what is saved per player and where. Facts match the server routes. */
+function savedPanel(h: H): HTMLElement {
+  const d = h.el('details', 'mys-card info'); const sm = h.el('summary', null, 'How your progress is saved');
+  d.append(sm,
+    h.el('p', null, 'Your progress is saved on the game server under your Reddit username, not in your browser. It follows you to any device where you are signed in to Reddit.'),
+    h.el('p', null, 'Saved for you: your rank and XP, cases played and solved, streak, passport stamps, achievements and best score.'),
+    h.el('p', null, 'Saved for your personal investigation: your specialization, difficulty, current case, finished cases with their scores, story decisions, notes and unlocked districts. Come back later and your case is waiting.'),
+    h.el('p', null, 'Other players cannot read or change your progress, and yours does not change theirs. Personal investigations are practice: no ranked XP, and they never appear on the shared boards.'),
+    h.el('p', 'muted', 'The game only uses your Reddit username to keep your progress apart from other players.'));
+  return d;
+}
+
 function soundButton(h: H): HTMLElement {
   const b = h.el('button', 'snd'); b.type = 'button';
   const on = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
@@ -445,6 +457,7 @@ export async function openHub(h: H): Promise<void> {
   const grid = el('div', 'stamps'); res.stamps.forEach((s, i) => { const c = el('div', 'stamp-cell' + (s.earned ? '' : ' locked')); c.innerHTML = stampSvg(s.id, s.name, s.earned, i); c.append(el('div', null, s.name)); grid.append(c); }); pp.append(grid); root.append(pp);
   const ac = el('section', 'mys-card'); ac.append(el('h3', null, 'Achievements'));
   res.achievements.forEach((a) => { const r = el('div', 'ach' + (a.earned ? '' : ' locked')); r.append(el('b', null, (a.earned ? 'Earned: ' : 'Locked: ') + a.name), el('small', null, a.desc)); ac.append(r); }); root.append(ac);
+  root.append(savedPanel(h));
   const wk = el('section', 'mys-card'); wk.append(el('h3', null, 'This week'));
   wk.append(el('p', 'muted', res.weekly.total < 5 ? `Only ${res.weekly.total} verdict${res.weekly.total === 1 ? '' : 's'} delivered this week, so this board is tiny and not a trend.` : `${res.weekly.total} verdicts delivered this week.`));
   res.weekly.top.forEach((x, i) => wk.append(el('div', 'lb', `${i + 1}. u/${x.user}  ${x.score} points`))); root.append(wk);

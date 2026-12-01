@@ -411,3 +411,5 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 .snd { display: inline-flex; align-items: center; justify-content: center; padding: 0; flex: 0 0 44px; width: 44px; height: 44px; }
 .chips { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .chip { text-align: center; white-space: nowrap; }
+details.info > summary { font-weight: 700; color: #6b1d3a; cursor: pointer; min-height: 32px; font-family: Georgia, serif; font-size: 1.1rem; }
+details.info p { margin: 8px 0 0; }
