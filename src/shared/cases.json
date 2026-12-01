@@ -3,7 +3,7 @@
     "id": "case-001",
     "title": "The Coldest Month in Cairo",
     "region": "Egypt",
-    "scenario": "It is mid-January in Cairo. A cold snap has settled over the city for a week: nights near 7C, raw mornings, and everyone layered in every sweater they own. On the Coptic calendar the month is Touba.",
+    "scenario": "It is mid-January in Cairo. A cold snap has settled over the city for a week: nights near 7C, raw mornings, and everyone layered in every sweater they own.",
     "evidence": [
       {
         "title": "The thermometer",
@@ -11,7 +11,7 @@
       },
       {
         "title": "The street",
-        "text": "Street vendors hunch over small fires; even the young ones walk bent against the cold."
+        "text": "Street vendors crouch over small fires; even the young ones walk with their shoulders drawn in."
       }
     ],
     "options": [
@@ -42,13 +42,13 @@
       "Al-Masry Al-Youm + Al-Tareeq (Egyptian press): https://www.almasryalyoum.com/news/details/3074541",
       "Al-Masry Al-Youm + Al-Tareeq (Egyptian press): https://www.altreeq.com/366225"
     ],
-    "difficulty": 1
+    "difficulty": 2
   },
   {
     "id": "case-002",
     "title": "The Month of Gales",
     "region": "Egypt",
-    "scenario": "It is February in Alexandria. For three days the Mediterranean has been white-capped, shutters bang along the Corniche, and gusts have knocked over a cafe awning. On the Coptic calendar the month is Amshir.",
+    "scenario": "It is late February in Alexandria. For three days the Mediterranean has been white-capped, shutters bang along the Corniche, and gusts have knocked over a cafe awning.",
     "evidence": [
       {
         "title": "The harbor log",
@@ -92,7 +92,7 @@
     "id": "case-003",
     "title": "Close the Shutters",
     "region": "Egypt",
-    "scenario": "It is late October in Cairo. The first real chill of the season has arrived: evenings turn cold fast, and the family drags blankets out of storage. On the Coptic calendar the month is Babah.",
+    "scenario": "It is late October in Cairo. The first real chill of the season has arrived: evenings turn cold fast, and the family drags blankets out of storage.",
     "evidence": [
       {
         "title": "The evening air",
@@ -137,10 +137,10 @@
     "id": "case-004",
     "title": "Back to the Field",
     "region": "Egypt",
-    "scenario": "It is mid-March in a Nile Delta village. The clover is high, the wheat is filling out, and after a week of warm wind the fields are buzzing with work. On the Coptic calendar the month is Baramhat.",
+    "scenario": "It is mid-March in a Nile Delta village. The clover is high, the wheat is filling out, and after a week of warm wind everyone is out working the land.",
     "evidence": [
       {
-        "title": "The field",
+        "title": "The farmland",
         "text": "Crops need daily attention again; every able pair of hands is out from dawn."
       },
       {
@@ -272,14 +272,14 @@
     "id": "case-007",
     "title": "Lion In, Lamb Out",
     "region": "England",
-    "scenario": "March 1 arrives with a howling gale and sleet in Yorkshire. By the last week of the month, the same village is mild, still, and full of lambs.",
+    "scenario": "The first day of the month arrives with a howling gale and sleet in a Yorkshire village in early spring. By the last week, the same village is mild, still, and full of lambs.",
     "evidence": [
       {
-        "title": "March 1",
+        "title": "The first day",
         "text": "Gales and sleet, a savage start to the month."
       },
       {
-        "title": "March 28",
+        "title": "The last week",
         "text": "Calm, soft air; the month ends gently."
       }
     ],

@@ -78,3 +78,12 @@ test('content: at least 30 well-formed sourced cases', () => {
   const regions = new Set(CASES.map((c) => c.region));
   assert.ok(regions.size >= 6, `only ${regions.size} regions`);
 });
+
+test('content: scenario/evidence never names the answer proverb\'s distinctive Coptic month or place', () => {
+  const names = ['touba', 'amshir', 'baramhat', 'babah', 'barmoda', 'bashans', 'baouna', 'abib', 'mesra', 'tout', 'hatour', 'kiahk'];
+  for (const c of CASES) {
+    const ans = c.options.find((o) => o.id === c.answer)!.text.toLowerCase();
+    const clue = (c.scenario + ' ' + c.evidence.map((e) => e.title + ' ' + e.text).join(' ')).toLowerCase();
+    for (const n of names) assert.ok(!(ans.includes(n) && clue.includes(n)), `${c.id} leaks ${n}`);
+  }
+});
