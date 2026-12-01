@@ -1,0 +1,240 @@
+{
+ "id": "mystery-122",
+ "title": "The Heavy Bales",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Kylmala, a made-up Finnish harbor town, where the autumn fair fills the quay and every stall keeps its own stamped scale",
+ "intro": "A wool buyer paid for bales that weighed less at the public scale than at the stall where he bought them, and the stall keeper told him a deal struck is a deal done. Someone had made the stall's scale lie. Four people stood near that scale. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "ahti",
+   "name": "Ahti",
+   "role": "The wool stall keeper",
+   "blurb": "Sold the bales in question from his own stall and scale."
+  },
+  {
+   "id": "sirkka",
+   "name": "Sirkka",
+   "role": "The scale mistress",
+   "blurb": "Runs the fair's public scale and its book."
+  },
+  {
+   "id": "veikko",
+   "name": "Veikko",
+   "role": "The wool buyer",
+   "blurb": "Bought the bales and complained to the fair board."
+  },
+  {
+   "id": "lempi",
+   "name": "Lempi",
+   "role": "The stall hand",
+   "blurb": "Minds Ahti's stall when he is away."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "weights",
+   "title": "The stall weights",
+   "kind": "object",
+   "glance": "Ahti's set of stamped stall weights.",
+   "detail": "One stamped weight has been drilled and filled with lead, the plug polished to match."
+  },
+  {
+   "id": "scaleregister",
+   "title": "The public scale book",
+   "kind": "register",
+   "glance": "The scale mistress's book for the fair days.",
+   "detail": "Each of Ahti's bales re-weighed at the public scale comes out lighter, by the same margin, every time."
+  },
+  {
+   "id": "complaint",
+   "title": "The buyer's complaint",
+   "kind": "document",
+   "glance": "Veikko's written complaint to the fair board.",
+   "detail": "It names the bales, the prices and the margins, and is dated two days before the fair closed, before any refund was on the table."
+  },
+  {
+   "id": "leadreceipt",
+   "title": "The founder's receipt",
+   "kind": "receipt",
+   "glance": "A lead founder's receipt from the town.",
+   "detail": "Ahti bought two bars of lead from the founder the week before the fair opened."
+  },
+  {
+   "id": "passbook",
+   "title": "The ferry passbook",
+   "kind": "register",
+   "glance": "The bay ferry's passbook.",
+   "detail": "Lempi crossed to her mother's island the evenings the stall stood closed, her name in the ferryman's book."
+  },
+  {
+   "id": "inspection",
+   "title": "The inspection letter",
+   "kind": "document",
+   "glance": "The fair board's inspection letter.",
+   "detail": "A surprise check of the public scale, ordered after the complaint, found it true to the grain."
+  }
+ ],
+ "questions": [
+  {
+   "id": "ahti-weights",
+   "characterId": "ahti",
+   "text": "Are your stall weights true?",
+   "answer": "They are the board's own, stamped and true. No hand has touched them."
+  },
+  {
+   "id": "ahti-lead",
+   "characterId": "ahti",
+   "text": "Have you bought any lead this year?",
+   "answer": "None. A wool man has no use for lead."
+  },
+  {
+   "id": "ahti-margin",
+   "characterId": "ahti",
+   "text": "Why did your bales re-weigh lighter?",
+   "answer": "Scales differ. A deal struck is a deal done."
+  },
+  {
+   "id": "sirkka-scale",
+   "characterId": "sirkka",
+   "text": "Is your public scale true?",
+   "answer": "True to the grain. The board's own inspection letter says so."
+  },
+  {
+   "id": "sirkka-book",
+   "characterId": "sirkka",
+   "text": "What does your book show?",
+   "answer": "Every re-weigh I was asked for. His bales came out lighter, the same margin each time."
+  },
+  {
+   "id": "sirkka-stall",
+   "characterId": "sirkka",
+   "text": "Do you watch the stalls' own scales?",
+   "answer": "I run the public one. Stalls answer for their own."
+  },
+  {
+   "id": "veikko-bales",
+   "characterId": "veikko",
+   "text": "What did you buy?",
+   "answer": "Twelve bales, weighed at his stall, paid in full. At the public scale they came up light."
+  },
+  {
+   "id": "veikko-complaint",
+   "characterId": "veikko",
+   "text": "When did you complain?",
+   "answer": "Two days before the fair closed. I wrote the board before anyone spoke of money back."
+  },
+  {
+   "id": "veikko-return",
+   "characterId": "veikko",
+   "text": "Did you return the bales?",
+   "answer": "They sat sealed in the storehouse for the board to weigh again."
+  },
+  {
+   "id": "lempi-stall",
+   "characterId": "lempi",
+   "text": "Did you mind the stall that week?",
+   "answer": "By day only. Evenings I took the last ferry to my mother's island."
+  },
+  {
+   "id": "lempi-weights",
+   "characterId": "lempi",
+   "text": "Did you handle the stall weights?",
+   "answer": "Only to hand them over at weighing. They hung by the scale, as always."
+  },
+  {
+   "id": "lempi-passbook",
+   "characterId": "lempi",
+   "text": "Can anyone say where your evenings went?",
+   "answer": "The ferryman can. My name is in his passbook, every crossing."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "ahti",
+   "text": "Ahti doctored his stall weight and sold the bales heavy"
+  },
+  {
+   "id": "sirkka",
+   "text": "Sirkka ran a crooked public scale to shame a rival"
+  },
+  {
+   "id": "veikko",
+   "text": "Veikko salted his own complaint to force a refund"
+  },
+  {
+   "id": "lempi",
+   "text": "Lempi doctored the weights while minding the stall"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-weights",
+   "text": "Ahti said his weights were stamped and untouched and that he had no use for lead, but one of his weights is drilled and filled, and the founder's receipt puts two bars of lead in his hands the week before the fair."
+  },
+  {
+   "id": "r-mistress",
+   "text": "The public scale gave the lighter figures, so the scale mistress must have made her scale lie."
+  },
+  {
+   "id": "r-buyer",
+   "text": "The buyer stood to gain a refund, so he must have made up the margins himself."
+  },
+  {
+   "id": "r-hand",
+   "text": "The stall hand had the stall and the weights in her keeping, so she must have doctored them."
+  }
+ ],
+ "solution": {
+  "verdictId": "ahti",
+  "reasonId": "r-weights",
+  "decisive": [
+   "e:weights",
+   "e:leadreceipt",
+   "q:ahti-lead"
+  ],
+  "contradictions": [
+   {
+    "id": "c-weights",
+    "summary": "Ahti says his weights are stamped and untouched, but one is drilled and filled, the plug polished to hide it.",
+    "pairs": [
+     [
+      "q:ahti-weights",
+      "e:weights"
+     ]
+    ]
+   },
+   {
+    "id": "c-lead",
+    "summary": "Ahti says he had no use for lead this year, but the founder's receipt shows him buying two bars of it the week before the fair.",
+    "pairs": [
+     [
+      "q:ahti-lead",
+      "e:leadreceipt"
+     ]
+    ]
+   }
+  ],
+  "truth": "Ahti drilled one of his stamped weights, filled it with lead and polished the plug, so every bale weighed heavy at his stall while his tongue told buyers a deal struck is a deal done. He bought the lead in town the week before and forgot that paper keeps a memory. The public scale book gave each bale the same lighter figure, the board's inspection cleared Sirkka's scale, Veikko's complaint predates any talk of refund, and Lempi's evenings are written in the ferryman's book.",
+  "missed": {
+   "e:weights": "One stamped weight is drilled and filled.",
+   "e:leadreceipt": "Two bars of lead, bought the week before the fair.",
+   "q:ahti-lead": "Ask Ahti about lead; the founder's receipt answers him.",
+   "q:ahti-weights": "Ask Ahti about his weights; the drilled plug answers him.",
+   "e:scaleregister": "The public book gives every bale the same lighter margin."
+  }
+ },
+ "proverb": {
+  "ar": "ei auta itku markkinoilla",
+  "en": "Crying does not help at the market.",
+  "note": "A Finnish proverb. The Ask a Librarian service of Finnish libraries explains it as the Finnish counterpart of caveat emptor: a deal once made is the buyer's responsibility and cannot be complained about afterward. The English Wikiquote list of Finnish proverbs carries the same saying with the same reading. No origin story is used.",
+  "sources": [
+   "https://www.kirjastot.fi/kysy/mika-on-sanonnan-ei-auta?language_content_entity=fi",
+   "https://en.wikiquote.org/wiki/Finnish_proverbs"
+  ]
+ },
+ "explanation": "He quoted the rule to hide the cheat. Ahti leaned on the old word that a deal done cannot be complained about, but that rule was written for honest scales, and his scale lied by his own hand. The drilled weight and the founder's receipt answer him where his buyers could not. The scale mistress, the buyer and the stall hand each have records that clear them."
+}

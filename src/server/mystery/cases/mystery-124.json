@@ -1,0 +1,239 @@
+{
+ "id": "mystery-124",
+ "title": "The Night Ice",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Chmelov, a made-up Czech hop town, where the canal lock passes the hop barges and the ice watcher walks the banks at dusk",
+ "intro": "A bargeman who would not be told took the night run against the lock keeper's warning, and his barge broke up on the ice with the town's hop cargo. The ice lantern at the lock was found hooded, and the bow rope had not snapped but slipped. Four people stood near that lock. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "vaclav",
+   "name": "Vaclav",
+   "role": "The lock keeper",
+   "blurb": "Rules the lock, its lantern and its log, and had quarreled with the bargeman all autumn."
+  },
+  {
+   "id": "milos",
+   "name": "Milos",
+   "role": "The bargeman",
+   "blurb": "Lost his barge and his own hop crop on the night ice."
+  },
+  {
+   "id": "bozena",
+   "name": "Bozena",
+   "role": "The toll clerk",
+   "blurb": "Writes the lock's passages and takes the tolls."
+  },
+  {
+   "id": "ruzena",
+   "name": "Ruzena",
+   "role": "The ice watcher",
+   "blurb": "Walks the banks at dusk and enters the ice readings."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "lantern",
+   "title": "The ice lantern",
+   "kind": "object",
+   "glance": "The lock's warning lantern, examined after the wreck.",
+   "detail": "Its shutter is closed and the hinge carries fresh tallow, though the keeper's rule is shutter open from dusk."
+  },
+  {
+   "id": "rope",
+   "title": "The bow rope",
+   "kind": "object",
+   "glance": "The barge's bow rope, recovered at the lock.",
+   "detail": "It is slipped from the bollard, the loop whole and the strands sound. Nothing snapped."
+  },
+  {
+   "id": "logbook",
+   "title": "The lock logbook",
+   "kind": "register",
+   "glance": "The lock's passage log.",
+   "detail": "Milos's passage is logged at the first hour in Bozena's hand; the warning column stands blank, though the day before carries an ice mark."
+  },
+  {
+   "id": "gauge",
+   "title": "The ice readings",
+   "kind": "register",
+   "glance": "The ice watcher's gauge book.",
+   "detail": "Thick ice above the lock, entered at dusk, true to what the wreck found."
+  },
+  {
+   "id": "manifest",
+   "title": "The cargo manifest",
+   "kind": "document",
+   "glance": "The barge's cargo manifest.",
+   "detail": "The lost hops were Milos's own crop, unsold and uninsured, the year's living gone with the barge."
+  },
+  {
+   "id": "letter",
+   "title": "The council letter",
+   "kind": "document",
+   "glance": "A letter from the county council to the toll clerk.",
+   "detail": "It confirms Bozena attended the toll inquiry in the county town that night, dated and sealed."
+  }
+ ],
+ "questions": [
+  {
+   "id": "vaclav-lantern",
+   "characterId": "vaclav",
+   "text": "Was the ice lantern burning that night?",
+   "answer": "Shutter open and burning from dusk, by my rule. No hand touched it."
+  },
+  {
+   "id": "vaclav-rope",
+   "characterId": "vaclav",
+   "text": "How did the barge come loose?",
+   "answer": "It tore loose. The rope snapped on the bollard when he drove her at the ice."
+  },
+  {
+   "id": "vaclav-quarrel",
+   "characterId": "vaclav",
+   "text": "Had you quarreled with the bargeman?",
+   "answer": "He mocked the lock rules all autumn. I warned him, as I warn every man."
+  },
+  {
+   "id": "milos-warning",
+   "characterId": "milos",
+   "text": "Were you warned about the ice?",
+   "answer": "He warned me, yes. I had run that canal twenty years, I thought."
+  },
+  {
+   "id": "milos-cargo",
+   "characterId": "milos",
+   "text": "What did you lose?",
+   "answer": "My barge and my own crop with it, unsold, uninsured. My year's living is under that ice."
+  },
+  {
+   "id": "milos-lantern",
+   "characterId": "milos",
+   "text": "Did you see the ice lantern?",
+   "answer": "No light on the lock that night. That I swear."
+  },
+  {
+   "id": "bozena-log",
+   "characterId": "bozena",
+   "text": "Did you log the passage?",
+   "answer": "I logged it before I left for the county town. The warning column was the keeper's to fill, not mine."
+  },
+  {
+   "id": "bozena-letter",
+   "characterId": "bozena",
+   "text": "Where were you that night?",
+   "answer": "At the toll inquiry in the county town. The council's letter confirms it."
+  },
+  {
+   "id": "bozena-keeper",
+   "characterId": "bozena",
+   "text": "Who minds the lantern?",
+   "answer": "The keeper alone. Clerks do not touch it."
+  },
+  {
+   "id": "ruzena-gauge",
+   "characterId": "ruzena",
+   "text": "What did your gauges read?",
+   "answer": "Thick ice above the lock. I entered it at dusk, as always."
+  },
+  {
+   "id": "ruzena-lantern",
+   "characterId": "ruzena",
+   "text": "Did you see the lantern on your walk?",
+   "answer": "Dark, when I passed at dusk. I thought the keeper had banked it by mistake."
+  },
+  {
+   "id": "ruzena-warning",
+   "characterId": "ruzena",
+   "text": "Did you warn anyone?",
+   "answer": "My book is my warning. It stood open on the lock shelf, as the rule says."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "vaclav",
+   "text": "Vaclav hooded the lantern and slipped the rope to teach the bargeman a lesson"
+  },
+  {
+   "id": "milos",
+   "text": "Milos wrecked his own barge to collect on the cargo"
+  },
+  {
+   "id": "bozena",
+   "text": "Bozena logged a false passage to cover for the keeper"
+  },
+  {
+   "id": "ruzena",
+   "text": "Ruzena hid the true ice readings to wreck the run"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-lantern",
+   "text": "Vaclav said the lantern burned shutter-open and the rope snapped, but the shutter stands closed with fresh tallow on its hinge, and the bow rope came off the bollard whole and sound."
+  },
+  {
+   "id": "r-cargo",
+   "text": "The cargo was Milos's own, so he must have wrecked the barge to collect on it."
+  },
+  {
+   "id": "r-clerk",
+   "text": "The warning column stands blank, so the toll clerk must have falsified the log."
+  },
+  {
+   "id": "r-watcher",
+   "text": "The wreck proves the ice, so the ice watcher must have hidden her readings."
+  }
+ ],
+ "solution": {
+  "verdictId": "vaclav",
+  "reasonId": "r-lantern",
+  "decisive": [
+   "e:lantern",
+   "e:rope",
+   "q:vaclav-rope"
+  ],
+  "contradictions": [
+   {
+    "id": "c-lantern",
+    "summary": "Vaclav says the lantern burned shutter-open from dusk, but the shutter stands closed and the hinge carries fresh tallow.",
+    "pairs": [
+     [
+      "q:vaclav-lantern",
+      "e:lantern"
+     ]
+    ]
+   },
+   {
+    "id": "c-rope",
+    "summary": "Vaclav says the rope snapped on the bollard, but the recovered rope is whole, the loop slipped clean and the strands sound.",
+    "pairs": [
+     [
+      "q:vaclav-rope",
+      "e:rope"
+     ]
+    ]
+   }
+  ],
+  "truth": "All autumn Milos mocked the lock rules, and Vaclav resolved that a man who would not be told should be shown. That night he closed the lantern's shutter and tallowed the hinge, slipped the bow rope whole from the bollard, and let the barge go to the ice to teach its master. The lesson cost a man's living, and the keeper's two small carefulnesses, the tallow and the unbroken rope, are the marks of his own hand. Bozena was at the county inquiry, Ruzena's readings stood true and open on the shelf, and Milos lost his own crop, uninsured.",
+  "missed": {
+   "e:lantern": "The shutter is closed and freshly tallowed.",
+   "e:rope": "The rope is whole; nothing snapped.",
+   "q:vaclav-lantern": "Ask Vaclav about the lantern; the tallow answers him.",
+   "q:vaclav-rope": "Ask Vaclav about the rope; the sound loop answers him.",
+   "e:logbook": "The warning column stands blank on a night of thick ice."
+  }
+ },
+ "proverb": {
+  "ar": "kdo chce kam, pomozme mu tam",
+  "en": "Let the stubborn one go his own way.",
+  "note": "A Czech proverb. The Czech Wiktionary gives the sense: if someone insists at any cost on a course that may harm him, we should not stop him, for his own lesson, or we should let him have it. No origin story is used.",
+  "sources": [
+   "https://cs.wiktionary.org/wiki/kdo_chce_kam%2C_pomozme_mu_tam"
+  ]
+ },
+ "explanation": "He let the man go, and he paved the going. Vaclav turned the old word about leaving the headstrong to their lesson into a warrant for making the lesson himself: a dark lantern, a slipped rope, a barge on the ice. The tallow and the unbroken loop say whose hand made the way. The bargeman, the clerk and the ice watcher each have records that clear them."
+}

@@ -1,0 +1,240 @@
+{
+ "id": "mystery-121",
+ "title": "The Honey Fund",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Fourmigny, a made-up French village, where the beekeepers' cooperative sells its honey from a shared stall and keeps the coin in an oak strongbox",
+ "intro": "At the autumn count, the cooperative's strongbox came up four hundred francs short. Small sums had slipped away over two years, each too minor to catch anyone's eye. Four people stood near that money. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "remy",
+   "name": "Remy",
+   "role": "The treasurer",
+   "blurb": "Keeps the ledger, the strongbox key and the season's coin."
+  },
+  {
+   "id": "colette",
+   "name": "Colette",
+   "role": "The chairwoman",
+   "blurb": "Runs the cooperative's votes and dealings with the association."
+  },
+  {
+   "id": "alain",
+   "name": "Alain",
+   "role": "The honey weigher",
+   "blurb": "Weighs every jar sold and keeps the weigh book."
+  },
+  {
+   "id": "sylvie",
+   "name": "Sylvie",
+   "role": "The apprentice",
+   "blurb": "Learns the books and copies the ledger for training."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ledger",
+   "title": "The cooperative ledger",
+   "kind": "document",
+   "glance": "The sales ledger for the past two years.",
+   "detail": "The coin columns run in Remy's hand. In each of eight seasons, small round sums are trimmed from the totals, a few coins at a time."
+  },
+  {
+   "id": "box",
+   "title": "The oak strongbox",
+   "kind": "object",
+   "glance": "The strongbox and its key board.",
+   "detail": "One key hangs on the treasurer's board. The box's wax seal at the count was unbroken."
+  },
+  {
+   "id": "receipt",
+   "title": "The press receipt",
+   "kind": "receipt",
+   "glance": "A dated receipt from the press maker.",
+   "detail": "Remy bought a new cider press the week after the count and paid the whole price in coins."
+  },
+  {
+   "id": "weighbook",
+   "title": "The honey weigh book",
+   "kind": "register",
+   "glance": "Alain's weigh book for the same seasons.",
+   "detail": "Every jar sold is weighed and entered, and his totals match the buyers' tallies to the gram."
+  },
+  {
+   "id": "letter",
+   "title": "The association letter",
+   "kind": "document",
+   "glance": "A letter from the regional association to the chairwoman.",
+   "detail": "It thanks Colette for attending the full week of meetings, dated to the very week of the count."
+  },
+  {
+   "id": "tally",
+   "title": "The practice tallies",
+   "kind": "document",
+   "glance": "Sylvie's training copies of the ledger.",
+   "detail": "Her sums differ from the ledger's, and each page is initialed by Remy as checked."
+  }
+ ],
+ "questions": [
+  {
+   "id": "remy-count",
+   "characterId": "remy",
+   "text": "Who kept the coin count each season?",
+   "answer": "I did, as treasurer. Every sou is in the ledger."
+  },
+  {
+   "id": "remy-box",
+   "characterId": "remy",
+   "text": "When did you last open the strongbox?",
+   "answer": "At the autumn count, with the others. Not before."
+  },
+  {
+   "id": "remy-press",
+   "characterId": "remy",
+   "text": "Where did the money for a new press come from?",
+   "answer": "Savings over years. A careful man puts by."
+  },
+  {
+   "id": "colette-count",
+   "characterId": "colette",
+   "text": "Were you at the count?",
+   "answer": "I was at the regional association that whole week. My letter shows the dates."
+  },
+  {
+   "id": "colette-treasurer",
+   "characterId": "colette",
+   "text": "Who answers for the coin?",
+   "answer": "The treasurer. We vote, and he keeps."
+  },
+  {
+   "id": "colette-short",
+   "characterId": "colette",
+   "text": "Did the shortfall surprise you?",
+   "answer": "It stunned me. The season reports always read clean."
+  },
+  {
+   "id": "alain-honey",
+   "characterId": "alain",
+   "text": "Could honey have been sold off the books?",
+   "answer": "Every jar crosses my scale. My book matches the buyers' tallies."
+  },
+  {
+   "id": "alain-coin",
+   "characterId": "alain",
+   "text": "Is the coin your charge?",
+   "answer": "Coin is not my charge. Honey is."
+  },
+  {
+   "id": "alain-key",
+   "characterId": "alain",
+   "text": "Did you ever hold the strongbox key?",
+   "answer": "Never. It hangs on the treasurer's board."
+  },
+  {
+   "id": "sylvie-tallies",
+   "characterId": "sylvie",
+   "text": "Are these practice tallies yours?",
+   "answer": "Yes. I copied the ledger as training. The treasurer initialed them checked."
+  },
+  {
+   "id": "sylvie-differ",
+   "characterId": "sylvie",
+   "text": "Did your sums differ from the ledger?",
+   "answer": "Often, by a few coins. He said I still had much training to do."
+  },
+  {
+   "id": "sylvie-key",
+   "characterId": "sylvie",
+   "text": "Did you ever touch the key?",
+   "answer": "No. Only the treasurer's board holds it."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "remy",
+   "text": "Remy trimmed the coin season by season"
+  },
+  {
+   "id": "colette",
+   "text": "Colette spent the fund on her association trip"
+  },
+  {
+   "id": "alain",
+   "text": "Alain sold honey off the books"
+  },
+  {
+   "id": "sylvie",
+   "text": "Sylvie shaved the ledger as she learned"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-ledger",
+   "text": "Remy said every sou was in the ledger and the box stayed shut between counts, yet the ledger's trimmed sums run through eight seasons in his own hand, and the practice tallies he signed as checked carry different figures."
+  },
+  {
+   "id": "r-chair",
+   "text": "The chairwoman answered for the fund, so she must have spent it on her trip."
+  },
+  {
+   "id": "r-judge",
+   "text": "The weigher stood at every sale, so he must have sold honey off the books."
+  },
+  {
+   "id": "r-apprentice",
+   "text": "The apprentice's sums differed from the ledger, so she must have shaved it."
+  }
+ ],
+ "solution": {
+  "verdictId": "remy",
+  "reasonId": "r-ledger",
+  "decisive": [
+   "e:ledger",
+   "e:tally",
+   "q:remy-box"
+  ],
+  "contradictions": [
+   {
+    "id": "c-box",
+    "summary": "Remy says the box stayed shut between counts, but the ledger's small trims run through eight seasons, each written in his hand between one count and the next.",
+    "pairs": [
+     [
+      "q:remy-box",
+      "e:ledger"
+     ]
+    ]
+   },
+   {
+    "id": "c-tally",
+    "summary": "Remy says every sou is in the ledger, but the practice tallies he initialed as checked carry different sums.",
+    "pairs": [
+     [
+      "q:remy-count",
+      "e:tally"
+     ]
+    ]
+   }
+  ],
+  "truth": "For two years Remy kept both the book and the box, and he trimmed a few coins a season, sure each small taking would pass unseen. Sylvie copied the ledger for training, and he signed her different sums as checked rather than explain them. By the autumn count, the many small takings had grown into a sum too large to hide, and the pattern in his own hand named him. Colette was away with the association, Alain's book matches the buyers to the gram, and Sylvie never held the key.",
+  "missed": {
+   "e:ledger": "The trimmed sums run through eight seasons in Remy's hand.",
+   "e:tally": "His initials stand on tallies whose sums differ from his ledger.",
+   "q:remy-box": "Ask Remy when he last opened the box; the ledger answers him.",
+   "q:remy-count": "Ask Remy about the count; the tallies answer him.",
+   "e:receipt": "A new press, paid in coins, the week after the count."
+  }
+ },
+ "proverb": {
+  "ar": "petit à petit, l'oiseau fait son nid",
+  "en": "Little by little, the bird builds its nest.",
+  "note": "A French proverb. The French Wiktionary gives the sense: advancing by small steps, with patience and perseverance, one reaches one's goal, and notes the proverb appears in the Academie's dictionary of 1835. Expressio gives the same reading: one always reaches one's goal by persevering step by step. No origin story is used.",
+  "sources": [
+   "https://fr.wiktionary.org/wiki/petit_%C3%A0_petit%2C_l%E2%80%99oiseau_fait_son_nid",
+   "https://www.expressio.fr/expressions/petit-a-petit-l-oiseau-fait-son-nid"
+  ]
+ },
+ "explanation": "He took it a few coins at a time, and it grew. Remy trusted that each small taking would pass unseen, and for eight seasons it did; then the autumn count laid the whole of it bare. The ledger in his hand and the tallies he had signed told the two halves of it. The chairwoman, the weigher and the apprentice each have records that clear them."
+}
