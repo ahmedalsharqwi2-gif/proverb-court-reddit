@@ -1,0 +1,239 @@
+{
+ "id": "mystery-019",
+ "title": "The Choked Channel of Ain Rimal",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the village and the events are invented. Only the proverb is real folklore.",
+ "setting": "Ain Rimal, a made-up desert village that shares one cistern, fed by a narrow clay channel from a spring in the hills",
+ "intro": "On Thursday morning the cistern of Ain Rimal was half empty. Someone had choked the narrow neck of the feeding channel with a heap of rubble the previous afternoon, and by dawn the village had lost most of a day's inflow. The elders must name who did it. Four people had business near the channel. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "yusuf",
+   "name": "Yusuf",
+   "role": "The upstream farmer",
+   "blurb": "Grows barley on the terrace above the sluice and holds the sluice key."
+  },
+  {
+   "id": "samira",
+   "name": "Samira",
+   "role": "The orchard keeper",
+   "blurb": "Tends the date and fig orchard at the bottom of the village, the last to receive inflow."
+  },
+  {
+   "id": "tarek",
+   "name": "Tarek",
+   "role": "The turn clerk",
+   "blurb": "Keeps the village ledger of who may draw from the channel and when."
+  },
+  {
+   "id": "dalia",
+   "name": "Dalia",
+   "role": "The shepherd",
+   "blurb": "Grazes her flock on the hill ridge and brings it down each evening to the village trough."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "channel",
+   "title": "The surveyor's note on the channel",
+   "kind": "document",
+   "glance": "A short note by the village surveyor, written at dawn on Thursday.",
+   "detail": "The heap of rubble sat in the narrow neck just below the sluice, quarry gravel mixed with clay, dumped in one go from the track side. A small tuft of wool dyed blue was snagged on the latch of the inspection hatch beside it. The village marks every flock with a dye colour, and blue is the colour on the flock register for Dalia's sheep alone."
+  },
+  {
+   "id": "gate-board",
+   "title": "The village gate counting board",
+   "kind": "register",
+   "glance": "The gate keeper's chalk board of flocks passing in and out.",
+   "detail": "Dalia's flock is chalked in at the village gate at twenty to five on Wednesday, forty-two head, followed by her own mark. The board says the flock then stayed in the pen by the trough. The rubble was dumped between four and half past five."
+  },
+  {
+   "id": "toll",
+   "title": "Yusuf's toll receipt",
+   "kind": "receipt",
+   "glance": "A stamped slip from the market bridge at the next town.",
+   "detail": "Stamped at noon on Wednesday with Yusuf's name and a cart of barley. A second stamp, on the return, reads half past eight at night. The next town is two hours away on foot."
+  },
+  {
+   "id": "mill",
+   "title": "Samira's mill ticket",
+   "kind": "receipt",
+   "glance": "A paper ticket from the village mill.",
+   "detail": "Grain ticket for Samira's flour, signed in at the mill at three and signed out at dusk. The miller's mark is on both. The mill stands on the far side of the village from the channel."
+  },
+  {
+   "id": "hall",
+   "title": "The turn ledger page",
+   "kind": "register",
+   "glance": "One page of the turn clerk's ledger for Wednesday.",
+   "detail": "Entries for Wednesday afternoon in Tarek's hand, each countersigned by the person whose turn it was, every half hour from two until six, in the village hall, where he also took two petitions."
+  },
+  {
+   "id": "flock",
+   "title": "The flock register",
+   "kind": "register",
+   "glance": "The elders' register of flock marks.",
+   "detail": "Blue: Dalia, forty-two sheep. Yellow: the mill family, six goats. No other flock is marked blue."
+  }
+ ],
+ "questions": [
+  {
+   "id": "yusuf-where",
+   "characterId": "yusuf",
+   "text": "Where were you on Wednesday afternoon?",
+   "answer": "I took barley to market in the next town. I only got back after dark."
+  },
+  {
+   "id": "yusuf-key",
+   "characterId": "yusuf",
+   "text": "Who has the key to the sluice?",
+   "answer": "I do. It was locked all afternoon. Whoever filled the channel did not need my key."
+  },
+  {
+   "id": "samira-where",
+   "characterId": "samira",
+   "text": "Where were you on Wednesday afternoon?",
+   "answer": "Taking my flour from the mill. I signed in at three and left at dusk."
+  },
+  {
+   "id": "samira-loss",
+   "characterId": "samira",
+   "text": "What did the loss cost you?",
+   "answer": "My orchard is last in line. Without the inflow my trees go dry first. I lose the most."
+  },
+  {
+   "id": "tarek-ledger",
+   "characterId": "tarek",
+   "text": "What were you doing Wednesday afternoon?",
+   "answer": "Writing up the turns in the village hall, and two petitions, with people signing as they came."
+  },
+  {
+   "id": "tarek-turns",
+   "characterId": "tarek",
+   "text": "Whose turn was it at the channel?",
+   "answer": "Nobody's. The inflow is open. Nobody had a turn that afternoon."
+  },
+  {
+   "id": "dalia-ridge",
+   "characterId": "dalia",
+   "text": "Where was your flock on Wednesday afternoon?",
+   "answer": "On the hill ridge until dark. I never brought them down before sunset."
+  },
+  {
+   "id": "dalia-head",
+   "characterId": "dalia",
+   "text": "Have you been near the channel head this week?",
+   "answer": "Not once. I have no business up there. My flock does not go near the sluice."
+  },
+  {
+   "id": "dalia-trough",
+   "characterId": "dalia",
+   "text": "Where does your flock get its water?",
+   "answer": "From the village trough, like everyone's. The same cistern."
+  },
+  {
+   "id": "yusuf-flock",
+   "characterId": "yusuf",
+   "text": "Does your barley use the channel?",
+   "answer": "The terrace is fed from the spring directly. The cistern is not mine."
+  },
+  {
+   "id": "samira-hill",
+   "characterId": "samira",
+   "text": "Did you go up to the hill on Wednesday?",
+   "answer": "No. I have no reason to climb up there."
+  },
+  {
+   "id": "tarek-hill",
+   "characterId": "tarek",
+   "text": "Do you go up the track by the quarry?",
+   "answer": "Only on Fridays, to count the gates. Not this week."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "dalia",
+   "text": "Dalia dumped the rubble in the channel"
+  },
+  {
+   "id": "yusuf",
+   "text": "Yusuf dumped the rubble in the channel"
+  },
+  {
+   "id": "samira",
+   "text": "Samira dumped the rubble in the channel"
+  },
+  {
+   "id": "tarek",
+   "text": "Tarek dumped the rubble in the channel"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-wool",
+   "text": "Dalia says her flock stayed on the ridge until dark and that she was never at the channel head, but the gate board chalks her flock in at twenty to five and her blue-dyed wool was left on the hatch latch beside the heap."
+  },
+  {
+   "id": "r-key",
+   "text": "The sluice key was only in one man's hands, so the person who held it must have done it."
+  },
+  {
+   "id": "r-loss",
+   "text": "The one who lost the most from the dry cistern had the strongest motive."
+  },
+  {
+   "id": "r-ledger",
+   "text": "The one who keeps the ledger could write any entry to cover himself."
+  }
+ ],
+ "solution": {
+  "verdictId": "dalia",
+  "reasonId": "r-wool",
+  "decisive": [
+   "e:channel",
+   "e:gate-board",
+   "q:dalia-head"
+  ],
+  "contradictions": [
+   {
+    "id": "c-ridge",
+    "summary": "Dalia says her flock was on the hill ridge until dark, but the gate board chalks it in at twenty to five, inside the hour the rubble was dumped.",
+    "pairs": [
+     [
+      "q:dalia-ridge",
+      "e:gate-board"
+     ]
+    ]
+   },
+   {
+    "id": "c-head",
+    "summary": "Dalia says she was never near the channel head this week, but a tuft of wool in the blue that only her flock wears was snagged on the hatch latch beside the heap.",
+    "pairs": [
+     [
+      "q:dalia-head",
+      "e:channel"
+     ]
+    ]
+   }
+  ],
+  "truth": "Dalia's flock had been pushed off the ridge pasture, and she wanted the inflow stopped long enough to force the elders to open the old spring on her side. She brought the flock down early, left it at the pen, carried a sack of quarry gravel to the neck below the sluice and tipped it in. A tuft of her sheep's blue-dyed wool caught on the hatch latch. She did not count on the cistern also being her own flock's only supply: the trough ran short that night too. Yusuf was at the market, Samira at the mill, and Tarek in the hall with signatures every half hour.",
+  "missed": {
+   "e:channel": "The surveyor's note records a tuft of blue wool on the hatch latch.",
+   "e:gate-board": "The gate board chalks the flock in at twenty to five.",
+   "q:dalia-head": "Ask the shepherd whether she went near the channel head; the surveyor's note can answer her.",
+   "q:dalia-ridge": "Ask where the flock was; the gate board can answer her.",
+   "e:flock": "The register shows blue marks Dalia's sheep alone."
+  }
+ },
+ "proverb": {
+  "ar": "بير تشرب منه ما ترميش فيه حجر",
+  "en": "Do not throw a stone into a well you drink from.",
+  "note": "An Egyptian Arabic proverb. The Arabic Comprehensive Dictionary (arabicterminology.com) lists it in the Egyptian dialect and glosses it as a warning not to harm what benefits you, and not to wrong someone whose kindness you may need. The page gives no origin story and none is claimed here.",
+  "sources": [
+   "https://www.arabicterminology.com/content/%D8%A8%D9%90%D9%8A%D8%B1%D9%92-%D8%AA%D9%90%D8%B4%D9%92%D8%B1%D9%8E%D8%A8%D9%92-%D9%85%D9%90%D9%86%D9%91%D9%8F%D9%87%D9%92-%D9%85%D9%8E%D8%A7-%D8%AA%D9%90%D8%B1%D9%92%D9%85%D9%90%D9%8A%D8%B4%D9%92-%D9%81%D9%90%D9%8A%D9%87%D9%92-%D8%AD%D9%8E%D8%AC%D9%8E%D8%B1%D9%92"
+  ]
+ },
+ "explanation": "The one who spoiled the shared supply was also one of those who depended on it. Dalia's plan cost her flock its own trough that night, which is the village's old lesson about harming what feeds you. The case itself is settled by two checkable claims, the ridge and the channel head, against a chalk board and a tuft of wool. Yusuf, Samira and Tarek each have a paper trail that puts them elsewhere."
+}

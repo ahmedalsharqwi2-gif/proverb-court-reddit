@@ -1,0 +1,239 @@
+{
+ "id": "mystery-018",
+ "title": "The Date Festival Cash Tin",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the oasis and the events are invented. Only the proverb is real folklore.",
+ "setting": "Nakhla Bay, a made-up oasis town that holds a date harvest festival with stalls, a stage and an ice cart",
+ "intro": "On the busiest afternoon of the date festival, stall-holder Hanan went up to the stage to collect a ribbon and left her tin of takings under the counter, covered with a cloth. When she came back twenty-five minutes later the tin was gone: three hundred and forty pounds. Four people were close by. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "hanan",
+   "name": "Hanan",
+   "role": "The stall-holder",
+   "blurb": "Sells date sweets. Left her tin under the counter while she collected a festival ribbon."
+  },
+  {
+   "id": "osama",
+   "name": "Osama",
+   "role": "The awning rigger",
+   "blurb": "Was hired to re-seal the seams of the big awning above the row of stalls."
+  },
+  {
+   "id": "laila",
+   "name": "Laila",
+   "role": "The face painter",
+   "blurb": "Paints children's faces at a booth two stalls down."
+  },
+  {
+   "id": "mostafa",
+   "name": "Mostafa",
+   "role": "The watchman",
+   "blurb": "Walks the festival from gate to gate on a half-hourly round."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ice-note",
+   "title": "A twenty from the ice cart",
+   "kind": "receipt",
+   "glance": "A creased twenty-pound note in the ice seller's cash drawer.",
+   "detail": "One corner carries a tiny green dot of kohl, the kind Hanan puts on every note she takes. The note is smeared with a sticky black mark the shape of a thumb, with a sharp pine smell. The ice seller's pad says it paid for a single cone at twenty to four and that the payer's fingers were black."
+  },
+  {
+   "id": "photo",
+   "title": "The festival photographer's picture",
+   "kind": "photo",
+   "glance": "A time-stamped picture of the awning from the stage side.",
+   "detail": "Taken at quarter past three. The ridge of the awning, where the seams were being sealed, is empty. A pot and a brush sit abandoned on the plank, and the ladder lies on its side on the grass below."
+  },
+  {
+   "id": "prize-program",
+   "title": "The festival program",
+   "kind": "document",
+   "glance": "A printed sheet with the afternoon's schedule.",
+   "detail": "The prize ceremony ran from three until twenty-five past, with Hanan called up to the stage at three and photographed with the ribbon at ten past."
+  },
+  {
+   "id": "round-sheet",
+   "title": "The watchman's round sheet",
+   "kind": "register",
+   "glance": "A card punched at each gate clock.",
+   "detail": "Punches show Mostafa at the far gate at three, back at the near gate at half past three, with no gap between them longer than a normal walk. The clock at the far gate stamps the time on the card."
+  },
+  {
+   "id": "paint-sheet",
+   "title": "Laila's booking sheet",
+   "kind": "register",
+   "glance": "A list of children booked for face painting.",
+   "detail": "A child booked every five minutes from three o'clock until four, each with a parent's mark. Her stool faces away from the stalls."
+  },
+  {
+   "id": "pot",
+   "title": "The sealing pot",
+   "kind": "object",
+   "glance": "A small iron pot of black tar on the awning ridge.",
+   "detail": "Pine tar for sealing the awning seams, thick and sticky. It stains skin black and the pine smell lasts for days. Only the rigger uses it."
+  }
+ ],
+ "questions": [
+  {
+   "id": "hanan-tin",
+   "characterId": "hanan",
+   "text": "What was taken, and where was it?",
+   "answer": "A tin of takings, three hundred and forty pounds, under my counter with a cloth over it. I went up for my ribbon at three."
+  },
+  {
+   "id": "hanan-mark",
+   "characterId": "hanan",
+   "text": "How do you mark your notes?",
+   "answer": "A tiny green dot of kohl in the corner of every note, since a bad year. Most days it saves me."
+  },
+  {
+   "id": "hanan-stage",
+   "characterId": "hanan",
+   "text": "How long were you away?",
+   "answer": "Twenty-five minutes, with the whole festival watching me collect a ribbon."
+  },
+  {
+   "id": "osama-ridge",
+   "characterId": "osama",
+   "text": "Where were you from three o'clock until half past?",
+   "answer": "On the ridge of the awning, sealing seams, the whole time. I never came down."
+  },
+  {
+   "id": "osama-cash",
+   "characterId": "osama",
+   "text": "Did you touch any cash that afternoon?",
+   "answer": "Never. I do not handle takings. My hands are for rope and tar."
+  },
+  {
+   "id": "osama-pot",
+   "characterId": "osama",
+   "text": "What is in the pot on the ridge?",
+   "answer": "Pine tar for the seams. It sticks to everything and the smell does not wash out for a week."
+  },
+  {
+   "id": "laila-booth",
+   "characterId": "laila",
+   "text": "Where were you?",
+   "answer": "Painting faces, a line of children from three until nearly four. I did not leave my stool."
+  },
+  {
+   "id": "laila-see",
+   "characterId": "laila",
+   "text": "Did you see anyone by the stall?",
+   "answer": "No. My stool faces the other way."
+  },
+  {
+   "id": "laila-ice",
+   "characterId": "laila",
+   "text": "Did you buy ice that afternoon?",
+   "answer": "I sent a child for a cone once, with my own coin."
+  },
+  {
+   "id": "mostafa-round",
+   "characterId": "mostafa",
+   "text": "What is your round?",
+   "answer": "Gate to gate every half hour. I punch the clock at each end. At three I was at the far gate."
+  },
+  {
+   "id": "mostafa-stall",
+   "characterId": "mostafa",
+   "text": "Did you pass Hanan's stall?",
+   "answer": "Twice a round. I saw the cloth over her tin at five to three. Nothing after."
+  },
+  {
+   "id": "mostafa-ice",
+   "characterId": "mostafa",
+   "text": "Did you buy anything at the ice cart?",
+   "answer": "Not on duty. Never on duty."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "osama",
+   "text": "Osama came down from the awning and took the tin"
+  },
+  {
+   "id": "laila",
+   "text": "Laila left her booth and took the tin"
+  },
+  {
+   "id": "mostafa",
+   "text": "Mostafa took the tin during his round"
+  },
+  {
+   "id": "hanan",
+   "text": "Hanan hid her own tin to claim a loss"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-tar",
+   "text": "A marked note from the tin turned up at the ice cart with black tar on it, the ridge was empty at quarter past three, and the rigger swore he never came down or touched cash."
+  },
+  {
+   "id": "r-near",
+   "text": "The rigger was the person nearest to the stall, so he did it."
+  },
+  {
+   "id": "r-keys",
+   "text": "A watchman is trusted and passes the stall twice a round, so he is the likeliest."
+  },
+  {
+   "id": "r-owner",
+   "text": "The owner was careless to leave the tin under a cloth, so the case is hers."
+  }
+ ],
+ "solution": {
+  "verdictId": "osama",
+  "reasonId": "r-tar",
+  "decisive": [
+   "e:ice-note",
+   "e:photo",
+   "q:osama-cash"
+  ],
+  "contradictions": [
+   {
+    "id": "c-ridge",
+    "summary": "Osama says he stayed on the ridge of the awning the whole half hour, but the photographer's picture at quarter past three shows the ridge empty, the pot abandoned and the ladder on the grass.",
+    "pairs": [
+     [
+      "q:osama-ridge",
+      "e:photo"
+     ]
+    ]
+   },
+   {
+    "id": "c-cash",
+    "summary": "Osama says he never touched any cash, but a note from Hanan's tin, marked with her green dot, was paid at the ice cart by a payer with black fingers and carries a thumb of pine tar from his own pot.",
+    "pairs": [
+     [
+      "q:osama-cash",
+      "e:ice-note"
+     ]
+    ]
+   }
+  ],
+  "truth": "Osama saw Hanan climb the stage steps and the tin sitting under a cloth with nobody near it. He came down the ladder, left it on its side, took the tin from under the counter and was back with a few notes in his pocket before she was photographed with her ribbon. He could not resist a cone on a hot afternoon and paid with one of her marked twenties with tar-black fingers. Laila's list is full of children, Mostafa's card is punched at both gates, and Hanan was on the stage with the whole town watching.",
+  "missed": {
+   "e:ice-note": "A marked note from the tin reached the ice cart, with tar on it.",
+   "e:photo": "The photographer's picture shows the awning ridge empty at quarter past three.",
+   "q:osama-cash": "Ask the rigger whether he touched any cash; the ice seller's note can answer him.",
+   "q:osama-ridge": "Ask the rigger where he was; the photograph can answer him.",
+   "e:pot": "The black tar in the pot belongs to the rigger alone."
+  }
+ },
+ "proverb": {
+  "ar": "المال السايب يعلم السرقة",
+  "en": "Loose money teaches theft.",
+  "note": "An Egyptian Arabic proverb. Ahram Online's 'Proverb of the day' (13 Nov 2015) translates it 'Loose money teaches theft' and explains it: err on the side of caution; even if you believe no one would steal your money, keep it in a safe place rather than leave it in the open. It adds that the proverb is still in use and sometimes refers to corruption in government. The page gives no origin story and none is claimed here.",
+  "sources": [
+   "https://english.ahram.org.eg/NewsContent/32/98/166406/Folk/Folk-Arts/Proverb-of-the-day-Loose-money-teaches-theft-%D8%A7%D9%84%D9%85%D8%A7%D9%84.aspx"
+  ]
+ },
+ "explanation": "Nothing in the town marked Osama as a likely thief, and nothing needed to: a tin left under a cloth, an empty counter and twenty-five minutes of applause were enough. The case is solved by traces, not by character: a marked note that surfaced where the thief spent it, tar from the one pot that only the rigger uses, and a photograph that shows the awning ridge empty at the very hour he swore he never left it. The stall-holder's carelessness is a lesson, not a defence."
+}
