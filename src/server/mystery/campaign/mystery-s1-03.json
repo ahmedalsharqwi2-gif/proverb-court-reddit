@@ -1,0 +1,254 @@
+{
+ "id": "mystery-s1-03",
+ "title": "The Pasted Page",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "The Great Reading Room of Quillgate Library, in a made-up old city",
+ "intro": "A scholar opened the Weights volume of the city's records and found one page thicker than the rest, with paste bubbling at its edge. The words on it read well. Four people had a hand in that volume this week. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "selene",
+   "name": "Selene Arkwright",
+   "role": "The librarian",
+   "blurb": "Keeps the slips, the keys and the stock of paper."
+  },
+  {
+   "id": "fenn",
+   "name": "Ambrose Fenn",
+   "role": "The visiting copyist",
+   "blurb": "On loan from the Courthouse copy office to copy the tolls."
+  },
+  {
+   "id": "ilsa",
+   "name": "Ilsa Moren",
+   "role": "The student scholar",
+   "blurb": "Found the thick page on the seventh."
+  },
+  {
+   "id": "caleb",
+   "name": "Caleb Rudd",
+   "role": "The binder",
+   "blurb": "Mends and rebinds the library's volumes with his own materials."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "fragments",
+   "title": "Fragments from the stove bucket",
+   "kind": "object",
+   "glance": "Three torn pieces saved from the ash.",
+   "detail": "Three pieces of laid paper with a crescent watermark, in an old hand. Edge to edge they read: '... the sluice and quay tolls ... remain the common charge ... of the city, not of any single house ...'."
+  },
+  {
+   "id": "newpage",
+   "title": "The pasted page",
+   "kind": "document",
+   "glance": "The thick page in the Weights volume.",
+   "detail": "A cream sheet pasted over the stub with flour paste. Its watermark is a stag, not a crescent. It reads: 'the sluice and quay tolls fall to the keeper of the Palace stores.' A tiny star is pricked into the lower margin."
+  },
+  {
+   "id": "slips",
+   "title": "The reading slip register",
+   "kind": "register",
+   "glance": "Slips signed at the keeper's desk.",
+   "detail": "Weights volume: a slip for 'A. Fenn' on the fifth and another on the sixth, each signed at the desk. The next slip for it is Ilsa Moren's, on the seventh."
+  },
+  {
+   "id": "binderlog",
+   "title": "The binder's log",
+   "kind": "register",
+   "glance": "Caleb's work log for the week.",
+   "detail": "Fourth: Weights volume rebound, every page counted, none missing. Sixth, at close: torn paper found in the stove bucket and saved in an envelope."
+  },
+  {
+   "id": "issuebook",
+   "title": "The Courthouse stationery issue book",
+   "kind": "register",
+   "glance": "The Courthouse stores' issue book.",
+   "detail": "Stag-watermark paper is issued only to the copy office. The entry for the third reads: 'twelve sheets, stag, to A. Fenn'."
+  },
+  {
+   "id": "stock",
+   "title": "The library's paper stock",
+   "kind": "object",
+   "glance": "The paper shelves in the binder's room.",
+   "detail": "Every sheet on the shelves is laid paper with a crescent watermark. There is no stag paper anywhere in the library."
+  }
+ ],
+ "questions": [
+  {
+   "id": "selene-keys",
+   "characterId": "selene",
+   "text": "Who can reach the Weights volume?",
+   "answer": "Only through me. Each reader signs a slip at my desk, and I note who has it. My slip register is open."
+  },
+  {
+   "id": "selene-paper",
+   "characterId": "selene",
+   "text": "What paper does the library keep?",
+   "answer": "Laid paper with a crescent mark, from the binder's room. We have never held any other."
+  },
+  {
+   "id": "selene-away",
+   "characterId": "selene",
+   "text": "Did you leave your desk that week?",
+   "answer": "For one afternoon, to the guild hall on the sixth. The reading room stayed open and the slips kept running."
+  },
+  {
+   "id": "fenn-volume",
+   "characterId": "fenn",
+   "text": "Which volumes did you read?",
+   "answer": "The Tolls volume, only that one. I have no business with the Weights volume."
+  },
+  {
+   "id": "fenn-paper",
+   "characterId": "fenn",
+   "text": "What do you write on?",
+   "answer": "The library's own sheets, borrowed from the desk. I carry no paper from my office."
+  },
+  {
+   "id": "fenn-office",
+   "characterId": "fenn",
+   "text": "Why are you here?",
+   "answer": "On loan from the Courthouse copy office, to make a fair copy of the tolls. A dull errand."
+  },
+  {
+   "id": "ilsa-page",
+   "characterId": "ilsa",
+   "text": "How did you find the page?",
+   "answer": "On the seventh the page felt thick at the edge and the paste was bumpy. I sent for the keeper at once."
+  },
+  {
+   "id": "ilsa-read",
+   "characterId": "ilsa",
+   "text": "Had you read that volume before?",
+   "answer": "Never. I first asked for it on the seventh, my first slip of the week."
+  },
+  {
+   "id": "ilsa-hand",
+   "characterId": "ilsa",
+   "text": "Did the writing look right?",
+   "answer": "Neat, too neat. Every line the same height, like a copy rather than a record."
+  },
+  {
+   "id": "caleb-rebind",
+   "characterId": "caleb",
+   "text": "When did you last see the volume whole?",
+   "answer": "I rebound it on the fourth and counted every page. My log has the count."
+  },
+  {
+   "id": "caleb-glue",
+   "characterId": "caleb",
+   "text": "How do you paste?",
+   "answer": "Hide glue, hot, from my own pot. Never flour paste in this house; mice love it."
+  },
+  {
+   "id": "caleb-ash",
+   "characterId": "caleb",
+   "text": "Anything odd in the stove?",
+   "answer": "On the sixth, at close, torn bits of old paper in the ash bucket. I saved them in an envelope."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "fenn",
+   "text": "Fenn tore out the old page and pasted in a new one"
+  },
+  {
+   "id": "selene",
+   "text": "Selene swapped the page herself"
+  },
+  {
+   "id": "ilsa",
+   "text": "Ilsa swapped the page and then reported it"
+  },
+  {
+   "id": "caleb",
+   "text": "Caleb pasted in a new page while rebinding"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-copyist",
+   "text": "Fenn said he never touched the Weights volume, but the reading slips show him asking for it twice, and the replacement is on stag paper that the Courthouse stores issued to him alone."
+  },
+  {
+   "id": "r-keeper",
+   "text": "She held the keys, so she must have swapped it."
+  },
+  {
+   "id": "r-student",
+   "text": "She was the one who found it, so she must have swapped it first."
+  },
+  {
+   "id": "r-binder",
+   "text": "He handled the volume's pages, so he must have pasted in the new one."
+  }
+ ],
+ "solution": {
+  "verdictId": "fenn",
+  "reasonId": "r-copyist",
+  "decisive": [
+   "e:slips",
+   "e:issuebook",
+   "q:fenn-volume"
+  ],
+  "contradictions": [
+   {
+    "id": "c-volume",
+    "summary": "Fenn says he never read the Weights volume, but the slip register shows his signed slips for it on the fifth and the sixth.",
+    "pairs": [
+     [
+      "q:fenn-volume",
+      "e:slips"
+     ]
+    ]
+   },
+   {
+    "id": "c-paper",
+    "summary": "Fenn says he carries no paper from his office, but the replacement page is stag paper, issued by the Courthouse stores to him on the third.",
+    "pairs": [
+     [
+      "q:fenn-paper",
+      "e:issuebook"
+     ],
+     [
+      "q:fenn-paper",
+      "e:newpage"
+     ]
+    ]
+   }
+  ],
+  "truth": "Fenn asked for the Weights volume on the fifth and the sixth, tore out the old page and burned it, and pasted in a new one on stag paper from his own office stock. The binder's log shows the volume whole on the fourth and torn scraps in the stove on the sixth, so the swap happened between his two slips. The old words, rebuilt from the fragments, say the sluice and quay tolls are the common charge of the city. The new words hand them to the keeper of the Palace stores. Selene's shelves hold no stag paper at all. Ilsa first asked for the volume on the seventh, after the scraps were already in the ash. Caleb pastes with hide glue, and the new page is flour paste.",
+  "missed": {
+   "e:slips": "Fenn signed for the Weights volume twice.",
+   "e:issuebook": "Stag paper was issued to Fenn.",
+   "q:fenn-volume": "Ask Fenn about the volume; the slips answer him.",
+   "q:fenn-paper": "Ask Fenn about his paper; the issue book answers him.",
+   "e:stock": "The library holds no stag paper.",
+   "e:binderlog": "The volume was whole on the fourth."
+  }
+ },
+ "proverb": {
+  "ar": "열 길 물속은 알아도 한 길 사람 속은 모른다",
+  "en": "You can fathom ten lengths of deep water, but not the inside of one person.",
+  "note": "A Korean proverb. K-Plaza renders it as 'you can fathom deep water, but not a person's heart', and Proverbary gives the literal reading 'you can know ten fathoms of water, but not the inside of a person one fathom tall'. The two sources agree on the meaning. No origin story is used.",
+  "sources": [
+   "https://learn.k-plaza.com/en/phrases/proverbs-idioms/yeol-gil-mulsogeun-arado-han-gil-saram-sogeun-moreunda/",
+   "https://proverbary.com/en/proverb/yeol-gil-mul-sok/"
+  ]
+ },
+ "explanation": "The case is a dull errand that was not dull. The copyist looked like a man who barely touched the book, and he was the only reader who had its page in his hands. Every piece of the old sheet and every sheet of the new one told the truth about where it came from, even though he did not. A sound record can be read like a well-marked chart, but the one who holds the pen stays hard to read.",
+ "campaign": {
+  "arc": "old-city",
+  "requires": [
+   "s1_bazaar_done"
+  ],
+  "sets": [
+   "s1_library_done"
+  ]
+ }
+}

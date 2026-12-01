@@ -1,0 +1,37 @@
+/* Puzzle components. All classes are prefixed pz-. */
+.pz { background: #fff3d6; color: #2b1a10; border: 2px solid #c9a24a; border-radius: 14px; padding: 16px; margin: 12px 0; font-family: "Trebuchet MS", system-ui, sans-serif; font-size: 16px; line-height: 1.45; box-shadow: 0 2px 0 rgba(0,0,0,.2); }
+.pz *, .pz { box-sizing: border-box; }
+.pz-title { font-family: Georgia, "Times New Roman", serif; color: #7a1f45; font-size: 1.25rem; margin: 0 0 4px; }
+.pz-hint { margin: 0 0 12px; color: #5a4430; }
+.pz-btn { min-height: 48px; min-width: 48px; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9a24a; background: #fffaf0; color: #7a1f45; font: inherit; font-weight: 700; cursor: pointer; }
+.pz-btn:focus-visible, .pz-val:focus-visible { outline: 3px solid #7a1f45; outline-offset: 2px; }
+.pz-btn:disabled { opacity: .45; cursor: not-allowed; }
+.pz-btn-primary { display: block; width: 100%; background: #7a1f45; color: #fff3d6; border-color: #c9a24a; margin-top: 14px; }
+.pz-btn-ghost { display: block; width: 100%; margin-top: 10px; background: transparent; font-weight: 600; }
+.pz-status { min-height: 0; margin: 8px 0 0; font-weight: 700; color: #5a4430; }
+.pz-ok { color: #0f6b4f; }
+.pz-bad { color: #a3232f; }
+.pz-hints { margin-top: 6px; }
+.pz-hint-line { margin: 6px 0; padding: 8px 10px; background: #f6e3b4; border-left: 4px solid #c9a24a; border-radius: 6px; }
+
+/* lock */
+.pz-digits { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.pz-digit { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.pz-step { width: 56px; padding: 0; font-size: 1.1rem; }
+.pz-val { width: 56px; height: 64px; display: grid; place-items: center; font: 700 2rem Georgia, serif; color: #7a1f45; background: #fff; border: 2px solid #c9a24a; border-radius: 10px; }
+
+/* compare */
+.pz-pairs { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.pz-pair { background: #fffaf0; border: 1px solid #c9a24a; border-radius: 10px; padding: 10px; }
+.pz-line { margin: 0 0 6px; display: flex; gap: 8px; align-items: baseline; overflow-wrap: anywhere; }
+.pz-tag { flex: 0 0 auto; width: 24px; height: 24px; border-radius: 50%; background: #7a1f45; color: #fff3d6; font: 700 .8rem Georgia, serif; display: inline-grid; place-items: center; }
+.pz-toggle { width: 100%; margin-top: 4px; }
+.pz-toggle.pz-on { background: #7a1f45; color: #fff3d6; }
+
+/* timeline */
+.pz-events { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.pz-event { display: grid; grid-template-columns: 28px 1fr; gap: 6px 10px; align-items: start; background: #fffaf0; border: 1px solid #c9a24a; border-radius: 10px; padding: 10px; }
+.pz-num { width: 28px; height: 28px; border-radius: 50%; background: #c9a24a; color: #2b1a10; font: 700 .9rem Georgia, serif; display: grid; place-items: center; }
+.pz-text { overflow-wrap: anywhere; }
+.pz-move { grid-column: 1 / -1; display: flex; gap: 8px; }
+.pz-mv { flex: 1; }
