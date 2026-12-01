@@ -7,13 +7,13 @@ import type { Item, Spec } from './assemble.ts';
 type Theme = { id: string; title: string; setting: string; place: string; unit: string; thing: string; thingCap: string; roles: string[]; wit: string; witRole: string; grievances: string[]; fillers: Array<[string, string, string, string]> };
 const THEMES: Theme[] = [
   { id: 'grain', title: 'Six Months of Short Weight', setting: 'The Granary Yard, a made-up grain depot with a weighing house', place: 'the weighing house', unit: 'sacks', thing: 'the grain count', thingCap: 'The grain count',
-    roles: ['loader', 'weigher', 'cart boy', 'sack mender', 'yard sweeper'], wit: 'Umm Adel', witRole: 'Date seller', grievances: ['a broken scale arm', 'a late wage'],
+    roles: ['loader', 'weigher', 'cart boy', 'sack mender', 'yard sweeper'], wit: 'Auntie Li', witRole: 'Date seller', grievances: ['a broken scale arm', 'a late wage'],
     fillers: [['Scale weights', 'object', 'A set of brass weights.', 'Checked that morning against the guild standard. All true.'], ['Yard gate', 'scene', 'The main gate.', 'Opened and closed on time as always. No unusual traffic.'], ['Rain notice', 'letter', 'A note nailed to a post.', 'A warning about rain on the yard. Nothing to do with the count.'], ['Mule stall', 'scene', 'A stall by the wall.', 'Fed and quiet. Nothing missing.']] },
   { id: 'oil', title: 'The Lamp Oil That Ran Low', setting: 'The Oil Press Lane, a made-up lane of small presses', place: 'the oil store', unit: 'jars', thing: 'the jar tally', thingCap: 'The jar tally',
-    roles: ['presser', 'jar washer', 'porter', 'tally keeper', 'delivery boy'], wit: 'Mona', witRole: 'Tea seller', grievances: ['a cracked jar', 'a shared cart'],
+    roles: ['presser', 'jar washer', 'porter', 'tally keeper', 'delivery boy'], wit: 'Priya', witRole: 'Tea seller', grievances: ['a cracked jar', 'a shared cart'],
     fillers: [['Press stone', 'object', 'A heavy stone.', 'Clean and dry. It was not used that day.'], ['Store door', 'scene', 'The door to the oil store.', 'No damage. It opens with a normal key.'], ['Price slate', 'object', 'A slate by the lane.', 'The price of oil that week, unchanged.'], ['Lamp stand', 'object', 'A stand by the door.', 'Burned low and refilled. Nothing odd.']] },
   { id: 'cloth', title: 'The Short Bolts', setting: 'The Cloth Court, a made-up courtyard of fabric stalls', place: 'the cloth store', unit: 'bolts', thing: 'the bolt count', thingCap: 'The bolt count',
-    roles: ['folder', 'cutter', 'carrier', 'ticket writer', 'door minder'], wit: 'Heba', witRole: 'Sweets seller', grievances: ['a torn corner', 'a shared table'],
+    roles: ['folder', 'cutter', 'carrier', 'ticket writer', 'door minder'], wit: 'Amara', witRole: 'Sweets seller', grievances: ['a torn corner', 'a shared table'],
     fillers: [['Measuring rod', 'object', 'A rod marked in hand-widths.', 'Straight and true. Checked against the guild rod.'], ['Fold table', 'scene', 'A long table.', 'Pins and thread only.'], ['Stall sign', 'object', 'A painted sign.', 'Freshly painted. Nothing to do with the count.'], ['Court well', 'scene', 'The well in the court.', 'Used by all. Nothing unusual.']] },
 ];
 

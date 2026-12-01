@@ -401,6 +401,6 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 .vdot { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 2px solid #b88a3a; font-weight: 700; }
 .vdot.on { background: #f2b431; color: #3d0f22; border-color: #fff3d6; } .vdot.done { background: #7a1d3b; border-color: #f2b431; }
 .vprog small { margin-left: 6px; font-size: 14px; font-weight: 700; }
-.desk { background: linear-gradient(rgba(35,15,10,.35), rgba(35,15,10,.55)), url(art/scene/bg-desk.webp) center top / cover no-repeat, #5b3a1e; }
+.desk { background: url(art/scene/bg-desk.webp) center top / 100% auto no-repeat, #3a2412; min-height: 112vw; padding: 15% 13% 14% 17%; border-radius: 14px; }
 .verdict-bg { position: relative; }
 .verdict-bg::before { content: ''; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(61,15,34,.72), rgba(61,15,34,.86)), url(art/scene/bg-court.webp) center / cover no-repeat; }

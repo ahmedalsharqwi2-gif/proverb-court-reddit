@@ -182,7 +182,7 @@ export function contentProblems(c: MysteryCase, culpritName: string, secrets: st
   return p;
 }
 
-export const NAMES = ['Karim', 'Nadia', 'Sabri', 'Hoda', 'Tarek', 'Salma', 'Yusuf', 'Layla', 'Omar', 'Mona', 'Hany', 'Dalia', 'Fadi', 'Rania', 'Samir', 'Amal', 'Walid', 'Noura', 'Adel', 'Heba'];
+export const NAMES = ['Kenji', 'Elena', 'Kwame', 'Mateo', 'Sofia', 'Liam', 'Chen', 'Amina', 'Olga', 'Diego', 'Hana', 'Tunde', 'Wen', 'Pavel', 'Zola', 'Ravi', 'Anya', 'Jomo', 'Haruto', 'Lucia'];
 export const fmtTime = (t: number) => { const h = Math.floor(t / 60), m = t % 60; const ap = h >= 12 ? 'pm' : 'am'; const hh = h % 12 === 0 ? 12 : h % 12; return `${hh}:${String(m).padStart(2, '0')} ${ap}`; };
 
 // grouping: pack facts into <= maxGroups sources of 1-2 facts
