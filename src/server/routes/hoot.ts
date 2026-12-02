@@ -3,6 +3,8 @@
 import { Hono } from 'hono';
 import { reddit, redis } from '@devvit/web/server';
 import { migrateCampaign } from '../mystery/campaign.ts';
+import type { CampaignProgress } from '../../shared/campaign-types.ts';
+import { achievementViews, evaluateHootAchievements } from '../mystery/hoot/achievements.ts';
 import { loadHootState, saveHootState } from '../mystery/hoot/store.ts';
 import { withHintSeen } from '../../shared/hoot-hints.ts';
 import type { HootContent, HootStateApi } from '../../shared/hoot-types.ts';
@@ -22,15 +24,30 @@ export const setHootAvailability = (f: typeof availability): void => { availabil
 
 hoot.get('/state', async (c) => {
   const u = await user();
-  const st = await loadHootState(u);
+  let st = await loadHootState(u);
   // The NX key is the truth for the choice; the HootState copy is derived.
   const chosen = await redis.get(kChoice(u));
-  if (chosen) st.choice = chosen;
+  if (chosen) st = { ...st, choice: chosen };
+  const ev = evaluateHootAchievements(st, await loadCampaign(u), { kind: 'snapshot' });
+  if (ev.state !== st) { st = ev.state; await saveHootState(u, st); }
   const body: HootStateApi = { ...st, ...(await availability(u)) };
   return c.json(body);
 });
 
+/** Collection payload: locked achievements carry no name or flavor. Snapshot-evaluates first. */
+hoot.get('/achievements', async (c) => {
+  const u = await user();
+  let st = await loadHootState(u);
+  const ev = evaluateHootAchievements(st, await loadCampaign(u), { kind: 'snapshot' });
+  if (ev.state !== st) { st = ev.state; await saveHootState(u, st); }
+  return c.json({ achievements: achievementViews(st.achievements), unlocked: ev.unlocked });
+});
+
 const kChoice = (u: string) => `hoot:choice:${u}`;
+const loadCampaign = async (u: string): Promise<CampaignProgress> => {
+  const raw = await redis.get(`camp:p:${u}`);
+  return migrateCampaign(raw ? (JSON.parse(raw) as never) : null);
+};
 
 /** hoot_path: exactly-once, permanent, atomic. Spec: docs/hoot-choice-handler.md. */
 hoot.post('/choice', async (c) => {
@@ -44,19 +61,14 @@ hoot.post('/choice', async (c) => {
   const won = await redis.set(key, String(optionId), { nx: true });
   const stored = won === null ? await redis.get(key) : String(optionId);
   if (!stored || stored !== optionId) return c.json({ ok: false, ...(stored ? { choice: stored } : {}) });
-  const st = await loadHootState(u);
-  if (st.choice !== stored) {
-    st.choice = stored;
-    const ACH: Record<string, string> = { hoot_stay: 'second-perch', hoot_time: 'time-is-a-gentleman' };
-    const ach = ACH[stored];
-    if (ach && HOOT_CONTENT.achievements.some((a) => a.id === ach) && !st.achievements.includes(ach)) st.achievements.push(ach);
-    await saveHootState(u, st);
-    // The ending epilogue keys off the campaign flag with the same name.
-    const raw = await redis.get(`camp:p:${u}`);
-    const p = migrateCampaign(raw ? (JSON.parse(raw) as never) : null);
-    if (!p.flags[stored]) { p.flags[stored] = true; await redis.set(`camp:p:${u}`, JSON.stringify(p)); }
-  }
-  return c.json({ ok: true, choice: stored });
+  const cp = await loadCampaign(u);
+  // The ending epilogue keys off the campaign flag with the same name.
+  if (!cp.flags[stored]) { cp.flags[stored] = true; await redis.set(`camp:p:${u}`, JSON.stringify(cp)); }
+  const st0 = await loadHootState(u);
+  const st = st0.choice === stored ? st0 : { ...st0, choice: stored };
+  const ev = evaluateHootAchievements(st, cp, { kind: 'choice-made' });
+  if (ev.state !== st0) await saveHootState(u, ev.state);
+  return c.json({ ok: true, choice: stored, unlocked: ev.unlocked });
 });
 
 hoot.get('/content', (c) => c.json(HOOT_CONTENT));
@@ -69,6 +81,9 @@ hoot.post('/hint-seen', async (c) => {
   const st = await loadHootState(u);
   const r = withHintSeen(st, HOOT_CONTENT.hintLines, id);
   if (!r.ok) return c.json({ ok: false }, 400);
-  if (r.state !== st) await saveHootState(u, r.state);
-  return c.json({ ok: true, seenHints: r.state.seenHints });
+  // A repeat hearing still counts (The Pupil's Name needs the case 3 intro heard again).
+  const next = r.state === st ? { ...st, seenHints: [...st.seenHints, String(id)] } : r.state;
+  const ev = evaluateHootAchievements(next, await loadCampaign(u), { kind: 'hint-seen', id: String(id) });
+  await saveHootState(u, ev.state);
+  return c.json({ ok: true, seenHints: ev.state.seenHints, unlocked: ev.unlocked });
 });

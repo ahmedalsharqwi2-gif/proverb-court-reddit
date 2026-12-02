@@ -206,7 +206,7 @@
       },
       {
         "id": "c",
-        "text": "لو نزل مطر يوم سان سويثن هيفضل ينزل أربعين يوم - \"St Swithin's Day, if it does rain, full forty days it will remain\"",
+        "text": "\"St Swithin's Day, if it does rain, full forty days it will remain\"",
         "origin": "England"
       },
       {
@@ -251,12 +251,12 @@
       },
       {
         "id": "c",
-        "text": "مارس يأتي كالأسد ويرحل كالحمل - \"March comes in like a lion and goes out like a lamb\"",
+        "text": "\"March comes in like a lion and goes out like a lamb\"",
         "origin": "England"
       },
       {
         "id": "d",
-        "text": "لو الريح شرقية يوم عيد الشموع، هتفضل شرقية لحد ٢ مايو - \"When the wind's in the east on Candlemas Day, there it will stick till the second of May\"",
+        "text": "\"When the wind's in the east on Candlemas Day, there it will stick till the second of May\"",
         "origin": "England"
       }
     ],
@@ -286,7 +286,7 @@
     "options": [
       {
         "id": "a",
-        "text": "لو الريح شرقية يوم عيد الشموع، هتفضل شرقية لحد ٢ مايو - \"When the wind's in the east on Candlemas Day, there it will stick till the second of May\"",
+        "text": "\"When the wind's in the east on Candlemas Day, there it will stick till the second of May\"",
         "origin": "England"
       },
       {
@@ -301,7 +301,7 @@
       },
       {
         "id": "d",
-        "text": "مارس يأتي كالأسد ويرحل كالحمل - \"March comes in like a lion and goes out like a lamb\"",
+        "text": "\"March comes in like a lion and goes out like a lamb\"",
         "origin": "England"
       }
     ],

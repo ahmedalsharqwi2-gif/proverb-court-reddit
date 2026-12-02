@@ -14,7 +14,8 @@ import {
 } from '../mystery/campaign';
 import type { CampaignProgress } from '../mystery/campaign';
 import { bookViewFor } from '../mystery/book';
-import { loadHootState } from '../mystery/hoot/store';
+import { FINALE_CASE_ID, evaluateHootAchievements } from '../mystery/hoot/achievements';
+import { loadHootState, saveHootState } from '../mystery/hoot/store';
 import { setHootAvailability } from './hoot';
 import { hash32 } from '../../shared/world';
 import type { HootContent } from '../../shared/hoot-types';
@@ -185,6 +186,8 @@ campaign.post('/case/:id/verdict', async (c) => {
   if (!r.ok) { await redis.del(kLock(id, g.u)); return c.json<VerdictApi>({ status: 'error', message: r.message }, 400); }
   let p = g.p;
   const alreadySolved = Boolean(p.solved[id]);
+  // A stored reveal from an earlier run means this finale attempt is not the player's first.
+  const priorReveal = id === FINALE_CASE_ID ? await redis.get(kRes(id, g.u)) : null;
   if (r.reveal.verdictCorrect && !alreadySolved) {
     // A correct verdict records the solve exactly once; replays never rescore.
     p = recordSolved(p, id, r.reveal.breakdown.reasonPoints > 0, new Date().toISOString()) ?? p;
@@ -195,6 +198,14 @@ campaign.post('/case/:id/verdict', async (c) => {
     saveProgress(g.u, p),
     redis.del(kLock(id, g.u)),
   ]);
+  // No Fond Verdicts: the correct finale verdict on the first attempt, granted by this trigger only.
+  let hootUnlocked: unknown[] = [];
+  if (r.reveal.verdictCorrect && !alreadySolved && id === FINALE_CASE_ID) {
+    const st = await loadHootState(g.u);
+    const ev = evaluateHootAchievements(st, p, { kind: 'finale-correct', firstAttempt: !priorReveal });
+    if (ev.state !== st) await saveHootState(g.u, ev.state);
+    hootUnlocked = ev.unlocked;
+  }
   const view = campaignView(p);
   const stepView = view.steps.find((x) => x.caseId === id);
   return c.json<VerdictApi & { campaign?: unknown }>({
@@ -207,6 +218,7 @@ campaign.post('/case/:id/verdict', async (c) => {
       palaceJustOpened: !g.p.flags[CAMPAIGN.palaceGate.flag] && view.palaceOpen,
       choicePending: stepView?.choicePending ?? null,
       ending: view.ending,
+      hootUnlocked,
     },
   });
 });

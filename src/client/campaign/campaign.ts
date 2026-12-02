@@ -10,6 +10,8 @@ import { hootImg } from '../art';
 import { play, unlock } from '../audio';
 import { renderHintOverlay } from '../hoot/hints';
 import { fetchHootContent, mountEndingE5, startConfession } from '../hoot/confession';
+import { mountHootAchievements, showHootAchievementToast } from '../hoot/achievements';
+import type { HootAchievementView } from '../hoot/model';
 import type { HootStateApi } from '../../shared/hoot-types';
 
 type H = {
@@ -252,6 +254,7 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
 
   async function startCase(step: StepView, replay: boolean): Promise<void> {
     unlock(); play('doors');
+    await hootSnapshot();
     await showHint(step.caseId, 'intro'); // the player reads Hoot's line before the case opens
     void openMystery(h, step.caseId, () => { void afterCase(step); }, campaignApi(step.caseId, replay));
   }
@@ -283,6 +286,7 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
   async function afterCase(step: StepView): Promise<void> {
     const s = await fetchState();
     if (!s) return;
+    await hootToastNew();
     const now = s.view.steps.find((x) => x.caseId === step.caseId);
     const newly = !before.solved.has(step.caseId) && now?.state === 'done';
     const sealsUp = s.view.sealsFound > before.seals;
@@ -305,6 +309,32 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
     if (gotEnding) { await confessionScene(); await endingScreen(); }
   }
 
+  /** Earned-secret snapshot: toasts fire only for achievements earned during this visit. */
+  let hootEarned: string[] | null = null;
+  async function hootSnapshot(): Promise<void> {
+    try { hootEarned = ((await (await fetch('/api/campaign/hoot/state')).json()) as HootStateApi).achievements ?? []; }
+    catch { hootEarned = null; }
+  }
+  async function hootToastNew(): Promise<void> {
+    if (!hootEarned) return;
+    try {
+      const r = (await (await fetch('/api/campaign/hoot/achievements')).json()) as { achievements: HootAchievementView[] };
+      for (const v of r.achievements) if (v.unlocked && !hootEarned.includes(v.id)) { showHootAchievementToast(v); hootEarned.push(v.id); }
+    } catch { /* toasts are additive */ }
+  }
+
+  /** The secret-achievement collection: locked tiles show no name or flavor. */
+  async function hootCollection(): Promise<void> {
+    try {
+      const r = (await (await fetch('/api/campaign/hoot/achievements')).json()) as { achievements: HootAchievementView[] };
+      await modal((box) => {
+        box.append(el('h3', null, 'Hoot\u2019s secrets'));
+        const grid = el('div'); box.append(grid);
+        mountHootAchievements(grid, r.achievements);
+      });
+    } catch { toast('The secrets could not be read. Try again.'); }
+  }
+
   /** Hoot's confession: once, after the correct finale verdict lands, before the ending card.
    *  Skipped when already chosen (replay path) or unavailable. Never blocks the ending. */
   async function confessionScene(): Promise<void> {
@@ -316,6 +346,7 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
         root.replaceChildren();
         void startConfession(root, { onDone: () => resolve() }).then((ctl) => { if (!ctl) resolve(); });
       });
+      await hootToastNew();
     } catch { /* additive scene; on any failure the ending still plays */ }
   }
 
@@ -344,6 +375,9 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
     chips.append(el('span', 'cp-chip', `Seal Marks ${s.view.sealsFound}/${s.view.sealsPossible}`));
     chips.append(el('span', 'cp-chip', `Pages ${s.book.progress.recovered}/${s.book.progress.total}`));
     chips.append(el('span', 'cp-chip' + (s.view.palaceOpen ? ' cp-chip-gold' : ''), s.view.palaceOpen ? 'The Palace is open' : 'The Palace is sealed'));
+    const secrets = el('button', 'cp-chip cp-chip-btn', 'Hoot\u2019s secrets'); secrets.type = 'button';
+    secrets.addEventListener('click', () => { void hootCollection(); });
+    chips.append(secrets);
     root.append(chips);
 
     // A pending story decision gets a banner (it can also be made from the case node).

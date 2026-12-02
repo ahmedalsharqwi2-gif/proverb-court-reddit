@@ -65,3 +65,4 @@
   .cp-toast { animation: none; }
   .cp-node-available { box-shadow: 0 0 0 3px rgba(242,210,122,.55); }
 }
+.cp-chip-btn{cursor:pointer;font:inherit;}
