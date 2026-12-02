@@ -10,8 +10,9 @@ export const forms = new Hono();
 forms.post('/post-case-submit', async (c) => {
   let values: { caseId?: string; bonus?: boolean };
   try {
-    const body = await c.req.json<{ values?: { caseId?: string; bonus?: boolean } }>();
-    values = body.values ?? {};
+    // Devvit posts the submitted form values as the body itself; accept a wrapped { values } too.
+    const body = await c.req.json<{ caseId?: string; bonus?: boolean; values?: { caseId?: string; bonus?: boolean } }>();
+    values = body.values ?? body;
   } catch {
     return c.json<UiResponse>({ showToast: 'Bad form payload' }, 400);
   }
