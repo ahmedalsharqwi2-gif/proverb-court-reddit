@@ -14,7 +14,8 @@ import { mount as mountConfront } from './puzzles/confront';
 import { mount as mountBoard } from './puzzles/board';
 import './puzzles/puzzles-v3c.css';
 import './fx/hoot-motion.css';
-import { hootLife, hootMood } from './fx/hoot-motion';
+import { hootLife, hootMood, hootReact } from './fx/hoot-motion';
+import type { HootFeeling } from './fx/hoot-moods';
 import { lensMore, lensToggle, lensView } from './lens-model';
 import type { LensStage } from './lens-model';
 import './puzzles/puzzles-v3.css';
@@ -51,6 +52,7 @@ const AVATAR: Record<string, [string, string]> = {
   sabri: ['#7a1f45', '#f2b431'], karim: ['#1f6f8b', '#ffd27a'], nadia: ['#8a4fb5', '#ffe3a0'], umm: ['#c26a1b', '#fff3d6'],
 };
 const hootSprite = (pose: string, size: number): HTMLElement => { const w = document.createElement('div'); w.className = 'hoot-sprite'; w.innerHTML = hootImg(pose, size); return w; };
+const feelIn = (scope: ParentNode, f: HootFeeling): void => { const sp = scope.querySelector<HTMLElement>('.hoot-sprite'); if (sp && hootReact(sp, f)) play('hootChirp'); };
 void 0;
 export const svgArtLegacy = (kind: string, size = 110) => `<svg viewBox="0 0 200 190" width="${size}" height="${size * 0.95}" aria-hidden="true">${ART[kind] ?? ART.object}</svg>`;
 
@@ -175,7 +177,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       b.addEventListener('click', async () => {
         b.disabled = true;
         const r = await post<AskApi>(api.ask, { id: q.id });
-        if (r.status === 'ok') { sess = r.session; play('paper'); } else { note = r.message; }
+        if (r.status === 'ok') { sess = r.session; play('paper'); if (sess.questionsLeft === 1) feelIn(root, 'concern'); } else { note = r.message; }
         render();
       });
       box.append(b);
@@ -226,7 +228,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     mine.forEach((q) => {
       if (answered.some((n) => n.ref === `q:${q.id}`)) return;
       const b = el('button', 'ask', q.text); b.disabled = sess.questionsLeft <= 0 || sess.done; b.append(el('small', null, sess.questionsLeft > 0 ? 'Costs 1 question' : 'No questions left'));
-      b.addEventListener('click', async () => { b.disabled = true; note = ''; const r = await post<AskApi>(api.ask, { id: q.id }); if (r.status === 'ok') { sess = r.session; play('paper'); } else note = r.message; render(); });
+      b.addEventListener('click', async () => { b.disabled = true; note = ''; const r = await post<AskApi>(api.ask, { id: q.id }); if (r.status === 'ok') { sess = r.session; play('paper'); if (sess.questionsLeft === 1) feelIn(root, 'concern'); } else note = r.message; render(); });
       qs.append(b);
     });
     if (!qs.children.length) qs.append(el('p', 'muted', `You have asked ${c.name} everything.`));
@@ -299,13 +301,17 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     const ov = el('div', 'overlay'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', pz.title);
     const card = el('div', 'zoom pz-modal'); card.append(el('h3', null, pz.title), el('p', 'muted', pz.prompt));
     const host = el('div'); card.append(host);
+    card.append(hootSprite('hoot-notebook', 40));
     const close = el('button', 'ghost', 'Close'); close.addEventListener('click', () => { ov.remove(); render(); }); card.append(close);
+    let fails = 0;
     const submit = async (answer: unknown) => {
       const r = await post<PuzzleApi>(`${api.puzzle}/${pz.id}`, { answer });
+      if (r.status === 'ok' && !r.solved && pz.kind !== 'scale') { fails += 1; if (fails >= 2) feelIn(card, 'concern'); }
       if (r.status !== 'ok') return { correct: false, message: r.message };
       sess = r.session;
       if (r.solved && r.card && !m.evidence.some((x) => x.id === r.card!.id)) m.evidence.push(r.card as PublicMystery['evidence'][number]);
       if (r.solved) {
+        if (fails > 0) feelIn(card, 'relief');
         play('achievement');
         const see = el('button', 'cta', 'See what it shows'); see.addEventListener('click', () => { ov.remove(); render(); if (r.entry && r.card) zoom(r.card.kind, r.card.title, r.entry, r.card.id); });
         card.insertBefore(see, close);
@@ -441,7 +447,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
 
   function verdict(): void {
     root.replaceChildren(head('Your verdict'));
-    const vg = el('div', 'hoot-guide'); vg.append(hootSprite('hoot-gavel', 72), el('p', null, 'Order in the court. Choose carefully: you may cite up to ' + m.maxSupport + ' supports and ' + m.maxContradictions + ' clashes.')); root.append(vg);
+    const vg = el('div', 'hoot-guide'); vg.append(hootSprite('hoot-gavel', 72), el('p', null, 'Order in the court. Choose carefully: you may cite up to ' + m.maxSupport + ' supports and ' + m.maxContradictions + ' clashes.')); root.append(vg); if (vstep === 1) feelIn(vg, 'hesitation');
     if (api.perk === 'judge') root.append(el('p', 'perk', 'Judge checklist: 1 a verdict, 2 the reason that explains it, 3 the evidence that supports it, 4 any clash you can prove.'));
     const choice = (title: string, items: Array<{ id: string; text: string }>, cur: string, set: (v: string) => void) => {
       const s = el('section', 'mys-card'); s.append(el('h3', null, title));
@@ -481,7 +487,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     const hero = el('section', 'mys-result ' + (rv.verdictCorrect ? 'win' : 'lose'));
     hero.append(hootSprite(rv.verdictCorrect ? 'hoot-celebrate' : 'hoot-idea', 110));
     const stamp = el('div', 'stamp', rv.verdictCorrect ? 'CASE SOLVED' : 'NOT QUITE'); hero.append(stamp);
-    hero.append(el('div', 'big-score', `${b.total}`), el('small', null, `out of 100  |  +${b.xp} XP`)); root.append(hero);
+    hero.append(el('div', 'big-score', `${b.total}`), el('small', null, `out of 100  |  +${b.xp} XP`)); root.append(hero); feelIn(hero, rv.verdictCorrect ? 'pride' : 'regret');
     if (rv.progress) {
       const pg = el('div', 'prog'); const pr = rv.progress;
       pg.append(el('strong', null, `${pr.rank}  |  ${pr.xp} XP`));
