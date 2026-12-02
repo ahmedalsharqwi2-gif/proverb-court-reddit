@@ -32,7 +32,7 @@ export type CipherPuzzle = { type: 'substitution'; title: string; prompt: string
  *  and, when it is right, records the puzzle as solved and puts `finding` (an evidence card with `unlockedBy` = this id) in the notebook.
  *  The finding is made only of facts already in the case's evidence. */
 export type CasePuzzle = {
-  id: string; kind: 'timeline' | 'docs' | 'marks' | 'seals' | 'scale' | 'inn' | 'confront'; title: string; prompt: string; requiresEvidence: string[]; hints: string[];
+  id: string; kind: 'timeline' | 'docs' | 'marks' | 'seals' | 'scale' | 'inn' | 'confront' | 'board'; title: string; prompt: string; requiresEvidence: string[]; hints: string[];
   /** timeline only */ events?: Array<{ id: string; text: string }>; order?: string[]; success: string; finding: string;
 };
 export type CampaignChoice = { id: string; prompt: string; options: Array<{ label: string; setsFlag: string }> };

@@ -23,7 +23,7 @@ export type PublicMystery = {
   verdicts: PublicChoice[];
   reasons: PublicChoice[];
   lens?: { kind: string; text: string };
-  puzzles?: Array<{ id: string; kind: 'timeline' | 'docs' | 'marks' | 'seals' | 'scale' | 'inn' | 'confront'; title: string; prompt: string; requiresEvidence: string[]; finding: string; hints: string[]; events?: Array<{ id: string; text: string }>; spec?: unknown }>;
+  puzzles?: Array<{ id: string; kind: 'timeline' | 'docs' | 'marks' | 'seals' | 'scale' | 'inn' | 'confront' | 'board'; title: string; prompt: string; requiresEvidence: string[]; finding: string; hints: string[]; events?: Array<{ id: string; text: string }>; spec?: unknown }>;
 };
 
 export type NotebookEntry = { ref: Ref; label: string; text: string; who: string };

@@ -114,6 +114,14 @@
    "hotspot": "lily pool",
    "optional": true,
    "setsFlag": "seal_8"
+  },
+  {
+   "id": "boardfinding",
+   "title": "The Founding Ledger, reconstructed",
+   "kind": "document",
+   "glance": "One purse, one punch, one plan.",
+   "detail": "Thorne owed the steward's house a large sum, to be cleared if the tolls and stores passed to the Palace. The Ledger said they belonged to the city's common charge, so he paid Pryce and Fenn from his private purse to change the records around it: the order, the sheet, the tally and the stones, each marked with a star from a nicked punch engraved A.T. The stag paper came by a requisition under his sponsor stamp. Marr refused his offer in writing and reported the change. Halloway led the audit that found the pattern. Pryce stamped what he was handed.",
+   "unlockedBy": "board-s1-08"
   }
  ],
  "questions": [
@@ -342,5 +350,27 @@
   "kind": "rewriting the record to move what it protects",
   "text": "Old words change quietly when new words pay. Ask whose burden the change would lift.",
   "notEvidence": true
- }
+ },
+ "puzzles": [
+  {
+   "id": "board-s1-08",
+   "kind": "board",
+   "title": "The reconstruction board",
+   "prompt": "Eight cases, one plan. Pin every record that served the plan to the question it answers: why it was done, who took part, how it was done, and what was planned. Honest records stay on the table.",
+   "requiresEvidence": [
+    "pledge",
+    "debtnote",
+    "marrbook",
+    "wages",
+    "punch"
+   ],
+   "hints": [
+    "Read each record and ask which of the four questions it answers. A record answers exactly one, or none.",
+    "The why is written in the Palace district: look for what was owed and what was offered.",
+    "A record that clears someone is honest. It stays on the table, not on the board."
+   ],
+   "success": "One purse, one punch, one plan.",
+   "finding": "boardfinding"
+  }
+ ]
 }

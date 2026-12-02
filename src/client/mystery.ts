@@ -11,6 +11,8 @@ import { mount as mountSeals } from './puzzles/seals';
 import { mount as mountScale } from './puzzles/scale';
 import { mount as mountInn } from './puzzles/inn';
 import { mount as mountConfront } from './puzzles/confront';
+import { mount as mountBoard } from './puzzles/board';
+import './puzzles/puzzles-v3c.css';
 import './puzzles/puzzles-v3.css';
 import './puzzles/puzzles-v3b.css';
 import { evPropUrl, DISTRICT_BG } from './ev-art';
@@ -293,7 +295,8 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       }
       return { correct: r.solved, message: r.message, detail: r.detail };
     };
-    if (pz.kind === 'scale') mountScale(host, pz.spec as never, submit as never);
+    if (pz.kind === 'board') mountBoard(host, pz.spec as never, submit as never);
+    else if (pz.kind === 'scale') mountScale(host, pz.spec as never, submit as never);
     else if (pz.kind === 'inn') mountInn(host, pz.spec as never, submit as never);
     else if (pz.kind === 'confront') mountConfront(host, pz.spec as never, submit as never);
     else if (pz.kind === 'docs') mountDocs(host, pz.spec as never, submit as never);
@@ -377,7 +380,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     root.replaceChildren(head('Investigation'));
     const top = el('section', 'mys-bar'); top.append(el('strong', null, m.title), dots()); root.append(top);
     const guide = el('div', 'hoot-guide'); const gp = tab === 'people' ? 'hoot-thinking' : tab === 'evidence' ? 'hoot-examine' : 'hoot-notebook';
-    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (!(tab === 'evidence' && sceneMode) && !(tab === 'people' && who)) { root.append(guide); lensBox(guide); }
+    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (!(tab === 'evidence' && sceneMode) && !(tab === 'people' && who)) { root.append(guide); lensBox(root); }
     if (note && tab !== 'people') root.append(el('p', 'warn', note));
     root.append(tab === 'people' ? people() : tab === 'evidence' ? evidence() : notebook());
     root.append(nav());
