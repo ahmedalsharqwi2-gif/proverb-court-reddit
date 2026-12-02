@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deduction board: synthetic demo</title>
+<link rel="stylesheet" href="../src/client/deduction/deduction.css">
+<style>
+  body { margin: 0; background: radial-gradient(1200px 500px at 50% -10%, #a8315c 0%, transparent 60%), linear-gradient(180deg, #6b1e3a 0%, #3d0f24 100%) fixed; background-color: #3d0f24; font-family: "Trebuchet MS", system-ui, sans-serif; }
+  main { max-width: 560px; margin: 0 auto; padding: 10px 14px 40px; }
+  .demo-note { color: #f3d9ae; font-size: .88rem; margin: 0 0 6px; }
+  .demo-out { color: #fff3d6; font-size: .82rem; white-space: pre-wrap; margin-top: 14px; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <p class="demo-note">Synthetic demo: fake case, fake server. Run <code>node tools/deduction-demo-build.mjs</code> first. Options: ?tier=gentle|standard|sharp &amp; seed=1 &amp; tab=desk|links|time|ideas</p>
+  <div id="root"></div>
+  <div id="out" class="demo-out"></div>
+</main>
+<script type="module">
+  import { mount } from './deduction-demo-dist/component.js';
+  import { emptyBoard, apply, toSubmission } from './deduction-demo-dist/deduction.js';
+  import { boardHint, hintDecision } from './deduction-demo-dist/deduction-scoring.js';
+  const q = new URLSearchParams(location.search);
+  const tier = ['gentle', 'sharp'].includes(q.get('tier')) ? q.get('tier') : 'standard';
+  // SYNTHETIC case. Nothing here is real content.
+  const mystery = {
+    id: 'syn-demo', title: 'The Missing Lamp (synthetic)', subtitle: '', fiction: '', setting: '', intro: '', questionBudget: 5, maxSupport: 3, maxContradictions: 2,
+    characters: [{ id: 'umm', name: 'Umm Test', role: 'Neighbour', blurb: '' }, { id: 'sabri', name: 'Sabri Test', role: 'Porter', blurb: '' }],
+    evidence: [{ id: 'k', title: 'Brass key', kind: 'object', glance: '' }, { id: 'l', title: 'Torn ledger page', kind: 'document', glance: '' }, { id: 'u', title: 'Unopened crate', kind: 'object', glance: '' }],
+    questions: [], verdicts: [{ id: 'v1', text: 'The porter took it' }, { id: 'v2', text: 'The neighbour hid it' }, { id: 'v3', text: 'It was never stolen' }],
+    reasons: [{ id: 'r1', text: 'Two accounts cannot both be true' }, { id: 'r2', text: 'The object shows who was there' }],
+  };
+  const notebook = [
+    { ref: 'q:a1', who: 'Umm Test', label: 'Where were you at dawn?', text: 'I was at the well until the call to prayer.' },
+    { ref: 'q:a2', who: 'Umm Test', label: 'Who held the key?', text: 'Only the porter. I never touched it.' },
+    { ref: 'q:b1', who: 'Sabri Test', label: 'Did you lock the door?', text: 'I locked it at dusk and went home.' },
+    { ref: 'e:k', who: 'Evidence', label: 'Brass key', text: 'Fresh scratches, and a thread of blue wool caught in the teeth.' },
+    { ref: 'e:l', who: 'Evidence', label: 'Torn ledger page', text: 'The last entry is dated the morning after the lock was set.' },
+  ];
+  const ctx = { caseId: 'syn-demo', known: new Set(notebook.map((n) => n.ref)), verdictIds: mystery.verdicts.map((v) => v.id), reasonIds: mystery.reasons.map((r) => r.id), maxSupport: 3, maxContradictions: 2 };
+  let board = emptyBoard('syn-demo');
+  if (q.get('seed') === '1') {
+    for (const a of [
+      { type: 'pin', ref: 'e:k' }, { type: 'folder', id: 'f1', name: 'Alibis' }, { type: 'folderAdd', id: 'f1', ref: 'q:a1' },
+      { type: 'connect', statement: 'q:a2', evidence: 'e:k' }, { type: 'mark', a: 'q:b1', b: 'e:l' },
+      { type: 'lane', id: 'l1', label: 'Umm Test', refs: ['q:a1', 'q:a2'] }, { type: 'lane', id: 'l2', label: 'Sabri Test', refs: ['q:a2', 'q:b1', 'q:a1'] },
+      { type: 'hypothesis', verdictId: 'v1', reasonId: 'r2' }, { type: 'cite', hypothesisId: 'h:v1', ref: 'e:k' }, { type: 'hypothesis', verdictId: 'v2' },
+      { type: 'reject', hypothesisId: 'h:v2', because: 'q:a1' },
+    ]) { const r = apply(board, a, ctx); if (!r.ok) throw new Error(r.message); board = r.board; }
+  }
+  const view = { evidence: [...mystery.evidence], questions: [{ id: 'a1', characterId: 'umm', text: 'Where were you at dawn?' }, { id: 'a2', characterId: 'umm', text: 'Who held the key?' }, { id: 'b1', characterId: 'sabri', text: 'Did you lock the door?' }], characters: mystery.characters, known: ctx.known };
+  let hintsUsed = Number(q.get('hints') ?? 0); // the fake server counter
+  const comp = mount(document.getElementById('root'), {
+    mystery, notebook, tier, board, hintsUsed, startTab: q.get('tab') ?? 'desk', hootBase: '../src/client/public/art/hoot/',
+    onChange: (b) => { board = b; },
+    requestHint: async () => {
+      const d = hintDecision(tier, hintsUsed);
+      if (!d.allowed) return { ok: false, message: d.reason };
+      hintsUsed += 1; return { ok: true, hint: boardHint(view, board, d.level), hintsUsed };
+    },
+    onSubmit: (s) => { document.getElementById('out').textContent = 'Would POST to the verdict route:\n' + JSON.stringify(s, null, 1); },
+  });
+  window.__dd = comp;
+</script>
+</body>
+</html>

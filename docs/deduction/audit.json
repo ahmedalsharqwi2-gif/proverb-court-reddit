@@ -1,0 +1,104 @@
+{
+ "desk-empty-360": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "desk-seeded-360": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "desk-selected-360": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "pick-mode-360": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "links-360": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "timelines-360": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "ideas-360": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "hoot-hint-360": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "sharp-360": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "reduced-motion-360": {
+  "overflowX": false,
+  "small": [],
+  "tiny": [],
+  "transitionOnCard": "0s"
+ },
+ "desk-empty-390": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "desk-seeded-390": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "desk-selected-390": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "pick-mode-390": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "links-390": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "timelines-390": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "ideas-390": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "hoot-hint-390": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "sharp-390": {
+  "overflowX": false,
+  "small": [],
+  "tiny": []
+ },
+ "reduced-motion-390": {
+  "overflowX": false,
+  "small": [],
+  "tiny": [],
+  "transitionOnCard": "0s"
+ }
+}
