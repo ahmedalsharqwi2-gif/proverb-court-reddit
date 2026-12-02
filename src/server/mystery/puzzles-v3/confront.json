@@ -1,0 +1,129 @@
+{
+  "kind": "confront",
+  "id": "confront-s1-07",
+  "caseId": "mystery-s1-07",
+  "witnessId": "pryce",
+  "grants": [
+    "c-chamber",
+    "c-ink"
+  ],
+  "statements": [
+    {
+      "id": "pryce-copy",
+      "witness": "pryce",
+      "text": "Did you stamp the Palace order?",
+      "answer": "I stamp what the Registrar signs. He signed it in his chamber at the fourth bell and I stamped it at once."
+    },
+    {
+      "id": "pryce-ink",
+      "witness": "pryce",
+      "text": "Which ink do you use at your desk?",
+      "answer": "The black iron-gall of the Registrar's own office, like everyone here."
+    },
+    {
+      "id": "pryce-hand",
+      "witness": "pryce",
+      "text": "Do you ever write the Registrar's name?",
+      "answer": "Only as a heading, never as a signature. I would not dare."
+    }
+  ],
+  "cracks": [
+    {
+      "id": "c-chamber",
+      "statement": "pryce-copy",
+      "evidence": "roster",
+      "deflect": "pryce-hand",
+      "summary": "Pryce says the Registrar signed the order in his chamber at the fourth bell, but the roster has the Registrar in the Great Hall from the third bell to the fifth.",
+      "deflectLine": "Only as a heading, never as a signature. I would not dare."
+    },
+    {
+      "id": "c-ink",
+      "statement": "pryce-ink",
+      "evidence": "inkbook",
+      "deflect": "pryce-copy",
+      "summary": "Pryce says he uses the Registrar's black ink, but the ink issue book gives Pryce's desk only brown, and the Palace order is in brown.",
+      "deflectLine": "I stamp what the Registrar signs. He signed it in his chamber at the fourth bell and I stamped it at once."
+    }
+  ],
+  "partial": [
+    {
+      "statement": "pryce-copy",
+      "evidence": "orderB",
+      "reply": "pryce-copy",
+      "line": "I stamp what the Registrar signs. He signed it in his chamber at the fourth bell and I stamped it at once."
+    },
+    {
+      "statement": "pryce-copy",
+      "evidence": "clerkbook",
+      "reply": "pryce-hand",
+      "line": "Only as a heading, never as a signature. I would not dare."
+    },
+    {
+      "statement": "pryce-hand",
+      "evidence": "clerkbook",
+      "reply": "pryce-hand",
+      "line": "Only as a heading, never as a signature. I would not dare."
+    },
+    {
+      "statement": "pryce-ink",
+      "evidence": "orderB",
+      "reply": "pryce-ink",
+      "line": "The black iron-gall of the Registrar's own office, like everyone here."
+    }
+  ],
+  "holdLine": "That does not answer what I said.",
+  "evidenceList": [
+    {
+      "id": "oathbook",
+      "title": "The oath book",
+      "glance": "Three signatures of the Registrar."
+    },
+    {
+      "id": "orderB",
+      "title": "The Palace order",
+      "glance": "The order moving the Palace ledger."
+    },
+    {
+      "id": "clerkbook",
+      "title": "The clerks' copy book",
+      "glance": "The copy book kept at the clerks' post."
+    },
+    {
+      "id": "inkbook",
+      "title": "The ink issue book",
+      "glance": "The stores' book of inks."
+    },
+    {
+      "id": "roster",
+      "title": "The Great Hall roster",
+      "glance": "The posted roster of the oath-taking."
+    },
+    {
+      "id": "certcopy",
+      "title": "The Courthouse certified copy",
+      "glance": "The copy certified when the old sheet was filed."
+    },
+    {
+      "id": "custody",
+      "title": "The Library custody receipt",
+      "glance": "The receipt for the old pieces kept in the Library."
+    },
+    {
+      "id": "decoded",
+      "title": "The decoded tally copy",
+      "glance": "The Courthouse clerks' decoded copy of the cooper's line."
+    },
+    {
+      "id": "coopernote",
+      "title": "The cooper's signed statement",
+      "glance": "The cooper's signed statement."
+    }
+  ],
+  "witnessName": "Edmund Pryce",
+  "intro": "Face the clerk. Pick one of his statements, then lay one piece of evidence before him. He answers only from what he has already said.",
+  "finding": {
+    "title": "The clerk's account breaks",
+    "glance": "His own statements fail against the roster and the ink book.",
+    "detail": "Pryce says the Registrar signed the order in his chamber at the fourth bell, but the roster has the Registrar in the Great Hall from the third bell to the fifth. Pryce says he uses the Registrar's black ink, but the ink issue book gives Pryce's desk only brown, and the Palace order is in brown."
+  }
+}

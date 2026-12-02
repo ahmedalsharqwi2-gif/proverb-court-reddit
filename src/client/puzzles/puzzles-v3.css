@@ -1,0 +1,69 @@
+/* V3 puzzles. Prefix pv3-. Mobile first, 44px+ targets, nothing under 12px. */
+.pv3, .pv3 * { box-sizing: border-box; }
+.pv3 { background: #fff3d6; color: #2b1a10; border: 2px solid #c9a24a; border-radius: 14px; padding: 14px; margin: 12px 0; font-family: "Trebuchet MS", system-ui, sans-serif; font-size: 16px; line-height: 1.4; box-shadow: 0 2px 0 rgba(0,0,0,.2); }
+.pv3-head { display: flex; align-items: center; gap: 10px; }
+.pv3-ico { width: 44px; height: 44px; object-fit: contain; flex: 0 0 auto; }
+.pv3-title { font-family: Georgia, "Times New Roman", serif; color: #7a1f45; font-size: 1.25rem; margin: 0; }
+.pv3-sub { font-family: Georgia, serif; color: #7a1f45; font-size: 1rem; margin: 14px 0 6px; }
+.pv3-intro { margin: 8px 0 10px; color: #5a4430; }
+.pv3-btn { min-height: 44px; min-width: 44px; padding: 8px 12px; border-radius: 10px; border: 2px solid #c9a24a; background: #fffaf0; color: #7a1f45; font: inherit; font-weight: 700; cursor: pointer; touch-action: manipulation; }
+.pv3-btn:focus-visible, .pv3-stmt:focus-visible, .pv3-ev:focus-visible { outline: 3px solid #7a1f45; outline-offset: 2px; }
+.pv3-btn:disabled { opacity: .45; cursor: not-allowed; }
+.pv3-btn-primary { display: block; width: 100%; background: #7a1f45; color: #fff3d6; margin-top: 12px; }
+.pv3-btn-ghost { display: block; width: 100%; margin-top: 8px; background: transparent; font-weight: 600; }
+.pv3-btn-danger { background: #a3232f; color: #fff3d6; border-color: #7a1f1f; }
+.pv3-status { min-height: 1.4em; margin: 8px 0 0; font-weight: 700; color: #5a4430; }
+.pv3-ok { color: #0f6b4f; } .pv3-bad { color: #a3232f; }
+.pv3-solved { border-color: #16a37f; }
+.pv3-log { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.pv3-log-line { background: #f6e3b4; border-left: 4px solid #c9a24a; border-radius: 6px; padding: 6px 10px; font-size: .9rem; overflow-wrap: anywhere; }
+
+/* scale */
+.pv3-balance { position: relative; height: 190px; margin: 6px 0 10px; background: radial-gradient(ellipse at 50% 100%, #f1dfb2, transparent 70%); border-radius: 10px; }
+.pv3-stand { position: absolute; left: 50%; bottom: 0; width: 10px; height: 120px; margin-left: -5px; background: #4a2c1a; border-radius: 4px; }
+.pv3-stand::after { content: ""; position: absolute; left: -36px; bottom: 0; width: 82px; height: 10px; background: #4a2c1a; border-radius: 5px; }
+.pv3-beam { --tilt: 0deg; position: absolute; left: 6%; right: 6%; top: 28px; height: 8px; background: #4a2c1a; border-radius: 4px; transform: rotate(var(--tilt)); transition: transform .9s cubic-bezier(.3,1.4,.5,1); }
+.pv3-pan { position: absolute; top: 8px; width: min(40vw, 140px); min-height: 64px; margin: 0; padding: 6px; display: grid; place-items: center; font: 700 1.05rem Georgia, serif; background: #fffaf0; border-style: dashed; transform: rotate(calc(var(--tilt) * -1)); transition: transform .9s cubic-bezier(.3,1.4,.5,1); overflow-wrap: anywhere; line-height: 1.1; }
+.pv3-pan-left { left: -4px; } .pv3-pan-right { right: -4px; }
+.pv3-pan::before { content: ""; position: absolute; left: 50%; top: -12px; width: 2px; height: 12px; background: #4a2c1a; }
+.pv3-row { margin-bottom: 8px; }
+.pv3-rowlabel { display: block; font-size: .85rem; color: #5a4430; margin-bottom: 4px; }
+.pv3-weights { display: flex; gap: 8px; flex-wrap: wrap; }
+.pv3-weight { width: 56px; height: 56px; border-radius: 12px 12px 8px 8px; font: 700 1.2rem Georgia, serif; }
+.pv3-stall { background: #e9d3a0; } .pv3-ref { background: #dfe9ee; border-color: #6b8794; color: #2f4a57; }
+.pv3-weight.pv3-sel { background: #7a1f45; color: #fff3d6; transform: translateY(-3px); }
+.pv3-weight.pv3-used { opacity: .35; }
+.pv3-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.pv3-actions .pv3-btn { flex: 1 1 120px; }
+
+/* inn */
+.pv3-inn, .pv3-confront { background-image: linear-gradient(rgba(255,243,214,.9), rgba(255,243,214,.94)), var(--pv3-scene); background-size: cover; background-position: center; }
+.pv3-bells { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+.pv3-bell { width: 52px; font-family: Georgia, serif; }
+.pv3-bell.pv3-on, .pv3-yn.pv3-on, .pv3-room.pv3-on { background: #7a1f45; color: #fff3d6; }
+.pv3-plan { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pv3-room { min-height: 84px; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 4px; text-align: left; background: #fffaf0; }
+.pv3-roomname { font-size: .85rem; opacity: .85; }
+.pv3-token { background: #c9a24a; color: #2b1a10; border-radius: 999px; padding: 2px 10px; font-size: .9rem; font-weight: 700; }
+.pv3-room.pv3-on .pv3-token { background: #fff3d6; }
+.pv3-records { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.pv3-rec { background: #f6e3b4; border-left: 4px solid #c9a24a; border-radius: 6px; padding: 8px 10px; font-size: .95rem; overflow-wrap: anywhere; }
+.pv3-recbell { font-weight: 700; color: #7a1f45; }
+.pv3-person { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 8px; }
+.pv3-pname { grid-column: 1 / -1; font-weight: 700; }
+
+/* confront */
+.pv3-witness { background: #3d0f24; color: #fff3d6; border-radius: 12px; padding: 12px; margin-bottom: 8px; }
+.pv3-wname { font: 700 1rem Georgia, serif; color: #f2b431; }
+.pv3-bubble { margin: 6px 0; font-style: italic; overflow-wrap: anywhere; }
+.pv3-state { margin: 0; font-size: .9rem; min-height: 1.2em; color: #f3d9ae; }
+.pv3-state[data-state="cracks"] { color: #7bd389; }
+.pv3-note { margin: 0 0 8px; padding: 8px 10px; background: #e3f4ea; border-left: 4px solid #16a37f; border-radius: 6px; }
+.pv3-stmts, .pv3-evs { display: grid; gap: 8px; }
+.pv3-evs { grid-template-columns: 1fr 1fr; }
+.pv3-stmt, .pv3-ev { text-align: left; min-height: 48px; padding: 10px 12px; border-radius: 10px; border: 2px solid #c9a24a; background: #fffaf0; color: #2b1a10; font: inherit; cursor: pointer; display: grid; gap: 2px; touch-action: manipulation; }
+.pv3-stmt .pv3-q { font-weight: 700; } .pv3-stmt .pv3-a { font-size: .9rem; color: #5a4430; overflow-wrap: anywhere; }
+.pv3-ev .pv3-evt { font-weight: 700; font-size: .95rem; } .pv3-ev .pv3-evg { font-size: .8rem; color: #5a4430; }
+.pv3-stmt.pv3-on, .pv3-ev.pv3-on { border-color: #7a1f45; background: #f1d7e0; box-shadow: inset 0 0 0 2px #7a1f45; }
+.pv3-log-line.pv3-cracks { border-left-color: #16a37f; } .pv3-log-line.pv3-wavers { border-left-color: #f2b431; }
+@media (prefers-reduced-motion: reduce) { .pv3-beam, .pv3-pan { transition: none; } .pv3-weight.pv3-sel { transform: none; } }

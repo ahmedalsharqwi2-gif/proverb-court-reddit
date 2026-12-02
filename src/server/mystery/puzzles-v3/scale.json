@@ -1,0 +1,65 @@
+{
+  "kind": "scale",
+  "id": "scale-122",
+  "caseId": "mystery-122",
+  "answer": "stall-4",
+  "grants": [
+    "weights"
+  ],
+  "items": [
+    {
+      "id": "stall-1",
+      "side": "stall",
+      "stamp": 1,
+      "mass": 100
+    },
+    {
+      "id": "stall-2",
+      "side": "stall",
+      "stamp": 2,
+      "mass": 200
+    },
+    {
+      "id": "stall-4",
+      "side": "stall",
+      "stamp": 4,
+      "mass": 431
+    },
+    {
+      "id": "stall-8",
+      "side": "stall",
+      "stamp": 8,
+      "mass": 800
+    },
+    {
+      "id": "ref-1",
+      "side": "ref",
+      "stamp": 1,
+      "mass": 100
+    },
+    {
+      "id": "ref-2",
+      "side": "ref",
+      "stamp": 2,
+      "mass": 200
+    },
+    {
+      "id": "ref-4",
+      "side": "ref",
+      "stamp": 4,
+      "mass": 400
+    },
+    {
+      "id": "ref-8",
+      "side": "ref",
+      "stamp": 8,
+      "mass": 800
+    }
+  ],
+  "intro": "Ahti's stall weights each carry a stamp. The board's reference set carries the same stamps. Load the balance and find the stall weight that does not match.",
+  "finding": {
+    "title": "The weighing at the balance",
+    "glance": "One stall weight tips against its own reference.",
+    "detail": "Set against the board's stamped reference weights on a true balance, one of Ahti's stamped weights pulls heavy. One stamped weight has been drilled and filled with lead, the plug polished to match."
+  }
+}

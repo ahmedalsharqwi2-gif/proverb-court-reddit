@@ -1,0 +1,96 @@
+{
+  "kind": "inn",
+  "id": "inn-s1-04",
+  "caseId": "mystery-s1-04",
+  "needs": [
+    "register",
+    "keyslate"
+  ],
+  "grants": [
+    "register",
+    "keyslate",
+    "boards",
+    "lock"
+  ],
+  "canOpenRoom6At7thBell": {
+    "wren": false,
+    "mara": false,
+    "dunn": true,
+    "davin": false
+  },
+  "people": [
+    {
+      "id": "wren",
+      "name": "Tobias Wren"
+    },
+    {
+      "id": "mara",
+      "name": "Mara Quill"
+    },
+    {
+      "id": "dunn",
+      "name": "Garrick Dunn"
+    },
+    {
+      "id": "davin",
+      "name": "Davin Quill"
+    }
+  ],
+  "records": [
+    {
+      "id": "r-dunn-in",
+      "evidence": "register",
+      "bell": 4,
+      "place": "room7",
+      "who": "dunn",
+      "text": "Room 7: G. Dunn, 'Courthouse errands', in since the fourth."
+    },
+    {
+      "id": "r-wren-talk",
+      "evidence": "boards",
+      "bell": 4,
+      "place": "room6",
+      "who": "wren",
+      "text": "At the fourth bell Wren was heard to say he carried the steward's letter in a grey case."
+    },
+    {
+      "id": "r-wren-dine",
+      "evidence": "register",
+      "bell": 6,
+      "bellTo": 8,
+      "place": "common",
+      "who": "wren",
+      "text": "Wren dined at the common table from the sixth bell to the eighth, with ten other diners round him."
+    },
+    {
+      "id": "r-key",
+      "evidence": "keyslate",
+      "bell": 7,
+      "place": "keybox",
+      "who": "davin",
+      "text": "Seventh bell, key 6 out to the Room 7 guest (a coat for Wren). Back before the half bell."
+    },
+    {
+      "id": "r-lock",
+      "evidence": "lock",
+      "bell": 7,
+      "place": "room6",
+      "who": null,
+      "text": "Only Wren's own key or the spare key from Mara's box opens it."
+    },
+    {
+      "id": "r-slate-all",
+      "evidence": "keyslate",
+      "bell": 7,
+      "place": "keybox",
+      "who": null,
+      "text": "Every key out and back is written here."
+    }
+  ],
+  "intro": "Rooms 6 and 7 share thin boards. Read the records on the plan, then say who could open Room 6 at the seventh bell.",
+  "finding": {
+    "title": "The floor plan and the key",
+    "glance": "Only one person could open Room 6 at the seventh bell.",
+    "detail": "Wren sat at the common table with ten diners from the sixth bell to the eighth. Only Wren's own key or the spare from Mara's box opens the Room 6 lock, and every key out and back is chalked on Davin's slate. The slate sends key 6 out to the Room 7 guest at the seventh bell."
+  }
+}

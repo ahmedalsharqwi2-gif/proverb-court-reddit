@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V3 puzzles: mock-submit demo</title>
+<link rel="stylesheet" href="../src/client/puzzles/puzzles-v3.css">
+<style>
+  body { margin: 0; background: #3d0f24; font-family: "Trebuchet MS", system-ui, sans-serif; }
+  main { max-width: 560px; margin: 0 auto; padding: 8px 12px 40px; }
+  .demo-note { color: #f3d9ae; font-size: .9rem; margin: 6px 0; }
+</style>
+</head>
+<body>
+<main>
+  <p class="demo-note">Mock-submit demo. Run <code>node tools/puzzle-v3-build.mjs</code> first. Use ?p=scale|inn|confront and ?auto=1 to script a run.</p>
+  <div id="root"></div>
+</main>
+<script type="module">
+  import { check, publicSpec } from './puzzle-v3-dist/puzzles-v3.js';
+  const q = new URLSearchParams(location.search);
+  const which = q.get('p') || 'scale';
+  const key = await (await fetch(`./puzzle-v3-dist/key-${which}.json`)).json();
+  const { mount } = await import(`./puzzle-v3-dist/${which}.js`);
+  const root = document.getElementById('root');
+  mount(root, publicSpec(key), async (a) => check(key, a), { assetBase: './puzzle-v3-dist/art/' });
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const click = async (el) => { el.click(); await sleep(150); };
+  const byText = (sel, t) => [...root.querySelectorAll(sel)].find((e) => e.textContent.includes(t));
+  if (q.get('auto')) {
+    const step = q.get('auto');
+    if (which === 'scale') {
+      const w = (l) => root.querySelector(`[aria-label="${l} weight"]`);
+      await click(w('Stall 4')); await click(byText('button', 'To left pan'));
+      await click(w('Board 4')); await click(byText('button', 'To right pan'));
+      await click(byText('button', 'Weigh')); await sleep(1100);
+      if (step === '2') { await click(w('Stall 4')); await click(byText('button', 'This one is false')); }
+    }
+    if (which === 'inn') {
+      for (const [n, v] of [['Tobias Wren', 'could not'], ['Mara Quill', 'could not'], ['Garrick Dunn', 'could'], ['Davin Quill', 'could not']]) {
+        await click(root.querySelector(`[aria-label="${n} ${v} open Room 6 at the seventh bell"]`));
+      }
+      if (step === '2') await click(byText('button', 'Submit'));
+    }
+    if (which === 'confront') {
+      const s = (t) => [...root.querySelectorAll('.pv3-stmt')].find((e) => e.textContent.includes(t));
+      const e = (t) => [...root.querySelectorAll('.pv3-ev')].find((x) => x.textContent.includes(t));
+      await click(s('Did you stamp')); await click(e('The oath book')); await click(byText('button', 'Challenge'));
+      await click(s('Did you stamp')); await click(e('roster')); await click(byText('button', 'Challenge'));
+      if (step === '2') { await click(s('Which ink')); await click(e('ink issue')); await click(byText('button', 'Challenge')); }
+    }
+  }
+</script>
+</body>
+</html>
