@@ -124,6 +124,35 @@ test('campaign walkthrough: gating, choices, seals, palace gate, ending', () => 
   assert.equal(view.ending?.key, 'E1', 'page_filed + key_shared + Thorne verdict -> The Open Ledger');
 });
 
+test('wrong finale verdict: no ending, only the wrong-verdict line', () => {
+  // Delivering against the wrong person must never produce an ending card, whatever the flags.
+  let p: CampaignProgress = emptyCampaign();
+  for (const s of CAMPAIGN.order) p = recordSolved(p, s.caseId, true, AT)!;
+  p = { ...p, solved: { ...p.solved, 'mystery-s1-08': { correct: false, correctReason: false, at: AT } } };
+  p = applyChoice(p, 'choice-page', 'page_filed') ?? p;
+  p = applyChoice(p, 'choice-key', 'key_shared') ?? p;
+  const view = campaignView(p);
+  assert.equal(view.ending, null, 'no ending on a wrong finale verdict');
+  assert.ok(CAMPAIGN.wrongVerdict.length > 10, 'a wrong-verdict line exists');
+});
+
+test('the finale verdict against Thorne rests on evidence refs only, never proverbs or story ids', () => {
+  const f = CAMPAIGN_CASES['mystery-s1-08']!;
+  const evIds = new Set(f.evidence.map((e) => e.id));
+  const qIds = new Set(f.questions.map((q) => q.id));
+  assert.ok(f.solution.decisive.length > 0, 'the finale names decisive evidence');
+  for (const r of f.solution.decisive) {
+    if (r.startsWith('e:')) assert.ok(evIds.has(r.slice(2)), `decisive ref ${r} resolves to a real evidence card`);
+    else if (r.startsWith('q:')) assert.ok(qIds.has(r.slice(2)), `decisive ref ${r} resolves to real testimony`);
+    else assert.fail(`decisive ref ${r} is neither evidence nor testimony`);
+  }
+  for (const contra of f.solution.contradictions) {
+    for (const r of contra.pairs.flat()) assert.ok(r.startsWith('e:') || r.startsWith('q:'), `clash ref ${r} is not evidence/testimony`);
+  }
+  // The proverb is context, never a solution input.
+  assert.ok(!JSON.stringify(f.solution).includes('proverb-'), 'no proverb id anywhere in the solution');
+});
+
 test('endingFor matches every choice combination to exactly one ending', () => {
   const v = CAMPAIGN_CASES['mystery-s1-08']!.solution.verdictId;
   assert.equal(endingFor(new Set(['page_filed', 'key_shared']), v)?.key, 'E1');

@@ -8,6 +8,7 @@ import assert from 'node:assert/strict';
 import { Hono } from 'hono';
 import { mystery } from './mystery.ts';
 import { campaign } from './campaign.ts';
+import { hoot } from './hoot.ts';
 import { reset, setUser } from '../../../tools/fake-devvit.ts';
 import { MYSTERIES } from '../mystery/registry.ts';
 import { CAMPAIGN, CAMPAIGN_CASES } from '../mystery/campaign.ts';
@@ -15,6 +16,7 @@ import { CAMPAIGN, CAMPAIGN_CASES } from '../mystery/campaign.ts';
 const app = new Hono();
 app.route('/api/mystery', mystery);
 app.route('/api/campaign', campaign);
+app.route('/api/campaign/hoot', hoot);
 
 async function call(method: string, path: string, body?: unknown): Promise<{ code: number; body: any; raw: string }> {
   const init: RequestInit | undefined = body === undefined
@@ -117,6 +119,19 @@ test('scale: client cannot forge the solve — no solved flags, no session injec
   assert.equal(flagOnly.body.solved, false, 'a "solved" flag is not an answer');
   // The locked finding card cannot be inspected directly before the solve.
   assert.equal((await POST(`/api/campaign/case/${C1.id}/inspect`, { id: SCALE.finding })).code, 400);
+});
+
+test("hoot: the confession and E5 content cannot appear before their moment (fresh player)", async () => {
+  // A player who has solved nothing must see no confession, no E5, no twist words anywhere.
+  const st = await GET('/api/campaign/hoot/state');
+  assert.equal(st.code, 200);
+  assert.equal(st.body.confessionAvailable, false);
+  assert.equal(st.body.endingE5Available, false);
+  const content = await GET('/api/campaign/hoot/content');
+  assert.equal(content.code, 200);
+  for (const leak of ['rafters', 'Unwritten Page', 'pupil', 'confession']) {
+    assert.ok(!content.raw.includes(leak), `premature Hoot content: ${leak}`);
+  }
 });
 
 test('questions: the budget is enforced on the server; extra asks are rejected', async () => {
