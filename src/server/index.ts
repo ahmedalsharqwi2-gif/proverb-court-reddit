@@ -6,6 +6,7 @@ import { mystery } from './routes/mystery';
 import { personal } from './routes/personal';
 import survival from './routes/survival';
 import { hoot } from './routes/hoot';
+import { campaign } from './routes/campaign';
 import { duel } from './routes/duel';
 import { forms } from './routes/forms';
 import { menu } from './routes/menu';
@@ -25,6 +26,7 @@ app.route('/api/personal', personal);
 app.route('/api/survival', survival);
 app.route('/api/duel', duel);
 app.route('/api/campaign/hoot', hoot);
+app.route('/api/campaign', campaign);
 app.route('/api', api);
 app.route('/internal', internal);
 

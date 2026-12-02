@@ -3,6 +3,7 @@ import { ACHIEVEMENTS } from '../shared/progress';
 import { hootImg, portraitImg, portraitsFor, propImg } from './art';
 void 0;
 import { openShareCard } from './share';
+import { openCampaign } from './campaign/campaign';
 import { openSurvival } from './survival';
 import { openDuel } from './duel';
 import { play, setMuted, isMuted, setAmbient, ambientOn, unlock } from './audio';
@@ -499,6 +500,9 @@ export async function openHub(h: H): Promise<void> {
   td.append(el('p', 'muted', res.today.done ? `Verdict delivered. Score ${res.today.score}/100. One scored attempt per case.` : 'One scored attempt. Six questions. Free evidence.'));
   const enter = (): void => { unlock(); play('doors'); void openMystery(h, res.today.id, back); };
   const go = el('button', 'cta', res.today.done ? 'See my ruling' : 'Enter the case'); go.addEventListener('click', enter); td.append(go);
+  // Season One campaign entry (story mode; progress is separate from the ranked boards).
+  const cp = el('section', 'mys-card today'); cp.append(el('small', null, 'Season One campaign'), el('h3', null, 'The Secrets of the Old City'), el('p', 'muted', 'Eight cases across the Old City. Recover the pages of the Book of Wisdom and open the Palace.'));
+  const cpGo = el('button', 'cta', 'Enter the Old City'); cpGo.addEventListener('click', () => { unlock(); play('doors'); void openCampaign(h, back); }); cp.append(cpGo);
   // City map as the home entry. Districts open from the player's real personal progress; Spice Lane (the bazaar) always holds today's case.
   const cityCard = el('section', 'mys-card citycard'); cityCard.append(el('h3', null, 'The city'));
   const cinfo = el('p', 'muted', 'Tap Spice Lane to travel to the bazaar and today\'s case.');
@@ -525,7 +529,7 @@ export async function openHub(h: H): Promise<void> {
     });
     const ch = el('div', 'map-pin court here'); ch.style.left = `${lay.courthouse.center[0]}%`; ch.style.top = `${lay.courthouse.center[1]}%`; ch.innerHTML = '<span class="pin-dot">&#9878;&#xFE0E;</span><span class="pin-name">You are here</span>'; cframe.append(ch);
   })();
-  cityCard.append(cinfo, cframe); root.insertBefore(cityCard, stage); root.append(td);
+  cityCard.append(cinfo, cframe); root.insertBefore(cityCard, stage); root.append(td); root.append(cp);
   if (res.archive.length) {
     const ar = el('section', 'mys-card'); ar.append(el('h3', null, 'Earlier cases'));
     res.archive.forEach((a) => { const b = el('button', 'row-btn'); b.append(el('span', null, a.title), el('b', null, a.done ? `${a.score}/100` : 'Not played')); b.addEventListener('click', () => { void openMystery(h, a.id, back); }); ar.append(b); });

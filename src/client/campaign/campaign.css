@@ -1,0 +1,67 @@
+/* Season One campaign UI (Old City map, modals, ending card). All classes prefixed cp-. */
+.cp-chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 10px 0; }
+.cp-chip { padding: 4px 12px; border-radius: 999px; background: rgba(255,243,214,.14); border: 1px solid #c9a24a; color: #f3d9ae; font-size: .85rem; font-weight: 700; }
+.cp-chip.cp-chip-gold { background: #c9a24a; color: #2b1a10; }
+
+/* the Old City path */
+.cp-path-card { margin-top: 14px; }
+.cp-path { list-style: none; margin: 0; padding: 0 0 0 8px; display: grid; gap: 0; position: relative; }
+.cp-node-wrap { position: relative; padding: 0 0 14px 34px; }
+.cp-node-wrap::before { content: ""; position: absolute; left: 15px; top: 30px; bottom: -4px; width: 3px; border-radius: 2px; background: rgba(201,162,74,.4); }
+.cp-node-wrap:last-child::before { display: none; }
+.cp-node { width: 100%; display: flex; align-items: center; gap: 12px; text-align: left; min-height: 56px; padding: 10px 14px; font: inherit; color: #2b1a10; background: #fffaf0; border: 2px solid #c9a24a; border-radius: 14px; cursor: pointer; position: relative; }
+.cp-node-n { position: absolute; left: -34px; top: 50%; transform: translateY(-50%); width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font: 700 .95rem Georgia, serif; background: #7a1f45; color: #fff3d6; border: 2px solid #c9a24a; }
+.cp-node-done .cp-node-n { background: #3b8c6b; }
+.cp-node-locked .cp-node-n { background: #8a7a68; }
+.cp-node-loc { display: flex; flex-direction: column; gap: 1px; min-width: 0; flex: 1; }
+.cp-node-loc small { color: #5a4430; }
+.cp-node-state { flex: none; font-size: .8rem; font-weight: 700; color: #7a1f45; display: inline-flex; align-items: center; gap: 4px; }
+.cp-node-available { box-shadow: 0 0 0 3px rgba(242,210,122,.55), 0 4px 0 rgba(0,0,0,.25); }
+.cp-node-locked { background: #ecdbb0; color: #6d5a45; border-style: dashed; cursor: not-allowed; }
+.cp-node-locked .cp-node-state { color: #6d5a45; }
+.cp-node:focus-visible { outline: 3px solid #7a1f45; outline-offset: 2px; }
+.cp-node-pending { display: inline-block; margin-top: 2px; padding: 1px 8px; border-radius: 999px; background: #7a1f45; color: #fff3d6; font-size: .72rem; font-weight: 700; width: fit-content; }
+.cp-lock-note { margin: 4px 0 0; font-size: .85rem; color: #f3d9ae; }
+
+/* banners */
+.cp-banner { display: flex; align-items: center; gap: 10px; width: 100%; margin-top: 12px; padding: 12px 14px; font: inherit; text-align: left; color: #2b1a10; background: linear-gradient(180deg, #fff0bd, #ffe28a); border: 2px solid #c9a24a; border-radius: 14px; cursor: pointer; box-shadow: 0 4px 0 rgba(0,0,0,.25); }
+.cp-banner strong { display: block; }
+.cp-banner small { color: #5a4430; }
+
+/* generic modal */
+.cp-overlay { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 18px; background: rgba(20,8,4,.72); }
+.cp-modal { width: min(430px, 100%); max-height: 84vh; overflow: auto; background: #fff3d6; color: #2b1a10; border: 2px solid #c9a24a; border-radius: 16px; padding: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+.cp-modal h3 { margin: 0 0 6px; font-family: Georgia, "Times New Roman", serif; color: #7a1f45; }
+.cp-modal p { margin: 6px 0; }
+.cp-modal-actions { display: grid; gap: 8px; margin-top: 14px; }
+.cp-opt { width: 100%; min-height: 48px; padding: 10px 12px; font: inherit; text-align: left; color: #2b1a10; background: #fffaf0; border: 2px solid #c9a24a; border-radius: 12px; cursor: pointer; }
+.cp-opt:hover, .cp-opt:focus-visible { border-color: #7a1f45; outline: none; }
+.cp-note-theme { display: inline-block; padding: 2px 10px; border-radius: 999px; background: #f6e3b4; border: 1px solid #c9a24a; font-size: .8rem; font-weight: 700; color: #7a1f45; }
+.cp-err { color: #9c2b52; font-weight: 700; }
+
+/* hint overlay host (the card itself comes from the Hoot hints builder) */
+.cp-hint-overlay { position: fixed; inset: 0; z-index: 70; display: flex; align-items: flex-start; justify-content: center; padding: max(18px, env(safe-area-inset-top)) 14px 14px; background: rgba(20,8,4,.6); }
+.cp-hint-overlay > * { width: min(430px, 100%); }
+
+/* toast */
+.cp-toast { position: fixed; left: 50%; bottom: max(18px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 80; background: #2b1a10; color: #f3d9ae; border: 1px solid #c9a24a; border-radius: 999px; padding: 10px 18px; font-weight: 700; box-shadow: 0 6px 18px rgba(0,0,0,.4); animation: cp-toast-in .25s ease-out; }
+@keyframes cp-toast-in { from { opacity: 0; transform: translate(-50%, 8px); } to { opacity: 1; transform: translate(-50%, 0); } }
+
+/* ending card */
+.cp-ending { text-align: center; }
+.cp-ending-kicker { letter-spacing: .12em; text-transform: uppercase; font-size: .75rem; color: #f3d9ae; margin: 0; }
+.cp-ending-name { font-family: Georgia, "Times New Roman", serif; color: #c9a24a; font-size: 1.8rem; margin: 4px 0 10px; text-shadow: 0 2px 0 rgba(0,0,0,.3); }
+.cp-ending-text { text-align: left; }
+.cp-epilogue { margin-top: 14px; padding: 12px 14px; border-left: 4px solid #c9a24a; background: #fffaf0; border-radius: 0 10px 10px 0; text-align: left; }
+.cp-epilogue:empty { display: none; }
+.cp-epilogue p { margin: 0; font-family: Georgia, serif; font-style: italic; }
+.cp-e5 { margin-top: 14px; border: 2px dashed #c9a24a; border-radius: 14px; padding: 14px; background: rgba(201,162,74,.12); }
+.cp-e5 h3 { margin: 0 0 6px; font-family: Georgia, serif; color: #c9a24a; }
+.cp-e5-variant { margin: 8px 0 0; font-style: italic; color: #f3d9ae; }
+
+.cp-book { min-height: 60vh; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-toast { animation: none; }
+  .cp-node-available { box-shadow: 0 0 0 3px rgba(242,210,122,.55); }
+}

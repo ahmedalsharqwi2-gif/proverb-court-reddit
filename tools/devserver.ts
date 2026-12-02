@@ -9,8 +9,9 @@ import { personal } from '../src/server/routes/personal.ts';
 import survival from '../src/server/routes/survival.ts';
 import { duel } from '../src/server/routes/duel.ts';
 import { hoot } from '../src/server/routes/hoot.ts';
+import { campaign } from '../src/server/routes/campaign.ts';
 import { setUser, reset } from './fake-devvit.ts';
-const app = new Hono(); app.route('/api/mystery', mystery); app.route('/api/personal', personal); app.route('/api/survival', survival); app.route('/api/duel', duel); app.route('/api/campaign/hoot', hoot);
+const app = new Hono(); app.route('/api/mystery', mystery); app.route('/api/personal', personal); app.route('/api/survival', survival); app.route('/api/duel', duel); app.route('/api/campaign/hoot', hoot); app.route('/api/campaign', campaign);
 const handler = getRequestListener(app.fetch);
 const types: Record<string, string> = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.map': 'application/json', '.ogg': 'audio/ogg', '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.svg': 'image/svg+xml' };
 createServer((req, res) => {
