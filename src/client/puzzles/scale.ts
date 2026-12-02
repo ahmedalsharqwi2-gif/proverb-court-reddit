@@ -143,7 +143,7 @@ export function mount(root: HTMLElement, spec: ScalePublic, submit: Submit, opts
     clear.disabled = busy || (!pans.left.length && !pans.right.length);
   }
   function setTilt(t: string): void {
-    const deg = t === 'left' ? 9 : t === 'right' ? -9 : 0; // left pan sinks = beam rotates clockwise (left end down)
+    const deg = t === 'left' ? -9 : t === 'right' ? 9 : 0; // counterclockwise rotation puts the left end down when the left pan sinks
     const calm = reducedMotion();
     for (const g of [beamG, panGs.left, panGs.right]) g.style.transition = calm ? 'none' : '';
     beamG.style.transform = `rotate(${deg}deg)`;
