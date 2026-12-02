@@ -124,7 +124,7 @@ export const AMBIENCE: Record<AmbienceId, (a: AmbCtx) => void> = {
   // hushed room tone, a low hum, a dry clock tick and the odd rustle of paper
   archive: (a) => { bed(a, 'lowpass', 260, 0.5, 0.03); drone(a, 55, 0.012); drone(a, 82.4, 0.006); every(a, 1000, 1000, (t) => tone(a.ctx, a.out, t, 1900, 0.03, 0.025, 'square')); every(a, 6000, 14000, (t) => burst(a.ctx, a.out, t, 0.3, 0.025, 'bandpass', 2200, 0.8, 3500)); },
   // large stone hall: low murmur with a slow swell, a deep drone, a distant wooden knock
-  court: (a) => { bed(a, 'lowpass', 380, 0.6, 0.04, 0.09, 0.015); bed(a, 'bandpass', 700, 1, 0.012, 0.2, 0.006); drone(a, 65.4, 0.012); every(a, 7000, 15000, (t) => { tone(a.ctx, a.out, t, 150, 0.14, 0.05, 'sine', 80); burst(a.ctx, a.out, t, 0.06, 0.03, 'bandpass', 800, 1.2); }); },
+  court: (a) => { bed(a, 'lowpass', 380, 0.6, 0.065, 0.09, 0.015); bed(a, 'bandpass', 700, 1, 0.02, 0.2, 0.006); drone(a, 65.4, 0.016); every(a, 7000, 15000, (t) => { tone(a.ctx, a.out, t, 150, 0.14, 0.05, 'sine', 80); burst(a.ctx, a.out, t, 0.06, 0.03, 'bandpass', 800, 1.2); }); },
 };
 
 export type Sfx = ReturnType<typeof createSfx>;
