@@ -5,6 +5,11 @@ void 0;
 import { openShareCard } from './share';
 import { openCampaign } from './campaign/campaign';
 import { mount as mountTimeline } from './puzzles/timeline';
+import { mount as mountDocs } from './puzzles/docs';
+import { mount as mountMarks } from './puzzles/marks';
+import { mount as mountSeals } from './puzzles/seals';
+import './puzzles/puzzles-v3b.css';
+import { evPropUrl, DISTRICT_BG } from './ev-art';
 import './puzzles/puzzles.css';
 import { openSurvival } from './survival';
 import { openDuel } from './duel';
@@ -95,7 +100,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     else { // a varied backdrop per case, picked by id so it never changes between visits; no link to the answer
       const bgs = ['bg-market', 'bg-inn', 'bg-harbor', 'bg-court'];
       let hsh = 0; for (const ch of m.id) hsh = (hsh * 31 + ch.charCodeAt(0)) >>> 0;
-      const stage = el('section', 'mys-stage case-stage'); const bg = el('div', 'bg'); bg.style.backgroundImage = `url(art/scene/${bgs[hsh % bgs.length]}.webp)`; bg.style.backgroundPosition = 'center'; stage.append(bg, hero); root.append(stage);
+      const stage = el('section', 'mys-stage case-stage'); const bg = el('div', 'bg'); bg.style.backgroundImage = DISTRICT_BG[m.id] ? `url(art/scene/dist-${DISTRICT_BG[m.id]}.webp)` : `url(art/scene/${bgs[hsh % bgs.length]}.webp)`; bg.style.backgroundPosition = 'center'; stage.append(bg, hero); root.append(stage);
     }
     const card = el('section', 'mys-card'); card.append(el('p', 'fic', m.fiction), el('p', null, m.intro), el('p', 'muted', `Setting: ${m.setting}.`));
     root.append(card);
@@ -162,7 +167,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   const loadScene = (): void => { if (sceneData !== undefined) return; sceneData = null; void fetch(`art/scenes/${m.id}.json`).then((r) => (r.ok ? r.json() : null)).then((sc: SceneData | null) => { sceneData = sc; if (sc?.witnesses && who) render(); }).catch(() => { /* grid fallback */ }); };
   let presenting: '' | 'pick' | { ev: Ref } = '';
   const sprites: Record<string, string> = {};
-  const artFor = (id: string, title: string, kind: string, size: number, glance = ''): string => sprites[id] ? `<img class="prop-img" src="${sprites[id]}" alt="" width="${size}" height="${size}" decoding="async">` : propImg(title, kind, size, '', glance);
+  const artFor = (id: string, title: string, kind: string, size: number, glance = ''): string => (sprites[id] ?? evPropUrl(id)) ? `<img class="prop-img" src="${sprites[id] ?? evPropUrl(id)}" alt="" width="${size}" height="${size}" decoding="async">` : propImg(title, kind, size, '', glance);
   function encounter(sc: SceneData): HTMLElement {
     const c = m.characters.find((x) => x.id === who)!; const base = sc.witnesses![who]!;
     const mine = m.questions.filter((q) => q.characterId === who);
@@ -268,7 +273,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     const card = el('div', 'zoom pz-modal'); card.append(el('h3', null, pz.title), el('p', 'muted', pz.prompt));
     const host = el('div'); card.append(host);
     const close = el('button', 'ghost', 'Close'); close.addEventListener('click', () => { ov.remove(); render(); }); card.append(close);
-    mountTimeline(host, { id: pz.id, purpose: '', hints: pz.hints, events: pz.events }, async (answer) => {
+    const submit = async (answer: unknown) => {
       const r = await post<PuzzleApi>(`${api.puzzle}/${pz.id}`, { answer });
       if (r.status !== 'ok') return { correct: false, message: r.message };
       sess = r.session;
@@ -279,7 +284,11 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
         card.insertBefore(see, close);
       }
       return { correct: r.solved, message: r.message };
-    });
+    };
+    if (pz.kind === 'docs') mountDocs(host, pz.spec as never, submit as never);
+    else if (pz.kind === 'marks') mountMarks(host, pz.spec as never, submit as never);
+    else if (pz.kind === 'seals') mountSeals(host, pz.spec as never, submit as never);
+    else mountTimeline(host, { id: pz.id, purpose: '', hints: pz.hints, events: pz.events ?? [] }, submit as never);
     ov.append(card); root.append(ov);
   }
 

@@ -85,6 +85,14 @@
    "detail": "On the underside of one flipped stone, a tiny star is pricked into the base. It does not change where the stones stood or who moved them.",
    "optional": true,
    "setsFlag": "seal_6"
+  },
+  {
+   "id": "groundcheck",
+   "title": "The stones do not match the map",
+   "kind": "document",
+   "glance": "The ground disagrees with the certified map.",
+   "detail": "The certified map puts the stones on the old oak line. The photograph shows them a stone's throw into the younger cousin's side, flipped lichen side up, with fresh earth and drag marks at their bases. The map and the estate book agree; the stones are what changed.",
+   "unlockedBy": "stones-seal"
   }
  ],
  "questions": [
@@ -223,6 +231,10 @@
      [
       "q:rui-stones",
       "e:stones"
+     ],
+     [
+      "q:rui-stones",
+      "e:groundcheck"
      ]
     ]
    }
@@ -263,5 +275,24 @@
    "greed",
    "consequences"
   ]
- }
+ },
+ "puzzles": [
+  {
+   "id": "stones-seal",
+   "kind": "seals",
+   "title": "Check the stones against the map",
+   "prompt": "Compare the certified survey map with the photograph of the stones. Mark every line where the ground does not match the map, then say which one was disturbed.",
+   "requiresEvidence": [
+    "survey",
+    "stones"
+   ],
+   "hints": [
+    "A stone that stood for fifty years should look like it did.",
+    "Compare the position, the age of the earth and which side faces up.",
+    "The map is certified and matches the estate book."
+   ],
+   "success": "The ground disagrees with the certified map. Rui's stones are the part that moved.",
+   "finding": "groundcheck"
+  }
+ ]
 }

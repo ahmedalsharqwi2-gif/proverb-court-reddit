@@ -1,0 +1,68 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { inspect, newSession, solvePuzzle, toPublic, validateCase } from './engine.ts';
+import { CAMPAIGN_CASES } from './campaign.ts';
+import type { MysterySession } from '../../shared/mystery-types.ts';
+
+const withPuzzles = Object.values(CAMPAIGN_CASES).filter((c) => c.puzzles?.length);
+
+test('cases with puzzles validate and have at least cases 2 and 6', () => {
+  assert.ok(withPuzzles.length >= 2);
+  for (const c of withPuzzles) assert.deepEqual(validateCase(c), [], c.id);
+});
+
+test('public projection hides locked findings and never carries the answer', () => {
+  for (const c of withPuzzles) {
+    const j = JSON.stringify(toPublic(c, undefined, 1, newSession(c)));
+    for (const pz of c.puzzles!) {
+      const f = c.evidence.find((e) => e.id === pz.finding)!;
+      assert.ok(!j.includes(f.detail.slice(0, 30)), pz.id);
+      assert.ok(!toPublic(c, undefined, 1, newSession(c)).evidence.some((e) => e.id === f.id), 'locked card hidden');
+    }
+    assert.ok(!j.includes('"order":') && !j.includes('answerOrder') && !j.includes('"differs"') && !j.includes('"disturbed"'), c.id);
+  }
+});
+
+const inspectAll = (c: (typeof withPuzzles)[number], ids: string[]): MysterySession => {
+  let s = newSession(c);
+  for (const id of ids) { const r = inspect(c, s, id); assert.ok(r.ok, id); if (r.ok) s = r.session; }
+  return s;
+};
+
+test('a puzzle needs its evidence first and a wrong answer costs nothing', () => {
+  for (const c of withPuzzles) {
+    const pz = c.puzzles![0]!;
+    const fresh = newSession(c);
+    assert.equal(solvePuzzle(c, fresh, pz.id, {}).ok, false);
+    const s = inspectAll(c, pz.requiresEvidence);
+    const r = solvePuzzle(c, s, pz.id, { garbage: true });
+    assert.ok(r.ok && !r.solved);
+    if (r.ok) assert.deepEqual(r.session, s);
+  }
+});
+
+test('locked finding cannot be inspected before the puzzle is solved', () => {
+  for (const c of withPuzzles) {
+    const r = inspect(c, inspectAll(c, c.puzzles![0]!.requiresEvidence), c.puzzles![0]!.finding);
+    assert.equal(r.ok, false);
+  }
+});
+
+test('case 2 timeline and case 6 seals: right answer solves, adds the finding, then it is inspectable', () => {
+  const c2 = CAMPAIGN_CASES['mystery-s1-02']!;
+  const p2 = c2.puzzles![0]!;
+  const s2 = inspectAll(c2, p2.requiresEvidence);
+  const r2 = solvePuzzle(c2, s2, p2.id, p2.order);
+  assert.ok(r2.ok && r2.solved && r2.entry);
+  if (r2.ok) {
+    assert.ok(r2.session.notebook.some((n) => n.ref === `e:${p2.finding}`));
+    assert.ok(toPublic(c2, undefined, 1, r2.session).evidence.some((e) => e.id === p2.finding));
+  }
+  const c6 = CAMPAIGN_CASES['mystery-117']!;
+  const p6 = c6.puzzles![0]!;
+  const s6 = inspectAll(c6, p6.requiresEvidence);
+  const bad = solvePuzzle(c6, s6, p6.id, { differs: [0], disturbed: 'x' });
+  assert.ok(bad.ok && !bad.solved);
+  const good = solvePuzzle(c6, s6, p6.id, { differs: [0, 1, 2], disturbed: 'stones' });
+  assert.ok(good.ok && good.solved && good.session.notebook.some((n) => n.ref === `e:${p6.finding}`));
+});
