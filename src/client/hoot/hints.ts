@@ -4,10 +4,9 @@ import './hints.css';
 import { findHint, hintId, poseFor } from '../../shared/hoot-hints.ts';
 import type { HootContent } from '../../shared/hoot-types.ts';
 
-let contentP: Promise<HootContent | null> | null = null;
+/** Fetched fresh each time: the server only ships the lines the player has reached, so a cached copy goes stale. */
 const loadContent = (): Promise<HootContent | null> =>
-  (contentP ??= fetch('/api/campaign/hoot/content').then((r) => (r.ok ? (r.json() as Promise<HootContent>) : null)).catch(() => null)
-    .then((c) => { if (!c) contentP = null; return c; }));
+  fetch('/api/campaign/hoot/content').then((r) => (r.ok ? (r.json() as Promise<HootContent>) : null)).catch(() => null);
 
 function mk<K extends keyof HTMLElementTagNameMap>(t: K, cls: string, text?: string): HTMLElementTagNameMap[K] {
   const e = document.createElement(t); e.className = cls; if (text !== undefined) e.textContent = text; return e;

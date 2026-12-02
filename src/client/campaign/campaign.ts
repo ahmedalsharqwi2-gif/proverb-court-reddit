@@ -51,12 +51,11 @@ const PALACE_FLAG = 'palace_open';
 /** Hint-line lookup so a case without a line never waits on the overlay. The overlay itself
  *  (and its own content cache) is the Hoot hints builder's; this mirrors its find rule. */
 type HintLine = { case: string; where: 'intro' | 'outro' };
-let hintLinesP: Promise<HintLine[] | null> | null = null;
 const hintLines = (): Promise<HintLine[] | null> =>
-  (hintLinesP ??= fetch('/api/campaign/hoot/content')
+  fetch('/api/campaign/hoot/content')
     .then((r) => (r.ok ? r.json() : null))
     .then((c: unknown) => { const lines = (c as { hintLines?: HintLine[] } | null)?.hintLines; return Array.isArray(lines) ? lines : null; })
-    .catch(() => { hintLinesP = null; return null; }));
+    .catch(() => null);
 const hasHint = async (caseId: string, where: 'intro' | 'outro'): Promise<boolean> =>
   (await hintLines())?.some((l) => l.case === caseId && l.where === where) ?? false;
 const LOCK_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 11V8a4 4 0 018 0v3" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>';
@@ -248,7 +247,7 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
       root.replaceChildren(bar('Ending E5', () => { void endingScreen(); }, 'Back'));
       const box = el('div');
       root.append(box);
-      if (!mountEndingE5(box, content, st)) box.remove();
+      if (!mountEndingE5(box, content, st, () => { void goMap(); })) box.remove();
     } catch { toast('The page could not be turned. Try again.'); }
   }
 

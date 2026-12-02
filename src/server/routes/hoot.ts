@@ -5,6 +5,8 @@ import { reddit, redis } from '@devvit/web/server';
 import { migrateCampaign } from '../mystery/campaign.ts';
 import type { CampaignProgress } from '../../shared/campaign-types.ts';
 import { achievementViews, evaluateHootAchievements } from '../mystery/hoot/achievements.ts';
+import { visibleHints } from '../mystery/hoot/visibility.ts';
+import { campaignView } from '../mystery/campaign.ts';
 import { loadHootState, saveHootState } from '../mystery/hoot/store.ts';
 import { withHintSeen } from '../../shared/hoot-hints.ts';
 import type { HootContent, HootStateApi } from '../../shared/hoot-types.ts';
@@ -77,8 +79,10 @@ hoot.post('/choice', async (c) => {
 hoot.get('/content', async (c) => {
   const u = await user();
   const avail = await availability(u);
+  const states = Object.fromEntries(campaignView(await loadCampaign(u)).steps.map((x) => [x.caseId, x.state]));
   const body: Record<string, unknown> = {
-    hintLines: HOOT_CONTENT.hintLines,
+    // Only lines whose moment was reached, never the `replay` notes (they name the twist).
+    hintLines: visibleHints(HOOT_CONTENT.hintLines, states, avail.confessionAvailable),
     shareTexts: HOOT_CONTENT.shareTexts,
   };
   if (avail.confessionAvailable) { body.confession = HOOT_CONTENT.confession; body.choice = HOOT_CONTENT.choice; }

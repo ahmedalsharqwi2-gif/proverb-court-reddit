@@ -166,7 +166,7 @@ export function mountConfession(root: HTMLElement, content: HootContent, initial
 }
 
 /** E5 surface: only when endingE5Available and a choice exists. Returns false (renders nothing) otherwise. */
-export function mountEndingE5(root: HTMLElement, content: HootContent, state: HootStateApi): boolean {
+export function mountEndingE5(root: HTMLElement, content: HootContent, state: HootStateApi, onBack?: () => void): boolean {
   const e = content.endingE5;
   const variant = state.choice ? e.variants[state.choice] : undefined;
   if (!state.endingE5Available || !state.choice || !variant) { root.replaceChildren(); return false; }
@@ -175,6 +175,7 @@ export function mountEndingE5(root: HTMLElement, content: HootContent, state: Ho
   const bg = img(`${ART}bg_confession.webp`, 'hc-bg');
   const card = h('div', 'hc-e5-card');
   card.append(h('p', 'hc-e5-key', 'Ending E5'), h('h2', 'hc-e5-name', e.name), h('p', 'hc-e5-text', e.text), h('p', 'hc-e5-variant', variant));
+  if (onBack) { const back = h('button', 'hc-btn', 'Back to the Old City'); back.type = 'button'; back.addEventListener('click', onBack); card.append(back); }
   wrap.append(bg, card); root.replaceChildren(wrap);
   return true;
 }

@@ -441,3 +441,4 @@ details.info p { margin: 8px 0 0; }
 
 /* Result-screen proverb source links: thumb-sized touch targets. */
 a.src { display: inline-flex; align-items: center; min-height: 44px; }
+a.src { min-width: 44px; padding: 0 4px; }

@@ -8,9 +8,9 @@
 
 /* Unlock toast */
 .hoot-toast {
-  position: fixed; left: 50%; bottom: max(18px, env(safe-area-inset-bottom)); z-index: 60;
+  position: fixed; left: 50%; top: max(12px, env(safe-area-inset-top)); z-index: 60;
   transform: translateX(-50%);
-  display: flex; align-items: center; gap: 10px; max-width: min(92vw, 420px);
+  display: flex; align-items: center; gap: 10px; width: min(94vw, 460px);
   padding: 10px 16px; border-radius: 14px; border: 2px solid var(--hoot-gold);
   background: linear-gradient(180deg, var(--hoot-parch), var(--hoot-parch-d));
   color: var(--hoot-ink); box-shadow: 0 8px 24px rgba(0, 0, 0, .4); cursor: pointer;

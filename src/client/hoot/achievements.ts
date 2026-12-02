@@ -19,31 +19,42 @@ const reducedMotion = (): boolean =>
 
 /** Transient toast for a freshly unlocked achievement. Tap to dismiss; it also
  *  dismisses itself. Announced politely to screen readers. */
-export function showHootAchievementToast(ach: { name: string; flavor?: string }, durationMs = 4600): HTMLElement {
+export function showHootAchievementToast(ach: { name: string; flavor?: string }, durationMs = 3200): HTMLElement {
   const toast = h('div', 'hoot-toast');
   toast.setAttribute('role', 'status');
   toast.setAttribute('aria-live', 'polite');
-  const mark = h('span', 'hoot-toast-mark', '✦');
+  const mark = h('span', 'hoot-toast-mark', '\u2726');
   mark.setAttribute('aria-hidden', 'true');
   const body = h('span', 'hoot-toast-body');
   body.append(h('span', 'hoot-toast-kicker', 'Achievement unlocked'), h('span', 'hoot-toast-name', ach.name));
-  if (ach.flavor) body.append(h('span', 'hoot-toast-flavor', ach.flavor));
   toast.append(mark, body);
+  toastQueue.push({ toast, durationMs });
+  pumpToasts();
+  return toast;
+}
+
+/** One toast at a time, at the top of the screen so it never covers the action buttons. */
+const toastQueue: Array<{ toast: HTMLElement; durationMs: number }> = [];
+let toastShowing = false;
+function pumpToasts(): void {
+  if (toastShowing) return;
+  const next = toastQueue.shift();
+  if (!next) return;
+  toastShowing = true;
+  const { toast, durationMs } = next;
   play('achievement');
   (document.body ?? document.documentElement).append(toast);
   let gone = false;
+  let timer = 0;
   const dismiss = (): void => {
     if (gone) return;
     gone = true;
-    toast.classList.add('out');
-    window.setTimeout(() => toast.remove(), reducedMotion() ? 0 : 240);
-  };
-  const timer = window.setTimeout(dismiss, durationMs);
-  toast.addEventListener('click', () => {
     window.clearTimeout(timer);
-    dismiss();
-  });
-  return toast;
+    toast.classList.add('out');
+    window.setTimeout(() => { toast.remove(); toastShowing = false; pumpToasts(); }, reducedMotion() ? 0 : 240);
+  };
+  timer = window.setTimeout(dismiss, durationMs);
+  toast.addEventListener('click', dismiss);
 }
 
 export type HootCollectionController = {
