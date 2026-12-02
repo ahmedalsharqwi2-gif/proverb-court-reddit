@@ -7,7 +7,6 @@ export function mount(root: HTMLElement, spec: MarksPublic, onSubmit: (answer: M
   root.textContent = '';
   const card = h('section', 'pz pz-v3b pz-marks');
   card.setAttribute('aria-label', 'Carved mark decoder puzzle');
-  card.append(h('h3', 'pz-title', spec.title), h('p', 'pz-hint', spec.prompt));
   const status = statusLine();
 
   const slots: Array<{ glyph: string; letter: string; el: HTMLButtonElement; g: number }> = [];

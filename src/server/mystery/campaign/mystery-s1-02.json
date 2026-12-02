@@ -290,6 +290,7 @@
   "effect": "The case rewards waiting for the records to line up: the order, the tide and the gate log each hold a fixed hour, and the answer appears when they are set in order. A hurried accusation of the bargewoman is refuted by her toll pass.",
   "engine": "TODAY (timeline on the deduction desk as pinned cards)"
  },
+ "learned": "Lay the hours in order and the false one falls out of line.",
  "puzzles": [
   {
    "id": "harbor-timeline",

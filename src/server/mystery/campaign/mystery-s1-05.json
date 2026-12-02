@@ -332,6 +332,7 @@
   "notEvidence": true,
   "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
  },
+ "learned": "Ask whose authority was granted, not whose was displayed.",
  "puzzles": [
   {
    "id": "marks-mystery-s1-05",

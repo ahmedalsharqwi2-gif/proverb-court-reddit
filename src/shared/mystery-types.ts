@@ -62,6 +62,7 @@ export type MysteryReveal = {
   truth: string;
   proverb: { ar: string; en: string; note: string; sources: string[] };
   explanation: string;
+  learned?: string;
   missedLeads: string[];
   genuineContradictions: string[];
   /** Real counts from players who finished this case. Popularity is not correctness. */

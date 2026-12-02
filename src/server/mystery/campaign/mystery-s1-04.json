@@ -296,6 +296,7 @@
   "notEvidence": true,
   "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
  },
+ "learned": "A secret is only as safe as the thinnest wall it crosses.",
  "puzzles": [
   {
    "id": "inn-mystery-s1-04",

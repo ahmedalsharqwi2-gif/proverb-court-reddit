@@ -495,6 +495,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       const m = /https?:\/\/\S+/.exec(u); const label = u.replace(/https?:\/\/\S+/, '').replace(/[:\s]+$/, '') || 'Source';
       if (m) { const a = el('a', 'src', label); a.href = m[0]; a.target = '_blank'; a.rel = 'noopener noreferrer'; pv.append(a); } else pv.append(el('small', null, u));
     }); root.append(pv);
+    if (rv.learned) { const lc = el('section', 'mys-card learned'); lc.append(el('h3', null, 'What you learned'), el('p', null, rv.learned)); root.append(lc); }
     if (rv.community) {
       const c = rv.community; const cm = el('section', 'mys-card'); cm.append(el('h3', null, 'The community'));
       cm.append(el('p', 'muted', c.total < 5 ? `Only ${c.total} verdict${c.total === 1 ? '' : 's'} so far, too few to read as a trend. Popularity is not proof.` : 'Popular is not the same as correct.'));

@@ -7,7 +7,6 @@ export function mount(root: HTMLElement, spec: SealsPublic, onSubmit: (answer: S
   root.textContent = '';
   const card = h('section', 'pz pz-v3b pz-seals');
   card.setAttribute('aria-label', 'Seal and stone comparison puzzle');
-  card.append(h('h3', 'pz-title', spec.title), h('p', 'pz-hint', spec.prompt));
   const status = statusLine();
 
   const marked = new Set<number>();

@@ -7,7 +7,6 @@ export function mount(root: HTMLElement, spec: DocsPublic, onSubmit: (answer: Do
   root.textContent = '';
   const card = h('section', 'pz pz-v3b pz-docs');
   card.setAttribute('aria-label', 'Document reconstruction puzzle');
-  card.append(h('h3', 'pz-title', spec.title), h('p', 'pz-hint', spec.prompt));
   const status = statusLine();
 
   card.append(h('h4', 'pz-sub', '1. The torn pieces'));

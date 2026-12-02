@@ -68,6 +68,8 @@ export type MysteryCase = {
   /** Design note describing how the proverb shapes the mechanics. Not shown to players as a hint. */
   mechanic?: unknown;
   wisdomNote?: WisdomNote;
+  /** "What you learned" line, shown on the ruling screen and the recovered Book page. Case flavor only, never scored. */
+  learned?: string;
   /** On-request Hoot prompt naming a kind of deception. Never evidence, never scored. */
   lens?: { kind: string; text: string; notEvidence: true };
 };
@@ -340,7 +342,7 @@ export function deliver(c: MysteryCase, s: MysterySession, req: VerdictRequest):
     breakdown, verdictCorrect,
     correctVerdict: c.verdicts.find((v) => v.id === sol.verdictId)!,
     correctReason: c.reasons.find((r) => r.id === sol.reasonId)!,
-    truth: sol.truth, proverb: c.proverb, explanation: c.explanation, missedLeads,
+    truth: sol.truth, proverb: c.proverb, explanation: c.explanation, learned: c.learned, missedLeads,
     genuineContradictions: sol.contradictions.map((k) => k.summary),
   };
   return { ok: true, session: { ...s, done: true }, reveal };

@@ -16,6 +16,7 @@ export type BookPage = {
   language?: string;
   translation?: string;
   meaning?: string;
+  learned?: string;
   context?: string;
   sources?: { title: string; url: string }[];
   recoveredAt?: string;

@@ -83,6 +83,7 @@ export function bookViewFor(progress: CampaignProgress): BookView {
         language: rec?.originalLanguage ?? '',
         translation: c.proverb.en,
         meaning: rec?.meaning ?? c.proverb.note,
+        learned: c.learned,
         context: rec?.culturalContexts.join('; ') ?? '',
         sources: c.proverb.sources.map(parseSource),
         recoveredAt: res.at,

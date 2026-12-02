@@ -4,7 +4,7 @@ export type Mastery = 'discovered' | 'understood' | 'applied';
 export type BookPage = {
   id: string; caseId: string; title: string; status: 'missing' | 'recovered';
   chapter: string; theme: string; mastery?: Mastery;
-  original?: string; language?: string; translation?: string; meaning?: string; context?: string;
+  original?: string; language?: string; translation?: string; meaning?: string; context?: string; learned?: string;
   sources?: { title: string; url: string }[]; recoveredAt?: string; relatedIds?: string[];
 };
 export type BookView = {
@@ -184,6 +184,7 @@ export function mountBook(root: HTMLElement, initial: BookView, handlers: BookHa
       sec('Translation', p.translation);
       sec('Meaning', p.meaning);
       sec('Context', p.context);
+      sec('What you learned', p.learned);
       if (p.sources?.length) {
         const d = h('div', 'bk-sec');
         d.append(h('h4', 'bk-sec-h', 'Sources'));
