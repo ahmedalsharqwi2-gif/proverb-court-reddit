@@ -59,7 +59,7 @@ Evidence labels: **LIVE** = verified on real Reddit (r/proverb_verdict_dev,
 
 ## 4. Open items (honest, nothing hidden)
 
-1. **Proverb source re-verification (B2)**: 18 of 113 source URLs return non-2xx to the automated checker (mostly 403 bot-blocks); proverbs 016, 019, 132, 133 and the s1-08 Cervantes page need browser/manual verification. Book records stay `reviewStatus: draft` until this passes.
+1. **Proverb source re-verification (B2): DONE 2026-12-02** — see `docs/PROVERB_SOURCE_REVERIFICATION.md`. All 18 non-2xx URLs are live (crawler-blocking, not dead); the 5 priority records (016, 019, 132, 133, s1-08) are content-verified verbatim; zero replacements needed. Book records stay `reviewStatus: draft` — flipping them is the content owner's call.
 2. **Audio listening QA (B3)**: SFX/ambience are synthesized and measured; no human has listened yet.
 3. **Human playtest (brief §10)**: not run; no testers available to the agents. A spoiler-free playtest guide + measurement sheet will document this limitation.
 4. **Two-account live isolation**: blocked on a second Reddit account (Ahmed/parent action).
