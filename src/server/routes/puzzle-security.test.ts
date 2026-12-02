@@ -132,6 +132,8 @@ test("hoot: the confession and E5 content cannot appear before their moment (fre
   for (const leak of ['rafters', 'Unwritten Page', 'pupil', 'confession']) {
     assert.ok(!content.raw.includes(leak), `premature Hoot content: ${leak}`);
   }
+  // No internal build notes ever leave the server.
+  assert.ok(!content.raw.includes('NEEDS') && !content.raw.includes('"engine"'), 'dev notes leaked');
 });
 
 test('questions: the budget is enforced on the server; extra asks are rejected', async () => {

@@ -77,6 +77,21 @@ hoot.post('/choice', async (c) => {
 /** Content is gated per player: hint lines and share texts are public; the confession arc, the
  *  hoot_path choice and E5 unlock only at their moment, and achievement records never ship here
  *  (unlocked ones come from /achievements). Assertions and consistency tables stay server-side. */
+/** Removes internal build notes (`engine`, and any string starting with NEEDS) before content leaves the server. */
+function stripDevNotes<T>(v: T): T {
+  if (Array.isArray(v)) return v.map(stripDevNotes) as unknown as T;
+  if (v && typeof v === 'object') {
+    const out: Record<string, unknown> = {};
+    for (const [k, x] of Object.entries(v as Record<string, unknown>)) {
+      if (k === 'engine') continue;
+      if (typeof x === 'string' && x.startsWith('NEEDS')) continue;
+      out[k] = stripDevNotes(x);
+    }
+    return out as T;
+  }
+  return v;
+}
+
 hoot.get('/content', async (c) => {
   const u = await user();
   const avail = await availability(u);
@@ -86,8 +101,14 @@ hoot.get('/content', async (c) => {
     hintLines: visibleHints(HOOT_CONTENT.hintLines, states, avail.confessionAvailable),
     shareTexts: HOOT_CONTENT.shareTexts,
   };
-  if (avail.confessionAvailable) { body.confession = HOOT_CONTENT.confession; body.choice = HOOT_CONTENT.choice; }
-  if (avail.endingE5Available) body.endingE5 = HOOT_CONTENT.endingE5;
+  if (avail.confessionAvailable) { body.confession = stripDevNotes(HOOT_CONTENT.confession); body.choice = stripDevNotes(HOOT_CONTENT.choice); }
+  if (avail.endingE5Available) {
+    // Only the variant for the player's own choice, never the unchosen ones, and no dev notes.
+    const e5 = stripDevNotes(HOOT_CONTENT.endingE5) as Record<string, unknown>;
+    const chosen = (await loadHootState(u)).choice;
+    const variants = (e5.variants ?? {}) as Record<string, unknown>;
+    body.endingE5 = { ...e5, variants: chosen && chosen in variants ? { [chosen]: variants[chosen] } : {} };
+  }
   return c.json(body);
 });
 
