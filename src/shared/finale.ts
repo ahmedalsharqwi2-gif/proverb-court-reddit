@@ -12,7 +12,17 @@ export type FinaleBeatKind = 'rise' | 'clash' | 'truth' | 'verdict' | 'proverb' 
 export type FinaleBeat = { kind: FinaleBeatKind; label: string; text: string; sub?: string };
 
 const lines = (s: string): string[] => s.split(/\n+/).map((x) => x.trim()).filter(Boolean);
-const sentences = (s: string): string[] => (s.match(/[^.!?]+[.!?]+(\s|$)|[^.!?]+$/g) ?? []).map((x) => x.trim()).filter(Boolean);
+/** Split after a terminator followed by whitespace, so initials like "A.T." never break a sentence
+ *  (the old match-based splitter swallowed the whole sentence containing the initial). */
+const sentences = (s: string): string[] => {
+  const parts = s.split(/([.!?]+)\s+/);
+  const out: string[] = [];
+  for (let i = 0; i < parts.length; i += 2) {
+    const t = ((parts[i] ?? '') + (parts[i + 1] ?? '')).trim();
+    if (t) out.push(t);
+  }
+  return out;
+};
 
 export function buildFinaleBeats(i: FinaleInput): FinaleBeat[] {
   const out: FinaleBeat[] = [];
