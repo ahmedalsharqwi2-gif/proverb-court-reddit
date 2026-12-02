@@ -438,3 +438,6 @@ details.info p { margin: 8px 0 0; }
 .who-top strong { font-size: 1.25rem; display: block; }
 .mys-card.letter{border-left:4px solid #c9a24a;background:#fbf3df;color:#4a2c1a}.mys-card.letter small{font-weight:700;letter-spacing:.04em}
 .decision{display:grid;gap:8px;margin-top:10px}.side-tag{display:block;color:#8a5a00;font-weight:700}
+
+/* Result-screen proverb source links: thumb-sized touch targets. */
+a.src { display: inline-flex; align-items: center; min-height: 44px; }

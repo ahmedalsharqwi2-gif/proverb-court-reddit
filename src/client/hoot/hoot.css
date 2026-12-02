@@ -1,5 +1,5 @@
 /* Hoot confession + E5. Classes prefixed hc-. Dark, quiet, lantern-lit. */
-.hc, .hc-e5 { position: relative; min-height: min(100dvh, 720px); overflow: hidden; background: #0c0a10; color: #f6ead0; font: 17px/1.55 Georgia, "Times New Roman", serif; box-sizing: border-box; isolation: isolate; }
+.hc, .hc-e5 { position: relative; min-height: 100dvh; min-height: 100svh; overflow: hidden; background: #0c0a10; color: #f6ead0; font: 17px/1.55 Georgia, "Times New Roman", serif; box-sizing: border-box; isolation: isolate; }
 .hc *, .hc *::before, .hc *::after, .hc-e5 *, .hc-e5 *::before, .hc-e5 *::after { box-sizing: border-box; }
 .hc-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -3; }
 .hc::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(to bottom, rgba(8,6,12,.15), rgba(8,6,12,.78) 70%); }
