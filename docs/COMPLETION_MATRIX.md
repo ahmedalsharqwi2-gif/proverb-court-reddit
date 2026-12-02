@@ -98,9 +98,11 @@ All rows verified locally (dev server, headless browser at 390 px unless noted).
 | Interactive conspiracy board (zoomable cork board, zones, hub, red strings, tray, focus panel, list fallback, solve light-up) | DONE locally (634137d, 8fb3367) | real-UI screenshots at 390px and 360px: bd-pinned, bd-solved, bd-board0, bd-list (pin flow, strings, 3 honest records stay, list view) |
 | "What you learned" lines (one per case, ruling screen + recovered Book page) | DONE locally (634137d) | `reveal.learned` verified server-side on case 122; text from Sanad's bundle (one line per case by product call) |
 | Evidence art: painted webp + 59 original SVG props, all 68 campaign evidence ids covered | DONE locally (8fb3367) | `tools/audit-ev-art.mjs` 68/68; evArtSrc() fallback wired into board cards and mystery.ts; SVGs visible in board tray screenshots |
-| Hoot mood layer (concern/hesitation/regret/relief/pride) + achievements/Book/lens polish | STAGED (8fb3367), triggers NOT wired to screens | worker patch, tests in suite; trigger table `docs/hoot-mood-triggers.md`; lens.step wording spot-checked on s1-02 |
+| Hoot mood layer (concern/hesitation/regret/relief/pride) + achievements/Book/lens polish | Triggers WIRED (79393ae) | concern on last question, hesitation on verdict-screen open (verified live via DOM poll), pride/regret after the server reveals the ruling, puzzle-overlay concern/relief; hootChirp rides each played feeling. Not wired: Book-page pride (no sprite on that screen), case-open stakes line (no grounded trigger). Reduced motion: pose swap only |
 | Puzzle modal double title/prompt | FIXED (634137d) | in-card copies removed (board/docs/marks/seals); modal header renders both |
-| Unit tests | 193 pass, 0 fail (8fb3367) | `npm run test:unit` |
+| Brass balance puzzle: inline-SVG balance, gradients, counter-rotating pans, stacked weight discs; server still computes every tilt | DONE locally (c3bb7d8, sign fix 6576892) | real-UI at 390px: level beam, loaded pans, 8v1 weigh shows heavier pan visibly lower; rotation direction caught inverted in review and fixed (6576892) |
+| Sound pack: 12 synthesized SFX + 4 district loops wired (scale, confront, inspect, Book turns, finale revelation sting, ambience toggle + district beds) | DONE locally (038a518, c3bb7d8) | synthesized and MEASURED ONLY - nobody has listened to them; sample `/downloads/sfx-sample-6ab6eb15.wav`; mountSoundControls not used (existing SVG buttons kept) |
+| Unit tests | 199 pass, 0 fail (79393ae) | `npm run test:unit` |
 | Real human playtest | NOT DONE | needs real players |
 | Fresh Reddit post and deploy of this branch | NOT DONE | needs an explicit go |
 | Videos | NOT DONE | Video B on hold |
