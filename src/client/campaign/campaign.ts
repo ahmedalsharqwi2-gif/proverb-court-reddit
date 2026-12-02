@@ -9,6 +9,8 @@ import type { Api } from '../mystery';
 import { hootImg } from '../art';
 import { play, unlock } from '../audio';
 import { renderHintOverlay } from '../hoot/hints';
+import { fetchHootContent, mountEndingE5, startConfession } from '../hoot/confession';
+import type { HootStateApi } from '../../shared/hoot-types';
 
 type H = {
   el: <K extends keyof HTMLElementTagNameMap>(t: K, c?: string | null, x?: string) => HTMLElementTagNameMap[K];
@@ -219,8 +221,9 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
       const e5 = el('section', 'mys-card cp-e5');
       e5.append(el('small', null, 'A further page turns'));
       e5.append(el('h3', null, `${r.e5.key}: ${r.e5.name}`));
-      e5.append(el('p', null, r.e5.text));
-      if (r.e5.variant) e5.append(el('p', 'cp-e5-variant', r.e5.variant));
+      const open = el('button', 'cta', 'Turn the page'); open.type = 'button';
+      open.addEventListener('click', () => { void e5Scene(); });
+      e5.append(open);
       root.append(e5);
     }
     const row = el('div', 'foot');
@@ -231,6 +234,20 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
     row.append(mapBtn, bookBtn);
     root.append(row);
     void post('/api/campaign/ending-seen', {}).catch(() => undefined);
+  }
+
+  /** The full E5 scene (the confession builder's styled surface), opened from the ending teaser. */
+  async function e5Scene(): Promise<void> {
+    try {
+      const [content, st] = await Promise.all([
+        fetchHootContent(),
+        (await fetch('/api/campaign/hoot/state')).json() as Promise<HootStateApi>,
+      ]);
+      root.replaceChildren(bar('Ending E5', () => { void endingScreen(); }, 'Back'));
+      const box = el('div');
+      root.append(box);
+      if (!mountEndingE5(box, content, st)) box.remove();
+    } catch { toast('The page could not be turned. Try again.'); }
   }
 
   async function startCase(step: StepView, replay: boolean): Promise<void> {
@@ -274,7 +291,7 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
     if (!newly) {
       if (sealsUp) { play('stamp'); toast(`Seal Mark recorded (${s.view.sealsFound} of ${s.view.sealsPossible}).`); }
       await goMap();
-      if (gotEnding) await endingScreen();
+      if (gotEnding) { await confessionScene(); await endingScreen(); }
       return;
     }
     play('correct');
@@ -285,7 +302,21 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
     if (pend) await choiceCard(pend);
     await bookScreen(`page-${step.page.number}`);
     await goMap();
-    if (gotEnding) await endingScreen();
+    if (gotEnding) { await confessionScene(); await endingScreen(); }
+  }
+
+  /** Hoot's confession: once, after the correct finale verdict lands, before the ending card.
+   *  Skipped when already chosen (replay path) or unavailable. Never blocks the ending. */
+  async function confessionScene(): Promise<void> {
+    try {
+      const st = (await (await fetch('/api/campaign/hoot/state')).json()) as HootStateApi;
+      if (!st.confessionAvailable || st.choice) return;
+      await new Promise<void>((resolve) => {
+        root.classList.remove('verdict-bg');
+        root.replaceChildren();
+        void startConfession(root, { onDone: () => resolve() }).then((ctl) => { if (!ctl) resolve(); });
+      });
+    } catch { /* additive scene; on any failure the ending still plays */ }
   }
 
   function lockNote(step: StepView, s: StateOk): string {
