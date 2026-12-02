@@ -2,7 +2,7 @@
 """Original trailer soundtrack, synthesized from scratch (numpy sines/noise only).
 No samples, no third-party material, no license needed. Output: music.wav, cues.wav (44.1k stereo)."""
 import numpy as np, wave, sys
-SR=44100; DUR=55.0; N=int(SR*DUR)
+SR=44100; DUR=58.0; N=int(SR*DUR)
 rng=np.random.default_rng(7)
 t=np.arange(N)/SR
 def env(n,a,r):
@@ -41,9 +41,9 @@ for tm in np.arange(12,35,0.8606):
     y=note(55,.35,.2,harm=(1,.2),a=.005,r=.25); s=int(tm*SR); y=y[:max(0,min(len(y),N-s))]; m[s:s+len(y)]+=y
 # final resolve chord A major-ish at 51s
 for p in (57,61,64,69):
-    y=note(mid(p),4.0,.16,harm=(1,.35,.12),a=.1,r=1.5); s=int(51*SR); y=y[:N-s]; m[s:s+len(y)]+=y
+    y=note(mid(p),6.8,.16,harm=(1,.35,.12),a=.1,r=2.5); s=int(51*SR); y=y[:N-s]; m[s:s+len(y)]+=y
 # master envelope: fade in/out, build
-m*=env(N,1.5,2.5)*(0.75+0.25*np.clip((t-12)/20,0,1))
+m*=env(N,1.5,3.0)*(0.75+0.25*np.clip((t-12)/20,0,1))
 m=m/np.max(np.abs(m))*0.55
 # cues
 c=np.zeros(N)
