@@ -21,6 +21,7 @@ export type BookController = {
 };
 
 import { MASTERY_HELP, chapterProgress, itemAria, pageStateLabel } from './model';
+import { play } from '../audio';
 
 /** Labels live here, not in data. */
 export const MASTERY_LABEL: Record<Mastery, string> = { discovered: 'Discovered', understood: 'Understood', applied: 'Applied' };
@@ -114,6 +115,7 @@ export function mountBook(root: HTMLElement, initial: BookView, handlers: BookHa
 
   const open = (id: string, d: 'next' | 'prev' | 'none', announce = true) => {
     openId = id; dir = d;
+    if (d !== 'none') play('pageTurn');
     handlers.onOpenPage?.(id);
     renderStage(announce);
     renderList();

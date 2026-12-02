@@ -19,18 +19,24 @@
 .pv3-log-line { background: #f6e3b4; border-left: 4px solid #c9a24a; border-radius: 6px; padding: 6px 10px; font-size: .9rem; overflow-wrap: anywhere; }
 
 /* scale */
-.pv3-balance { position: relative; height: 190px; margin: 6px 0 10px; background: radial-gradient(ellipse at 50% 100%, #f1dfb2, transparent 70%); border-radius: 10px; }
-.pv3-stand { position: absolute; left: 50%; bottom: 0; width: 10px; height: 120px; margin-left: -5px; background: #4a2c1a; border-radius: 4px; }
-.pv3-stand::after { content: ""; position: absolute; left: -36px; bottom: 0; width: 82px; height: 10px; background: #4a2c1a; border-radius: 5px; }
-.pv3-beam { --tilt: 0deg; position: absolute; left: 6%; right: 6%; top: 28px; height: 8px; background: #4a2c1a; border-radius: 4px; transform: rotate(var(--tilt)); transition: transform .9s cubic-bezier(.3,1.4,.5,1); }
-.pv3-pan { position: absolute; top: 8px; width: min(40vw, 140px); min-height: 64px; margin: 0; padding: 6px; display: grid; place-items: center; font: 700 1.05rem Georgia, serif; background: #fffaf0; border-style: dashed; transform: rotate(calc(var(--tilt) * -1)); transition: transform .9s cubic-bezier(.3,1.4,.5,1); overflow-wrap: anywhere; line-height: 1.1; }
-.pv3-pan-left { left: -4px; } .pv3-pan-right { right: -4px; }
-.pv3-pan::before { content: ""; position: absolute; left: 50%; top: -12px; width: 2px; height: 12px; background: #4a2c1a; }
+.pv3-balance { position: relative; margin: 6px 0 10px; background: radial-gradient(ellipse at 50% 100%, #f1dfb2, transparent 70%); border-radius: 10px; }
+.pv3-svg { display: block; width: 100%; height: auto; }
+.pv3-beamG { transform-box: view-box; transform-origin: 160px 64px; transition: transform .9s cubic-bezier(.3,1.4,.5,1); }
+.pv3-panG-left { transform-box: view-box; transform-origin: 60px 64px; transition: transform .9s cubic-bezier(.3,1.4,.5,1); }
+.pv3-panG-right { transform-box: view-box; transform-origin: 260px 64px; transition: transform .9s cubic-bezier(.3,1.4,.5,1); }
+.pv3-wdisc { stroke-width: 1; }
+.pv3-wdisc-stall { fill: #e9c25e; stroke: #6b4d18; }
+.pv3-wdisc-ref { fill: #a8bfca; stroke: #2f4a57; }
+.pv3-wstamp { font: 700 6.5px Georgia, serif; fill: #2b1a10; text-anchor: middle; }
+.pv3-hit { position: absolute; top: 28%; width: 31%; height: 66%; margin: 0; padding: 0; background: transparent; border: 2px dashed transparent; border-radius: 12px; font-size: 0; color: transparent; }
+.pv3-hit-left { left: 2%; } .pv3-hit-right { right: 2%; }
+.pv3-hit:focus-visible { border-color: #7a1f45; outline: none; }
+@media (prefers-reduced-motion: reduce) { .pv3-beamG, .pv3-panG-left, .pv3-panG-right { transition: none; } }
 .pv3-row { margin-bottom: 8px; }
 .pv3-rowlabel { display: block; font-size: .85rem; color: #5a4430; margin-bottom: 4px; }
 .pv3-weights { display: flex; gap: 8px; flex-wrap: wrap; }
 .pv3-weight { width: 56px; height: 56px; border-radius: 12px 12px 8px 8px; font: 700 1.2rem Georgia, serif; }
-.pv3-stall { background: #e9d3a0; } .pv3-ref { background: #dfe9ee; border-color: #6b8794; color: #2f4a57; }
+.pv3-stall { background: linear-gradient(#e6c56a, #c9a24b); border-color: #8a6a22; color: #4a2c1a; } .pv3-ref { background: linear-gradient(#dfe9ee, #a8bfca); border-color: #6b8794; color: #2f4a57; }
 .pv3-weight.pv3-sel { background: #7a1f45; color: #fff3d6; transform: translateY(-3px); }
 .pv3-weight.pv3-used { opacity: .35; }
 .pv3-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }

@@ -26,7 +26,7 @@ import type { Board } from '../shared/deduction';
 import type { Tier } from '../shared/deduction-scoring';
 import { openSurvival } from './survival';
 import { openDuel } from './duel';
-import { play, setMuted, isMuted, setAmbient, ambientOn, unlock } from './audio';
+import { play, setMuted, isMuted, setAmbient, ambientOn, unlock, setDistrict } from './audio';
 import type {
   AskApi, HubApi, MysteryApi, PuzzleApi, MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, VerdictApi,
 } from '../shared/mystery-types';
@@ -249,7 +249,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
         b.innerHTML = `<span class="hot-ring"></span><span class="hot-art">${artFor(e.id, e.title, e.kind, 30, e.glance)}</span>`;
         b.addEventListener('click', async () => {
           let entry = sess.notebook.find((n) => n.ref === `e:${e.id}`);
-          if (!entry) { const r = await post<AskApi>(api.inspect, { id: e.id }); if (r.status === 'ok') { sess = r.session; entry = r.entry; } }
+          if (!entry) { const r = await post<AskApi>(api.inspect, { id: e.id }); if (r.status === 'ok') { sess = r.session; entry = r.entry; play('evidenceFound'); } }
           if (entry) { play('flip'); zoom(e.kind, e.title, entry, e.id); }
         });
         stage.append(b);
@@ -332,7 +332,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       b.append(art, el('strong', null, e.title), el('small', null, got ? 'Inspected' : e.glance));
       b.addEventListener('click', async () => {
         let entry = got;
-        if (!entry) { const r = await post<AskApi>(api.inspect, { id: e.id }); if (r.status === 'ok') { sess = r.session; entry = r.entry; } }
+        if (!entry) { const r = await post<AskApi>(api.inspect, { id: e.id }); if (r.status === 'ok') { sess = r.session; entry = r.entry; play('evidenceFound'); } }
         if (entry) { play('flip'); zoom(e.kind, e.title, entry, e.id); }
       });
       g.append(b);
@@ -469,7 +469,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     go.addEventListener('click', async () => {
       go.disabled = true;
       const r = await post<VerdictApi>(api.verdict, { verdictId, reasonId, support: [...support], contradictions: clashes });
-      if (r.status === 'ok') { sess = r.session; reveal = r.reveal; phase = 'result'; play('gavel'); setTimeout(() => { play(r.reveal.verdictCorrect ? 'correct' : 'incorrect'); if (r.reveal.progress?.newStamp) setTimeout(() => play('stamp'), 700); if (r.reveal.progress?.newAchievements.length) setTimeout(() => play('achievement'), 1200); }, 450); } else note = r.message;
+      if (r.status === 'ok') { sess = r.session; reveal = r.reveal; phase = 'result'; play('gavel'); setTimeout(() => { play(r.reveal.verdictCorrect ? 'correct' : 'incorrect'); if (r.reveal.progress?.newStamp) setTimeout(() => play('stamp'), 700); if (r.reveal.progress?.newAchievements.length) setTimeout(() => play('achievement'), 1200); if (r.reveal.verdictCorrect && id === 'mystery-s1-08') setTimeout(() => play('revelation'), 1900); }, 450); } else note = r.message;
       render(); window.scrollTo({ top: 0 });
     });
     row.append(go, back); root.append(row);
@@ -587,13 +587,20 @@ function infoPanels(h: H): HTMLElement {
 }
 
 function soundButton(h: H): HTMLElement {
+  const wrap = h.el('span', 'snd-wrap');
   const b = h.el('button', 'snd'); b.type = 'button';
   const on = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   const off = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   const paint = () => { b.innerHTML = isMuted() ? off : on; b.setAttribute('aria-pressed', String(!isMuted())); b.setAttribute('aria-label', isMuted() ? 'Turn sound on' : 'Mute sound'); };
   paint();
   b.addEventListener('click', () => { unlock(); setMuted(!isMuted()); paint(); });
-  return b;
+  const amb = h.el('button', 'snd'); amb.type = 'button';
+  amb.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 18V5l11-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5" fill="currentColor"/><circle cx="17.5" cy="15" r="2.5" fill="currentColor"/></svg>';
+  const paintAmb = () => { amb.classList.toggle('snd-on', ambientOn()); amb.setAttribute('aria-pressed', String(ambientOn())); amb.setAttribute('aria-label', ambientOn() ? 'Turn district ambience off' : 'Turn district ambience on'); };
+  paintAmb();
+  amb.addEventListener('click', () => { unlock(); const on = !ambientOn(); if (on) setDistrict('court'); setAmbient(on); paintAmb(); });
+  wrap.append(b, amb);
+  return wrap;
 }
 
 const STAMP_KIND: Record<string, string> = { 'mystery-001': 'object', 'mystery-002': 'scene', 'mystery-003': 'letter', 'mystery-004': 'diary' };
@@ -761,11 +768,11 @@ export async function openPersonal(h: H, onBack: () => void): Promise<void> {
         const b = el('button', 'map-pin' + (d.open ? '' : ' locked')); b.style.left = `${rg.center[0]}%`; b.style.top = `${rg.center[1]}%`;
         b.setAttribute('aria-label', d.open ? d.name : `Locked district, opens after ${d.unlockAt} solved cases`);
         b.innerHTML = `<span class="pin-dot">${d.open ? ico('check', 16) : '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="#e8e8f0"/><path d="M8 11V8a4 4 0 018 0v3" fill="none" stroke="#e8e8f0" stroke-width="2.5"/></svg>'}</span><span class="pin-name">${d.open ? d.name : d.unlockAt + ' cases'}</span>`;
-        b.addEventListener('click', () => { play('paper'); info.replaceChildren(el('h3', null, d.open ? d.name : 'Locked district'), el('p', 'muted', d.open ? d.blurb : `Opens after ${d.unlockAt} solved case${d.unlockAt === 1 ? '' : 's'}.`), ...(d.open ? [el('p', null, d.cases.length ? `Solved here: ${d.cases.join(', ')}` : 'No case solved here yet.')] : [])); });
+        b.addEventListener('click', () => { play('paper'); if (d.open) setDistrict(d.id as Parameters<typeof setDistrict>[0]); info.replaceChildren(el('h3', null, d.open ? d.name : 'Locked district'), el('p', 'muted', d.open ? d.blurb : `Opens after ${d.unlockAt} solved case${d.unlockAt === 1 ? '' : 's'}.`), ...(d.open ? [el('p', null, d.cases.length ? `Solved here: ${d.cases.join(', ')}` : 'No case solved here yet.')] : [])); });
         frame.append(b);
       });
       const ch = el('button', 'map-pin court'); ch.style.left = `${lay.courthouse.center[0]}%`; ch.style.top = `${lay.courthouse.center[1]}%`; ch.setAttribute('aria-label', 'The courthouse: back to your next case');
-      ch.innerHTML = '<span class="pin-dot">&#9878;&#xFE0E;</span><span class="pin-name">Courthouse</span>'; ch.addEventListener('click', () => { play('paper'); again(); }); frame.append(ch);
+      ch.innerHTML = '<span class="pin-dot">&#9878;&#xFE0E;</span><span class="pin-name">Courthouse</span>'; ch.addEventListener('click', () => { play('paper'); setDistrict('court'); again(); }); frame.append(ch);
     });
     root.append(frame, info);
   }

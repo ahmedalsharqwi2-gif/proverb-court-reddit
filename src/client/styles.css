@@ -465,3 +465,5 @@ a.src { min-width: 44px; padding: 0 4px; }
 .lens-step { background: #fffaf0; border-left: 4px solid #7a1f45; padding: 8px 10px; border-radius: 6px; }
 .lens-card small, .lens-card .muted { color: #4a3624; }
 .lens-more { min-height: 44px; justify-self: start; }
+.snd-wrap { display: inline-flex; gap: 4px; align-items: center; }
+.snd.snd-on { border-color: #c9a24b; color: #ffe9a8; box-shadow: 0 0 0 2px rgba(201,162,75,.35); }

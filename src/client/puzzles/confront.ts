@@ -1,6 +1,7 @@
 import type { ConfrontPublic } from '../../shared/puzzles-v3';
 import { btn, DEFAULT_ASSETS, h, img, statusEl } from './v3-util';
 import type { MountOptions, Submit } from './v3-util';
+import { play } from '../audio';
 
 type Reply = { statement: string; evidence: string; state: 'holds' | 'wavers' | 'cracks'; line: string; note?: string };
 
@@ -57,6 +58,7 @@ export function mount(root: HTMLElement, spec: ConfrontPublic, submit: Submit, o
       const r = await submit({ challenges: next });
       const d = r.detail as { replies?: Reply[]; broken?: number } | undefined;
       const last = d?.replies?.[d.replies.length - 1];
+      if (last) play(last.state === 'holds' ? 'confrontHold' : last.state === 'wavers' ? 'confrontWaver' : 'confrontCrack');
       if (!last) { status.className = 'pv3-status pv3-bad'; status.textContent = r.message ?? 'That could not be read.'; return; }
       challenges.push(next[next.length - 1]!);
       broken = d?.broken ?? broken;

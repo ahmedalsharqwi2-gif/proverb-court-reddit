@@ -102,6 +102,7 @@ test('feelings: cooldown blocks repeats and bursts, then allows again', () => {
 test('feelings: reduced motion still kills every new animation class', () => {
   const css = readFileSync(root + 'fx/hoot-motion.css', 'utf8');
   assert.match(css, /prefers-reduced-motion: reduce[\s\S]*\[class\*="hr-"\][^}]*animation: none !important/);
+});
 test('exactly the twelve required effects and four district loops exist', () => {
   assert.deepEqual([...SFX_NAMES].sort(), ['balanceCreak', 'balanceSettle', 'confrontCrack', 'confrontHold', 'confrontWaver', 'documentSnap', 'evidenceFound', 'gavel', 'hootChirp', 'pageTurn', 'revelation', 'weightClink']);
   assert.equal(new Set(SFX_NAMES).size, 12);
