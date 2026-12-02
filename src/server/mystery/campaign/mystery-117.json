@@ -294,5 +294,10 @@
    "success": "The ground disagrees with the certified map. Rui's stones are the part that moved.",
    "finding": "groundcheck"
   }
- ]
+ ],
+ "lens": {
+  "kind": "a quiet physical change hidden by habit",
+  "text": "Habit is the quietest hiding place. When everyone says a thing has always stood so, look at the ground it stands on.",
+  "notEvidence": true
+ }
 }

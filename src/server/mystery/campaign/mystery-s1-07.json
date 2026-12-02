@@ -371,5 +371,10 @@
    "success": "His own statements fail against the roster and the ink book.",
    "finding": "clerkbroken"
   }
- ]
+ ],
+ "lens": {
+  "kind": "a trusted name in another hand",
+  "text": "Many hands can write one name, but each hand writes it only one way. When a name is the whole question, look at how it is written, not at what it says.",
+  "notEvidence": true
+ }
 }

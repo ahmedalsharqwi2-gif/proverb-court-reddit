@@ -197,7 +197,7 @@
  "reasons": [
   {
    "id": "r-lodger",
-   "text": "Dunn said he stayed in Room 7 and carries messages for no one, but the key slate sends the Room 6 key to the Room 7 guest at the seventh bell, and a note found in his own grate tells 'D.' to fetch the grey case from Room 6."
+   "text": "Dunn said he stayed in Room 7 and carried no messages, but the key slate sends the Room 6 key to Room 7's guest at the seventh bell, and a note in his grate tells 'D.' to fetch the grey case from Room 6."
   },
   {
    "id": "r-davin",
@@ -310,5 +310,10 @@
    "success": "Only one person could open Room 6 at the seventh bell.",
    "finding": "floorplan"
   }
- ]
+ ],
+ "lens": {
+  "kind": "theft by overheard secret and borrowed pretext",
+  "text": "A secret travels farther than its keeper thinks. Ask who could have known it, and what friendly story opened the door.",
+  "notEvidence": true
+ }
 }

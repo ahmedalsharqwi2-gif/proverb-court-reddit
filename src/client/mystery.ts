@@ -363,11 +363,21 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   }
   const labelOf = (r: Ref) => { const e = sess.notebook.find((n) => n.ref === r); return e ? `${e.who}: ${e.label}` : r; };
 
+  /** On-request wisdom lens: names a kind of deception. Not evidence, never scored. */
+  let lensOpen = false;
+  function lensBox(guide: HTMLElement): void {
+    if (!m.lens) return;
+    const b = el('button', 'ghost lens-btn', lensOpen ? 'Hide the wisdom lens' : 'Ask Hoot for a wisdom lens'); b.setAttribute('aria-expanded', String(lensOpen));
+    b.addEventListener('click', () => { lensOpen = !lensOpen; render(); });
+    guide.append(b);
+    if (lensOpen) { const p = el('div', 'lens-card'); p.append(el('strong', null, `Lens: ${m.lens.kind}`), el('p', null, m.lens.text), el('small', 'muted', 'A thought about the kind of trick to watch for. It is not evidence and does not change your score.')); guide.append(p); }
+  }
+
   function board(): void {
     root.replaceChildren(head('Investigation'));
     const top = el('section', 'mys-bar'); top.append(el('strong', null, m.title), dots()); root.append(top);
     const guide = el('div', 'hoot-guide'); const gp = tab === 'people' ? 'hoot-thinking' : tab === 'evidence' ? 'hoot-examine' : 'hoot-notebook';
-    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (!(tab === 'evidence' && sceneMode) && !(tab === 'people' && who)) root.append(guide);
+    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (!(tab === 'evidence' && sceneMode) && !(tab === 'people' && who)) { root.append(guide); lensBox(guide); }
     if (note && tab !== 'people') root.append(el('p', 'warn', note));
     root.append(tab === 'people' ? people() : tab === 'evidence' ? evidence() : notebook());
     root.append(nav());

@@ -348,5 +348,10 @@
    "success": "The torn pieces read as one sentence.",
    "finding": "oldwords"
   }
- ]
+ ],
+ "lens": {
+  "kind": "a substituted record",
+  "text": "A sheet that reads well is not yet a true sheet. When one page disagrees with everything around it, ask what it replaced.",
+  "notEvidence": true
+ }
 }

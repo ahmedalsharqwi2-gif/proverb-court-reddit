@@ -64,6 +64,8 @@ export type MysteryCase = {
   /** Design note describing how the proverb shapes the mechanics. Not shown to players as a hint. */
   mechanic?: unknown;
   wisdomNote?: WisdomNote;
+  /** On-request Hoot prompt naming a kind of deception. Never evidence, never scored. */
+  lens?: { kind: string; text: string; notEvidence: true };
 };
 
 /** Campaign flags active for a session. Ranked/daily/personal-random play never sets any. */
@@ -163,6 +165,7 @@ export function validateCase(c: MysteryCase): string[] {
     if (decoded.toUpperCase() !== cp.plaintext.toUpperCase()) p.push(`cipher: ciphertext does not decode to the plaintext (got "${decoded}")`);
     if (cp.requiresEvidence && !c.evidence.some((e) => e.id === cp.requiresEvidence)) p.push(`cipher: requiresEvidence ${cp.requiresEvidence} is not an evidence id`);
   }
+  if (c.lens && (c.lens.notEvidence !== true || !c.lens.text.trim() || !c.lens.kind.trim())) p.push('lens must carry notEvidence: true, a kind and text');
   if (c.wisdomNote && c.wisdomNote.notEvidence !== true) p.push('wisdomNote must carry notEvidence: true');
   if (c.campaign) {
     if (!Array.isArray(c.campaign.requires) || !Array.isArray(c.campaign.sets)) p.push('campaign requires/sets must be arrays');
@@ -192,6 +195,7 @@ export function toPublic(c: MysteryCase, flags: Flags = NO_FLAGS, seed?: number,
     id: c.id, title: c.title, subtitle: c.subtitle, fiction: c.fiction, setting: c.setting, intro: c.intro,
     questionBudget: c.questionBudget, maxSupport: c.maxSupport, maxContradictions: c.maxContradictions,
     characters: c.characters,
+    ...(c.lens ? { lens: { kind: c.lens.kind, text: c.lens.text } } : {}),
     evidence: activeEvidence(c, flags).filter(unlocked).map(({ id, title, kind, glance, hotspot }) => (hotspot ? { id, title, kind, glance, hotspot } : { id, title, kind, glance })),
     questions: activeQuestions(c, flags).map(({ id, characterId, text }) => ({ id, characterId, text })),
     verdicts, reasons,

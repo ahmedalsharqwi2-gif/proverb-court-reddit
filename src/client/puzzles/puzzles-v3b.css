@@ -32,3 +32,6 @@
 @media (prefers-reduced-motion: reduce) {
   .pz-v3b *, .pz-v3b *::before, .pz-v3b *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+.lens-btn { margin-top: 8px; width: 100%; }
+.lens-card { margin-top: 8px; padding: 10px 12px; border-left: 4px solid #c9a24a; background: rgba(255, 244, 214, .94); color: #3d0f22; border-radius: 8px; text-align: left; }
+.lens-card p { margin: 6px 0; }

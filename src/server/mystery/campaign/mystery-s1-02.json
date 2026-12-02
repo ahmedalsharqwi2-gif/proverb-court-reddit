@@ -334,5 +334,10 @@
    "success": "The records now read in order of the clock. Look at where the release order falls.",
    "finding": "timeline"
   }
- ]
+ ],
+ "lens": {
+  "kind": "paper written after the act",
+  "text": "A stamp tells when paper was made, not when the deed was done. Lay the hours in order, and the paper will show where it truly stands.",
+  "notEvidence": true
+ }
 }

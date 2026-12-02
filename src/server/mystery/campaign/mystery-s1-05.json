@@ -216,7 +216,7 @@
  "reasons": [
   {
    "id": "r-courier",
-   "text": "Dunn said he never came here after dark and always pays in coin at once, but the watch slate has his signature on a cart at the archway at the second bell, and the cooper's carved line reads eight barrels unpaid, with the cash tin empty for that day."
+   "text": "Dunn said he never came here after dark and always pays in coin at once, but the watch slate has his signature on a cart at the archway at the second bell, and the cooper's carved line reads eight barrels unpaid, the cash tin empty that day."
   },
   {
    "id": "r-cooper",
@@ -350,5 +350,10 @@
    "success": "The line holds the count, the goods and the terms.",
    "finding": "carvedline"
   }
- ]
+ ],
+ "lens": {
+  "kind": "borrowed authority",
+  "text": "Authority can be carried like a lantern. Ask whose leave was truly given, and whose was only shown.",
+  "notEvidence": true
+ }
 }

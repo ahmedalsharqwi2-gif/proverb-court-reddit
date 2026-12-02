@@ -283,5 +283,10 @@
    "success": "One stall weight tips against its own reference.",
    "finding": "weighing"
   }
- ]
+ ],
+ "lens": {
+  "kind": "a rigged measuring tool",
+  "text": "A true deal can still be weighed on a crooked scale. When two measures tell different stories, ask which of them a hand could reach.",
+  "notEvidence": true
+ }
 }

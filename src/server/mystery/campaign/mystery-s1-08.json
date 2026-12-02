@@ -235,7 +235,7 @@
  "reasons": [
   {
    "id": "r-wright",
-   "text": "Thorne said he owes no debt and gave no orders to the copy office, but a debt note shows he owes the steward's house, to be cleared on the transfer, and his private purse paid Pryce and Fenn, whose stag paper came by a requisition bearing his sponsor stamp."
+   "text": "Thorne said he owes no debt and gave no orders to the copy office, but a debt note has him owing the steward's house, cleared on the transfer, and his private purse paid Pryce and Fenn, whose stag paper came by a requisition with his sponsor stamp."
   },
   {
    "id": "r-steward",
@@ -337,5 +337,10 @@
   "text": "Earlier pages, the Unseen Inside, the Moved Stones and the Lasting Mark: what seems settled can be redone, whoever wants everything may lose it, and what is recorded stays. Here, ask which records still agree.",
   "notEvidence": true,
   "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
+ },
+ "lens": {
+  "kind": "rewriting the record to move what it protects",
+  "text": "Old words change quietly when new words pay. Ask whose burden the change would lift.",
+  "notEvidence": true
  }
 }
