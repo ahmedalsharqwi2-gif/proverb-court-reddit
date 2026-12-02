@@ -1,7 +1,7 @@
 {
  "title": "The Book of Wisdom: proverb pages",
  "note": "A fictional storytelling device. Pages are drafts (reviewStatus draft) built only from the delivered provenance CSVs and the Season One case sources. No origin, quote or translation was invented. No Arabic translations are included. Page numbers apply to Season One cases only.",
- "count": 43,
+ "count": 56,
  "themes": [
   "appearance-vs-reality",
   "character",
@@ -1772,6 +1772,507 @@
     "discovered": "Page recovered by opening the case.",
     "understood": "Case solved with the correct verdict and reason.",
     "applied": "Later campaign case with theme 'honesty' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-012",
+   "caseId": "mystery-012",
+   "originalText": "الأقارب عقارب",
+   "originalLanguage": "Arabic (Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "Close relatives are scorpions.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "A sharp folk saying that kin can wound like scorpions; used in family conflict and betrayal, not as a claim about all family.",
+   "culturalContexts": [
+    "Egyptian Arabic folk tradition (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "trust"
+   ],
+   "relatedProverbIds": [
+    "proverb-132",
+    "proverb-135",
+    "proverb-s1-03"
+   ],
+   "sourceUrls": [
+    "https://www.al-jazirah.com/2016/20160707/ar8.htm",
+    "https://blog.alifbee.com/arabic-proverbs-about-family/"
+   ],
+   "sourceNote": "Al-Jazirah cites it as a current folk saying ('تقول العرب: الأقارب عقارب، وهو مثل شعبي دارج'). AlifBee glosses it as 'Relatives are scorpions', used with a critical tone in family conflict, tension or betrayal. No origin story is used.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'trust' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-014",
+   "caseId": "mystery-014",
+   "originalText": "اللي سبق أكل النبق",
+   "originalLanguage": "Arabic (Levantine and Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "Whoever gets there first eats the nabq fruit.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "The one who acts or speaks first takes the advantage; told of an aggressor who rushed to accuse his victim before the victim could speak, and was believed.",
+   "culturalContexts": [
+    "Levantine folk tradition, current in Egypt (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "deception"
+   ],
+   "relatedProverbIds": [
+    "proverb-096",
+    "proverb-123",
+    "proverb-s1-07"
+   ],
+   "sourceUrls": [
+    "https://www.masrawy.com/howa_w_hya/relationship/details/2025/2/22/2731862/-%D8%A7%D9%84%D9%84%D9%8A-%D8%B3%D8%A8%D9%82-%D8%A3%D9%83%D9%84-%D8%A7%D9%84%D9%86%D8%A8%D9%82-%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D9%8A%D8%A9-%D9%88%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%AB%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%B1",
+    "https://himsnewspaper.org/2020/07/aphorisms/"
+   ],
+   "sourceNote": "Masrawy (citing archaeologist Magdy Shaker) gives the wording, notes the saying is Levantine in origin and equivalent in meaning to the Egyptian 'ضربني وبكى وسبقني واشتكى'. Hims Newspaper tells the same folk story with the moral 'الكف لمن سبق' (the win goes to whoever came first). The folk story names a historical figure; per Book rules no origin story is used, and the sources are cited for wording and meaning only. The same saying is also used loosely for 'first come, first served'; the sourced meaning is the first-to-speak one.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'deception' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-015",
+   "caseId": "mystery-015",
+   "originalText": "كاد المريب أن يقول خذوني",
+   "originalLanguage": "Arabic (Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "The suspect nearly says: take me.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "A guilty person's own unease, movements and words expose him, as if he announced his guilt himself.",
+   "culturalContexts": [
+    "Egyptian Arabic folk tradition (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "honesty"
+   ],
+   "relatedProverbIds": [
+    "proverb-123",
+    "proverb-126",
+    "proverb-s1-08"
+   ],
+   "sourceUrls": [
+    "https://6dahar.com/shadhara.php?slug=kad-almryb-an-yqwl-khdhwny",
+    "https://www.almontasaf.net/news124925.html"
+   ],
+   "sourceNote": "6dahar glosses it: the one under suspicion is exposed by his own movements, words and agitation, as if telling people 'take me, I am the accused'. Almontasaf cites the line as a verse fragment that passed into common wisdom. No origin story is used.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'honesty' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-016",
+   "caseId": "mystery-016",
+   "originalText": "اللي ما يعرف الصقر يشويه",
+   "originalLanguage": "Arabic (Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "Whoever does not know the falcon roasts it.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "Whoever cannot recognize worth squanders it, treating the precious as ordinary.",
+   "culturalContexts": [
+    "Egyptian Arabic folk tradition (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "knowledge"
+   ],
+   "relatedProverbIds": [
+    "proverb-127",
+    "proverb-133"
+   ],
+   "sourceUrls": [
+    "https://sabq.org/article/7CyEoem",
+    "https://www.alkhaleej.ae/2023-03-22/%D8%A7%D9%84%D9%84%D9%8A-%D9%85%D8%A7-%D9%8A%D8%B9%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D9%82%D8%B1-%D9%8A%D8%B4%D9%88%D9%8A%D9%87/%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D8%A7%D8%A6%D9%85"
+   ],
+   "sourceNote": "Sabq explains the saying as: whoever does not know the falcon's value treats it like any bird, and so wastes what is precious; Al-Khaleej (UAE) headlines the same wording. The folk tale told with it is not used as an origin story.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'knowledge' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-017",
+   "caseId": "mystery-017",
+   "originalText": "قطرة قطرة يتملى الواد",
+   "originalLanguage": "Arabic (Algerian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "Drop by drop the valley fills.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "Great things accumulate from small ones; the valley fills with single drops, given patience and time.",
+   "culturalContexts": [
+    "Algerian folk tradition (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "perseverance"
+   ],
+   "relatedProverbIds": [
+    "proverb-102",
+    "proverb-111",
+    "proverb-118"
+   ],
+   "sourceUrls": [
+    "https://elfahras.com/wisdom/qatra-qatra-yatamalla-al-wad/"
+   ],
+   "sourceNote": "Elfahras (proverbs index) enters it as a current Algerian folk proverb meaning that big things are built from small ones with patience and time. No origin story is used.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'perseverance' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-018",
+   "caseId": "mystery-018",
+   "originalText": "المال السايب يعلم السرقة",
+   "originalLanguage": "Arabic (Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "Unguarded money teaches stealing.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "Neglect and absent oversight invite theft and betrayal; the careless owner shares the blame.",
+   "culturalContexts": [
+    "Egyptian Arabic folk tradition (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "responsibility"
+   ],
+   "relatedProverbIds": [
+    "proverb-105",
+    "proverb-122",
+    "proverb-s1-05"
+   ],
+   "sourceUrls": [
+    "https://www.alraimedia.com/article/1699974/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D8%A7%D9%8A%D8%A8-%D9%8A%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%82%D8%A9",
+    "https://egyls.com/%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D8%A7/"
+   ],
+   "sourceNote": "Al-Rai (Kuwait) explains it as: laxity, neglect and lack of oversight over property give ill-intentioned people the chance to steal and betray. The Egyptian Lawyers' Syndicate site explains 'السايب' as negligence and absence of accountability, distinguishing it from lost money. No origin story is used.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'responsibility' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-019",
+   "caseId": "mystery-019",
+   "originalText": "بير تشرب منه ما ترميش فيه حجر",
+   "originalLanguage": "Arabic (Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "A well you drink from, do not throw a stone into.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "Do not spoil what serves you, and do not wrong those whose good you need.",
+   "culturalContexts": [
+    "Egyptian Arabic folk tradition (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "reciprocity"
+   ],
+   "relatedProverbIds": [
+    "proverb-113",
+    "proverb-116",
+    "proverb-138"
+   ],
+   "sourceUrls": [
+    "https://www.arabicterminology.com/content/%D8%A8%D9%90%D9%8A%D8%B1%D9%92-%D8%AA%D9%90%D8%B4%D9%92%D8%B1%D9%8E%D8%A8%D9%92-%D9%85%D9%90%D9%86%D9%91%D9%8F%D9%87%D9%92-%D9%85%D9%8E%D8%A7-%D8%AA%D9%90%D8%B1%D9%92%D9%85%D9%90%D9%8A%D8%B4%D9%92-%D9%81%D9%90%D9%8A%D9%87%D9%92-%D8%AD%D9%8E%D8%AC%D9%8E%D8%B1%D9%92",
+    "https://thahabi.org/book/20832/read/87"
+   ],
+   "sourceNote": "The Comprehensive Arabic Dictionary (المعجم العربي الجامع, folk proverbs) glosses it: do not ruin what benefits you and do not wrong one whose kindness you need. The Thahabi proverb collection lists the same wording. No origin story is used.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'reciprocity' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-020",
+   "caseId": "mystery-020",
+   "originalText": "حاميها حراميها",
+   "originalLanguage": "Arabic (Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "Its guard is its thief.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "Said when the one entrusted with keeping something safe is the one who steals it.",
+   "culturalContexts": [
+    "Arabic folk tradition current in Egypt, Sudan and the Gulf (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "trust"
+   ],
+   "relatedProverbIds": [
+    "proverb-132",
+    "proverb-135",
+    "proverb-s1-05"
+   ],
+   "sourceUrls": [
+    "https://elfahras.com/wisdom/s2-6/"
+   ],
+   "sourceNote": "Elfahras (proverbs index) enters it as a current folk proverb meaning that the keeper turned thief: the one appointed to guard the thing stole it, with the lesson to choose the trustworthy. It notes circulation in Sudan, Oman and Kuwait; the saying is also current in Egypt. No origin story is used.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'trust' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-096",
+   "caseId": "mystery-096",
+   "originalText": "ضربني وبكى وسبقني واشتكى",
+   "originalLanguage": "Arabic (Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "He hit me, cried, and complained before me.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "The aggressor who plays the victim: he wrongs another, then rushes to accuse him first and pose as the wronged one.",
+   "culturalContexts": [
+    "Egyptian Arabic folk tradition (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "deception"
+   ],
+   "relatedProverbIds": [
+    "proverb-108",
+    "proverb-123",
+    "proverb-s1-07"
+   ],
+   "sourceUrls": [
+    "https://www.elwatannews.com/news/details/823663",
+    "https://elfahras.com/wisdom/darabani-wa-baka-sabaqani-wa-ishtaka/"
+   ],
+   "sourceNote": "El Watan News glosses it: said of one who attacks others then claims to be the victim, pinning his own fault on them. Elfahras gives the same reading: the wrongdoer beats his victim to the complaint and poses as the wronged. No origin story is used.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'deception' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-097",
+   "caseId": "mystery-097",
+   "originalText": "جه يكحلها عماها",
+   "originalLanguage": "Arabic (Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "He came to kohl her eyes and blinded her.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "Said of one who ruins the very thing he was trying to fix or improve.",
+   "culturalContexts": [
+    "Egyptian Arabic folk tradition (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "consequences"
+   ],
+   "relatedProverbIds": [
+    "proverb-115",
+    "proverb-124",
+    "proverb-100"
+   ],
+   "sourceUrls": [
+    "https://www.youm7.com/story/2017/5/14/%D8%A7%D8%B9%D8%B1%D9%81-%D8%A3%D8%B5%D9%84-%D8%A7%D9%84%D9%85%D8%AB%D9%84-%D9%8A%D8%B9%D9%86%D9%89-%D8%A5%D9%8A%D9%87-%D8%AC%D9%87-%D9%8A%D9%83%D8%AD%D9%84%D9%87%D8%A7-%D8%B9%D9%85%D8%A7%D9%87%D8%A7/3233416"
+   ],
+   "sourceNote": "Youm7's proverb-origins column glosses it: said of anyone who spoiled what he was trying to mend. The folk tales told with it are not used as origin stories.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'consequences' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-098",
+   "caseId": "mystery-098",
+   "originalText": "اللي اتلسع من الشوربة ينفخ في الزبادي",
+   "originalLanguage": "Arabic (Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "Whoever was scalded by soup blows on yogurt.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "A painful experience makes a person cautious, even where caution is not needed.",
+   "culturalContexts": [
+    "Egyptian Arabic folk tradition (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "prudence"
+   ],
+   "relatedProverbIds": [
+    "proverb-101",
+    "proverb-104",
+    "proverb-109"
+   ],
+   "sourceUrls": [
+    "https://www.alnaharegypt.com/1202165"
+   ],
+   "sourceNote": "Al Nahar uses the saying with its standard gloss: past experiences make a person more careful in later decisions. It circulates as the Egyptian form of 'once bitten, twice shy'. No origin story is used.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'prudence' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-099",
+   "caseId": "mystery-099",
+   "originalText": "اللي مالوش كبير يشتري له كبير",
+   "originalLanguage": "Arabic (Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "Whoever has no elder should buy himself one.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "Everyone needs an experienced guide; if you lack one, seek one whatever it costs (the buying is figurative).",
+   "culturalContexts": [
+    "Egyptian Arabic folk tradition (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "humility"
+   ],
+   "relatedProverbIds": [
+    "proverb-119",
+    "proverb-131",
+    "proverb-133"
+   ],
+   "sourceUrls": [
+    "https://www.babmsr.com/%D9%85%D9%82%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%91%D9%8E%D9%90%D9%84%D9%8A-%D9%85%D9%84%D9%88%D8%B4-%D9%83%D8%A8%D9%8A%D8%B1-%D9%8A%D8%B4%D8%AA%D8%B1%D9%8A%D9%84/"
+   ],
+   "sourceNote": "Bab Masr records the saying from Upper Egypt (Dashna) with its meaning: a person needs an adviser and guide, an 'elder' who steers matters and settles problems, and one who lacks such a figure should seek one, the 'buying' being figurative. No origin story is used.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'humility' solved correctly after opening its wisdom note."
+   }
+  },
+  {
+   "id": "proverb-100",
+   "caseId": "mystery-100",
+   "originalText": "طباخ السم بيدوقه",
+   "originalLanguage": "Arabic (Egyptian)",
+   "transliteration": null,
+   "literalTranslation": null,
+   "naturalTranslation": "The poison cook is bound to taste it.",
+   "arabicTranslation": null,
+   "arabicNote": "Original text is Arabic; no separate Arabic translation applies.",
+   "meaning": "Whoever prepares harm for others is splashed by his own work; also said of keepers who help themselves to what they guard.",
+   "culturalContexts": [
+    "Egyptian Arabic folk tradition (shared; no exclusive ownership claimed)"
+   ],
+   "themes": [
+    "consequences"
+   ],
+   "relatedProverbIds": [
+    "proverb-115",
+    "proverb-120",
+    "proverb-124"
+   ],
+   "sourceUrls": [
+    "https://www.arabicterminology.com/content/%D8%B7%D9%8E%D8%A8%D9%91%D9%8E%D8%A7%D8%AE%D9%90-%D8%A7%D9%84%D8%B3%D9%91%D9%90%D9%85-%D9%84%D9%8E%D8%A7-%D8%A8%D9%8F%D8%AF%D9%91%D9%90-%D9%8A%D9%92%D8%AF%D9%8F%D9%88%D9%82%D9%8F%D9%87%D9%92",
+    "https://gate.ahram.org.eg/News/5565350.aspx"
+   ],
+   "sourceNote": "The Comprehensive Arabic Dictionary (المعجم العربي الجامع, folk proverbs) lists the variant 'طباخ السم لا بد يدوقه': the poison cook cannot help tasting of his own pot; said of those who plot harm and are splashed by it, and of servants who reach for what is entrusted to them. Al-Ahram's headline attests the case's exact wording 'طباخ السم بيدوقه'. No origin story is used.",
+   "attributionStatus": "shared-tradition",
+   "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the listed source(s).",
+   "reviewStatus": "draft",
+   "contentVersion": 1,
+   "seasonOnePage": null,
+   "relationNote": "Related by shared theme only; the meanings are not identical.",
+   "masteryIdea": {
+    "discovered": "Page recovered by opening the case.",
+    "understood": "Case solved with the correct verdict and reason.",
+    "applied": "Later campaign case with theme 'consequences' solved correctly after opening its wisdom note."
    }
   }
  ]
