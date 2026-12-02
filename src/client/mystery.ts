@@ -300,7 +300,10 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       try { const fresh = (await (await fetch(api.get)).json()) as MysteryApi; if (fresh.status === 'ok') { sess = fresh.session; const np = fresh.mystery.puzzles?.find((x) => x.id === pz.id); if (np) { pz = np; if (fresh.mystery.puzzles) m.puzzles = fresh.mystery.puzzles; } } } catch { /* use what we have */ }
       if (!pz.spec) return;
     }
-    const ov = el('div', 'overlay'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', pz.title);
+    // One puzzle modal at a time: drop any stale puzzle overlay before opening a new one.
+    document.querySelectorAll('.overlay.ov-pz').forEach((o) => o.remove());
+    const ov = el('div', 'overlay ov-pz'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', pz.title);
+    ov.addEventListener('keydown', (e) => { if (e.key === 'Escape') { ov.remove(); render(); } });
     const card = el('div', 'zoom pz-modal');
     // The balance, inn and confrontation puzzles draw their own titled head with the instructions;
     // printing the modal header on top of those repeats the same text (and title) word for word.
@@ -352,7 +355,10 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   }
 
   function zoom(kind: string, title: string, entry: NotebookEntry, id = ''): void {
-    const ov = el('div', 'overlay'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', title);
+    // One record dialog at a time: drop any stale record dialog before opening a new one.
+    document.querySelectorAll('.overlay.ov-zoom').forEach((o) => o.remove());
+    const ov = el('div', 'overlay ov-zoom'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', title);
+    ov.addEventListener('keydown', (e) => { if (e.key === 'Escape') { ov.remove(); render(); } });
     const card = el('div', 'zoom'); const art = el('div', 'zoom-art'); art.innerHTML = id ? artFor(id, title, kind, 180) : propImg(title, kind, 180, title);
     const close = el('button', 'cta', 'Add to notebook'); close.addEventListener('click', () => { ov.remove(); render(); });
     card.append(art, el('h3', null, title), el('p', null, entry.text), close); ov.append(card); document.body.append(ov); close.focus();

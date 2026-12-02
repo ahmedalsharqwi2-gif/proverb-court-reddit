@@ -73,12 +73,33 @@ test('scale: a weighing returns only the tilt; the finding is hidden until a cor
   assert.equal(wrong.body.solved, false);
   // "pulls heavy" appears only in the locked finding card, not in any inspected evidence.
   assert.ok(!wrong.raw.includes('pulls heavy'), 'wrong pick must not reveal the finding');
+  // A final pick is only judged for a weight that has been on the scale (anti-guessing).
+  const w4 = await POST(`/api/campaign/case/${C1.id}/puzzle/${SCALE.id}`, { answer: { weigh: { left: [ANSWER_ITEM], right: ['ref-4'] } } });
+  assert.equal(w4.code, 200);
+  assert.equal(w4.body.detail?.tilt, 'left');
   // The correct pick is checked on the server; only then does the finding card exist for this player.
   const right = await POST(`/api/campaign/case/${C1.id}/puzzle/${SCALE.id}`, { answer: { pick: ANSWER_ITEM } });
   assert.equal(right.code, 200);
   assert.equal(right.body.solved, true);
   const after = await GET(`/api/campaign/case/${C1.id}`);
   assert.equal(after.body.session.puzzles[SCALE.id], true, 'the solve is recorded server-side');
+});
+
+test('scale: anti-guessing — a pick without a weighing behind it is never judged', async () => {
+  assert.equal((await POST(`/api/campaign/case/${C1.id}/inspect`, { id: 'weights' })).code, 200);
+  // Zero weighings: even the correct pick is sent back to the scale, nothing solves.
+  const blind = await POST(`/api/campaign/case/${C1.id}/puzzle/${SCALE.id}`, { answer: { pick: ANSWER_ITEM } });
+  assert.equal(blind.code, 200);
+  assert.equal(blind.body.solved, false, 'a blind pick must not solve');
+  assert.match(blind.body.message, /[Ww]eigh/);
+  // Weighing other weights does not unlock the unpicked one.
+  await POST(`/api/campaign/case/${C1.id}/puzzle/${SCALE.id}`, { answer: { weigh: { left: ['stall-1'], right: ['ref-1'] } } });
+  const unweighed = await POST(`/api/campaign/case/${C1.id}/puzzle/${SCALE.id}`, { answer: { pick: ANSWER_ITEM } });
+  assert.equal(unweighed.body.solved, false, 'a pick of an unweighed weight must not solve');
+  // Once the weight has been on the scale, the same pick is judged normally (no lockout).
+  await POST(`/api/campaign/case/${C1.id}/puzzle/${SCALE.id}`, { answer: { weigh: { left: [ANSWER_ITEM, 'stall-1'], right: ['ref-4', 'ref-1'] } } });
+  const judged = await POST(`/api/campaign/case/${C1.id}/puzzle/${SCALE.id}`, { answer: { pick: ANSWER_ITEM } });
+  assert.equal(judged.body.solved, true, 'a weighed pick is judged');
 });
 
 test('scale: client cannot forge the solve — no solved flags, no session injection, evidence gate holds', async () => {

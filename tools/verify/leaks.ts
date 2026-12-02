@@ -57,4 +57,22 @@ console.log(`FAILURES (${failures.length}):`); failures.forEach((f) => console.l
 console.log(`cases with clean public projection: ${clean}/${cases.length}`);
 console.log(`bias (informational): correct reason is uniquely longest in ${rLongest}/${nr}, correct verdict uniquely longest in ${vLongest}/${nr}; correct reason listed first in ${rFirst}/${nr}, verdict first in ${vFirst}/${nr}`);
 console.log('NOTE: the solution verdict/reason ids appear in the public verdict/reason lists by design (all options are listed); that is not counted as a leak unless an option is marked or has extra fields.');
+
+// Built-client scan: the shipped browser bundle (js, source maps, html, static assets under dist/client)
+// must not carry server-only key data. Runs only when a build exists; the gate builds before verifying.
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+const distClient = join(process.cwd(), 'dist', 'client');
+if (existsSync(distClient)) {
+  const walk = (d: string): string[] => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : [p]; });
+  const BUNDLE_FORBIDDEN = ['"mass"', 'canOpenRoom6At7thBell', 'deflectLine', 'holdLine', 'answerOrder', '"plaintext"'];
+  for (const f of walk(distClient)) {
+    if (!/\.(js|mjs|map|html|json|txt)$/.test(f)) continue;
+    const text = readFileSync(f, 'utf8');
+    for (const bad of BUNDLE_FORBIDDEN) { checks++; if (text.includes(bad)) failures.push(`dist/client ${f}: bundle contains ${bad}`); }
+  }
+  console.log('bundle scan: dist/client checked');
+} else {
+  console.log('bundle scan: dist/client not present (skipped; run the production build first)');
+}
 process.exit(failures.length ? 1 : 0);

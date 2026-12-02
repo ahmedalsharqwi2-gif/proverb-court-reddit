@@ -304,8 +304,26 @@ export function solvePuzzle(c: MysteryCase, s: MysterySession, puzzleId: string,
       if (Array.isArray(ch) && ch.some((x) => typeof x?.evidence !== 'string' || !s.inspected.includes(x.evidence))) return { ok: false, message: 'You can only lay down evidence you have inspected.' };
     }
     const boardCards = pz.kind === 'board' ? (v3Public('board') as { cards: Array<{ id: string; caseId: string }> }).cards : null;
+    if (pz.kind === 'scale') {
+      // Fair anti-guessing: a final pick is only judged for a weight the player has actually
+      // had on the scale. No lockout and no penalty — the scale always answers.
+      const a = answer as { weigh?: { left?: unknown; right?: unknown }; pick?: unknown } | null;
+      if (a && typeof a === 'object' && !Array.isArray(a) && 'pick' in a && typeof a.pick === 'string') {
+        const weighed = new Set(s.weighs?.[pz.id] ?? []);
+        if (!weighed.has(a.pick)) return { ok: true, session: s, solved: false, message: 'Weigh that one against its reference first. The bench names no weight it has not seen on the scale.' };
+      }
+    }
     const v = v3Check(pz.kind, answer, boardCards ? new Set(boardCards.filter((x) => boardSeen(x, s)).map((x) => x.id)) : undefined);
-    if (!v.correct) return { ok: true, session: s, solved: false, message: v.message ?? '', ...(v.detail !== undefined ? { detail: v.detail } : {}) };
+    if (!v.correct) {
+      let out = s;
+      if (pz.kind === 'scale' && !(v.detail as { malformed?: boolean } | undefined)?.malformed) {
+        const a = answer as { weigh?: { left?: unknown; right?: unknown } } | null;
+        const ids = a && typeof a === 'object' && a.weigh && Array.isArray(a.weigh.left) && Array.isArray(a.weigh.right)
+          ? [...a.weigh.left, ...a.weigh.right].filter((x): x is string => typeof x === 'string') : [];
+        if (ids.length) out = { ...s, weighs: { ...(s.weighs ?? {}), [pz.id]: [...new Set([...(s.weighs?.[pz.id] ?? []), ...ids])] } };
+      }
+      return { ok: true, session: out, solved: false, message: v.message ?? '', ...(v.detail !== undefined ? { detail: v.detail } : {}) };
+    }
     det = v.detail;
   } else {
   const r = timelineCheck({ id: pz.id, purpose: '', hints: pz.hints, events: pz.events ?? [], order: pz.order ?? [] }, answer);

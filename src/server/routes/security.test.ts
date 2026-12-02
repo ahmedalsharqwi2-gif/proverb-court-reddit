@@ -366,6 +366,9 @@ test('puzzle answers are server-checked; forged flags and premature solves chang
   assert.equal(wrong.code, 200);
   assert.equal(wrong.body.solved, false, 'wrong pick must not solve');
   assert.equal(wrong.body.session.puzzles?.[puzzleId] ?? false, false);
+  // The bench judges only weights that have been on the scale (anti-guessing): weigh it first.
+  const w = await POST(`/api/campaign/case/${C1.id}/puzzle/${puzzleId}`, { answer: { weigh: { left: [scaleKey.answer], right: ['ref-4'] } } });
+  assert.equal(w.code, 200);
   // Right answer: solved server-side.
   const right = await POST(`/api/campaign/case/${C1.id}/puzzle/${puzzleId}`, { answer: { pick: scaleKey.answer } });
   assert.equal(right.code, 200);
@@ -417,6 +420,27 @@ test('served API responses carry no solution material (daily + campaign)', async
 });
 
 // ---------- persistence (brief part 7, server-side half) ----------
+
+test('oversized payloads are refused cleanly (no 500, no partial writes)', async () => {
+  const huge = 'x'.repeat(1_000_000);
+  const many = Array.from({ length: 10000 }, (_, i) => `e:${i}`);
+  // Giant strings and arrays in a verdict: validation must reject, not crash.
+  const v1 = await POST(`/api/mystery/${DAILY.id}/verdict`, { verdictId: huge, reasonId: huge, support: [], contradictions: [] });
+  assert.equal(v1.code, 400, `giant id: ${v1.code}`);
+  const v2 = await POST(`/api/mystery/${DAILY.id}/verdict`, { verdictId: DAILY.solution.verdictId, reasonId: DAILY.solution.reasonId, support: many, contradictions: [] });
+  assert.equal(v2.code, 400, `10k support: ${v2.code}`);
+  const v3 = await POST(`/api/campaign/case/${C1.id}/verdict`, { verdictId: huge, reasonId: huge, support: many, contradictions: many.map((x) => [x, x]) });
+  assert.equal(v3.code, 400, `campaign giant: ${v3.code}`);
+  // Giant ids on read/mutation endpoints.
+  assert.equal((await POST(`/api/mystery/${DAILY.id}/inspect`, { id: huge })).code, 400);
+  assert.equal((await POST(`/api/mystery/${DAILY.id}/ask`, { id: huge })).code, 400);
+  // A truncated body is a parse failure, not a 500.
+  const res = await app.request(`/api/mystery/${DAILY.id}/verdict`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{"verdictId":' });
+  assert.ok([400, 422].includes(res.status), `truncated json: ${res.status}`);
+  // Nothing was written: the player still has no verdict.
+  const after = await GET(`/api/mystery/${DAILY.id}`);
+  assert.equal(after.body.session.done, false);
+});
 
 test('progress persists across reloads and re-login without duplication', async () => {
   const steps = optimalPlay(C1).steps.slice(0, 3);

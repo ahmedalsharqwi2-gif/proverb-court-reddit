@@ -12,9 +12,12 @@ import { forms } from './routes/forms';
 import { menu } from './routes/menu';
 import { triggers } from './routes/triggers';
 import { scheduler } from './routes/scheduler';
+import { rateLimit } from './core/ratelimit';
 
 const app = new Hono();
 const internal = new Hono();
+
+app.use('/api/*', rateLimit);
 
 internal.route('/menu', menu);
 internal.route('/form', forms);

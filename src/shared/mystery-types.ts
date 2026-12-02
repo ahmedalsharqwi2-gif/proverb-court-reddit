@@ -41,6 +41,9 @@ export type MysterySession = {
   hintsUsed?: number;
   /** Evidence the player inspected in other campaign cases, as 'caseId:evidenceId'. Set by the route; gates the finale board. */
   seen?: string[];
+  /** Balance puzzle anti-guessing: puzzle id -> item ids the player has actually weighed. A final
+   *  pick is only evaluated for an item that has been on the scale at least once. Server-owned. */
+  weighs?: Record<string, string[]>;
 };
 
 export type ScoreBreakdown = {
