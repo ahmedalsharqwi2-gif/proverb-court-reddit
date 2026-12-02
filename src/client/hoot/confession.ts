@@ -8,7 +8,7 @@ const ART = '/hoot/';
 const POSE: Record<number, string | undefined> = { 2: 'hoot_regretful', 3: 'hoot_regretful', 4: 'hoot_regretful', 5: 'hoot_sad', 6: 'hoot_sad', 7: 'hoot_resolute', 8: 'hoot_resolute' };
 const FLASHBACK = new Set([3, 4]);
 /** Choice card art (being redone upstream). Missing or broken images are removed, text stays. */
-const CARD: Record<string, string> = { hoot_stay: 'card_forgive', hoot_time: 'card_mentor', hoot_part: 'card_distance' };
+const CARD: Record<string, string> = { hoot_stay: 'card_forgive', hoot_time: 'card_distance', hoot_part: 'card_mentor' };
 
 export type ConfessionApi = {
   postChoice(optionId: string): Promise<{ ok: boolean; choice?: string }>;

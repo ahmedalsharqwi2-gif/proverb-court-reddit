@@ -3,7 +3,8 @@
 import { createServer } from 'node:http';
 import { readFileSync, existsSync } from 'node:fs';
 import { extname, join } from 'node:path';
-import { buildSync } from 'esbuild';
+import { createRequire } from 'node:module';
+const { buildSync } = createRequire(import.meta.url)(process.cwd() + '/node_modules/@devvit/build-pack/node_modules/esbuild/lib/main.js');
 const out = buildSync({ entryPoints: ['src/client/hoot/confession.ts'], bundle: true, format: 'iife', globalName: 'HC', write: false }).outputFiles[0].text;
 const content = readFileSync('src/server/mystery/hoot/content.json', 'utf8');
 const css = readFileSync('src/client/hoot/hoot.css', 'utf8');
