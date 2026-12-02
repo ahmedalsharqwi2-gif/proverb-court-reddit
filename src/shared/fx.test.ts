@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { MOODS, MOOD_POSES, REACTIONS, REGRET_ENDING_POSE, blinkDelay, idleGestureDelay, poseSrc } from '../client/fx/hoot-moods.ts';
-import { AMBIENCE, DISTRICT_IDS, RECIPES, SFX_NAMES, createSfx } from '../client/fx/sfx.ts';
+import { AMBIENCE, AMBIENCE_IDS, DISTRICT_IDS, RECIPES, SFX_NAMES, ambienceFor, createSfx } from '../client/fx/sfx.ts';
+import * as audio from '../client/audio.ts';
 import type { SfxEnv } from '../client/fx/sfx.ts';
 
 const root = fileURLToPath(new URL('../client/', import.meta.url));
@@ -59,28 +60,27 @@ test('no AudioContext and no sound before the first gesture', () => {
 });
 test('every named effect plays and builds nodes after unlock', () => {
   for (const n of SFX_NAMES) { const { s, f } = mk(); s.unlock(); assert.equal(s.play(n), true, n); assert.ok(f.log.started > 0, n); }
-  assert.ok(SFX_NAMES.includes('pageTurn') && SFX_NAMES.includes('evidence') && SFX_NAMES.includes('pencil') && SFX_NAMES.includes('correct') && SFX_NAMES.includes('verdict') && SFX_NAMES.includes('hoot'));
   assert.equal(Object.keys(RECIPES).length, SFX_NAMES.length);
 });
 test('mute persists (shared dv.sound key) and silences effects', () => {
   const store: Record<string, string> = {};
-  const a = mk(store); a.s.unlock(); assert.equal(a.s.play('hoot'), true);
-  a.s.setMuted(true); assert.equal(a.s.play('hoot'), false);
+  const a = mk(store); a.s.unlock(); assert.equal(a.s.play('hootChirp'), true);
+  a.s.setMuted(true); assert.equal(a.s.play('hootChirp'), false);
   assert.equal(JSON.parse(store['dv.sound']!).sfx, false);
-  const b = mk(store); b.s.unlock(); assert.equal(b.s.isMuted(), true); assert.equal(b.s.play('correct'), false);
-  b.s.setMuted(false); assert.equal(b.s.play('correct'), true);
+  const b = mk(store); b.s.unlock(); assert.equal(b.s.isMuted(), true); assert.equal(b.s.play('gavel'), false);
+  b.s.setMuted(false); assert.equal(b.s.play('gavel'), true);
 });
 test('ambience is off by default; each district builds a bed only after the player turns it on', () => {
-  for (const d of DISTRICT_IDS) {
+  for (const d of AMBIENCE_IDS) {
     const a = mk(); a.s.unlock(); a.s.ambience.start(d);
     assert.equal(a.f.log.started, 0, 'silent until enabled'); assert.equal(a.s.ambience.isOn(), false);
     a.s.ambience.setEnabled(true); assert.ok(a.f.log.started > 0, d);
     a.s.ambience.stop();
   }
-  assert.deepEqual(Object.keys(AMBIENCE).sort(), [...DISTRICT_IDS].sort());
+  assert.deepEqual(Object.keys(AMBIENCE).sort(), ['archive', 'bazaar', 'court', 'harbor']);
 });
 test('muting stops ambience and unmuting resumes it', () => {
-  const a = mk(); a.s.unlock(); a.s.ambience.start('mill_village'); a.s.ambience.setEnabled(true);
+  const a = mk(); a.s.unlock(); a.s.ambience.start('court'); a.s.ambience.setEnabled(true);
   const n = a.f.log.started; a.s.setMuted(true); assert.equal(a.s.ambience.isOn(), false); a.s.setMuted(false); assert.ok(a.f.log.started > n);
 });
 
@@ -102,4 +102,36 @@ test('feelings: cooldown blocks repeats and bursts, then allows again', () => {
 test('feelings: reduced motion still kills every new animation class', () => {
   const css = readFileSync(root + 'fx/hoot-motion.css', 'utf8');
   assert.match(css, /prefers-reduced-motion: reduce[\s\S]*\[class\*="hr-"\][^}]*animation: none !important/);
+test('exactly the twelve required effects and four district loops exist', () => {
+  assert.deepEqual([...SFX_NAMES].sort(), ['balanceCreak', 'balanceSettle', 'confrontCrack', 'confrontHold', 'confrontWaver', 'documentSnap', 'evidenceFound', 'gavel', 'hootChirp', 'pageTurn', 'revelation', 'weightClink']);
+  assert.equal(new Set(SFX_NAMES).size, 12);
+  assert.deepEqual([...AMBIENCE_IDS].sort(), ['archive', 'bazaar', 'court', 'harbor']);
+  assert.equal(audio.SFX_NAMES, SFX_NAMES);
+});
+test('unknown or inherited names are refused, not run', () => {
+  const { s } = mk(); s.unlock();
+  for (const n of ['nope', 'toString', '__proto__', 'constructor']) assert.equal(s.play(n as never), false, n);
+});
+test('every world district maps onto one of the four loops and plays', () => {
+  for (const d of DISTRICT_IDS) { assert.ok(AMBIENCE_IDS.includes(ambienceFor(d)), d); const a = mk(); a.s.unlock(); a.s.ambience.setEnabled(true); a.s.ambience.start(d); assert.ok(a.f.log.started > 0, d); assert.equal(a.s.ambience.current(), ambienceFor(d)); }
+  const { s } = mk(); s.unlock(); s.ambience.setEnabled(true); s.ambience.start('nope' as never); assert.equal(s.ambience.current(), null);
+});
+test('reduced motion: no creak jitter, no vibrato, no ambience swells', () => {
+  const count = (calm: boolean, name: 'confrontWaver' | 'balanceCreak') => { const f = fakeCtx(); const store = {}; const s = createSfx({ makeContext: () => f.ctx, storage: { getItem: () => null, setItem: () => undefined }, setTimer: () => 0, clearTimer: () => undefined, rnd: () => 0.5, reducedMotion: () => calm }); void store; s.unlock(); s.play(name); return f.log.oscillators; };
+  assert.ok(count(true, 'confrontWaver') < count(false, 'confrontWaver'), 'vibrato oscillators dropped');
+  const amb = (calm: boolean) => { const f = fakeCtx(); const s = createSfx({ makeContext: () => f.ctx, storage: { getItem: () => null, setItem: () => undefined }, setTimer: () => 0, clearTimer: () => undefined, rnd: () => 0.5, reducedMotion: () => calm }); s.unlock(); s.ambience.setEnabled(true); s.ambience.start('harbor'); return f.log.oscillators; };
+  assert.ok(amb(true) < amb(false), 'LFO swells dropped');
+  assert.match(readFileSync(root + 'fx/sfx.ts', 'utf8'), /prefers-reduced-motion: reduce/);
+});
+test('audio.ts is fully synthesized and gesture-gated: no files, no Audio elements', () => {
+  const txt = readFileSync(root + 'audio.ts', 'utf8');
+  assert.doesNotMatch(txt, /new Audio\(|\.(mp3|ogg|wav)\b|\/sfx\//i);
+  assert.equal(audio.isMuted(), false); assert.equal(audio.ambientOn(), false);
+  audio.play('paper'); audio.play('gavel'); audio.playSfx('revelation'); // before any gesture: silent, no throw
+  assert.equal(audio.playSfx('gavel'), false);
+});
+test('render-audio tool renders in an OfflineAudioContext and names every effect and loop', () => {
+  const tool = readFileSync(fileURLToPath(new URL('../../tools/render-audio.mjs', import.meta.url)), 'utf8');
+  assert.match(tool, /OfflineAudioContext/);
+  for (const n of [...SFX_NAMES, ...AMBIENCE_IDS]) assert.ok(tool.includes(`'${n}'`), n);
 });

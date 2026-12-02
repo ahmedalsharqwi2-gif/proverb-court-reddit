@@ -15,15 +15,17 @@ hootOnStar(img); hootOnThorne(img);              // fixed, neutral reactions
 - Star and Thorne reactions are identical whatever the player marked or opened, so they cannot hint at the answer or the twist. Do not call them from verdict logic.
 - Under prefers-reduced-motion nothing animates (poses still swap). Blink is a one-beat face squash because the poses are single raster images.
 
-## Sound (`sfx.ts`, `sfx.css`)
+## Sound (`sfx.ts`, `sfx.css`, wired through `../audio.ts`)
+All synthesized in the engine (Web Audio). No audio files, no downloads.
 ```ts
-import './fx/sfx.css';
-import { sfx, installGestureUnlock, mountSoundControls } from './fx/sfx';
-installGestureUnlock();               // audio context is created on the first tap/key, never before
-mountSoundControls(topBarEl);         // persistent mute + ambience buttons
-sfx.play('pageTurn');                 // pageTurn evidence pencil correct verdict hoot incorrect star
-sfx.ambience.start('harbor');         // sets the district; sound only if the player turned ambience on
+import { playSfx, SFX_NAMES, setDistrict, setAmbient, setMuted } from './audio';   // game screens use this
+playSfx('gavel');       // pageTurn weightClink balanceCreak balanceSettle evidenceFound documentSnap
+                        // confrontHold confrontWaver confrontCrack gavel hootChirp revelation
+setDistrict('harbor');  // bazaar | harbor | archive | court, or any world district id; audible only if the player turned ambience on
 ```
-Mute shares the existing `dv.sound` key with `audio.ts`, so one setting governs both. No audio files, no downloads.
+- Nothing plays, and no AudioContext exists, until the first tap/key. Mute and the ambience switch persist in `dv.sound`. `mountSoundControls(host)` gives the two buttons.
+- Reduced motion: effects keep their sound but lose wobble (creak jitter, confrontation vibrato); ambience beds hold steady.
+- The older names (`doors`, `flip`, `paper`, `stamp`, `correct`, `incorrect`, `achievement`) still work through `audio.play()` and map onto the synthesized set. `public/sfx/*.ogg` is no longer used.
+- Render a named sequence to WAV (headless Chrome, OfflineAudioContext): `node tools/render-audio.mjs --out out.wav --seq "pageTurn@0 gavel@1.5 amb:harbor@3+4"`; with no `--seq` it renders every effect and loop once. `--calm` renders the reduced-motion variant.
 
 Demo: `fx/demo/index.html` + `demo.ts`. Tests: `src/shared/fx.test.ts`.
