@@ -1,4 +1,5 @@
 /** Deterministic investigation engine: validation, session rules, scoring. No randomness, no LLM. */
+import { timelineCheck, timelinePublic } from '../../shared/puzzles.ts';
 import type {
   MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, ScoreBreakdown, VerdictRequest,
 } from '../../shared/mystery-types';
@@ -6,12 +7,19 @@ import type {
 /** Campaign fields on a case item. `when`: the item exists only while every listed flag is set on the
  *  player's campaign progress. `optional` + `setsFlag`: a Seal Mark card; it is never part of the
  *  solution, never decisive, never in a contradiction pair, and sets its flag when inspected. */
-export type CaseEvidence = { id: string; title: string; kind: string; glance: string; detail: string; hotspot?: string; optional?: boolean; setsFlag?: string; when?: string[] };
+export type CaseEvidence = { id: string; title: string; kind: string; glance: string; detail: string; hotspot?: string; optional?: boolean; setsFlag?: string; when?: string[]; unlockedBy?: string };
 export type CaseQuestion = { id: string; characterId: string; text: string; answer: string; when?: string[] };
 /** Order puzzle (rebuilt document). The answer is checked server-side; the client sends fragment ids. */
 export type FragmentPuzzle = { id: string; type: 'order'; prompt: string; fragments: Array<{ id: string; text: string }>; answerOrder: string[]; plaintext: string; purpose?: string };
 /** Substitution cipher. The answer is checked server-side; the client sends decoded text. */
 export type CipherPuzzle = { type: 'substitution'; title: string; prompt: string; table: Record<string, string>; ciphertext: string; plaintext: string; wordSeparator?: string; answerRule?: string; purpose?: string; requiresEvidence?: string };
+/** An interactive puzzle inside a case. Server-authoritative: the client sends an arrangement, the server checks it
+ *  and, when it is right, records the puzzle as solved and puts `finding` (an evidence card with `unlockedBy` = this id) in the notebook.
+ *  The finding is made only of facts already in the case's evidence. */
+export type CasePuzzle = {
+  id: string; kind: 'timeline'; title: string; prompt: string; requiresEvidence: string[]; hints: string[];
+  events: Array<{ id: string; text: string }>; order: string[]; success: string; finding: string;
+};
 export type CampaignChoice = { id: string; prompt: string; options: Array<{ label: string; setsFlag: string }> };
 export type CampaignMeta = { arc: string; requires: string[]; sets: string[]; choice?: CampaignChoice };
 /** A conceptual reminder pointing at earlier Book pages. Never evidence, never part of the solution. */
@@ -36,6 +44,7 @@ export type MysteryCase = {
   stamp?: { id: string; name: string };
   fragmentPuzzle?: FragmentPuzzle;
   cipher?: CipherPuzzle;
+  puzzles?: CasePuzzle[];
   campaign?: CampaignMeta;
   /** Design note describing how the proverb shapes the mechanics. Not shown to players as a hint. */
   mechanic?: unknown;
@@ -85,6 +94,16 @@ export function validateCase(c: MysteryCase): string[] {
   if (c.questions.length <= c.questionBudget) p.push('budget must be smaller than the question pool (meaningful choices)');
   if (c.solution.decisive.length < SCORING.minDecisiveForVerdict) p.push('too few decisive refs');
   if (c.solution.decisive.length > c.maxSupport) p.push('maxSupport smaller than decisive refs');
+
+  for (const pz of c.puzzles ?? []) {
+    const f = c.evidence.find((e) => e.id === pz.finding);
+    if (!f) p.push(`puzzle ${pz.id}: finding card missing`);
+    else if (f.unlockedBy !== pz.id) p.push(`puzzle ${pz.id}: finding card is not unlockedBy this puzzle`);
+    for (const id of pz.requiresEvidence) if (!evIds.has(id)) p.push(`puzzle ${pz.id}: requiresEvidence ${id} unknown`);
+    if (new Set(pz.events.map((e) => e.id)).size !== pz.events.length || pz.order.length !== pz.events.length || pz.order.some((id) => !pz.events.some((e) => e.id === id))) p.push(`puzzle ${pz.id}: order does not match events`);
+    if (c.solution.decisive.includes(`e:${pz.finding}`)) p.push(`puzzle ${pz.id}: the finding card must not be decisive`);
+  }
+  for (const e of c.evidence) if (e.unlockedBy && !(c.puzzles ?? []).some((pz) => pz.id === e.unlockedBy)) p.push(`evidence ${e.id}: unlockedBy unknown puzzle`);
 
   // Campaign fields.
   const optionalIds = new Set(c.evidence.filter((e) => e.optional).map((e) => `e:${e.id}`));
@@ -147,16 +166,18 @@ export function shuffled<T>(items: readonly T[], seed: number): T[] {
   return a;
 }
 
-export function toPublic(c: MysteryCase, flags: Flags = NO_FLAGS, seed?: number): PublicMystery {
+export function toPublic(c: MysteryCase, flags: Flags = NO_FLAGS, seed?: number, session?: MysterySession): PublicMystery {
+  const unlocked = (e: CaseEvidence) => !e.unlockedBy || session?.puzzles?.[e.unlockedBy] === true;
   const verdicts = seed === undefined ? c.verdicts : shuffled(c.verdicts, seed ^ 0x9e3779b9);
   const reasons = seed === undefined ? c.reasons : shuffled(c.reasons, seed ^ 0x85ebca6b);
   return {
     id: c.id, title: c.title, subtitle: c.subtitle, fiction: c.fiction, setting: c.setting, intro: c.intro,
     questionBudget: c.questionBudget, maxSupport: c.maxSupport, maxContradictions: c.maxContradictions,
     characters: c.characters,
-    evidence: activeEvidence(c, flags).map(({ id, title, kind, glance, hotspot }) => (hotspot ? { id, title, kind, glance, hotspot } : { id, title, kind, glance })),
+    evidence: activeEvidence(c, flags).filter(unlocked).map(({ id, title, kind, glance, hotspot }) => (hotspot ? { id, title, kind, glance, hotspot } : { id, title, kind, glance })),
     questions: activeQuestions(c, flags).map(({ id, characterId, text }) => ({ id, characterId, text })),
     verdicts, reasons,
+    ...(c.puzzles?.length ? { puzzles: c.puzzles.map((pz) => ({ id: pz.id, kind: pz.kind, title: pz.title, prompt: pz.prompt, requiresEvidence: pz.requiresEvidence, finding: pz.finding, hints: pz.hints, events: timelinePublic({ id: pz.id, purpose: '', hints: pz.hints, events: pz.events, order: pz.order }, `${c.id}|${pz.id}`).events })) } : {}),
   };
 }
 
@@ -192,7 +213,9 @@ export function inspect(c: MysteryCase, s: MysterySession, evidenceId: string, f
   if (s.done) return { ok: false, message: 'the verdict is already delivered' };
   const ref = `e:${evidenceId}`;
   const entry = entryFor(c, ref);
-  if (!entry || !active(c.evidence.find((e) => e.id === evidenceId)?.when, flags)) return { ok: false, message: 'unknown evidence' };
+  const item = c.evidence.find((e) => e.id === evidenceId);
+  if (!entry || !active(item?.when, flags)) return { ok: false, message: 'unknown evidence' };
+  if (item?.unlockedBy && s.puzzles?.[item.unlockedBy] !== true) return { ok: false, message: 'unknown evidence' };
   const existing = s.notebook.find((n) => n.ref === ref);
   if (existing) return { ok: true, session: s, entry: existing };
   return { ok: true, session: { ...s, inspected: [...s.inspected, evidenceId], notebook: [...s.notebook, entry] }, entry };
@@ -227,6 +250,26 @@ export function solveCipher(c: MysteryCase, s: MysterySession, text: string): Pu
   const norm = (t: string) => t.trim().replace(/\s+/g, ' ').toUpperCase();
   if (norm(text) !== norm(cp.plaintext)) return { ok: false, message: 'that is not what the signs say' };
   return { ok: true, session: markSolved(s, id), reveal: cp.plaintext };
+}
+
+export type PuzzleSolve = { ok: true; session: MysterySession; solved: boolean; message: string; entry?: NotebookEntry; card?: { id: string; title: string; kind: string; glance: string } } | { ok: false; message: string };
+/** Check an arrangement for a case puzzle. A wrong answer changes nothing and costs nothing. */
+export function solvePuzzle(c: MysteryCase, s: MysterySession, puzzleId: string, answer: unknown): PuzzleSolve {
+  const pz = c.puzzles?.find((x) => x.id === puzzleId);
+  if (!pz) return { ok: false, message: 'this case has no such puzzle' };
+  if (s.done) return { ok: false, message: 'the verdict is already delivered' };
+  const card = c.evidence.find((e) => e.id === pz.finding);
+  if (!card) return { ok: false, message: 'puzzle misconfigured' };
+  const pub = { id: card.id, title: card.title, kind: card.kind, glance: card.glance };
+  const have = s.notebook.find((n) => n.ref === `e:${card.id}`);
+  if (solved(s, pz.id)) return { ok: true, session: s, solved: true, message: pz.success, ...(have ? { entry: have } : {}), card: pub };
+  const missing = pz.requiresEvidence.filter((id) => !s.inspected.includes(id));
+  if (missing.length) return { ok: false, message: 'Look at the related evidence first: ' + missing.map((id) => c.evidence.find((e) => e.id === id)?.title ?? id).join(', ') + '.' };
+  const r = timelineCheck({ id: pz.id, purpose: '', hints: pz.hints, events: pz.events, order: pz.order }, answer);
+  if (!r.correct) return { ok: true, session: s, solved: false, message: r.firstWrongIndex >= 0 ? 'The records do not agree with that order yet. Look again at the time each one names.' : 'Put every record in the order its own time gives.' };
+  const entry = entryFor(c, `e:${card.id}`)!;
+  const next = markSolved({ ...s, inspected: [...s.inspected, card.id], notebook: [...s.notebook, entry] }, pz.id);
+  return { ok: true, session: next, solved: true, message: pz.success, entry, card: pub };
 }
 
 export type Verdict = { ok: true; session: MysterySession; reveal: MysteryReveal } | { ok: false; message: string };

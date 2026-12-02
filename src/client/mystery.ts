@@ -4,11 +4,13 @@ import { hootImg, portraitImg, portraitsFor, propImg } from './art';
 void 0;
 import { openShareCard } from './share';
 import { openCampaign } from './campaign/campaign';
+import { mount as mountTimeline } from './puzzles/timeline';
+import './puzzles/puzzles.css';
 import { openSurvival } from './survival';
 import { openDuel } from './duel';
 import { play, setMuted, isMuted, setAmbient, ambientOn, unlock } from './audio';
 import type {
-  AskApi, HubApi, MysteryApi, MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, VerdictApi,
+  AskApi, HubApi, MysteryApi, PuzzleApi, MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, VerdictApi,
 } from '../shared/mystery-types';
 
 type H = {
@@ -39,7 +41,7 @@ async function post<T>(path: string, body: unknown): Promise<T> {
   return (await r.json()) as T;
 }
 
-export type Api = { get: string; ask: string; inspect: string; verdict: string; perk?: string | null };
+export type Api = { get: string; ask: string; inspect: string; verdict: string; perk?: string | null; puzzle?: string };
 const rankedApi = (id: string): Api => ({ get: `/api/mystery/${id}`, ask: `/api/mystery/${id}/ask`, inspect: `/api/mystery/${id}/inspect`, verdict: `/api/mystery/${id}/verdict` });
 const personalApi = (perk: string | null): Api => ({ perk, get: '/api/personal/state', ask: '/api/personal/ask', inspect: '/api/personal/inspect', verdict: '/api/personal/verdict' });
 
@@ -235,10 +237,50 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     const box = el('div');
     if (sceneMode) {
       const tg = el('button', 'link', 'Show as a list'); tg.addEventListener('click', () => { sceneMode = false; render(); });
-      box.append(tg); sceneView(box); return box;
+      box.append(tg); sceneView(box); puzzleCards(box); return box;
     }
     const back = el('button', 'link', 'Back to the room'); back.addEventListener('click', () => { sceneMode = true; render(); });
-    return listView(box, back);
+    listView(box, back); puzzleCards(box); return box;
+  }
+
+  /** Interactive puzzles for this case (server-checked). Solving one adds its finding to the notebook. */
+  function puzzleCards(box: HTMLElement): void {
+    const list = m.puzzles ?? []; if (!list.length || !api.puzzle) return;
+    const sec = el('section', 'pz-cards'); sec.append(el('h3', null, 'Work it out'));
+    list.forEach((pz) => {
+      const done = sess.puzzles?.[pz.id] === true;
+      const need = pz.requiresEvidence.filter((id) => !sess.inspected.includes(id));
+      const b = el('button', 'obj puzzle' + (done ? ' seen' : '')); b.setAttribute('aria-label', `${pz.title}. ${done ? 'Solved' : need.length ? 'Inspect more evidence first' : 'Ready'}`);
+      const art = el('span', 'obj-art'); art.textContent = done ? '\u2713' : '\u29D6'; art.setAttribute('aria-hidden', 'true');
+      const small = el('small', null, done ? 'Solved. Tap to read the finding' : need.length ? `Inspect ${need.length} more record${need.length > 1 ? 's' : ''} first` : 'Tap to begin'); b.append(art, el('strong', null, pz.title), small);
+      b.addEventListener('click', () => {
+        if (done) { const ent = sess.notebook.find((n) => n.ref === `e:${pz.finding}`); const ev = m.evidence.find((x) => x.id === pz.finding); if (ent && ev) zoom(ev.kind, ev.title, ent, ev.id); return; }
+        if (need.length) { small.textContent = `Inspect first: ${need.map((id) => m.evidence.find((x) => x.id === id)?.title ?? id).join(', ')}`; return; }
+        openPuzzle(pz);
+      });
+      sec.append(b);
+    });
+    box.append(sec);
+  }
+
+  function openPuzzle(pz: NonNullable<PublicMystery['puzzles']>[number]): void {
+    const ov = el('div', 'overlay'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', pz.title);
+    const card = el('div', 'zoom pz-modal'); card.append(el('h3', null, pz.title), el('p', 'muted', pz.prompt));
+    const host = el('div'); card.append(host);
+    const close = el('button', 'ghost', 'Close'); close.addEventListener('click', () => { ov.remove(); render(); }); card.append(close);
+    mountTimeline(host, { id: pz.id, purpose: '', hints: pz.hints, events: pz.events }, async (answer) => {
+      const r = await post<PuzzleApi>(`${api.puzzle}/${pz.id}`, { answer });
+      if (r.status !== 'ok') return { correct: false, message: r.message };
+      sess = r.session;
+      if (r.solved && r.card && !m.evidence.some((x) => x.id === r.card!.id)) m.evidence.push(r.card as PublicMystery['evidence'][number]);
+      if (r.solved) {
+        play('achievement');
+        const see = el('button', 'cta', 'See what it shows'); see.addEventListener('click', () => { ov.remove(); render(); if (r.entry && r.card) zoom(r.card.kind, r.card.title, r.entry, r.card.id); });
+        card.insertBefore(see, close);
+      }
+      return { correct: r.solved, message: r.message };
+    });
+    ov.append(card); root.append(ov);
   }
 
   function listView(box: HTMLElement, back?: HTMLElement): HTMLElement {

@@ -6,7 +6,7 @@ import { Hono } from 'hono';
 import type { Context } from 'hono';
 import { reddit, redis } from '@devvit/web/server';
 import {
-  ask, deliver, inspect, newSession, solveCipher, solveFragmentPuzzle, toPublic,
+  ask, deliver, inspect, newSession, solveCipher, solveFragmentPuzzle, solvePuzzle, toPublic,
 } from '../mystery/engine';
 import {
   CAMPAIGN, CAMPAIGN_CASES, applyChoice, campaignView, flagSet, maybeOpenPalace, masteryFor,
@@ -133,7 +133,7 @@ campaign.get('/case/:id', async (c) => {
   }
   return c.json<MysteryApi>({
     status: 'ok',
-    mystery: toPublic(mc, flagSet(p), hash32(`campaign|${mc.id}`)),
+    mystery: toPublic(mc, flagSet(p), hash32(`campaign|${mc.id}`), session),
     session,
     ...(reveal ? { reveal } : {}),
   });
@@ -248,6 +248,19 @@ campaign.post('/case/:id/puzzle/cipher', async (c) => {
   if (!r.ok) return c.json({ status: 'error', message: r.message }, 400);
   await redis.set(kSess(id, g.u), JSON.stringify(r.session));
   return c.json({ status: 'ok', session: r.session, reveal: r.reveal });
+});
+
+campaign.post('/case/:id/puzzle/:pid', async (c) => {
+  const id = c.req.param('id') ?? '';
+  const pid = c.req.param('pid') ?? '';
+  const g = await guard(id, true);
+  if ('error' in g) return c.json({ status: 'error', message: g.error }, g.code);
+  const body = await c.req.json<{ answer?: unknown }>().catch(() => ({} as { answer?: unknown }));
+  const s = await loadSession(id, g.u, g.mc);
+  const r = solvePuzzle(g.mc, s, pid, body.answer);
+  if (!r.ok) return c.json({ status: 'error', message: r.message }, 400);
+  if (r.session !== s) await redis.set(kSess(id, g.u), JSON.stringify(r.session));
+  return c.json({ status: 'ok', solved: r.solved, message: r.message, session: r.session, ...(r.entry ? { entry: r.entry } : {}), ...(r.card ? { card: r.card } : {}) });
 });
 
 campaign.post('/choice', async (c) => {

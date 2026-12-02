@@ -84,6 +84,14 @@
    "hotspot": "large red-lidded jar"
   },
   {
+   "id": "timeline",
+   "title": "The harbor timeline",
+   "kind": "document",
+   "glance": "The weigh-house slip, gate log, toll pass and release order, in order of their own times.",
+   "detail": "In order of the clock: the sacks are weighed on the evening of the eleventh; the Heron is logged away at the second bell after midnight on the twelfth; she passes the outer chain at the third bell; and only at noon on the twelfth is the release order dated and stamped. The barge had cleared the chain before the paper that released her was dated.",
+   "unlockedBy": "harbor-timeline"
+  },
+  {
    "id": "seal2",
    "title": "A pricked star",
    "kind": "mark",
@@ -220,6 +228,10 @@
      [
       "q:pryce-order",
       "e:gatelog"
+     ],
+     [
+      "q:pryce-order",
+      "e:timeline"
      ]
     ]
    },
@@ -277,5 +289,50 @@
   "kind": "wait-and-compare",
   "effect": "The case rewards waiting for the records to line up: the order, the tide and the gate log each hold a fixed hour, and the answer appears when they are set in order. A hurried accusation of the bargewoman is refuted by her toll pass.",
   "engine": "TODAY (timeline on the deduction desk as pinned cards)"
- }
+ },
+ "puzzles": [
+  {
+   "id": "harbor-timeline",
+   "kind": "timeline",
+   "title": "Put the harbor records in order",
+   "prompt": "Four harbor records each name a time. Arrange them from earliest to latest, then see what the clock says about the release order.",
+   "requiresEvidence": [
+    "weighslip",
+    "gatelog",
+    "pass",
+    "order"
+   ],
+   "hints": [
+    "Read the time each record names, not the order they lie on the desk.",
+    "The weigh-house slip is the evening of the eleventh. The rest fall on the twelfth: the bells after midnight come before noon.",
+    "Two records name a bell after midnight. The gate log names the second bell and the toll pass the third."
+   ],
+   "events": [
+    {
+     "id": "t-weigh",
+     "text": "Weigh-house slip: forty sacks weighed out on the evening of the eleventh, witness line signed 'E. Pryce, clerk'."
+    },
+    {
+     "id": "t-gate",
+     "text": "Gate log: 'Heron away on the night tide, forty sacks, on a clerk's word', second bell after midnight on the twelfth."
+    },
+    {
+     "id": "t-pass",
+     "text": "Toll pass: stamped at the outer chain, outbound, third bell after midnight on the twelfth."
+    },
+    {
+     "id": "t-order",
+     "text": "Release order: dated the twelfth 'at noon', stamped with the Courthouse seal, signed E. Pryce."
+    }
+   ],
+   "order": [
+    "t-weigh",
+    "t-gate",
+    "t-pass",
+    "t-order"
+   ],
+   "success": "The records now read in order of the clock. Look at where the release order falls.",
+   "finding": "timeline"
+  }
+ ]
 }
