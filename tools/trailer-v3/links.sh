@@ -1,0 +1,1 @@
+LINKS=("=Board" "@700" "=Links" "@600" '$0:Are your stall weights' '$1:The stall weights' "=Connect" "@600" '$0:Have you bought any lead' '$1:The founder' "=Connect" "@600" '$2:Are your stall weights' '$3:The stall weights' "=Mark clash" "@600" '$2:Have you bought any lead' '$3:The founder' "=Mark clash" "@700")
