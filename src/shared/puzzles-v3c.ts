@@ -53,23 +53,24 @@ const bad = (message: string, detail?: unknown): V3cResult => ({ correct: false,
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
 
 /** Pure. Malformed input never throws; it returns { correct: false }. The full solution is never returned: a wrong answer names only the kind of mistake. */
-export function check(key: unknown, answer: unknown): V3cResult {
+export function check(key: unknown, answer: unknown, visible?: ReadonlySet<string>): V3cResult {
   if (!isKey(key)) return bad('Unknown puzzle.');
   const s = SPEC;
   if (!s) return bad('Puzzle not available.');
   const a = answer as Partial<BoardAnswer> | null;
   if (!a || !isObj(a) || !isObj(a.pin)) return bad('Pin records to the four questions, then lay the board.');
   const strandById = new Map(s.strands.map((x) => [x.id, x]));
-  const cardById = new Map(s.cards.map((c) => [c.id, c]));
+  const shown = visible ? s.cards.filter((c) => visible.has(c.id)) : s.cards;
+  const cardById = new Map(shown.map((c) => [c.id, c]));
   const entries = Object.entries(a.pin);
-  if (entries.length > s.cards.length) return bad('Pin records to the four questions, then lay the board.');
+  if (entries.length > shown.length) return bad('Pin records to the four questions, then lay the board.');
   for (const [cid, sid] of entries) {
     if (!cardById.has(cid) || typeof sid !== 'string' || !strandById.has(sid)) return bad('Pin records to the four questions, then lay the board.');
   }
   const honest = entries.filter(([cid]) => cardById.get(cid)!.strand === 'none');
   const misplaced = entries.filter(([cid, sid]) => cardById.get(cid)!.strand !== 'none' && cardById.get(cid)!.strand !== sid);
   const pinned = new Set(entries.map(([cid]) => cid));
-  const missing = s.cards.filter((c) => c.strand !== 'none' && !pinned.has(c.id));
+  const missing = shown.filter((c) => c.strand !== 'none' && !pinned.has(c.id));
   const detail = { honest: honest.length, misplaced: misplaced.length, missing: missing.length };
   if (!honest.length && !misplaced.length && !missing.length) {
     return { correct: true, message: 'The board holds. The season reads as one plan.', detail: s.finding.detail };

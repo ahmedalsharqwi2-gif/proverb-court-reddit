@@ -126,7 +126,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   function nav(): HTMLElement {
     const n = el('nav', 'mys-nav'); n.setAttribute('aria-label', 'Investigation sections');
     const tabs: Array<['people' | 'evidence' | 'notebook' | 'board', string, string]> = [['people', 'People', 'scroll'], ['evidence', 'Evidence', 'search'], ['notebook', `Notebook ${sess.notebook.length}`, 'books']];
-    if (api.board) tabs.push(['board', 'Board', 'search']);
+    if (api.board) tabs.push(['board', 'Board', 'puzzle']);
     tabs.forEach(([k, label, ic]) => {
       const b = el('button', tab === k ? 'on' : ''); b.innerHTML = `${ico(ic, 20)}<span>${label}</span>`; b.setAttribute('aria-pressed', String(tab === k));
       b.addEventListener('click', async () => {

@@ -14,8 +14,11 @@ function specFor(kind: string, session?: MysterySession): unknown {
       statements: (sp.statements as Array<{ id: string }>).filter((x) => session?.notebook.some((n) => n.ref === `q:${x.id}`)),
     };
   }
+  if (sp && kind === 'board' && Array.isArray(sp.cards)) return { ...sp, cards: (sp.cards as Array<{ id: string; caseId: string }>).filter((c) => boardSeen(c, session)) };
   return sp;
 }
+/** A finale board record is shown only once the player has inspected the evidence it comes from. */
+const boardSeen = (c: { id: string; caseId: string }, s?: MysterySession): boolean => !!s && (s.seen?.includes(`${c.caseId}:${c.id}`) === true || s.inspected.includes(c.id));
 import type {
   MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, VerdictRequest,
 } from '../../shared/mystery-types';
@@ -293,7 +296,8 @@ export function solvePuzzle(c: MysteryCase, s: MysterySession, puzzleId: string,
       const ch = (answer as { challenges?: Array<{ evidence?: string }> } | null)?.challenges;
       if (Array.isArray(ch) && ch.some((x) => typeof x?.evidence !== 'string' || !s.inspected.includes(x.evidence))) return { ok: false, message: 'You can only lay down evidence you have inspected.' };
     }
-    const v = v3Check(pz.kind, answer);
+    const boardCards = pz.kind === 'board' ? (v3Public('board') as { cards: Array<{ id: string; caseId: string }> }).cards : null;
+    const v = v3Check(pz.kind, answer, boardCards ? new Set(boardCards.filter((x) => boardSeen(x, s)).map((x) => x.id)) : undefined);
     if (!v.correct) return { ok: true, session: s, solved: false, message: v.message ?? '', ...(v.detail !== undefined ? { detail: v.detail } : {}) };
     det = v.detail;
   } else {

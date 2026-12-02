@@ -39,6 +39,8 @@ export type MysterySession = {
   puzzles?: Record<string, boolean>;
   /** Server-owned hint counter for the deduction board (each hint after the first costs points). */
   hintsUsed?: number;
+  /** Evidence the player inspected in other campaign cases, as 'caseId:evidenceId'. Set by the route; gates the finale board. */
+  seen?: string[];
 };
 
 export type ScoreBreakdown = {

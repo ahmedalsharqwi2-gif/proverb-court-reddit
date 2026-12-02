@@ -17,6 +17,7 @@ import { bookViewFor } from '../mystery/book';
 import { FINALE_CASE_ID, evaluateHootAchievements } from '../mystery/hoot/achievements';
 import { loadHootState, saveHootState } from '../mystery/hoot/store';
 import { setHootAvailability } from './hoot';
+import { publicSpec as boardPublic } from '../mystery/puzzles-v3/index';
 import { emptyBoard, validateBoard } from '../../shared/deduction';
 import { boardHint, effectiveTier, hintDecision } from '../../shared/deduction-scoring';
 import { hash32 } from '../../shared/world';
@@ -49,8 +50,22 @@ const saveProgress = (u: string, p: CampaignProgress) => redis.set(kProg(u), JSO
 
 async function loadSession(id: string, u: string, mc: (typeof CAMPAIGN_CASES)[string]): Promise<MysterySession> {
   const raw = await redis.get(kSess(id, u));
-  if (raw) { try { return JSON.parse(raw) as MysterySession; } catch { /* fall through */ } }
-  return newSession(mc);
+  let s: MysterySession | null = null;
+  if (raw) { try { s = JSON.parse(raw) as MysterySession; } catch { s = null; } }
+  s ??= newSession(mc);
+  // The finale board only shows records from evidence the player inspected in the earlier cases.
+  const bp = boardPublic('board') as { cards?: Array<{ caseId: string }> } | null;
+  if (bp?.cards && bp.cards.some((c) => c.caseId === mc.id)) {
+    const others = [...new Set(bp.cards.map((c) => c.caseId))].filter((cid) => cid !== mc.id);
+    const seen: string[] = [];
+    for (const cid of others) {
+      const r = await redis.get(kSess(cid, u));
+      if (!r) continue;
+      try { for (const e of (JSON.parse(r) as MysterySession).inspected ?? []) seen.push(`${cid}:${e}`); } catch { /* skip */ }
+    }
+    s = { ...s, seen };
+  }
+  return s;
 }
 
 /** Gate re-evaluation is cheap and idempotent; run it on read so older saved progress converges. */

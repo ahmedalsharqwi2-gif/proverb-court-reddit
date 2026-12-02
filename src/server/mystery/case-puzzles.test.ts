@@ -84,3 +84,15 @@ test('puzzle content is withheld until its evidence is inspected, then shows onl
   const r1 = (toPublic(c4, undefined, 1, inspectAll(c4, ['register', 'keyslate', 'boards', 'lock'])).puzzles![0]!.spec as { records: unknown[] }).records.length;
   assert.ok(r1 > r0 && r1 === 6);
 });
+
+test('finale board only lists records from evidence the player inspected', () => {
+  const c8 = CAMPAIGN_CASES['mystery-s1-08']!;
+  const req = c8.puzzles![0]!.requiresEvidence;
+  const cards = (s: MysterySession) => (toPublic(c8, undefined, 1, s).puzzles![0]!.spec as { cards: Array<{ id: string }> } | null)?.cards.map((x) => x.id) ?? [];
+  assert.equal(cards(newSession(c8)).length, 0, 'locked until the evidence is inspected');
+  const own = inspectAll(c8, req);
+  assert.deepEqual(cards(own).sort(), c8.puzzles![0]!.requiresEvidence.filter((id) => ['pledge', 'debtnote', 'marrbook', 'wages', 'punch'].includes(id)).sort());
+  const more = cards({ ...own, seen: ['mystery-122:weights', 'mystery-s1-02:order', 'mystery-s1-04:nope'] });
+  assert.ok(more.includes('weights') && more.includes('order') && !more.includes('nope'));
+  assert.ok(more.length < 19);
+});

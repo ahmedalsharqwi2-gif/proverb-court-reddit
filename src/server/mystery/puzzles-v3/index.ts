@@ -26,9 +26,9 @@ export function publicSpec(kind: string): unknown {
   return k ? publicA(k) : null;
 }
 /** Pure check. `detail` is passed through to the client (tilt, replies...). */
-export function check(kind: string, answer: unknown): { correct: boolean; message?: string; detail?: unknown } {
+export function check(kind: string, answer: unknown, visible?: ReadonlySet<string>): { correct: boolean; message?: string; detail?: unknown } {
   if (isB(kind)) return checkB(kind, answer);
-  if (isC(kind)) return checkC(kind, answer);
+  if (isC(kind)) return checkC(kind, answer, visible);
   const k = keysA[kind];
   return k ? checkA(k, answer) : { correct: false, message: 'Unknown puzzle.' };
 }
