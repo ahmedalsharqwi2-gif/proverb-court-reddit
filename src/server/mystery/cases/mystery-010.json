@@ -9,72 +9,222 @@
   "maxSupport": 3,
   "maxContradictions": 2,
   "characters": [
-    { "id": "randa", "name": "Sitt Randa", "role": "The jar's owner", "blurb": "Her oil jar broke at the well shelf. Demands the potter pay triple for oil, jar and insult." },
-    { "id": "ghalab", "name": "Ghalab", "role": "The potter's boy", "blurb": "Was playing marbles by the well when the jar broke. The whole lane points at him." },
-    { "id": "karima", "name": "Karima", "role": "The egg seller", "blurb": "Her stall is the loudest voice in the lane. Told everyone what she says she witnessed." },
-    { "id": "shaaban", "name": "Shaaban", "role": "The well keeper", "blurb": "Independent witness. Minds the windlass and the water, and was at the well when it happened." }
+    {
+      "id": "randa",
+      "name": "Sitt Randa",
+      "role": "The jar's owner",
+      "blurb": "Her oil jar broke at the well shelf. Demands the potter pay triple for oil, jar and insult."
+    },
+    {
+      "id": "ghalab",
+      "name": "Ghalab",
+      "role": "The potter's boy",
+      "blurb": "Was playing marbles by the well when the jar broke. The whole lane points at him."
+    },
+    {
+      "id": "karima",
+      "name": "Karima",
+      "role": "The egg seller",
+      "blurb": "Her stall is the loudest voice in the lane. Told everyone what she says she witnessed."
+    },
+    {
+      "id": "shaaban",
+      "name": "Shaaban",
+      "role": "The well keeper",
+      "blurb": "Independent witness. Minds the windlass and the water, and was at the well when it happened."
+    }
   ],
   "evidence": [
-    { "id": "rope", "title": "The windlass rope", "kind": "object", "glance": "The well rope, shortened by a hand's breadth.",
-      "detail": "The rope's end is frayed through: old fibers, parted strand by strand under load. It snapped; it was not cut." },
-    { "id": "bucket", "title": "The well bucket", "kind": "object", "glance": "The bucket, drawn up with the shortened rope.",
-      "detail": "A fresh dent on its shoulder and oil on its iron rim: it struck the jar shelf on its way down." },
-    { "id": "jar", "title": "The jar's base ring", "kind": "object", "glance": "Shards by the well shelf, oil still dark on the stones.",
-      "detail": "The jar's base ring sits unbroken on the shelf, exactly where the jar stood. A pushed jar falls and breaks at the base; this jar was struck from above and burst where it stood." },
-    { "id": "marbles", "title": "The marbles", "kind": "object", "glance": "Clay marbles in a chalk circle by the well edge.",
-      "detail": "A game half-finished, the circle chalked on the far side of the well mouth, backs to the jar shelf. The players faced away from the jar when it burst." },
-    { "id": "stool", "title": "The egg seller's line of sight", "kind": "scene", "glance": "The egg stall, across the lane from the well.",
-      "detail": "From her stool, the granary wall hides the well shelf entirely. She can see the well mouth and the marbles circle; she cannot see the shelf where the jar stood." },
-    { "id": "chit", "title": "The compensation chit", "kind": "letter", "glance": "The owner's written demand to the potter.",
-      "detail": "Triple value: for the oil, the jar, and the insult, written the same evening while the lane was still talking." }
+    {
+      "id": "rope",
+      "title": "The windlass rope",
+      "kind": "object",
+      "glance": "The well rope, shortened by a hand's breadth.",
+      "detail": "The rope's end is frayed through: old fibers, parted strand by strand under load. It snapped; it was not cut."
+    },
+    {
+      "id": "bucket",
+      "title": "The well bucket",
+      "kind": "object",
+      "glance": "The bucket, drawn up with the shortened rope.",
+      "detail": "A fresh dent on its shoulder and oil on its iron rim: it struck the jar shelf on its way down."
+    },
+    {
+      "id": "jar",
+      "title": "The jar's base ring",
+      "kind": "object",
+      "glance": "Shards by the well shelf, oil still dark on the stones.",
+      "detail": "The jar's base ring sits unbroken on the shelf, exactly where the jar stood. A pushed jar falls and breaks at the base; this jar was struck from above and burst where it stood."
+    },
+    {
+      "id": "marbles",
+      "title": "The marbles",
+      "kind": "object",
+      "glance": "Clay marbles in a chalk circle by the well edge.",
+      "detail": "A game half-finished, the circle chalked on the far side of the well mouth, backs to the jar shelf. The players faced away from the jar when it burst."
+    },
+    {
+      "id": "stool",
+      "title": "The egg seller's line of sight",
+      "kind": "scene",
+      "glance": "The egg stall, across the lane from the well.",
+      "detail": "From her stool, the granary wall hides the well shelf entirely. She can see the well mouth and the marbles circle; she cannot see the shelf where the jar stood."
+    },
+    {
+      "id": "chit",
+      "title": "The compensation chit",
+      "kind": "letter",
+      "glance": "The owner's written demand to the potter.",
+      "detail": "Triple value: for the oil, the jar, and the insult, written the same evening while the lane was still talking."
+    }
   ],
   "questions": [
-    { "id": "randa-account", "characterId": "randa", "text": "Tell the court what happened to your jar.",
-      "answer": "I set my oil on the well shelf and went to fold my awning. I heard the burst, and the lane told me the rest: the potter's boy, playing where he should not play." },
-    { "id": "randa-triple", "characterId": "randa", "text": "Why do you demand triple?",
-      "answer": "Oil, jar, and insult, judge. A boy who breaks and a master who denies: the insult is the largest of the three." },
-    { "id": "randa-rope", "characterId": "randa", "text": "When did you last look at the well rope?",
-      "answer": "The rope is the keeper's affair, judge. I draw my water and mind my oil." },
-    { "id": "ghalab-game", "characterId": "ghalab", "text": "Where were you when the jar broke?",
-      "answer": "At the marbles circle, judge, on my knees, my back to the shelf. The burst made us all jump. Then the lane was shouting my name before I stood up." },
-    { "id": "ghalab-jar", "characterId": "ghalab", "text": "Did you touch the jar, or go near the shelf?",
-      "answer": "Never, judge. The shelf is on the men's side of the well mouth; our circle is chalked on the far side. Ask the circle; it is still there." },
-    { "id": "ghalab-master", "characterId": "ghalab", "text": "What did your master say?",
-      "answer": "To hold my tongue and let the court work. He said clay breaks and clay is replaced, but a boy's name is not clay." },
-    { "id": "karima-saw", "characterId": "karima", "text": "What did you witness yourself?",
-      "answer": "I saw the boy at the well with my own eyes, judge, and the jar bursting not a breath later. Then I heard the whole story from those who stood closer." },
-    { "id": "karima-heard", "characterId": "karima", "text": "Who told you the boy broke it?",
-      "answer": "The water seller heard it from the butcher, who had it from the drover, who was told by someone at the well mouth. The whole lane had it by the second hour." },
-    { "id": "karima-stool", "characterId": "karima", "text": "Can you see the jar shelf from your stool?",
-      "answer": "The well is my view, judge; eggs face water. The shelf... the granary wall stands a little in the way, I grant." },
-    { "id": "shaaban-eyes", "characterId": "shaaban", "text": "You were at the well. What did you see?",
-      "answer": "I was at the windlass, judge. The rope parted strand by strand, as old ropes do, and the full bucket fell and struck the jar shelf. The boys were at their circle with their backs turned. I am the only pair of eyes that was on the shelf, and I tell it once." },
-    { "id": "shaaban-rope", "characterId": "shaaban", "text": "How old is that rope?",
-      "answer": "Three summers, judge. I asked the lane for rope money at the last feast and was answered with laughter. The fray is written on the end of it." },
-    { "id": "shaaban-lane", "characterId": "shaaban", "text": "Why did you not speak before the court called?",
-      "answer": "The lane was enjoying its story, judge. A keeper who interrupts a good story drinks alone. But under oath I keep a straighter bucket." }
+    {
+      "id": "randa-account",
+      "characterId": "randa",
+      "text": "Tell the court what happened to your jar.",
+      "answer": "I set my oil on the well shelf and went to fold my awning. I heard the burst, and the lane told me the rest: the potter's boy, playing where he should not play."
+    },
+    {
+      "id": "randa-triple",
+      "characterId": "randa",
+      "text": "Why do you demand triple?",
+      "answer": "Oil, jar, and insult, judge. A boy who breaks and a master who denies: the insult is the largest of the three."
+    },
+    {
+      "id": "randa-rope",
+      "characterId": "randa",
+      "text": "When did you last look at the well rope?",
+      "answer": "The rope is the keeper's affair, judge. I draw my water and mind my oil."
+    },
+    {
+      "id": "ghalab-game",
+      "characterId": "ghalab",
+      "text": "Where were you when the jar broke?",
+      "answer": "At the marbles circle, judge, on my knees, my back to the shelf. The burst made us all jump. Then the lane was shouting my name before I stood up."
+    },
+    {
+      "id": "ghalab-jar",
+      "characterId": "ghalab",
+      "text": "Did you touch the jar, or go near the shelf?",
+      "answer": "Never, judge. The shelf is on the men's side of the well mouth; our circle is chalked on the far side. Ask the circle; it is still there."
+    },
+    {
+      "id": "ghalab-master",
+      "characterId": "ghalab",
+      "text": "What did your master say?",
+      "answer": "To hold my tongue and let the court work. He said clay breaks and clay is replaced, but a boy's name is not clay."
+    },
+    {
+      "id": "karima-saw",
+      "characterId": "karima",
+      "text": "What did you witness yourself?",
+      "answer": "I saw the boy at the well with my own eyes, judge, and the jar bursting not a breath later. Then I heard the whole story from those who stood closer."
+    },
+    {
+      "id": "karima-heard",
+      "characterId": "karima",
+      "text": "Who told you the boy broke it?",
+      "answer": "The water seller heard it from the butcher, who had it from the drover, who was told by someone at the well mouth. The whole lane had it by the second hour."
+    },
+    {
+      "id": "karima-stool",
+      "characterId": "karima",
+      "text": "Can you see the jar shelf from your stool?",
+      "answer": "The well is my view, judge; eggs face water. The shelf... the granary wall stands a little in the way, I grant."
+    },
+    {
+      "id": "shaaban-eyes",
+      "characterId": "shaaban",
+      "text": "You were at the well. What did you see?",
+      "answer": "I was at the windlass, judge. The rope parted strand by strand, as old ropes do, and the full bucket fell and struck the jar shelf. The boys were at their circle with their backs turned. I am the only pair of eyes that was on the shelf, and I tell it once."
+    },
+    {
+      "id": "shaaban-rope",
+      "characterId": "shaaban",
+      "text": "How old is that rope?",
+      "answer": "Three summers, judge. I asked the lane for rope money at the last feast and was answered with laughter. The fray is written on the end of it."
+    },
+    {
+      "id": "shaaban-lane",
+      "characterId": "shaaban",
+      "text": "Why did you not speak before the court called?",
+      "answer": "The lane was enjoying its story, judge. A keeper who interrupts a good story drinks alone. But under oath I keep a straighter bucket."
+    }
   ],
   "verdicts": [
-    { "id": "v-accident", "text": "The well rope snapped and the falling bucket struck the jar: an accident" },
-    { "id": "v-boy", "text": "Ghalab the potter's boy broke it playing" },
-    { "id": "v-randa", "text": "Sitt Randa staged the breakage to milk the potter" },
-    { "id": "v-mule", "text": "The water seller's mule brushed the jar off the shelf" }
+    {
+      "id": "v-accident",
+      "text": "The well rope snapped and the falling bucket struck the jar: an accident"
+    },
+    {
+      "id": "v-boy",
+      "text": "Ghalab the potter's boy broke it playing"
+    },
+    {
+      "id": "v-randa",
+      "text": "Sitt Randa staged the breakage to milk the potter"
+    },
+    {
+      "id": "v-mule",
+      "text": "The water seller's mule brushed the jar off the shelf"
+    }
   ],
   "reasons": [
-    { "id": "r-rope", "text": "The rope is frayed through and parted under load, the jar was struck from above with its base ring still on the shelf, and the only eyes on the shelf watched the rope go; the loudest voice in the lane could not see the shelf at all." },
-    { "id": "r-boy", "text": "The boy was at the well and the jar broke; the whole lane heard it the same way." },
-    { "id": "r-stage", "text": "Triple value claimed the same evening smells like a staged breakage." },
-    { "id": "r-mule", "text": "A mule at a well and a jar on a shelf: livestock explains broken pottery everywhere." }
+    {
+      "id": "r-rope",
+      "text": "The rope is frayed through and parted under load, the jar was struck from above with its base ring still on the shelf, and the only eyes on the shelf watched the rope go; the loudest voice in the lane could not see the shelf at all."
+    },
+    {
+      "id": "r-boy",
+      "text": "The boy was at the well and the jar broke; the whole lane heard it the same way."
+    },
+    {
+      "id": "r-stage",
+      "text": "Triple value claimed the same evening smells like a staged breakage."
+    },
+    {
+      "id": "r-mule",
+      "text": "A mule at a well and a jar on a shelf: livestock explains broken pottery everywhere."
+    }
   ],
   "solution": {
     "verdictId": "v-accident",
     "reasonId": "r-rope",
-    "decisive": ["e:rope", "e:jar", "q:shaaban-eyes"],
+    "decisive": [
+      "e:rope",
+      "e:jar",
+      "q:shaaban-eyes"
+    ],
     "contradictions": [
-      { "id": "c-saw", "summary": "The egg seller says she saw the boy at the jar with her own eyes, but the granary wall hides the shelf from her stool, and the well keeper, the only eyes on the shelf, watched the rope part.",
-        "pairs": [["q:karima-saw", "e:stool"], ["q:karima-saw", "q:shaaban-eyes"]] },
-      { "id": "c-boy", "summary": "The lane says the boy broke the jar playing, but the rope is frayed through and snapped under load, and the jar was struck from above while its base ring stayed on the shelf.",
-        "pairs": [["q:karima-heard", "e:rope"], ["q:karima-heard", "e:jar"]] }
+      {
+        "id": "c-saw",
+        "summary": "The egg seller says she saw the boy at the jar with her own eyes, but the granary wall hides the shelf from her stool, and the well keeper, the only eyes on the shelf, watched the rope part.",
+        "pairs": [
+          [
+            "q:karima-saw",
+            "e:stool"
+          ],
+          [
+            "q:karima-saw",
+            "q:shaaban-eyes"
+          ]
+        ]
+      },
+      {
+        "id": "c-boy",
+        "summary": "The lane says the boy broke the jar playing, but the rope is frayed through and snapped under load, and the jar was struck from above while its base ring stayed on the shelf.",
+        "pairs": [
+          [
+            "q:karima-heard",
+            "e:rope"
+          ],
+          [
+            "q:karima-heard",
+            "e:jar"
+          ]
+        ]
+      }
     ],
     "truth": "The rope was three summers old and the lane had laughed at the rope money. It parted under the full bucket, the bucket struck the shelf, and the jar burst where it stood, its base ring still in place. The boys sat with their backs to it at a chalk circle that is still on the stones. The story that convicted the potter's boy traveled from mouth to mouth: butcher, drover, water seller, egg stall, and not one pair of eyes in the chain had been on the shelf. The one pair that was tells it once, and the rope confirms him.",
     "missed": {
@@ -88,12 +238,12 @@
     }
   },
   "proverb": {
-    "ar": "ليس المخبر كالمعاين",
-    "en": "Hearsay is no eyewitness.",
-    "note": "A classical Arabic saying, recorded in hadith collections and long used proverbially: second-hand report is never equal to direct sight. The lane's story traveled four mouths and grew; the keeper's single eyewitness account, backed by the frayed rope, outweighed all of it.",
+    "ar": "اللي شاف مش زي اللي سمع",
+    "en": "Whoever saw it is not like whoever heard about it.",
+    "note": "Attribution: shared tradition. A folk saying: seeing something with your own eyes is not the same as hearing about it from someone else; direct experience carries a weight no report can match. Sources: El Watan News, https://www.elwatannews.com/news/details/4140306 ; Al Rai, https://www.alraimedia.com/article/236394",
     "sources": [
-      "Dorar, hadith encyclopedia entry on the saying: https://dorar.net/h/dFwli2Nm",
-      "Mohamed Wafik, article titled with the saying: https://mohamedwafik.com/hearing-vs-seeing/"
+      "El Watan News, headline using the saying: https://www.elwatannews.com/news/details/4140306",
+      "Al Rai, opinion column quoting it as a folk proverb: https://www.alraimedia.com/article/236394"
     ]
   },
   "explanation": "The physical case is closed by two objects: a rope frayed through and parted under load, and a base ring sitting unbroken on the shelf where the jar stood, meaning a strike from above, not a push. The human case is closed by geometry: the egg stall cannot see the shelf, so the loudest account was hearsay wearing an eyewitness's clothes. The keeper at the windlass is the only eyewitness, and the rope, the bucket and the shards all agree with him."
