@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V3 puzzle case 8: mock demo</title>
+<link rel="stylesheet" href="../src/client/puzzles/puzzles.css">
+<link rel="stylesheet" href="../src/client/puzzles/puzzles-v3c.css">
+<style>
+  body { margin: 0; background: #3d0f24; font-family: "Trebuchet MS", system-ui, sans-serif; }
+  main { max-width: 560px; margin: 0 auto; padding: 12px 14px 40px; }
+  h1 { font-family: Georgia, serif; color: #fff3d6; font-size: 1.4rem; margin: 8px 0 2px; }
+  .demo-note { color: #f3d9ae; font-size: 1rem; margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Puzzle 8: The reconstruction board</h1>
+  <p class="demo-note">Mock demo: real checker, real key file, no server. Run <code>node tools/puzzle-demo-v3c-build.mjs</code> first. Use ?auto=wrong or ?auto=solved to script a run.</p>
+  <div id="root"></div>
+</main>
+<script type="module">
+  import { specs } from './puzzle-demo-v3c-dist/specs.js';
+  import { setSpecs, publicSpec, check } from './puzzle-demo-v3c-dist/puzzles-v3c.js';
+  import { mount } from './puzzle-demo-v3c-dist/board.js';
+  setSpecs(specs);
+  const root = document.getElementById('root');
+  mount(root, publicSpec('board'), async (a) => { console.log('board', JSON.stringify(a)); return check('board', a); });
+  const q = new URLSearchParams(location.search);
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const click = async (el) => { el.click(); await sleep(120); };
+  const pinCard = async (cid, sid) => {
+    await click(root.querySelector(`[data-card="${cid}"]`));
+    await click([...root.querySelectorAll('.pz-drop')].find((b) => b.getAttribute('aria-label').includes(sid)));
+  };
+  const labels = { why: 'Why it was done', who: 'Who took part', how: 'How it was done', planned: 'What was planned' };
+  if (q.get('auto') === 'select') {
+    await click(root.querySelector('[data-card="debtnote"]'));
+  }
+  if (q.get('auto') === 'wrong') {
+    await pinCard('debtnote', labels.how);        // misplaced: a why record under how
+    await pinCard('roster', labels.who);          // an honest record pinned
+    await pinCard('weights', labels.how);
+    await click([...root.querySelectorAll('button')].find((b) => b.textContent === 'Lay the board'));
+  }
+  if (q.get('auto') === 'solved') {
+    for (const c of specs.board.cards) if (c.strand !== 'none') await pinCard(c.id, labels[c.strand]);
+    await click([...root.querySelectorAll('button')].find((b) => b.textContent === 'Lay the board'));
+  }
+</script>
+</body>
+</html>

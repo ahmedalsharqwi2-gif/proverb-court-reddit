@@ -1,0 +1,33 @@
+/* V3 puzzle case 8: the reconstruction board. Builds on puzzles.css (pz- classes). Tap-first, 44px+ targets, 360px safe. */
+.pz-v3c { max-width: 100%; }
+.pz-v3c .pz-btn { min-height: 48px; }
+
+.pz-reader { margin: 10px 0; padding: 10px 12px; background: #f6e3b4; border-left: 4px solid #c9a24a; border-radius: 6px; }
+.pz-reader-title { margin: 0 0 4px; font: 700 1rem Georgia, serif; color: #2b1a10; }
+.pz-reader-body { margin: 0; font-size: .95rem; color: #2b1a10; overflow-wrap: anywhere; }
+
+.pz-table { display: grid; gap: 10px; }
+.pz-case { padding: 8px; background: rgba(246, 227, 180, .35); border-radius: 8px; }
+.pz-case-title { margin: 0 0 6px; font: 700 .95rem Georgia, serif; color: #7a1f45; }
+.pz-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.pz-chip { min-height: 44px; padding: 6px 10px; text-align: left; font-size: .95rem; }
+.pz-chip.pz-sel { background: #7a1f45; color: #fff3d6; box-shadow: 0 0 0 3px #c9a24a; }
+.pz-chip.pz-pinned { border-style: solid; }
+
+.pz-strands { display: grid; gap: 12px; margin-top: 4px; }
+.pz-strand { padding: 10px; border: 2px dashed #c9a24a; border-radius: 10px; background: rgba(255, 250, 240, .5); }
+.pz-strand-prompt { margin: 0 0 8px; font-size: .9rem; color: #5a4430; }
+.pz-pins { display: flex; flex-wrap: wrap; gap: 6px; min-height: 8px; margin-bottom: 8px; }
+.pz-pins:empty { margin-bottom: 0; }
+.pz-drop { width: 100%; }
+.pz-v3c .pz-status { white-space: normal; overflow-wrap: anywhere; }
+.pz-detail { display: block; margin-top: 6px; font-weight: 400; color: #2b1a10; }
+.pz-solved .pz-strand { border-style: solid; border-color: #4a7a3a; }
+
+@media (max-width: 400px) {
+  .pz-v3c { padding: 12px; }
+  .pz-chip { font-size: .9rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pz-v3c *, .pz-v3c *::before, .pz-v3c *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
