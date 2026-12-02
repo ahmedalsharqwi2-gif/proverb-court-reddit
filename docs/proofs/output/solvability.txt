@@ -1,8 +1,8 @@
 $ node --import ./tools/register.mjs --experimental-strip-types --no-warnings tools/verify/solvability.ts
-SOLVABILITY  cases=113 (registry + campaign/ cases found)
+SOLVABILITY  cases=119 (registry + campaign/ cases found)
 FAILURES (0):
-validateCase clean:        113/113
-decisive path >= 85:      113/113  (min 100, avg 100.0)
-no-evidence guess low:     113/113
-wrong verdict scores less: 113/113
+validateCase clean:        119/119
+decisive path >= 85:      119/119  (min 100, avg 100.0)
+no-evidence guess low:     119/119
+wrong verdict scores less: 119/119
 [exit code: 0]

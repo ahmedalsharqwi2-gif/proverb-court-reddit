@@ -1,0 +1,25 @@
+$ node --import ./tools/register.mjs --experimental-strip-types --no-warnings tools/verify/hoot-consistency.ts src/server/mystery/hoot/content.json
+mentor-language lines (allowed only unnamed): mystery-s1-03/intro, mystery-117/outro, mystery-s1-07/outro
+case files that mention Hoot: none
+case order used: 1=mystery-122 2=mystery-s1-02 3=mystery-s1-03 4=mystery-s1-04 5=mystery-s1-05 6=mystery-117 7=mystery-s1-07 8=mystery-s1-08
+confession names Thorne first at beat 3
+distinct ignored signs stated in beats 4-5: 3 did not ask why; punch; clerks
+E1-E4 epilogue text per hoot_path: provided as 3 epilogues in the choice options; applied to all four endings (4 x 3 = 12 combinations) by one string each
+seals in order[]: seal_1,seal_2,seal_3,seal_4,seal_5,seal_6,seal_7,seal_8 (seal_8 comes from case 8: check below)
+Italian record: proverb-105: Between saying and doing lies the sea. | proverb-s1-02: Time is a gentleman.
+implemented? hoot_path: shared/hoot-types.ts, client/campaign/campaign.ts, client/hoot/confession.ts, client/hoot/ending.ts, server/routes/campaign.ts, server/routes/hoot.ts, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
+implemented? hoot_stay: shared/hoot-types.ts, client/hoot/confession.ts, client/hoot/model.ts, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
+implemented? hoot_time: shared/hoot-types.ts, client/hoot/confession.ts, client/hoot/model.ts, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
+implemented? hoot_part: shared/hoot-types.ts, client/hoot/confession.ts, client/hoot/hoot.css, client/hoot/model.ts, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/content.json
+implemented? seal_8: client/hoot/ending.ts, server/mystery/campaign.ts, server/routes/campaign.ts, server/mystery/campaign/campaign.json, server/mystery/campaign/mystery-s1-08.json, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
+implemented? plain-words: server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
+implemented? The Unwritten Page: client/hoot/achievements.css, client/hoot/ending.ts, client/hoot/model.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
+HOOT ARC CONSISTENCY  (src/server/mystery/hoot/content.json)  checks=240
+FAILURES (0):
+NEEDS HUMAN READ (5):
+  note achievement "The Pupil's Name" name uses mentor language: must stay hidden until unlocked (secret)
+  note s1-04 outro: Hoot calls the E.P. scrap a clerk's initials. True (E.P. = Edmund Pryce, a clerk per case 7), but in case 4 the player does not yet know who E.P. is, so Hoot is telling the player more than the case 4 evidence does. Check it does not shortcut case 4 or case 7.
+  note proverb-127 is tied to "wisdom" but its Book themes are ["humility","knowledge"]
+  note proverb-133 is tied to "wisdom" but its Book themes are ["knowledge","humility"]
+  note proverb-132 and proverb-133 are used as story ties, and their listed source URLs returned 404 on 2026-12-01 (book-check.mjs). Fix the sources before they carry Hoot story weight.
+[exit code: 0]

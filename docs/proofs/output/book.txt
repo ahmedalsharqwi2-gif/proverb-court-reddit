@@ -1,0 +1,21 @@
+$ node tools/verify/book-check.mjs src/server/mystery/book/content.json src/server/mystery/campaign/campaign.json
+BOOK DATA (src/server/mystery/book/content.json): 43 records, reviewStatus values ["draft"], 8 Season One pages
+data checks: 328, failures 0
+URL check (GET, follow redirects, 2026-12-02T00:37:59.233Z): 86 unique URLs, 72 returned 2xx, 14 did not
+  NON-2XX proverb-114: https://www.wordyguru.com/a/%E0%B8%84%E0%B8%B3%E0%B8%9E%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%A2/q/%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%99%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%84%E0%B8%AB%E0%B8%A5%E0%B8%A5%E0%B8%B6%E0%B8%81 -> 403 
+  NON-2XX proverb-115: https://jagokata.com/peribahasa/arti-ada+gula+ada+semut.html -> 403 
+  NON-2XX proverb-117: https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=6&Par=58835 -> 404 
+  NON-2XX proverb-126: https://gsas.harvard.edu/news/search-beauty -> 403 
+  NON-2XX proverb-127: https://decodetamil.com/tamil-proverbs/ -> no response UNABLE_TO_GET_ISSUER_CERT_LOCALLY
+  NON-2XX proverb-132: https://daltai.com/is-maith-an-scathan-suil-charad-2/ -> 403 
+  NON-2XX proverb-132: https://www.shandongaeltacht.ie/seanfhocal-na-seachtaine/is-maith-an-scathan-suil-charad -> 403 
+  NON-2XX proverb-133: https://www.rmg.co.uk/stories/maritime-history/sankofa-looking-back-move-forward -> 403 
+  NON-2XX proverb-133: https://norfolkblackhistorymonth.org.uk/history/sankofa.html -> 525 
+  NON-2XX proverb-135: https://languagehobo.com/basque/basque-proverbs-and-quotes-with-english-translations/ -> 403 
+  NON-2XX proverb-137: https://albanica.al/gjurmealbanlogjike/article/download/11278/15669/19198 -> 403 
+  NON-2XX proverb-140: https://www.ucl.ac.uk/atlas/lithuanian/proverbs.html -> 403 
+  NON-2XX proverb-s1-07: https://archive.grunwald.ca/records/GR-REC-NOS1852-0935/ -> 403 
+  NON-2XX proverb-s1-08: https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=0&Par=58914 -> 404 
+records with fewer than 2 working URLs: 12 => proverb-114(1), proverb-115(1), proverb-117(1), proverb-126(1), proverb-127(1), proverb-132(0), proverb-133(0), proverb-135(1), proverb-137(1), proverb-140(1), proverb-s1-07(1), proverb-s1-08(1)
+NOTE: the draft has no "missing/recovered" status field, so "no missing page carries text" cannot be tested as stated; all 43 records carry text and all are reviewStatus draft.
+[exit code: 1]

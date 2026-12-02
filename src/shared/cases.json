@@ -206,7 +206,7 @@
       },
       {
         "id": "c",
-        "text": "\"St Swithin's Day, if it does rain, full forty days it will remain\"",
+        "text": "St Swithin's Day, if it does rain, full forty days it will remain",
         "origin": "England"
       },
       {
@@ -251,12 +251,12 @@
       },
       {
         "id": "c",
-        "text": "\"March comes in like a lion and goes out like a lamb\"",
+        "text": "March comes in like a lion and goes out like a lamb",
         "origin": "England"
       },
       {
         "id": "d",
-        "text": "\"When the wind's in the east on Candlemas Day, there it will stick till the second of May\"",
+        "text": "When the wind's in the east on Candlemas Day, there it will stick till the second of May",
         "origin": "England"
       }
     ],
@@ -286,7 +286,7 @@
     "options": [
       {
         "id": "a",
-        "text": "\"When the wind's in the east on Candlemas Day, there it will stick till the second of May\"",
+        "text": "When the wind's in the east on Candlemas Day, there it will stick till the second of May",
         "origin": "England"
       },
       {
@@ -301,7 +301,7 @@
       },
       {
         "id": "d",
-        "text": "\"March comes in like a lion and goes out like a lamb\"",
+        "text": "March comes in like a lion and goes out like a lamb",
         "origin": "England"
       }
     ],

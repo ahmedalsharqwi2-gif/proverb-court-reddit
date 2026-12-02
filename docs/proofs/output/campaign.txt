@@ -1,29 +1,29 @@
 $ node --import ./tools/register.mjs --experimental-strip-types --no-warnings tools/verify/campaign.ts
-campaign.json NOT FOUND at src/server/mystery/campaign/campaign.json. Running SYNTHETIC self-test of the checker (fixtures are fake, schema is assumed).
-SYNTHETIC tools/verify/fixtures/synthetic-bad-dead-end.json: FAIL {"cases":7,"statesExplored":11,"endingsReached":"1/2"}
+SYNTHETIC self-test of the generic graph checker (fixtures are fake, schema assumed). The real Season One campaign is checked by campaign-real.ts and campaign-repo.ts.
+SYNTHETIC tools/verify/fixtures/synthetic-bad-dead-end.json: FAIL {"cases":7,"statesExplored":11,"endingsReached":"1/2","flagCombos":6,"strandedCombos":0}
     - case end_f is not reachable from start
     - dead end: c2f has no available next case or ending
     - ending firm_ending is unreachable
     - route firm never reaches an ending
-SYNTHETIC tools/verify/fixtures/synthetic-bad-ending-unreachable.json: FAIL {"cases":7,"statesExplored":15,"endingsReached":"2/3"}
+SYNTHETIC tools/verify/fixtures/synthetic-bad-ending-unreachable.json: FAIL {"cases":7,"statesExplored":15,"endingsReached":"2/3","flagCombos":6,"strandedCombos":0}
     - ending secret_ending is unreachable
-SYNTHETIC tools/verify/fixtures/synthetic-bad-flag-never-set.json: FAIL {"cases":7,"statesExplored":13,"endingsReached":"1/2"}
+SYNTHETIC tools/verify/fixtures/synthetic-bad-flag-never-set.json: FAIL {"cases":7,"statesExplored":13,"endingsReached":"1/2","flagCombos":6,"strandedCombos":0}
     - c3: requires flag "never_set_flag" that nothing sets
     - case end_m is not reachable from start
     - dead end: c3 has no available next case or ending
     - ending mercy_ending is unreachable
     - route mercy never reaches an ending
-SYNTHETIC tools/verify/fixtures/synthetic-bad-route-no-ending.json: FAIL {"cases":7,"statesExplored":13,"endingsReached":"1/2"}
+SYNTHETIC tools/verify/fixtures/synthetic-bad-route-no-ending.json: FAIL {"cases":7,"statesExplored":13,"endingsReached":"1/2","flagCombos":6,"strandedCombos":0}
     - case end_f is not reachable from start
     - dead end: c3 has no available next case or ending
     - ending firm_ending is unreachable
     - route firm never reaches an ending
-SYNTHETIC tools/verify/fixtures/synthetic-bad-side-mandatory.json: FAIL {"cases":7,"statesExplored":9,"endingsReached":"2/2"}
+SYNTHETIC tools/verify/fixtures/synthetic-bad-side-mandatory.json: FAIL {"cases":7,"statesExplored":9,"endingsReached":"2/2","flagCombos":6,"strandedCombos":0}
     - side mystery not optional at c1 (flags: route_mercy): only side cases are on offer
     - side mystery not optional at c1 (flags: route_firm): only side cases are on offer
     - no path from start to an ending that skips every side case
-SYNTHETIC tools/verify/fixtures/synthetic-bad-unreachable-case.json: FAIL {"cases":8,"statesExplored":15,"endingsReached":"2/2"}
+SYNTHETIC tools/verify/fixtures/synthetic-bad-unreachable-case.json: FAIL {"cases":8,"statesExplored":15,"endingsReached":"2/2","flagCombos":6,"strandedCombos":0}
     - case orphan is not reachable from start
-SYNTHETIC tools/verify/fixtures/synthetic-good.json: PASS {"cases":7,"statesExplored":15,"endingsReached":"2/2"}
+SYNTHETIC tools/verify/fixtures/synthetic-good.json: PASS {"cases":7,"statesExplored":15,"endingsReached":"2/2","flagCombos":6,"strandedCombos":0}
 SELF-TEST OK: good fixture passes, every broken fixture is caught
 [exit code: 0]

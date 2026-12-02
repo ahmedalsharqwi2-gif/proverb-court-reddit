@@ -1,0 +1,17 @@
+$ node --import ./tools/register.mjs --experimental-strip-types --no-warnings tools/verify/campaign-repo.ts
+CAMPAIGN IN-REPO (old-city, 8 cases, 4 endings)
+FAILURES (0):
+validateCampaign problems: 0; validateBook problems: 0, warnings: 8
+  warn mystery-122: record reviewStatus is 'draft' (source re-fetch pass still open)
+  warn mystery-s1-02: record reviewStatus is 'draft' (source re-fetch pass still open)
+  warn mystery-s1-03: record reviewStatus is 'draft' (source re-fetch pass still open)
+  warn mystery-s1-04: record reviewStatus is 'draft' (source re-fetch pass still open)
+  warn mystery-s1-05: record reviewStatus is 'draft' (source re-fetch pass still open)
+  warn mystery-117: record reviewStatus is 'draft' (source re-fetch pass still open)
+  warn mystery-s1-07: record reviewStatus is 'draft' (source re-fetch pass still open)
+  warn mystery-s1-08: record reviewStatus is 'draft' (source re-fetch pass still open)
+checks run: 7168; combinations driven through the real functions: 512 (128 seal subsets of seal_1..7 x page x key)
+  palace open: 256, locked: 256; open combos resolving to one ending: 256/256 {"E1":64,"E2":64,"E3":64,"E4":64}
+  locked combos after replaying to collect the missing marks: palace flag still unset after recordSeal alone in 0/256; maybeOpenPalace would open it in 256/256 (it must be called after a replayed seal)
+  server routes calling campaign functions: ["recordSolved","recordSeal","applyChoice","maybeOpenPalace","campaignView","masteryFor","bookViewFor"]
+[exit code: 0]

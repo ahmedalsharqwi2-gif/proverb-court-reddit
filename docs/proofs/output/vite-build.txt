@@ -5,5 +5,5 @@ art/scene/courtroom.webp referenced in art/scene/courtroom.webp didn't resolve a
 art/scene/bg-desk.webp referenced in art/scene/bg-desk.webp didn't resolve at build time, it will remain unchanged to be resolved at runtime
 
 art/scene/bg-court.webp referenced in art/scene/bg-court.webp didn't resolve at build time, it will remain unchanged to be resolved at runtime
-✔ Build complete (1038ms)
+✔ Build complete (784ms)
 [exit code: 0]

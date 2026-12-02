@@ -1,3 +1,2 @@
 $ npx tsc --build
-src/shared/world.ts(5,42): error TS5097: An import path can only end with a '.ts' extension when 'allowImportingTsExtensions' is enabled.
-[exit code: 2]
+[exit code: 0]

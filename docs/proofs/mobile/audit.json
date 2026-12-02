@@ -1,0 +1,105 @@
+[
+ {
+  "name": "01-home-first-load",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [],
+   "wide": [],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 0,
+   "tinyCount": 0,
+   "smallCount": 0,
+   "scrollable": 0
+  },
+  "note": "whatever the page shows on first load (may be onboarding)"
+ },
+ {
+  "name": "02-home",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [
+    "div 11.52px e.g. \"The Missing Merchant\""
+   ],
+   "wide": [
+    "div.bg \"\" R401 pos=absolute parentOverflowX=hidden"
+   ],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 0,
+   "tinyCount": 1,
+   "smallCount": 0,
+   "scrollable": 0
+  },
+  "note": "courthouse home after onboarding"
+ },
+ {
+  "name": "03-personal-hub",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [],
+   "wide": [
+    "div.bg \"\" R401 pos=absolute parentOverflowX=hidden"
+   ],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 0,
+   "tinyCount": 0,
+   "smallCount": 0,
+   "scrollable": 0
+  },
+  "note": "personal adventure hub (practice mode)"
+ },
+ {
+  "name": "04-case-intro",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [],
+   "wide": [
+    "div.bg \"\" R401 pos=absolute parentOverflowX=hidden"
+   ],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 0,
+   "tinyCount": 0,
+   "smallCount": 0,
+   "scrollable": 0
+  },
+  "note": ""
+ },
+ {
+  "name": "05-people",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [],
+   "wide": [],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 1,
+   "tinyCount": 0,
+   "smallCount": 0,
+   "scrollable": 1
+  },
+  "note": "case board, People tab"
+ }
+]
