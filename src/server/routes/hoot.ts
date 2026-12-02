@@ -48,7 +48,8 @@ hoot.get('/achievements', async (c) => {
 const kChoice = (u: string) => `hoot:choice:${u}`;
 const loadCampaign = async (u: string): Promise<CampaignProgress> => {
   const raw = await redis.get(`camp:p:${u}`);
-  return migrateCampaign(raw ? (JSON.parse(raw) as never) : null);
+  if (!raw) return migrateCampaign(null);
+  try { return migrateCampaign(JSON.parse(raw) as never); } catch { return migrateCampaign(null); }
 };
 
 /** hoot_path: exactly-once, permanent, atomic. Spec: docs/hoot-choice-handler.md. */

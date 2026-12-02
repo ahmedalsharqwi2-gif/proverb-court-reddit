@@ -301,7 +301,10 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
       if (!pz.spec) return;
     }
     const ov = el('div', 'overlay'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', pz.title);
-    const card = el('div', 'zoom pz-modal'); card.append(el('h3', null, pz.title), el('p', 'muted', pz.prompt));
+    const card = el('div', 'zoom pz-modal');
+    // The balance, inn and confrontation puzzles draw their own titled head with the instructions;
+    // printing the modal header on top of those repeats the same text (and title) word for word.
+    if (!['scale', 'inn', 'confront'].includes(pz.kind)) card.append(el('h3', null, pz.title), el('p', 'muted', pz.prompt));
     const host = el('div'); card.append(host);
     card.append(hootSprite('hoot-notebook', 40));
     const close = el('button', 'ghost', 'Close'); close.addEventListener('click', () => { ov.remove(); render(); }); card.append(close);

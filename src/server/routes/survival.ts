@@ -24,6 +24,7 @@ const kRes = (u: string, run: number, n: number) => `survival:${u}:r:${run}:${n}
 const kLock = (u: string, run: number, n: number) => `survival:${u}:l:${run}:${n}`;
 const K_BOARD = 'survival:board';
 
+const parseStored = <T,>(raw: string | undefined | null): T | null => { if (!raw) return null; try { return JSON.parse(raw) as T; } catch { return null; } };
 async function user(): Promise<string> {
   try { return (await reddit.getCurrentUsername()) ?? 'anonymous'; } catch { return 'anonymous'; }
 }
@@ -63,9 +64,9 @@ async function view(u: string, s: SurvivalState) {
   let session: MysterySession | undefined; let reveal: MysteryReveal | undefined;
   if (cur && mc) {
     const raw = await redis.get(kSess(u, s.runNo, step));
-    session = raw ? (JSON.parse(raw) as MysterySession) : newSession(mc);
+    session = parseStored<MysterySession>(raw) ?? newSession(mc);
     const rr = session.done ? await redis.get(kRes(u, s.runNo, step)) : null;
-    reveal = rr ? (JSON.parse(rr) as MysteryReveal) : undefined;
+    reveal = parseStored<MysteryReveal>(rr) ?? undefined;
   }
   return {
     status: 'ok' as const,
@@ -94,7 +95,7 @@ async function step(c: Context, kind: 'ask' | 'inspect') {
   if (typeof body.id !== 'string') return c.json({ status: 'error', message: 'id required' }, 400);
   const n = s.played.length - 1;
   const raw = await redis.get(kSess(u, s.runNo, n));
-  const sess = raw ? (JSON.parse(raw) as MysterySession) : newSession(mc);
+  const sess = parseStored<MysterySession>(raw) ?? newSession(mc);
   const r = kind === 'ask' ? ask(mc, sess, body.id) : inspect(mc, sess, body.id);
   if (!r.ok) return c.json({ status: 'error', message: r.message }, 400);
   await redis.set(kSess(u, s.runNo, n), JSON.stringify(r.session));
@@ -114,7 +115,7 @@ survival.post('/verdict', async (c) => {
   const guard = await redis.set(kLock(u, s.runNo, n), '1', { nx: true });
   if (guard === null || guard === undefined) return c.json({ status: 'error', message: 'verdict already delivered' }, 409);
   const raw = await redis.get(kSess(u, s.runNo, n));
-  const sess = raw ? (JSON.parse(raw) as MysterySession) : newSession(mc);
+  const sess = parseStored<MysterySession>(raw) ?? newSession(mc);
   const r = deliver(mc, sess, body);
   if (!r.ok) { await redis.del(kLock(u, s.runNo, n)); return c.json({ status: 'error', message: r.message }, 400); }
   const next = recordVerdict(s, r.reveal.verdictCorrect);

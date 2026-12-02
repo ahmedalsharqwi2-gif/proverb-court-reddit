@@ -25,6 +25,7 @@ const kRes = (u: string, id: string, n: number) => `mys:pr:${u}:${id}:${n}`;
 const kLock = (u: string, id: string, n: number) => `mys:pl:${u}:${id}:${n}`;
 const kProf = (u: string) => `mys:p:${u}`;
 
+const parseStored = <T,>(raw: string | undefined | null): T | null => { if (!raw) return null; try { return JSON.parse(raw) as T; } catch { return null; } };
 async function user(): Promise<string> {
   try { return (await reddit.getCurrentUsername()) ?? 'anonymous'; } catch { return 'anonymous'; }
 }
@@ -78,9 +79,9 @@ async function state(u: string, w: PlayerWorld) {
   let session: MysterySession | undefined; let reveal: MysteryReveal | undefined;
   if (cur && mc) {
     const raw = await redis.get(kSess(u, cur.id, n));
-    session = raw ? (JSON.parse(raw) as MysterySession) : newSession(tuned(mc, cur.tier));
+    session = parseStored<MysterySession>(raw) ?? newSession(tuned(mc, cur.tier));
     const rr = session.done ? await redis.get(kRes(u, cur.id, n)) : null;
-    reveal = rr ? (JSON.parse(rr) as MysteryReveal) : undefined;
+    reveal = parseStored<MysteryReveal>(rr) ?? undefined;
   }
   return {
     status: 'ok' as const,
@@ -122,7 +123,7 @@ async function step(c: Context, kind: 'ask' | 'inspect') {
   if (typeof body.id !== 'string') return c.json({ status: 'error', message: 'id required' }, 400);
   const tc = tuned(mc, cur.tier); const n = w.history.length;
   const raw = await redis.get(kSess(u, cur.id, n));
-  const s = raw ? (JSON.parse(raw) as MysterySession) : newSession(tc);
+  const s = parseStored<MysterySession>(raw) ?? newSession(tc);
   const r = kind === 'ask' ? ask(tc, s, body.id) : inspect(tc, s, body.id);
   if (!r.ok) return c.json({ status: 'error', message: r.message }, 400);
   await redis.set(kSess(u, cur.id, n), JSON.stringify(r.session));
@@ -145,7 +146,7 @@ personal.post('/verdict', async (c) => {
   const guard = await redis.set(kLock(u, cur.id, n), '1', { nx: true });
   if (guard === null || guard === undefined) return c.json({ status: 'error', message: 'verdict already delivered' }, 409);
   const raw = await redis.get(kSess(u, cur.id, n));
-  const s = raw ? (JSON.parse(raw) as MysterySession) : newSession(tc);
+  const s = parseStored<MysterySession>(raw) ?? newSession(tc);
   const r = deliver(tc, s, body);
   if (!r.ok) { await redis.del(kLock(u, cur.id, n)); return c.json({ status: 'error', message: r.message }, 400); }
   // Passport stamp only: personal play never grants ranked XP, streak or board scores.

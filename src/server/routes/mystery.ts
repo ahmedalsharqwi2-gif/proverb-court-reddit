@@ -94,7 +94,8 @@ mystery.get('/:id', async (c) => {
   const u = await user();
   const session = await load(mc, u);
   const stored = session.done ? await redis.get(kRes(mc.id, u)) : null;
-  const reveal = stored ? (JSON.parse(stored) as MysteryReveal) : undefined;
+  let reveal: MysteryReveal | undefined;
+  if (stored) { try { reveal = JSON.parse(stored) as MysteryReveal; } catch { reveal = undefined; } }
   if (reveal) reveal.community = await community(mc);
   return c.json<MysteryApi>({ status: 'ok', mystery: toPublic(mc, NO_FLAGS, hash32(`daily|${mc.id}`)), session, ...(reveal ? { reveal } : {}) });
 });

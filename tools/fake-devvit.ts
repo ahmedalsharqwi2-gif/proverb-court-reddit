@@ -3,6 +3,7 @@ const kv = new Map<string, string>(); const hashes = new Map<string, Map<string,
 export let currentUser = 'devplayer';
 export const setUser = (u: string) => { currentUser = u; };
 export const reset = () => { kv.clear(); hashes.clear(); zsets.clear(); };
+export const keys = () => [...kv.keys()]; // test-only: enumerate stored keys
 export const reddit = { getCurrentUsername: async () => (currentUser === 'anonymous' ? undefined : currentUser) };
 export const context = { postId: 't3_dev' };
 export const redis = {
