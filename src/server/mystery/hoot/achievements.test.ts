@@ -120,9 +120,14 @@ test('achievementViews hides names and flavor until unlocked', () => {
   assert.equal(views.length, 6);
   const plain = views.find((v) => v.id === 'plain-words')!;
   assert.deepEqual(plain, { id: 'plain-words', unlocked: true, name: 'Plain Words', flavor: "A guide's small print, read in full." });
-  const pupil = views.find((v) => v.id === 'the-pupils-name')!;
-  assert.deepEqual(pupil, { id: 'the-pupils-name', unlocked: false });
-  assert.ok(!('name' in pupil), "The Pupil's Name must not reach the client while locked");
+  const locked = views.filter((v) => !v.unlocked);
+  assert.equal(locked.length, 5);
+  for (const v of locked) {
+    assert.match(v.id, /^locked-\d+$/, 'locked ids must be opaque');
+    assert.ok(!('name' in v), 'no locked name reaches the client');
+    assert.ok(!('flavor' in v), 'no locked flavor reaches the client');
+  }
+  assert.ok(!views.some((v) => v.id === 'the-pupils-name'), "The Pupil's Name id must not leak while locked");
 });
 
 test('E5 availability: E1-E4 seen, all 8 seals and a hoot_path choice are each required', () => {

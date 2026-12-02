@@ -1,10 +1,13 @@
 .hoot-hint { display: flex; gap: 12px; align-items: flex-start; background: linear-gradient(180deg, #fff0bd, #ffe28a); color: var(--ink, #2b1a0e); border-radius: 16px; padding: 12px 14px; margin: 10px 0; box-shadow: 0 4px 0 var(--gold-d, #b8860b), 0 8px 16px rgba(0,0,0,.25); animation: hoot-hint-in .35s ease-out; }
 .hoot-hint-img { flex: none; width: 72px; height: 72px; object-fit: contain; border-radius: 12px; }
 .hoot-hint-body { flex: 1; min-width: 0; }
-.hoot-hint-name { margin: 0; font-size: .72rem; letter-spacing: .08em; font-weight: 700; text-transform: uppercase; }
+.hoot-hint-name { margin: 0; font-size: .78rem; letter-spacing: .08em; font-weight: 700; text-transform: uppercase; }
 .hoot-hint-line { margin: 4px 0; font-family: Georgia, serif; font-weight: 700; font-size: 1.02rem; line-height: 1.35; }
 .hoot-hint-note { margin: 2px 0 8px; font-size: .78rem; font-style: italic; opacity: .75; }
 .hoot-hint-actions { display: flex; gap: 8px; }
 .hoot-pose-sad { filter: saturate(.85); }
 @keyframes hoot-hint-in { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .hoot-hint { animation: none; } }
+
+/* Skip must stay readable on the pale-gold overlay (the plain .ghost is near-invisible there). */
+.hoot-hint-skip { color: #5b3a10; border: 2px solid rgba(91,58,16,.55); background: rgba(255,255,255,.35); font-weight: 700; min-height: 44px; }

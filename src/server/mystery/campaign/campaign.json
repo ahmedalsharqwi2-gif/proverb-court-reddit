@@ -1,314 +1,314 @@
 {
- "id": "old-city",
- "title": "The Secrets of the Old City",
- "location": "campaign/ folder only. Never in ranked, daily or personal random pools.",
- "order": [
-  {
-   "n": 1,
-   "caseId": "mystery-122",
-   "location": "Bazaar",
-   "requires": [],
-   "sets": [
-    "s1_bazaar_done"
-   ],
-   "seal": "seal_1",
-   "page": {
-    "number": 1,
-    "title": "The Page of the Market Cry"
-   },
-   "theme": "responsibility",
-   "themes": [
-    "responsibility",
-    "prudence"
-   ]
-  },
-  {
-   "n": 2,
-   "caseId": "mystery-s1-02",
-   "location": "Harbor",
-   "requires": [
-    "s1_bazaar_done"
-   ],
-   "sets": [
-    "s1_harbor_done"
-   ],
-   "seal": "seal_2",
-   "page": {
-    "number": 2,
-    "title": "The Page of the Late Hour"
-   },
-   "theme": "patience",
-   "themes": [
-    "patience",
-    "consequences"
-   ]
-  },
-  {
-   "n": 3,
-   "caseId": "mystery-s1-03",
-   "location": "Library",
-   "requires": [
-    "s1_bazaar_done"
-   ],
-   "sets": [
-    "s1_library_done"
-   ],
-   "seal": "seal_3",
-   "choice": "page_disposition",
-   "page": {
-    "number": 3,
-    "title": "The Page of the Unseen Inside"
-   },
-   "theme": "appearance-vs-reality",
-   "themes": [
-    "appearance-vs-reality",
-    "trust"
-   ]
-  },
-  {
-   "n": 4,
-   "caseId": "mystery-s1-04",
-   "location": "Inn",
-   "requires": [
-    "s1_harbor_done",
-    "s1_library_done"
-   ],
-   "sets": [
-    "s1_inn_done"
-   ],
-   "seal": "seal_4",
-   "page": {
-    "number": 4,
-    "title": "The Page of the Thin Boards"
-   },
-   "theme": "prudence",
-   "themes": [
-    "prudence",
-    "deception"
-   ]
-  },
-  {
-   "n": 5,
-   "caseId": "mystery-s1-05",
-   "location": "Old District",
-   "requires": [
-    "s1_inn_done"
-   ],
-   "sets": [
-    "s1_oldtown_done"
-   ],
-   "seal": "seal_5",
-   "choice": "key_disposition",
-   "page": {
-    "number": 5,
-    "title": "The Page of the Closest Hand"
-   },
-   "theme": "trust",
-   "themes": [
-    "trust",
-    "responsibility"
-   ]
-  },
-  {
-   "n": 6,
-   "caseId": "mystery-117",
-   "location": "Old District to Palace gate",
-   "requires": [
-    "s1_oldtown_done"
-   ],
-   "sets": [
-    "s1_stones_done"
-   ],
-   "seal": "seal_6",
-   "page": {
-    "number": 6,
-    "title": "The Page of the Moved Stones"
-   },
-   "theme": "greed",
-   "themes": [
-    "greed",
-    "consequences"
-   ]
-  },
-  {
-   "n": 7,
-   "caseId": "mystery-s1-07",
-   "location": "Courthouse",
-   "requires": [
-    "s1_stones_done"
-   ],
-   "sets": [
-    "s1_courthouse_done"
-   ],
-   "seal": "seal_7",
-   "usesFlags": [
-    "page_filed",
-    "page_held",
-    "key_shared",
-    "key_kept"
-   ],
-   "page": {
-    "number": 7,
-    "title": "The Page of the Lasting Mark"
-   },
-   "theme": "consequences",
-   "themes": [
-    "consequences",
-    "deception",
-    "appearance-vs-reality"
-   ]
-  },
-  {
-   "n": 8,
-   "caseId": "mystery-s1-08",
-   "location": "Palace district",
-   "requires": [
-    "s1_courthouse_done",
-    "palace_open"
-   ],
-   "sets": [
-    "s1_palace_done"
-   ],
-   "seal": "seal_8",
-   "usesFlags": [
-    "page_filed",
-    "page_held",
-    "key_shared",
-    "key_kept"
-   ],
-   "page": {
-    "number": 8,
-    "title": "The Page of the Surfacing"
-   },
-   "theme": "honesty",
-   "themes": [
-    "honesty",
-    "greed",
-    "consequences",
-    "appearance-vs-reality"
-   ]
-  }
- ],
- "palaceGate": {
-  "flag": "palace_open",
-  "rule": "set when at least 4 of seal_1..seal_7 are set at the time case 7 is solved; any 4 of the 7 count, including seal_7",
-  "note": "Palace unlocks at 4 Seal Marks: any 4 of seal_1 to seal_7 count, and seal_7 counts if its card was inspected before the case-7 verdict. If fewer than 4, the player may replay earlier cases to find more marks; the finale stays locked. seal_8 is a bonus and not counted."
- },
- "choices": [
-  {
-   "id": "page_disposition",
-   "after": "mystery-s1-03",
-   "options": [
+  "id": "old-city",
+  "title": "The Secrets of the Old City",
+  "location": "campaign/ folder only. Never in ranked, daily or personal random pools.",
+  "order": [
     {
-     "setsFlag": "page_filed",
-     "label": "File with the Courthouse records office"
+      "n": 1,
+      "caseId": "mystery-122",
+      "location": "Bazaar",
+      "requires": [],
+      "sets": [
+        "s1_bazaar_done"
+      ],
+      "seal": "seal_1",
+      "page": {
+        "number": 1,
+        "title": "The Page of the Market Cry"
+      },
+      "theme": "responsibility",
+      "themes": [
+        "responsibility",
+        "prudence"
+      ]
     },
     {
-     "setsFlag": "page_held",
-     "label": "Keep in Library custody"
-    }
-   ],
-   "exactlyOne": true
-  },
-  {
-   "id": "key_disposition",
-   "after": "mystery-s1-05",
-   "options": [
-    {
-     "setsFlag": "key_shared",
-     "label": "Share the cipher table with the Courthouse"
+      "n": 2,
+      "caseId": "mystery-s1-02",
+      "location": "Harbor",
+      "requires": [
+        "s1_bazaar_done"
+      ],
+      "sets": [
+        "s1_harbor_done"
+      ],
+      "seal": "seal_2",
+      "page": {
+        "number": 2,
+        "title": "The Page of the Late Hour"
+      },
+      "theme": "patience",
+      "themes": [
+        "patience",
+        "consequences"
+      ]
     },
     {
-     "setsFlag": "key_kept",
-     "label": "Leave it with the cooper and the Old District trade"
+      "n": 3,
+      "caseId": "mystery-s1-03",
+      "location": "Library",
+      "requires": [
+        "s1_bazaar_done"
+      ],
+      "sets": [
+        "s1_library_done"
+      ],
+      "seal": "seal_3",
+      "choice": "page_disposition",
+      "page": {
+        "number": 3,
+        "title": "The Page of the Unseen Inside"
+      },
+      "theme": "appearance-vs-reality",
+      "themes": [
+        "appearance-vs-reality",
+        "trust"
+      ]
+    },
+    {
+      "n": 4,
+      "caseId": "mystery-s1-04",
+      "location": "Inn",
+      "requires": [
+        "s1_harbor_done",
+        "s1_library_done"
+      ],
+      "sets": [
+        "s1_inn_done"
+      ],
+      "seal": "seal_4",
+      "page": {
+        "number": 4,
+        "title": "The Page of the Thin Boards"
+      },
+      "theme": "prudence",
+      "themes": [
+        "prudence",
+        "deception"
+      ]
+    },
+    {
+      "n": 5,
+      "caseId": "mystery-s1-05",
+      "location": "Old District",
+      "requires": [
+        "s1_inn_done"
+      ],
+      "sets": [
+        "s1_oldtown_done"
+      ],
+      "seal": "seal_5",
+      "choice": "key_disposition",
+      "page": {
+        "number": 5,
+        "title": "The Page of the Closest Hand"
+      },
+      "theme": "trust",
+      "themes": [
+        "trust",
+        "responsibility"
+      ]
+    },
+    {
+      "n": 6,
+      "caseId": "mystery-117",
+      "location": "Old District to Palace gate",
+      "requires": [
+        "s1_oldtown_done"
+      ],
+      "sets": [
+        "s1_stones_done"
+      ],
+      "seal": "seal_6",
+      "page": {
+        "number": 6,
+        "title": "The Page of the Moved Stones"
+      },
+      "theme": "greed",
+      "themes": [
+        "greed",
+        "consequences"
+      ]
+    },
+    {
+      "n": 7,
+      "caseId": "mystery-s1-07",
+      "location": "Courthouse",
+      "requires": [
+        "s1_stones_done"
+      ],
+      "sets": [
+        "s1_courthouse_done"
+      ],
+      "seal": "seal_7",
+      "usesFlags": [
+        "page_filed",
+        "page_held",
+        "key_shared",
+        "key_kept"
+      ],
+      "page": {
+        "number": 7,
+        "title": "The Page of the Lasting Mark"
+      },
+      "theme": "consequences",
+      "themes": [
+        "consequences",
+        "deception",
+        "appearance-vs-reality"
+      ]
+    },
+    {
+      "n": 8,
+      "caseId": "mystery-s1-08",
+      "location": "Palace district",
+      "requires": [
+        "s1_courthouse_done",
+        "palace_open"
+      ],
+      "sets": [
+        "s1_palace_done"
+      ],
+      "seal": "seal_8",
+      "usesFlags": [
+        "page_filed",
+        "page_held",
+        "key_shared",
+        "key_kept"
+      ],
+      "page": {
+        "number": 8,
+        "title": "The Page of the Surfacing"
+      },
+      "theme": "honesty",
+      "themes": [
+        "honesty",
+        "greed",
+        "consequences",
+        "appearance-vs-reality"
+      ]
     }
-   ],
-   "exactlyOne": true
-  }
- ],
- "solvabilityNote": "Cases 7 and 8 carry when:[flag] on some evidence and some witness answers. For each of the 4 flag combinations (page_filed|page_held x key_shared|key_kept) exactly three questions per character are active, the decisive evidence and questions are unconditional, and the optional alternates carry the same facts in different words. This was checked for all 4 combinations. Case 6 (mystery-117) has no when items.",
- "endings": [
-  {
-   "key": "E1",
-   "requires": {
-    "verdict": "thorne",
-    "flags": [
-     "page_filed",
-     "key_shared"
-    ]
-   },
-   "name": "The Open Ledger",
-   "text": "Thorne is tried in open court. The Courthouse's certified copy and its decoded tally are read into the record, and the Founding Ledger's pledge is restored in public. Halloway reforms the copy office and the Palace stores return to the city's common charge. Marr is thanked for refusing the offer."
-  },
-  {
-   "key": "E2",
-   "requires": {
-    "verdict": "thorne",
-    "flags": [
-     "page_filed",
-     "key_kept"
-    ]
-   },
-   "name": "The Sealed Record",
-   "text": "The Courthouse restores the Ledger from its certified copy and tries Thorne on the paper trail. The cooper's table stays in the Old District, so the barrel sale is proved by his signed word, not by a decoded copy. The case holds, but the coopers keep their own counsel and the Courthouse learns less of the Old District than it hoped."
-  },
-  {
-   "key": "E3",
-   "requires": {
-    "verdict": "thorne",
-    "flags": [
-     "page_held",
-     "key_shared"
-    ]
-   },
-   "name": "The Quiet Correction",
-   "text": "Selene's rebuilt sheet restores the old words, and the shared table proves the unpaid barrels. Thorne is removed from the bench without a public trial, because the Library's custody receipt does not carry the Courthouse's stamp. The Ledger is right again, but the city never hears the full tale."
-  },
-  {
-   "key": "E4",
-   "requires": {
-    "verdict": "thorne",
-    "flags": [
-     "page_held",
-     "key_kept"
-    ]
-   },
-   "name": "The Private Ledger",
-   "text": "The Library's pieces and the cooper's word are enough to convict Thorne, but neither carries the Courthouse's stamp. The Ledger is restored by Selene and Marr in private, Thorne leaves the city, and the question of who else knew stays open for another season."
-  }
- ],
- "wrongVerdict": "A wrong finale verdict is refuted by evidence as in every case; no ending is shown until the correct verdict is reached.",
- "engineNotes": [
-  "Flags set by choices and optional cards, the when filter, the palaceGate rule, the order-puzzle (fragmentPuzzle) and cipher blocks, and ending lookup by flag set are all new engine work for the integrator.",
-  "The optional card fields (optional, setsFlag, hotspot) and when are new fields; everything else matches the mystery-123 shape."
- ],
- "book": {
-  "name": "The Book of Wisdom",
-  "rule": "A fictional storytelling device only. It is never presented as a real artifact. Each case recovers one page. Page content comes from the Book content file and uses only sourced meanings."
- },
- "mastery": {
-  "states": [
-   "Undiscovered",
-   "Discovered",
-   "Understood",
-   "Applied"
   ],
-  "rules": [
-   {
-    "state": "Discovered",
-    "when": "The case for the page is started and its page is recovered (the case is opened). Cases are completed to recover; a page is recovered when the case is solved."
-   },
-   {
-    "state": "Understood",
-    "when": "The case is solved with the correct verdict and the correct reason."
-   },
-   {
-    "state": "Applied",
-    "when": "Later in the campaign the player solves a case that shares the page's theme (primary or secondary), with the correct verdict, after opening that case's wisdom note. Reflects an actual action, never a timer."
-   }
+  "palaceGate": {
+    "flag": "palace_open",
+    "rule": "set when the fourth of seal_1..seal_7 is collected; any 4 of the 7 count, including seal_7",
+    "note": "Palace unlocks at 4 Seal Marks: any 4 of seal_1 to seal_7 count, and seal_7 counts if its card was inspected before the case-7 verdict. If fewer than 4, the player may replay earlier cases to find more marks; the finale stays locked. seal_8 is a bonus and not counted."
+  },
+  "choices": [
+    {
+      "id": "page_disposition",
+      "after": "mystery-s1-03",
+      "options": [
+        {
+          "setsFlag": "page_filed",
+          "label": "File with the Courthouse records office"
+        },
+        {
+          "setsFlag": "page_held",
+          "label": "Keep in Library custody"
+        }
+      ],
+      "exactlyOne": true
+    },
+    {
+      "id": "key_disposition",
+      "after": "mystery-s1-05",
+      "options": [
+        {
+          "setsFlag": "key_shared",
+          "label": "Share the cipher table with the Courthouse"
+        },
+        {
+          "setsFlag": "key_kept",
+          "label": "Leave it with the cooper and the Old District trade"
+        }
+      ],
+      "exactlyOne": true
+    }
   ],
-  "note": "Discovered = page recovered. Understood = solved with the correct verdict. Applied = principle used in a later same-theme case. NEEDS: mastery state storage."
- },
- "wisdomNotes": "Cases 4, 5, 7 and 8 carry a wisdomNote: a short conceptual reminder that points to earlier pages. It is NOT evidence and never affects the solution.",
- "honestHoot": "Hoot is honest by default. The Ledger Wright is the human character Magistrate Aurelian Thorne. Any Hoot twist stays unresolved and is not written into any case."
+  "solvabilityNote": "Cases 7 and 8 carry when:[flag] on some evidence and some witness answers. For each of the 4 flag combinations (page_filed|page_held x key_shared|key_kept) exactly three questions per character are active, the decisive evidence and questions are unconditional, and the optional alternates carry the same facts in different words. This was checked for all 4 combinations. Case 6 (mystery-117) has no when items.",
+  "endings": [
+    {
+      "key": "E1",
+      "requires": {
+        "verdict": "thorne",
+        "flags": [
+          "page_filed",
+          "key_shared"
+        ]
+      },
+      "name": "The Open Ledger",
+      "text": "Thorne is tried in open court. The Courthouse's certified copy and its decoded tally are read into the record, and the Founding Ledger's pledge is restored in public. Halloway reforms the copy office and the Palace stores return to the city's common charge. Marr is thanked for refusing the offer."
+    },
+    {
+      "key": "E2",
+      "requires": {
+        "verdict": "thorne",
+        "flags": [
+          "page_filed",
+          "key_kept"
+        ]
+      },
+      "name": "The Sealed Record",
+      "text": "The Courthouse restores the Ledger from its certified copy and tries Thorne on the paper trail. The cooper's table stays in the Old District, so the barrel sale is proved by his signed word, not by a decoded copy. The case holds, but the coopers keep their own counsel and the Courthouse learns less of the Old District than it hoped."
+    },
+    {
+      "key": "E3",
+      "requires": {
+        "verdict": "thorne",
+        "flags": [
+          "page_held",
+          "key_shared"
+        ]
+      },
+      "name": "The Quiet Correction",
+      "text": "Selene's rebuilt sheet restores the old words, and the shared table proves the unpaid barrels. Thorne is removed from the bench without a public trial, because the Library's custody receipt does not carry the Courthouse's stamp. The Ledger is right again, but the city never hears the full tale."
+    },
+    {
+      "key": "E4",
+      "requires": {
+        "verdict": "thorne",
+        "flags": [
+          "page_held",
+          "key_kept"
+        ]
+      },
+      "name": "The Private Ledger",
+      "text": "The Library's pieces and the cooper's word are enough to convict Thorne, but neither carries the Courthouse's stamp. The Ledger is restored by Selene and Marr in private, Thorne leaves the city, and the question of who else knew stays open for another season."
+    }
+  ],
+  "wrongVerdict": "A wrong finale verdict is refuted by evidence as in every case; no ending is shown until the correct verdict is reached.",
+  "engineNotes": [
+    "Flags set by choices and optional cards, the when filter, the palaceGate rule, the order-puzzle (fragmentPuzzle) and cipher blocks, and ending lookup by flag set are all new engine work for the integrator.",
+    "The optional card fields (optional, setsFlag, hotspot) and when are new fields; everything else matches the mystery-123 shape."
+  ],
+  "book": {
+    "name": "The Book of Wisdom",
+    "rule": "A fictional storytelling device only. It is never presented as a real artifact. Each case recovers one page. Page content comes from the Book content file and uses only sourced meanings."
+  },
+  "mastery": {
+    "states": [
+      "Undiscovered",
+      "Discovered",
+      "Understood",
+      "Applied"
+    ],
+    "rules": [
+      {
+        "state": "Discovered",
+        "when": "The case for the page is started and its page is recovered (the case is opened). Cases are completed to recover; a page is recovered when the case is solved."
+      },
+      {
+        "state": "Understood",
+        "when": "The case is solved with the correct verdict and the correct reason."
+      },
+      {
+        "state": "Applied",
+        "when": "Later in the campaign the player solves a case that shares the page's theme (primary or secondary), with the correct verdict, after opening that case's wisdom note. Reflects an actual action, never a timer."
+      }
+    ],
+    "note": "Discovered = page recovered. Understood = solved with the correct verdict. Applied = principle used in a later same-theme case. NEEDS: mastery state storage."
+  },
+  "wisdomNotes": "Cases 4, 5, 7 and 8 carry a wisdomNote: a short conceptual reminder that points to earlier pages. It is NOT evidence and never affects the solution.",
+  "honestHoot": "Hoot is honest by default. The Ledger Wright is the human character Magistrate Aurelian Thorne. Any Hoot twist stays unresolved and is not written into any case."
 }

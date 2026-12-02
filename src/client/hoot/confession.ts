@@ -1,5 +1,6 @@
 /** Hoot confession scene (8 beats), hoot_path choice step, and the E5 ending surface.
  *  Plain DOM. All content goes in via textContent. Text-first: art is progressive enhancement. */
+import './hoot.css';
 import type { HootContent, HootChoiceOption, HootStateApi } from '../../shared/hoot-types.ts';
 import { isMuted, reducedMotion } from '../audio.ts';
 

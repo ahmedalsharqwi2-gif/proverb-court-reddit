@@ -97,10 +97,11 @@ export type HootAchievementView =
   | { id: string; unlocked: false };
 
 export function achievementViews(unlockedIds: readonly string[]): HootAchievementView[] {
-  return HOOT_ACHIEVEMENTS.map((a) =>
+  return HOOT_ACHIEVEMENTS.map((a, i) =>
     unlockedIds.includes(a.id)
       ? { id: a.id, unlocked: true, name: a.name, flavor: a.flavor }
-      : { id: a.id, unlocked: false },
+      // Locked ids are opaque: a real id (the-pupils-name) would itself be a spoiler.
+      : { id: `locked-${i + 1}`, unlocked: false },
   );
 }
 

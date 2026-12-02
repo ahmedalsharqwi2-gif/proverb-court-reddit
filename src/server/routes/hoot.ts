@@ -71,7 +71,20 @@ hoot.post('/choice', async (c) => {
   return c.json({ ok: true, choice: stored, unlocked: ev.unlocked });
 });
 
-hoot.get('/content', (c) => c.json(HOOT_CONTENT));
+/** Content is gated per player: hint lines and share texts are public; the confession arc, the
+ *  hoot_path choice and E5 unlock only at their moment, and achievement records never ship here
+ *  (unlocked ones come from /achievements). Assertions and consistency tables stay server-side. */
+hoot.get('/content', async (c) => {
+  const u = await user();
+  const avail = await availability(u);
+  const body: Record<string, unknown> = {
+    hintLines: HOOT_CONTENT.hintLines,
+    shareTexts: HOOT_CONTENT.shareTexts,
+  };
+  if (avail.confessionAvailable) { body.confession = HOOT_CONTENT.confession; body.choice = HOOT_CONTENT.choice; }
+  if (avail.endingE5Available) body.endingE5 = HOOT_CONTENT.endingE5;
+  return c.json(body);
+});
 
 /** Body {id: "caseId:intro|outro"}. The client only calls this when the overlay was shown and not skipped. */
 hoot.post('/hint-seen', async (c) => {

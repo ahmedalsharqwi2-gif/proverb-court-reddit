@@ -198,7 +198,7 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 .obj.seen { border-color: #1fa37a; }
 .obj-art { background: #fff3d6; border-radius: 12px; padding: 4px; }
 .obj small { opacity: .85; font-size: .75rem; }
-.badge { position: absolute; top: 6px; right: 6px; background: #f2b431; color: #3b1020; border-radius: 10px; padding: 2px 8px; font-size: .7rem; font-weight: 700; }
+.badge { position: absolute; top: 6px; right: 6px; background: #f2b431; color: #3b1020; border-radius: 10px; padding: 2px 8px; font-size: .78rem; font-weight: 700; }
 .who-top { display: flex; gap: 10px; align-items: center; margin: 6px 0 10px; }
 .who-top small { display: block; opacity: .8; }
 .who-top .link { margin-left: auto; }
@@ -388,14 +388,14 @@ body:has(.mys-nav) #root { padding-bottom: 96px; }
 .note-pick.pin.sel .note { outline: 3px solid #f2b431; }
 @keyframes drawstring { to { stroke-dashoffset: 0; } }
 @media (prefers-reduced-motion: reduce) { .string { animation: none; stroke-dashoffset: 0; } }
-.note-pick.pin .note { position: relative; } .note-pick.pin .badge { position: absolute; right: 6px; bottom: 6px; font-size: 10px; }
+.note-pick.pin .note { position: relative; } .note-pick.pin .badge { position: absolute; right: 6px; bottom: 6px; font-size: 12px; }
 
 .hint-btn { display: flex; align-items: center; gap: 6px; padding-left: 8px; }
 .hint-btn img { width: 34px; height: 34px; }
 .mys-card .opt { min-height: 56px; border-radius: 14px; font-size: 16px; }
 .mys-card .opt.picked { background: linear-gradient(#ffe39a, #f2b431); color: #3d0f22; border-color: #fff3d6; transform: translateY(-1px); }
 .mys-card .opt.picked .opt-text { color: #3d0f22; font-weight: 700; }
-.note-pick.pin .note .badge { position: static; display: inline-block; width: auto; height: auto; min-height: 0; margin: 0 0 4px; padding: 2px 8px; font-size: 10px; line-height: 1.4; border-radius: 10px; background: #f2b431; color: #3d0f22; }
+.note-pick.pin .note .badge { position: static; display: inline-block; width: auto; height: auto; min-height: 0; margin: 0 0 4px; padding: 2px 8px; font-size: 12px; line-height: 1.4; border-radius: 10px; background: #f2b431; color: #3d0f22; }
 .note-pick.pin .note { padding-top: 16px; }
 
 .vprog { display: flex; align-items: center; gap: 8px; margin: 10px 4px; color: #fff3d6; }

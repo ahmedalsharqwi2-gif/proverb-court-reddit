@@ -328,7 +328,7 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
     try {
       const r = (await (await fetch('/api/campaign/hoot/achievements')).json()) as { achievements: HootAchievementView[] };
       await modal((box) => {
-        box.append(el('h3', null, 'Hoot\u2019s secrets'));
+        box.append(el('h3', null, 'Keepsakes'));
         const grid = el('div'); box.append(grid);
         mountHootAchievements(grid, r.achievements);
       });
@@ -375,7 +375,7 @@ export async function openCampaign(h: H, onBack: () => void): Promise<void> {
     chips.append(el('span', 'cp-chip', `Seal Marks ${s.view.sealsFound}/${s.view.sealsPossible}`));
     chips.append(el('span', 'cp-chip', `Pages ${s.book.progress.recovered}/${s.book.progress.total}`));
     chips.append(el('span', 'cp-chip' + (s.view.palaceOpen ? ' cp-chip-gold' : ''), s.view.palaceOpen ? 'The Palace is open' : 'The Palace is sealed'));
-    const secrets = el('button', 'cp-chip cp-chip-btn', 'Hoot\u2019s secrets'); secrets.type = 'button';
+    const secrets = el('button', 'cp-chip cp-chip-btn', 'Keepsakes'); secrets.type = 'button';
     secrets.addEventListener('click', () => { void hootCollection(); });
     chips.append(secrets);
     root.append(chips);

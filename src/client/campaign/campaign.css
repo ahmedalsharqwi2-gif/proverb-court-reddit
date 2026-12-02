@@ -50,13 +50,14 @@
 /* ending card */
 .cp-ending { text-align: center; }
 .cp-ending-kicker { letter-spacing: .12em; text-transform: uppercase; font-size: .75rem; color: #8a6d1f; margin: 0; }
-.cp-ending-name { font-family: Georgia, "Times New Roman", serif; color: #c9a24a; font-size: 1.8rem; margin: 4px 0 10px; text-shadow: 0 2px 0 rgba(0,0,0,.3); }
+.cp-ending-name { font-family: Georgia, "Times New Roman", serif; color: #8a6d1f; font-size: 1.8rem; margin: 4px 0 10px; text-shadow: 0 2px 0 rgba(0,0,0,.3); }
 .cp-ending-text { text-align: left; }
 .cp-epilogue { margin-top: 14px; padding: 12px 14px; border-left: 4px solid #c9a24a; background: #fffaf0; border-radius: 0 10px 10px 0; text-align: left; }
 .cp-epilogue:empty { display: none; }
 .cp-epilogue p { margin: 0; font-family: Georgia, serif; font-style: italic; }
 .cp-e5 { margin-top: 14px; border: 2px dashed #c9a24a; border-radius: 14px; padding: 14px; background: rgba(201,162,74,.12); }
-.cp-e5 h3 { margin: 0 0 6px; font-family: Georgia, serif; color: #c9a24a; }
+.cp-e5 h3 { margin: 0 0 6px; font-family: Georgia, serif; color: #e8c98a; }
+.cp-e5 small { color: #e8c98a; letter-spacing: .08em; text-transform: uppercase; font-size: .78rem; }
 .cp-e5-variant { margin: 8px 0 0; font-style: italic; color: #f3d9ae; }
 
 .cp-book { min-height: 60vh; }
@@ -65,4 +66,4 @@
   .cp-toast { animation: none; }
   .cp-node-available { box-shadow: 0 0 0 3px rgba(242,210,122,.55); }
 }
-.cp-chip-btn{cursor:pointer;font:inherit;}
+.cp-chip-btn{cursor:pointer;font:inherit;min-height:44px;display:inline-flex;align-items:center;}

@@ -85,3 +85,6 @@
   .bk-sheet.bk-gold { box-shadow: 0 0 0 4px #f2d27a; }
   .bk-bar-fill { transition: none; }
 }
+
+/* Source links: thumb-sized touch targets on mobile. */
+.bk-sources a, .bk-src-link { display: inline-flex; align-items: center; min-height: 44px; }
