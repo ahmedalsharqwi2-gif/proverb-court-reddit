@@ -13,13 +13,13 @@
    "id": "thorne",
    "name": "Aurelian Thorne",
    "role": "The Magistrate",
-   "blurb": "Your sponsor; a senior judge who oversees the records."
+   "blurb": "Your sponsor; he is a senior judge who oversees the records."
   },
   {
    "id": "marr",
    "name": "Isolde Marr",
    "role": "The Palace steward",
-   "blurb": "Runs the Palace stores and its house accounts."
+   "blurb": "She runs the Palace stores and its house accounts."
   },
   {
    "id": "halloway",
@@ -31,7 +31,7 @@
    "id": "pryce",
    "name": "Edmund Pryce",
    "role": "The clerk",
-   "blurb": "A Courthouse clerk who stamps and carries orders."
+   "blurb": "He is a Courthouse clerk who stamps and carries orders."
   }
  ],
  "evidence": [
