@@ -1,43 +1,42 @@
-# Daily Verdict
+# Daily Verdict: The Secrets of the Old City
 
-A daily Reddit game: one fictional weather case, a handful of real proverbs from
-around the world, and your verdict on which saying the evidence fits best.
+A daily Reddit detective game with a judge owl called Hoot. Every day a new fictional case lands on the bench. Each case hides one real proverb from somewhere in the world. You question witnesses, inspect objects, pin what you find to a deduction board, and give a verdict. Then the court record shows the proverb, its sources and how your reasoning scored.
 
-Built for the **Reddit Game of the Day Hackathon** (Devvit Web). Entry category:
-daily game. Free and open source (MIT).
+Built for the **Reddit Game of the Day Hackathon** (Devvit Web). Free and open source (MIT). Entry category: daily game.
 
-## The game
+## How to play
 
-Every day at 00:00 UTC a new case opens. A case is a short fictional weather
-scene ("mid-January in Cairo, seven nights below 10C...") with 2-3 evidence
-cards. Four candidate proverbs are on the docket. Every one of them is a real,
-sourced weather saying; exactly one matches the day's evidence. You pick your
-verdict, optionally say *why* (experience / pattern / logic / gut), and then see
-the court record: the fitting saying, an explanation with its sources, how the
-community voted, and your current streak.
+1. **Open today's case** from the post. A new case opens every day at 00:00 UTC. The first time, Hoot gives a short tour.
+2. **Investigate.** *People*: question witnesses (the question budget is limited, so choose). *Evidence*: inspect objects. Everything you find goes into your notebook.
+3. **Think on the Board tab.** Pin clues to the desk, connect statements to the objects that back or break them, mark two things that clash, lay clues on timelines, and form ideas about who did it. Ask Hoot for a hint: the first is free, each later one costs 2 points (at most 6).
+4. **Give your verdict.** Pick a verdict, the reason that carries it, up to 3 supports and up to 2 clashes.
+5. **See the ruling.** The server scores it out of 100: verdict 50, reasoning 30, evidence 20. A right verdict only gets full marks when you cite decisive evidence. Popularity is not proof, so the community vote never changes your score.
 
-Missed days are not lost: the archive lists every past case and you can open
-its court record (reveal only; verdicts close at the next midnight UTC).
+In the story campaign, *The Secrets of the Old City*, you travel an illustrated map of districts. Several cases have their own hands-on puzzle (scales, a harbor timeline, documents, an inn floor plan, seal marks, a courtroom confrontation, and a finale reconstruction board). Each puzzle only unlocks from evidence you inspected, and wrong answers cost nothing. The campaign also has a Book of Wisdom that fills with proverb pages as you solve cases. There is also a personal investigation mode (practice, no ranked XP), a one-life survival mode and an async duel.
 
-## Content provenance (the differentiator)
+Answers, scores and progress live on the server, under your Reddit username. The client never sees the solution.
 
-Nothing in the case files is invented lore.
+## What is in the game
 
-- Egyptian Coptic-calendar proverbs and the two British anchors come from
-  press-verified claims (Al-Masry Al-Youm, Al-Tareeq, Youm7, BBC Newsround,
-  Met Office), each recorded with its URL in the case file.
-- All other proverbs come from Richard Inwards, *Weather Lore*, 3rd edition
-  (London: Elliot Stock, 1898, public domain), with the attribution Inwards
-  printed (France, Cornwall, Spain, Scotland, China, ...). Every quoted line is
-  machine-verified verbatim against two independent scans of the book
-  (`tools/build_cases.py` refuses to build on a mismatch).
+- Investigation engine: server-checked verdicts, deterministic scoring, solvability and leak checks over every case (`tools/verify/`).
+- A weather-lore daily set of 30 cases plus 100+ investigation cases and an eight-case campaign. Every proverb is recorded with its sources (`docs/provenance/`). No invented origins or translations; religious-text attributions and real people are excluded.
+- Hoot: animated mascot with moods, a hint system, and an on-request wisdom lens that names the kind of trick to watch for without being evidence.
+- Mobile first: checked at 360 and 390 px wide.
 
-Explanations frame every proverb as traditional lore, never as a verified
-weather fact. Where two real sayings conflict (France's two February-rain
-sayings; the French and Spanish cold-April sayings), the case says so and asks
-which one the evidence matches.
+## What was significantly updated between Nov 11 and Dec 8
 
-See `docs/CONTENT.md` for the full sourcing rules and pipeline.
+The commit history (`git log`) is the record; the repo's first commit is the weather-lore daily game. Major additions since then:
+
+- **Investigation engine** with witnesses, evidence, notebook, deduction scoring, ranks, XP, stamps, weekly board.
+- **100+ new cases** with provenance, plus a procedural generator for personal mode.
+- **Season One campaign**: Old City map, eight campaign cases, Book of Wisdom, endings, Hoot story arc with a choice.
+- **Case puzzles** for the campaign cases, server-authoritative and gated by inspected evidence.
+- **Deduction board** and fairer scoring with hints.
+- **Art and motion**: painted map and district scenes, witness portraits, evidence props, Hoot animation.
+- **Modes**: personal investigation with story layer, survival, async duel, share card.
+- **Mobile polish** from an audit (tap targets, text size, scrolling puzzle overlays).
+
+Status of each requirement, with evidence, is in `docs/COMPLETION_MATRIX.md`. Rules check: `docs/COMPETITION_COMPLIANCE.md`.
 
 ## Tech
 

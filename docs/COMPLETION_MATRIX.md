@@ -82,3 +82,20 @@ Version 0.0.4 is on r/proverb_verdict_dev only; r/DailyVerdict is still on 0.0.3
 | PlayerWorld campaign state | DONE locally | WORLD_VERSION 3, migration keeps prior progress; `campaign` field added. |
 | Book UI (P2) + Muse art integration | NOT BUILT (next) | P2 files received (`src/client/book/`), Muse batches 1-2 + deduction board received; wiring and visual verification pending. |
 | Compliance doc vs live Devpost rules | DONE (2026-12-02) | `docs/COMPETITION_COMPLIANCE.md` rewritten from the verifier's live fetch; open items listed (Devvit Rules/Terms read, public sub or devvit-dev-bot, judge access through Dec 16, text description, asset coverage, final rules recheck). |
+
+## Final gameplay depth round (2026-12-02, branch feature/v3-puzzles-integration)
+
+All rows verified locally (dev server, headless browser at 390 px unless noted). Nothing here is deployed to Reddit yet. No human playtest has been run.
+
+| Item | Status | Evidence |
+|---|---|---|
+| Case puzzles 1-8 (scale, harbor timeline, documents, inn, marks, seals, confrontation, finale board), server-checked, content gated by inspected evidence | DONE locally | `src/server/mystery/case-puzzles.test.ts` (7 tests), screenshots sent to the parent (puzzle sheets) |
+| Finale board lists only records the player inspected | DONE locally (c8d9b3f) | unit test "finale board only lists records from evidence the player inspected"; not yet re-shot in the UI |
+| Wisdom lens on all 8 campaign cases (on request, not evidence) | DONE locally | `validateCase` check, lens screenshot |
+| Deduction board + fairer scoring + server hint counter (campaign cases only) | DONE locally (c1ddead) | `src/shared/deduction.test.ts` 21 pass; scoring-golden 21/21; real-UI play-through of case 122: board tab to verdict to 85/100 (screens bp-ideas, bp-result). Daily/personal/duel have no Board tab yet; leaderboard tie-break by hints not wired |
+| Mobile overlay scroll fix | DONE (635640a) | patch from the mobile audit; 360 px nav shows 4 tabs in one row (board-360.png) |
+| Book of Wisdom records | 56 DRAFT | 13 Sanad pages added, 9 revised; book-check data failures 0; 18 of 113 source URLs do not return 2xx for the checker (mostly 403 bot blocks); proverbs 016 and 019 need a browser check; 132/133 and s1-08 Cervantes still 404/403 |
+| Unit tests | 173 pass, 0 fail (c8d9b3f) | `npm run test:unit` |
+| Real human playtest | NOT DONE | needs real players |
+| Fresh Reddit post and deploy of this branch | NOT DONE | needs an explicit go |
+| Videos | NOT DONE | Video B on hold |
