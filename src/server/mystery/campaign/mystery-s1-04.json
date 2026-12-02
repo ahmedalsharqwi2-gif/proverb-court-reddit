@@ -4,7 +4,7 @@
  "subtitle": "The Court of Mysteries",
  "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
  "setting": "The Gull and Lantern, a made-up harbor inn where the rooms are divided by thin boards",
- "intro": "A guest at the Gull and Lantern says his grey leather letter case was taken from his locked room while he dined. Nothing in the room was broken. Four people had reason to be near it. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "intro": "Crier: \"A guest of the Gull and Lantern says his grey leather letter case was taken from his locked room while he dined.\"\nCrier: \"Nothing in the room was broken. Four people had reason to be near it.\"\nYou may ask six questions in all, so choose with care. Evidence is free to inspect.",
  "questionBudget": 6,
  "maxSupport": 3,
  "maxContradictions": 2,
@@ -201,15 +201,15 @@
   },
   {
    "id": "r-davin",
-   "text": "He handed out the key and the note says D, so he must have taken the case."
+   "text": "Davin wrote the key slate himself, so the chalk line that clears him is in his own hand, and he admits he runs errands outside the inn for coin; a key written out and back on trust can be carried farther than the counter."
   },
   {
    "id": "r-mara",
-   "text": "Only she and Davin reach the spare keys, so she must have taken it."
+   "text": "Mara keeps the spare-key box behind her counter and hears through the boards which guest carries what; she knew about the grey case before anyone knocked, and the slate only records the keys Davin remembers to write."
   },
   {
    "id": "r-wren",
-   "text": "He lost nothing but raised the cry, so he must have staged the theft."
+   "text": "Wren is the only one who says the letter existed at all, and he spoke of the grey case at the fourth bell loudly enough for Room 7 to hear; a man who wants a letter lost can lose it himself and dine with ten witnesses."
   }
  ],
  "solution": {
@@ -261,7 +261,7 @@
    "https://ja.wiktionary.org/wiki/%E5%A3%81%E3%81%AB%E8%80%B3%E3%81%82%E3%82%8A%E9%9A%9C%E5%AD%90%E3%81%AB%E7%9B%AE%E3%81%82%E3%82%8A"
   ]
  },
- "explanation": "The case is a thin partition. What Wren said in his own room was heard in the next one, and that was enough to send a key, a case and a note on their way. Each piece of paper and chalk in the inn put Dunn at the right door at the right bell. A private word travels farther than its speaker means it to.",
+ "explanation": "The case is a thin partition.\nWhat Wren said in his own room was heard in the next one, and it sent a key, a case and a note on their way.\nThe inn's paper and chalk put Dunn at the right door at the right bell.\nA private word travels farther than its speaker means it to.",
  "campaign": {
   "arc": "old-city",
   "requires": [

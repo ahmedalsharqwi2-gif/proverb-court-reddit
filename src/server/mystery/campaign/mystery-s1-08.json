@@ -4,7 +4,7 @@
  "subtitle": "The Court of Mysteries",
  "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
  "setting": "The Palace district of a made-up old city, by its gold gates, where the grain stores and the Founding Ledger are kept",
- "intro": "An audit of the Palace stores shows the Founding Ledger's pledge entry has been changed. The tolls and the stores were once the city's common charge. Now they read as the Palace's alone. Four people stand near the change. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "intro": "Crier: \"An audit of the Palace stores shows the Founding Ledger's pledge entry has been changed.\"\nCrier: \"The tolls and the stores were once the city's common charge. Now they read as the Palace's alone. Four people stand near the change.\"\nYou may ask six questions in all, so choose with care. Evidence is free to inspect.",
  "questionBudget": 6,
  "maxSupport": 3,
  "maxContradictions": 2,
@@ -239,15 +239,15 @@
   },
   {
    "id": "r-steward",
-   "text": "She would gain the stores, so she must have changed the entry."
+   "text": "The debt note and the refusal letter both sit in Marr's own letter book, and the changed entry hands her house the stores she admits she was offered; a steward who reports a change the day she finds it has had every day before it to make it."
   },
   {
    "id": "r-registrar",
-   "text": "He led the audit and held the records, so he must have changed the entry."
+   "text": "Halloway ran the audit, and every fact about the changed entry reaches the case through his office, including the wages trail that points at a private purse; a Registrar who moved the pledge himself would build exactly this trail and name it another man's."
   },
   {
    "id": "r-clerk",
-   "text": "He stamped the orders, so he must have planned it alone."
+   "text": "Pryce stamped the changed papers, admits he never asked whose purse paid him, and knew the star mark well enough to swear he never made it; a clerk kept for years on a private purse needs no written order to keep the work coming."
   }
  ],
  "solution": {
@@ -299,7 +299,7 @@
    "https://pccd.dites.cat/p/La_veritat_sempre_sura"
   ]
  },
- "explanation": "The case is a record that rose again. The pledge entry was changed, but the payments, the stag paper, the star punch and the debt note stayed afloat, and each one pointed at the same purse. What was pressed down came back up, one record after another.",
+ "explanation": "The case is a record that rose again.\nThe pledge entry was changed, but the payments, the stag paper, the star punch and the debt note stayed afloat, and each pointed at the same purse.\nWhat was pressed down came back up, one record after another.",
  "campaign": {
   "arc": "old-city",
   "requires": [

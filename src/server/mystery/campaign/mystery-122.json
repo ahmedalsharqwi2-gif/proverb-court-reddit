@@ -4,7 +4,7 @@
  "subtitle": "The Court of Mysteries",
  "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
  "setting": "Kylmala, a made-up Finnish harbor town, where the autumn fair fills the quay and every stall keeps its own stamped scale",
- "intro": "A wool buyer paid for bales that weighed less at the public scale than at the stall where he bought them, and the stall keeper told him a deal struck is a deal done. Someone had made the stall's scale lie. Four people stood near that scale. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "intro": "Crier: \"A wool buyer paid for bales that weighed less at the public scale than at the stall where he bought them. The stall keeper told him a deal struck is a deal done.\"\nCrier: \"Someone made the stall's scale lie. Four people stood near that scale.\"\nYou may ask six questions in all, so choose with care. Evidence is free to inspect.",
  "questionBudget": 6,
  "maxSupport": 3,
  "maxContradictions": 2,
@@ -194,15 +194,15 @@
   },
   {
    "id": "r-mistress",
-   "text": "The public scale gave the lighter figures, so the scale mistress must have made her scale lie."
+   "text": "Every bale came out lighter on Sirkka's scale by the same margin, and she admits she answers for no scale but her own; a scale mistress who trimmed her public beam by one small margin could shame the fair's biggest stall."
   },
   {
    "id": "r-buyer",
-   "text": "The buyer stood to gain a refund, so he must have made up the margins himself."
+   "text": "Veikko is the only one who gains from the difference, and the bales were his from the stall to the storehouse; a buyer who lightened a few bales before the public weighing could turn an honest purchase into a forced refund."
   },
   {
    "id": "r-hand",
-   "text": "The stall hand had the stall and the weights in her keeping, so she must have doctored them."
+   "text": "Lempi handed the weights over at every weighing and hung them back each time, so no one touched them more often; her ferry passbook accounts for her evenings, not for the fair days when the stall stood open."
   }
  ],
  "solution": {
@@ -253,7 +253,7 @@
    "https://en.wikiquote.org/wiki/Finnish_proverbs"
   ]
  },
- "explanation": "He quoted the rule to hide the cheat. Ahti leaned on the old word that a deal done cannot be complained about, but that rule was written for honest scales, and his scale lied by his own hand. The drilled weight and the founder's receipt answer him where his buyers could not. The scale mistress, the buyer and the stall hand each have records that clear them.",
+ "explanation": "He quoted the old rule to hide the cheat: a deal done cannot be complained about.\nThat rule was written for honest scales, and his scale lied by his own hand.\nThe drilled weight and the founder's receipt answer him. The scale mistress, the buyer and the stall hand stand on their records.",
  "campaign": {
   "arc": "old-city",
   "requires": [],

@@ -4,7 +4,7 @@
  "subtitle": "The Court of Mysteries",
  "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
  "setting": "The Courthouse of a made-up old city, in the judges' hall below the bench",
- "intro": "Two orders bear the Registrar's name. One is his. One moved the keeping of the Palace stores' ledger into other hands, and the Registrar swears he never signed it. Four people work beside those papers. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "intro": "Crier: \"Two orders bear the Registrar's name. One is his.\"\nCrier: \"One moved the keeping of the Palace stores' ledger into other hands, and the Registrar swears he never signed it. Four people work beside those papers.\"\nYou may ask six questions in all, so choose with care. Evidence is free to inspect.",
  "questionBudget": 6,
  "maxSupport": 3,
  "maxContradictions": 2,
@@ -261,15 +261,15 @@
   },
   {
    "id": "r-registrar",
-   "text": "His name is on it, so he must have signed it."
+   "text": "The proof that the signature is not the Registrar's rests on books kept inside his own Courthouse, and the roster says where he sat, not what his hand did in every uncounted minute; a man who signed in haste would deny it the same way."
   },
   {
    "id": "r-copyist",
-   "text": "He works in the same copy office, so he must have signed it."
+   "text": "Fenn writes the Registrar's name as a heading every working day, in the same office brown the order is written in, and his errand in this city was copying the very toll records the order moves; a copyist's whole trade is writing in another man's hand."
   },
   {
    "id": "r-keeper",
-   "text": "She keeps the oath book, so she must have copied from it."
+   "text": "Tarn keeps the oath book with three perfect models of the true signature, and every signed order passes through her fingers except the one she says she never saw; no one in the building is better placed to copy a hand than its keeper."
   }
  ],
  "solution": {
@@ -321,7 +321,7 @@
    "https://archive.grunwald.ca/records/GR-REC-NOS1852-0935/"
   ]
  },
- "explanation": "The case is a name signed by the wrong hand. The Registrar's own signatures keep their two strokes and their flick, and the forged one keeps the clerk's loop and level tail. A name on a paper stays on it, and the hand that put it there stays on it too.",
+ "explanation": "The case is a name signed by the wrong hand.\nThe Registrar's own signatures keep their two strokes and their flick; the forged one keeps the clerk's loop and level tail.\nA name stays on the paper, and the hand that put it there stays too.",
  "campaign": {
   "arc": "old-city",
   "requires": [

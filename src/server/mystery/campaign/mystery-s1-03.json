@@ -4,7 +4,7 @@
  "subtitle": "The Court of Mysteries",
  "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
  "setting": "The Great Reading Room of Quillgate Library, in a made-up old city, where the city's records are kept as long scrolls",
- "intro": "A scholar unrolled the Weights scroll and found one sheet thicker than the rest, with paste bubbling at its edge. The words on it read well. Four people had a hand in that scroll this week. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "intro": "Crier: \"A scholar unrolled the Weights scroll and found one sheet thicker than the rest, paste bubbling at its edge.\"\nCrier: \"The words on it read well. Four people had a hand in that scroll this week.\"\nYou may ask six questions in all, so choose with care. Evidence is free to inspect.",
  "questionBudget": 6,
  "maxSupport": 3,
  "maxContradictions": 2,
@@ -227,15 +227,15 @@
   },
   {
    "id": "r-keeper",
-   "text": "She held the keys, so she must have swapped it."
+   "text": "Selene's desk is the only path to the scroll and her slips are the only record of who reached it, and she left that desk for an afternoon on the sixth, the day the torn paper surfaced; a keeper writes the names on the slips, including her own."
   },
   {
    "id": "r-student",
-   "text": "She was the one who found it, so she must have swapped it first."
+   "text": "Ilsa found the sheet and could tell its paste and its too-even lines in more detail than a first reading gives, and her slip on the seventh is her first for that scroll only if the slips tell the whole truth."
   },
   {
    "id": "r-binder",
-   "text": "He handled the scroll's sheets, so he must have pasted in the new one."
+   "text": "Caleb rolled and counted the scroll on the fourth and handled every sheet in it, and he is the one who saved the torn pieces that point elsewhere; a binder who pastes for a living would know better than to reach for his own glue."
   }
  ],
  "solution": {
@@ -291,7 +291,7 @@
    "https://proverbary.com/en/proverb/yeol-gil-mul-sok/"
   ]
  },
- "explanation": "The case is a dull errand that was not dull. The copyist said he barely touched the scroll, yet only he had it in his hands when the sheet changed. Every scrap of the old sheet and every sheet of the new one told its own source, even though he did not. A river can be measured with a rope, but the one who holds the pen stays hard to read.",
+ "explanation": "The case is a dull errand that was not dull.\nHe said he barely touched the scroll, yet only he had it in his hands when the sheet changed.\nEvery scrap of the old sheet and the new one told its own source, even when he did not.\nA river can be measured with a rope; the one who holds the pen stays hard to read.",
  "campaign": {
   "arc": "old-city",
   "requires": [

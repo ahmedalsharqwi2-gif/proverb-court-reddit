@@ -4,7 +4,7 @@
  "subtitle": "The Court of Mysteries",
  "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
  "setting": "Saltgate Quay, a made-up harbor town where barges load salt for the inland markets",
- "intro": "Forty sacks of salt left the city store for the barge Heron, and the paper that makes the sale lawful is stamped with the Courthouse seal. Something about that paper bothers the harbor. Four people handled the salt, the barge or the order. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "intro": "Crier: \"Forty sacks of salt left the city store for the barge Heron. The paper that makes the sale lawful bears the Courthouse seal.\"\nCrier: \"Something about that paper bothers the harbor. Four people handled the salt, the barge or the order.\"\nYou may ask six questions in all, so choose with care. Evidence is free to inspect.",
  "questionBudget": 6,
  "maxSupport": 3,
  "maxContradictions": 2,
@@ -201,15 +201,15 @@
   },
   {
    "id": "r-lena",
-   "text": "She carried the salt away, so she must have taken it without leave."
+   "text": "Lena alone profited from the night tide, and she admits she carried forty sacks out of the harbor with no written order aboard, only a toll pass and the harbor master's word; a bargewoman who meant to take the salt would tell the same tale."
   },
   {
    "id": "r-brask",
-   "text": "He let the barge go, so he must have been paid to look away."
+   "text": "Brask's own log says he released a city cargo 'on a clerk's word' with the order still to follow, and forty sacks of city salt are worth a favor no cash book needs to record; the decision to let her go was his alone."
   },
   {
    "id": "r-joss",
-   "text": "He weighed out the sacks, so he must have kept some back."
+   "text": "Joss weighed the forty sacks the evening before the sailing and stood witness to his own count, and the slip that says nothing went astray is written in his hand; the last man to hold the goods writes the record everyone must trust."
   }
  ],
  "solution": {
@@ -265,7 +265,7 @@
    "https://fastitalianlearning.com/proverbs/nazionale/il-tempo-e-galantuomo"
   ]
  },
- "explanation": "The case is an order that arrived late. A forged date can sit on a paper, but the tide, the gate log and the weigh-house slip kept their own hours, and they would not agree with it. Lena, Brask and Joss all stand where their records put them. A paper can be backdated, but the tide cannot be asked to come twice.",
+ "explanation": "The case is an order that arrived late.\nThe tide, the gate log and the weigh-house slip kept their own hours, and they would not agree with the forged date.\nLena, Brask and Joss stand where their records put them.\nA paper can be backdated; the tide cannot be asked to come twice.",
  "campaign": {
   "arc": "old-city",
   "requires": [

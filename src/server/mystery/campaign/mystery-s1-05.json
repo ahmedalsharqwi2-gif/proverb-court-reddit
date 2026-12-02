@@ -4,7 +4,7 @@
  "subtitle": "The Court of Mysteries",
  "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
  "setting": "The cooperage yard in the Old District of a made-up city, beside a stone well",
- "intro": "Eight new barrels left the cooper's yard after dark, and no one will say who took them. The cooper keeps his tally in signs carved on his door, a record few can read. Four people have a claim to the tale. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "intro": "Crier: \"Eight new barrels left the cooper's yard after dark. No one will say who took them.\"\nCrier: \"The cooper keeps his tally in signs carved on his door, a record few can read. Four people have a claim to the tale.\"\nYou may ask six questions in all, so choose with care. Evidence is free to inspect.",
  "questionBudget": 6,
  "maxSupport": 3,
  "maxContradictions": 2,
@@ -220,15 +220,15 @@
   },
   {
    "id": "r-cooper",
-   "text": "He hid the sale in code, so he must have pocketed the money."
+   "text": "The tally is carved in signs only Stave can read, and his own table is the only proof the line says unpaid; a cooper who sold eight barrels on the quiet need only carve a line no one can check and name a buyer no one can find."
   },
   {
    "id": "r-widow",
-   "text": "She is owed for staves and cannot read the code, so she must have taken the barrels."
+   "text": "Hale supplied the very staves the barrels are built from and knows the yard bundle by bundle, and her tally cloth proves only that her own yard is square, not where her staves went after the first of the month."
   },
   {
    "id": "r-watch",
-   "text": "She was on watch at the archway, so she must have kept the barrels."
+   "text": "Mira's slate is the only account of the cart, written by the one person who stood at the archway all night; a watch who kept the barrels would need to write only one false name, and the Courthouse lantern is her word alone."
   }
  ],
  "solution": {
@@ -284,7 +284,7 @@
    "https://victoriamwanziva.wordpress.com/2019/05/04/methali-mia-sita-na-kumi-610/"
   ]
  },
- "explanation": "The case is a line only the cooper could read. His door kept the count and the terms, the watch slate kept the hour and the name, and the empty cash tin kept the rest. Those closest to the work held what happened: the cooper, the watch and the tin. The one who claimed to know nothing of the yard was the one whose signature sat on its gate.",
+ "explanation": "The case is a line only the cooper could read.\nHis door kept the count and the terms, the watch slate kept the hour and the name, and the empty cash tin kept the rest.\nThe one who claimed to know nothing of the yard was the one whose signature sat on its gate.",
  "campaign": {
   "arc": "old-city",
   "requires": [

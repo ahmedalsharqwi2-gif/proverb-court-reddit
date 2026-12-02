@@ -4,7 +4,7 @@
  "subtitle": "The Court of Mysteries",
  "fiction": "A fictional case written for this game. The people, the estate and the events are invented. Only the proverb is real folklore.",
  "setting": "Vale do Sobreiro, a made-up cork estate, where a grandfather's grove was to be divided between two cousins along the old oak line",
- "intro": "The notary came to measure the divided grove and found two boundary stones shifted a stone's throw into the younger cousin's side. The stones were said to have stood for fifty years. Four hands were near that boundary. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "intro": "Crier: \"The notary came to measure the divided grove. Two boundary stones stand shifted, a stone's throw into the younger cousin's side.\"\nCrier: \"The stones were said to have stood for fifty years. Four hands were near that boundary.\"\nYou may ask six questions in all, so choose with care. Evidence is free to inspect.",
  "questionBudget": 6,
  "maxSupport": 3,
  "maxContradictions": 2,
@@ -194,15 +194,15 @@
   },
   {
    "id": "r-map",
-   "text": "The clerk drew the map, so she must have drawn it to suit a buyer."
+   "text": "Beatriz drew the certified map and reported the mismatch herself, so every step of the measuring ran through her hands; a clerk who wants a line moved need only draw it moved and let fifty years of habit do the rest."
   },
   {
    "id": "r-cousin",
-   "text": "The cousin shared the grove, so he must have shifted the line his way."
+   "text": "Tiago knew the oak line from the reading and stood to lose by it, and his signed mill slips account for his days but not his nights; a man whose week is so carefully documented has an alibi ready-made."
   },
   {
    "id": "r-shepherd",
-   "text": "The shepherd wanted grazing room, so she must have shifted the stones."
+   "text": "The vet's register covers Mafalda's flock for two days around the measuring, but the stones could have been flipped on any earlier night, and no one walks the ridge ground more often than the shepherd who grazes below it."
   }
  ],
  "solution": {
@@ -257,7 +257,7 @@
    "https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=6&Par=58835"
   ]
  },
- "explanation": "Half a grove was his by right, and he reached for more. The flipped stones would have cost him nothing but the lie, and the lie cost him the claim itself. His boots and the fresh earth answered the questions he had already answered falsely. The clerk, the cousin and the shepherd each have records that clear them.",
+ "explanation": "Half the grove was his by right; he moved the stones for more.\nHis boots and the fresh earth answered what he had already denied.\nThe lie cost him the claim itself. The clerk, the cousin and the shepherd stand on their records.",
  "campaign": {
   "arc": "old-city",
   "requires": [

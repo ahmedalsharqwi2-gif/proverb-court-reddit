@@ -17,7 +17,7 @@
     "options": [
       {
         "id": "a",
-        "text": "أمشير أبو الزعابيب الكتير ياخد العجوزة ويطير - \"Amshir, father of many gales, picks up the old woman and flies away\"",
+        "text": "توت يقول للحر موت - \"Tout says to the heat: die\"",
         "origin": "Egypt (Coptic calendar lore)"
       },
       {
@@ -32,7 +32,7 @@
       },
       {
         "id": "d",
-        "text": "برمهات روح الغيط وهات - \"Baramhat: go to the field and bring it back\"",
+        "text": "مسرى تجرى فيه كل ترعة عِسرة - \"In Misra, every sluggish canal flows\"",
         "origin": "Egypt (Coptic calendar lore)"
       }
     ],
@@ -62,12 +62,12 @@
     "options": [
       {
         "id": "a",
-        "text": "A halo round the moon is a sign of wind.",
+        "text": "Nobody complains about a hundred fine days in winter.",
         "origin": "China"
       },
       {
         "id": "b",
-        "text": "بابة خش واقفل الدرابة - \"In Babah, go inside and close up against the cold.\"",
+        "text": "هاتور أبو الدهب منتور - \"Hathor, father of scattered gold\"",
         "origin": "Egypt (Coptic calendar lore)"
       },
       {
@@ -111,17 +111,17 @@
       },
       {
         "id": "b",
-        "text": "طوبة تخلي الشابة كركوبة - \"Touba makes the young woman hunch over (from cold)\"",
+        "text": "كياك صباحك مساك، شيل يدك من غداك، وحطها في عشاك - \"Kiahk: your morning is your evening; take your hand from your lunch and put it in your dinner\"",
         "origin": "Egypt (Coptic calendar lore)"
       },
       {
         "id": "c",
-        "text": "White mist in winter indicates frost.",
+        "text": "Whae doffs his coat on winter's day will gladly put it on in May.",
         "origin": "Scotland"
       },
       {
         "id": "d",
-        "text": "Winter never rots in the sky.",
+        "text": "At twelfth day, the days are lengthened a cock's stride.",
         "origin": "Italy"
       }
     ],
@@ -151,12 +151,12 @@
     "options": [
       {
         "id": "a",
-        "text": "In April each drop counts for a thousand.",
+        "text": "Misty year, year of cornstalks.",
         "origin": "Spain"
       },
       {
         "id": "b",
-        "text": "Mud in May, grain in August.",
+        "text": "January flowers do not swell the granary.",
         "origin": "Spain"
       },
       {
@@ -166,7 +166,7 @@
       },
       {
         "id": "d",
-        "text": "Thunder in March betokens a fruitful year.",
+        "text": "Before St. John's Day no early crops are worth praising.",
         "origin": "Germany"
       }
     ],
@@ -201,7 +201,7 @@
       },
       {
         "id": "b",
-        "text": "Morning red, of rain's a sign.",
+        "text": "One would rather see a wolf in February than a peasant in his shirt-sleeves.",
         "origin": "Germany"
       },
       {
@@ -211,7 +211,7 @@
       },
       {
         "id": "d",
-        "text": "After great droughts come great rains.",
+        "text": "A bull year, a glad year.",
         "origin": "Holland"
       }
     ],
@@ -246,12 +246,12 @@
       },
       {
         "id": "b",
-        "text": "Morning red, of rain's a sign.",
+        "text": "In the evening one may praise the day.",
         "origin": "Germany"
       },
       {
         "id": "c",
-        "text": "March comes in like a lion and goes out like a lamb",
+        "text": "March search, April try, May will prove if you live or die",
         "origin": "England"
       },
       {
@@ -263,8 +263,8 @@
     "answer": "d",
     "explanation": "An east wind on Candlemas Day is exactly the dated condition of the old English rhyme: it will stick until the second of May. The Chinese saying about the east wind breaking frost describes a different effect, and the March proverb is the wrong month. Printed in Inwards' 1898 collection; traditional lore, not a forecast.",
     "sources": [
-      "Inwards, Weather Lore (1893), via Project Gutenberg: https://www.gutenberg.org/files/46338/46338-h/46338-h.htm",
-      "Inwards, Weather Lore (1893), via Project Gutenberg: https://bookofhoroscopes.com/en/proverbs/when-the-winds-in-the-east-on-candlemas-day-there-it-will-stick-till"
+      "M.E.S. Wright, A Medley of Weather Lore, via Project Gutenberg: https://www.gutenberg.org/files/46338/46338-h/46338-h.htm",
+      "Book of Horoscopes English proverbs entry, citing Inwards, Weather Lore (1893/1898): https://bookofhoroscopes.com/en/proverbs/when-the-winds-in-the-east-on-candlemas-day-there-it-will-stick-till"
     ],
     "difficulty": 2
   },
@@ -286,17 +286,17 @@
     "options": [
       {
         "id": "a",
-        "text": "When the wind's in the east on Candlemas Day, there it will stick till the second of May",
+        "text": "If Candlemas Day be fair and bright, the winter will take another flight",
         "origin": "England"
       },
       {
         "id": "b",
-        "text": "Wet May, dry July.",
+        "text": "A load of March dust is worth a ducat.",
         "origin": "Germany"
       },
       {
         "id": "c",
-        "text": "February rain is as good as manure.",
+        "text": "Snow in February puts little wheat in the granary.",
         "origin": "France"
       },
       {
@@ -309,7 +309,8 @@
     "explanation": "A fierce start and gentle end to March is the classic English proverb: in like a lion, out like a lamb. Candlemas is a February sign and the May saying is the wrong season. Documented by the Met Office and Wikipedia as a traditional proverb; a saying, not a climate rule.",
     "sources": [
       "Wikipedia Weather lore + Met Office (traditional English proverb, 17th c.+): https://en.wikipedia.org/wiki/Weather_lore",
-      "Wikipedia Weather lore + Met Office (traditional English proverb, 17th c.+): https://www.metoffice.gov.uk/weather/learn-about/weather/weather-and-art/weather-lore"
+      "Wikipedia Weather lore + Met Office (traditional English proverb, 17th c.+): https://www.metoffice.gov.uk/weather/learn-about/weather/weather-and-art/weather-lore",
+      "M.E.S. Wright, A Medley of Weather Lore, via Project Gutenberg: https://www.gutenberg.org/files/46338/46338-h/46338-h.htm"
     ],
     "difficulty": 1
   },
@@ -331,7 +332,7 @@
     "options": [
       {
         "id": "a",
-        "text": "In April each drop counts for a thousand.",
+        "text": "Dry vintage, good wine.",
         "origin": "Spain"
       },
       {
@@ -341,7 +342,7 @@
       },
       {
         "id": "c",
-        "text": "February rain is only good to fill ditches.",
+        "text": "Year of cockchafers, year of apples.",
         "origin": "France"
       },
       {
@@ -375,7 +376,7 @@
     "options": [
       {
         "id": "a",
-        "text": "After great droughts come great rains.",
+        "text": "When gnats swarm in January, the peasant becomes a beggar.",
         "origin": "Holland"
       },
       {
@@ -385,12 +386,12 @@
       },
       {
         "id": "c",
-        "text": "Wet May, dry July.",
+        "text": "So far as the sun shines on Christmas Day, so far will the snow blow in May.",
         "origin": "Germany"
       },
       {
         "id": "d",
-        "text": "February rain is as good as manure.",
+        "text": "January or February do fill or empty the granary.",
         "origin": "France"
       }
     ],
@@ -424,17 +425,17 @@
       },
       {
         "id": "b",
-        "text": "A wet June makes a dry September.",
+        "text": "A fog and a small moon bring an easterly wind soon.",
         "origin": "Cornwall"
       },
       {
         "id": "c",
-        "text": "After great droughts come great rains.",
+        "text": "When flies swarm in March, sheep come to their death.",
         "origin": "Holland"
       },
       {
         "id": "d",
-        "text": "Wet May, dry July.",
+        "text": "The shepherd would rather see his wife enter the stable on Christmas Day than the sun.",
         "origin": "Germany"
       }
     ],
@@ -473,12 +474,12 @@
       },
       {
         "id": "c",
-        "text": "A dry spring, rainy summer.",
+        "text": "Hoar-frost is good for vines, but bad for corn.",
         "origin": "France"
       },
       {
         "id": "d",
-        "text": "A wet August never brings dearth.",
+        "text": "Snow which falls in the month of February puts the usurer in a good humour.",
         "origin": "Italy"
       }
     ],
@@ -512,17 +513,17 @@
       },
       {
         "id": "b",
-        "text": "A year of snow, a year of plenty.",
-        "origin": "Spain and France"
+        "text": "Water in May is bread all the year.",
+        "origin": "Spain and Italy"
       },
       {
         "id": "c",
-        "text": "بابة خش واقفل الدرابة - \"In Babah, go inside and close up against the cold.\"",
+        "text": "بشنس يكنس الغيط كنس - \"Bashans sweeps the field clean\"",
         "origin": "Egypt (Coptic calendar lore)"
       },
       {
         "id": "d",
-        "text": "White mist in winter indicates frost.",
+        "text": "A haw year, a snaw year.",
         "origin": "Scotland"
       }
     ],
@@ -551,12 +552,12 @@
     "options": [
       {
         "id": "a",
-        "text": "After much thunder, much rain.",
+        "text": "A March without water dowers the hind's daughter.",
         "origin": "France"
       },
       {
         "id": "b",
-        "text": "A halo round the moon is a sign of wind.",
+        "text": "When it rains in the morning, it will be fine at night.",
         "origin": "China"
       },
       {
@@ -595,17 +596,17 @@
     "options": [
       {
         "id": "a",
-        "text": "A cold April, much bread and little wine.",
+        "text": "A swarm of bees in April for me, and one in May for my brother.",
         "origin": "Spain"
       },
       {
         "id": "b",
-        "text": "In April each drop counts for a thousand.",
+        "text": "March sun strikes like a hammer.",
         "origin": "Spain"
       },
       {
         "id": "c",
-        "text": "Frost year, wheat year.",
+        "text": "Candlemas brings great pains.",
         "origin": "France"
       },
       {
@@ -639,17 +640,17 @@
     "options": [
       {
         "id": "a",
-        "text": "February rain is as good as manure.",
+        "text": "To St. Valentine the spring is a neighbour.",
         "origin": "France"
       },
       {
         "id": "b",
-        "text": "Cold April gives bread and wine.",
+        "text": "When March has April weather, April will have March weather.",
         "origin": "France"
       },
       {
         "id": "c",
-        "text": "In April each drop counts for a thousand.",
+        "text": "In May much straw and little grain.",
         "origin": "Spain"
       },
       {
@@ -683,7 +684,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Rainy May marries peasants.",
+        "text": "Dappled sky is not for long.",
         "origin": "France"
       },
       {
@@ -693,12 +694,12 @@
       },
       {
         "id": "c",
-        "text": "May showers bring milk and meal.",
+        "text": "March dust and March win' bleach as well as simmer's sin.",
         "origin": "Scotland"
       },
       {
         "id": "d",
-        "text": "Mud in May, grain in August.",
+        "text": "In January wane fell your timber.",
         "origin": "Spain"
       }
     ],
@@ -732,17 +733,17 @@
       },
       {
         "id": "b",
-        "text": "أمشير أبو الزعابيب الكتير ياخد العجوزة ويطير - \"Amshir, father of many gales, picks up the old woman and flies away\"",
+        "text": "بؤونة فلاق الحجر - \"Baouna splits the stones\"",
         "origin": "Egypt (Coptic calendar lore)"
       },
       {
         "id": "c",
-        "text": "A halo round the moon is a sign of wind.",
+        "text": "In the morning look toward the south-east; in the evening look toward the north-west.",
         "origin": "China"
       },
       {
         "id": "d",
-        "text": "Ne'er trust a July sky.",
+        "text": "A cat sitting with her back to the fire indicates cold weather.",
         "origin": "Shetland"
       }
     ],
@@ -776,17 +777,17 @@
       },
       {
         "id": "b",
-        "text": "Mud in May, grain in August.",
+        "text": "On St. Barnabas' Day the sun is come to stay.",
         "origin": "Spain"
       },
       {
         "id": "c",
-        "text": "May showers bring milk and meal.",
+        "text": "March wet and windy makes the barn full and finnie.",
         "origin": "Scotland"
       },
       {
         "id": "d",
-        "text": "Wet May, dry July.",
+        "text": "If the snow remains on the trees in November, they will bring out but few buds in the spring.",
         "origin": "Germany"
       }
     ],
@@ -815,12 +816,12 @@
     "options": [
       {
         "id": "a",
-        "text": "Much snow, much hay.",
+        "text": "The first Sunday after Easter settles the weather for the whole summer.",
         "origin": "Sweden"
       },
       {
         "id": "b",
-        "text": "In April each drop counts for a thousand.",
+        "text": "Mad February takes his father into the sunshine and beats him.",
         "origin": "Spain"
       },
       {
@@ -830,7 +831,7 @@
       },
       {
         "id": "d",
-        "text": "Rainy May marries peasants.",
+        "text": "St. Mamertius, St. Pancras, and St. Gervais do not pass without a frost.",
         "origin": "France"
       }
     ],
@@ -864,17 +865,17 @@
       },
       {
         "id": "b",
-        "text": "A dry spring, rainy summer.",
+        "text": "In the middle of May comes the tail of the winter.",
         "origin": "France"
       },
       {
         "id": "c",
-        "text": "Mud in May, grain in August.",
+        "text": "Year of frosts, year of cornstacks.",
         "origin": "Spain"
       },
       {
         "id": "d",
-        "text": "A wet June makes a dry September.",
+        "text": "A north wind is a broom for the Channel.",
         "origin": "Cornwall"
       }
     ],
@@ -908,17 +909,17 @@
       },
       {
         "id": "b",
-        "text": "برمهات روح الغيط وهات - \"Baramhat: go to the field and bring it back\"",
+        "text": "برمودة دُق العامودة - \"Baramouda: thresh the piled wheat\"",
         "origin": "Egypt (Coptic calendar lore)"
       },
       {
         "id": "c",
-        "text": "Wet May, dry July.",
-        "origin": "Germany"
+        "text": "What April cannot do May will do all day.",
+        "origin": "South Germany"
       },
       {
         "id": "d",
-        "text": "May showers bring milk and meal.",
+        "text": "Three dips in May flood mak a' the fish in the sea good.",
         "origin": "Scotland"
       }
     ],
@@ -947,12 +948,12 @@
     "options": [
       {
         "id": "a",
-        "text": "A dry summer never begs its bread.",
+        "text": "A windy Christmas is a sign of a good year.",
         "origin": "Somerset"
       },
       {
         "id": "b",
-        "text": "Ne'er trust a July sky.",
+        "text": "Sparks flying more than usual from a peat fire foretell the approach of frost.",
         "origin": "Shetland"
       },
       {
@@ -962,7 +963,7 @@
       },
       {
         "id": "d",
-        "text": "Wet May, dry July.",
+        "text": "Rain from the north-east in Germany continues three days.",
         "origin": "Germany"
       }
     ],
@@ -991,7 +992,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Morning red, of rain's a sign.",
+        "text": "In March much snow, to plants and trees much woe.",
         "origin": "Germany"
       },
       {
@@ -1006,7 +1007,7 @@
       },
       {
         "id": "d",
-        "text": "A wet June makes a dry September.",
+        "text": "Between twelve and two you'll see what the day will do.",
         "origin": "Cornwall"
       }
     ],
@@ -1035,7 +1036,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A dry summer never begs its bread.",
+        "text": "Thunder during Christmas week indicates that there will be much snow during the winter.",
         "origin": "Somerset"
       },
       {
@@ -1050,8 +1051,8 @@
       },
       {
         "id": "d",
-        "text": "A year of snow, a year of plenty.",
-        "origin": "Spain and France"
+        "text": "St. Giles finishes the walnuts.",
+        "origin": "Spain"
       }
     ],
     "answer": "c",
@@ -1079,7 +1080,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A green Christmas brings a heavy harvest.",
+        "text": "If birds begin to whistle in January, frosts to come.",
         "origin": "Rutland"
       },
       {
@@ -1089,13 +1090,13 @@
       },
       {
         "id": "c",
-        "text": "A rainy Easter betokens a good harvest.",
+        "text": "At Candlemas Day another winter is on his way.",
         "origin": "France"
       },
       {
         "id": "d",
-        "text": "A year of snow, a year of plenty.",
-        "origin": "Spain and France"
+        "text": "Fig year, worse year.",
+        "origin": "Spain"
       }
     ],
     "answer": "b",
@@ -1123,7 +1124,7 @@
     "options": [
       {
         "id": "a",
-        "text": "After great droughts come great rains.",
+        "text": "When gnats dance in March, it brings death to sheep.",
         "origin": "Holland"
       },
       {
@@ -1133,12 +1134,12 @@
       },
       {
         "id": "c",
-        "text": "In April each drop counts for a thousand.",
+        "text": "St. Matthew's rain fattens pigs and goats.",
         "origin": "Spain"
       },
       {
         "id": "d",
-        "text": "Rainy May marries peasants.",
+        "text": "St. Michael's rain does not stay long in the sky.",
         "origin": "France"
       }
     ],
@@ -1167,7 +1168,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A halo round the moon is a sign of wind.",
+        "text": "When the plinths of the pillars are damp, there will be rain.",
         "origin": "China"
       },
       {
@@ -1177,12 +1178,12 @@
       },
       {
         "id": "c",
-        "text": "Much foam in a river foretells a storm.",
+        "text": "Numerous falling stars presage wind next day.",
         "origin": "Scotland"
       },
       {
         "id": "d",
-        "text": "Ne'er trust a July sky.",
+        "text": "A bright Monday betokens a dark week.",
         "origin": "Shetland"
       }
     ],
@@ -1211,12 +1212,12 @@
     "options": [
       {
         "id": "a",
-        "text": "The east wind breaks up the frost.",
+        "text": "A mild winter makes a full graveyard.",
         "origin": "China"
       },
       {
         "id": "b",
-        "text": "White mist in winter indicates frost.",
+        "text": "Streaky clouds across the wind foreshow rain.",
         "origin": "Scotland"
       },
       {
@@ -1226,7 +1227,7 @@
       },
       {
         "id": "d",
-        "text": "Morning red, of rain's a sign.",
+        "text": "Rain on St. Margaret's Day will destroy all kinds of nuts.",
         "origin": "Germany"
       }
     ],
@@ -1255,7 +1256,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Winter never rots in the sky.",
+        "text": "Circle near, water far; circle far, water near.",
         "origin": "Italy"
       },
       {
@@ -1270,7 +1271,7 @@
       },
       {
         "id": "d",
-        "text": "Much snow, much hay.",
+        "text": "It will be the same weather for nine weeks as it is on the ninth day after Christmas.",
         "origin": "Sweden"
       }
     ],
@@ -1299,7 +1300,7 @@
     "options": [
       {
         "id": "a",
-        "text": "February rain is only good to fill ditches.",
+        "text": "If the weather is fine, put on your cloak; if it is wet, do as you please.",
         "origin": "France"
       },
       {
@@ -1309,7 +1310,7 @@
       },
       {
         "id": "c",
-        "text": "After much thunder, much rain.",
+        "text": "A dry year never beggars the master.",
         "origin": "France"
       },
       {
