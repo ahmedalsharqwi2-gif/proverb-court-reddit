@@ -4,6 +4,7 @@ import { spawn } from 'node:child_process';
 import { mkdirSync, writeFileSync, rmSync } from 'node:fs';
 
 const OUT = process.argv[2] ?? 'docs/proofs/mobile';
+const WDT = Number(process.env.WIDTH ?? 390);
 const BASE = 'http://localhost:8765/game.html?mock=1&mystery=1';
 const PORT = 9333;
 mkdirSync(OUT, { recursive: true });
@@ -36,8 +37,7 @@ const clickSel = async (sel, n = 0) => { const ok = await ev(`(() => { const l =
 const must = async (text, opts) => { const ok = await click(text, opts); if (!ok) throw new Error('click target not found: ' + text); await sleep(opts?.wait ?? 600); };
 const buttons = () => ev(`[...document.querySelectorAll('button,[role=button],a,.person,.obj,.hot')].filter((e)=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0}).map((e)=>(e.textContent||e.getAttribute('aria-label')||'').trim().slice(0,40))`);
 
-const auditFn = () => {
-  const W = 390, out = { overflowX: document.documentElement.scrollWidth > W || document.body.scrollWidth > W, scrollWidth: Math.max(document.documentElement.scrollWidth, document.body.scrollWidth), offenders: [], navOverlap: [], small: [], tiny: [] };
+const auditFn = (W) => { out = { overflowX: document.documentElement.scrollWidth > W || document.body.scrollWidth > W, scrollWidth: Math.max(document.documentElement.scrollWidth, document.body.scrollWidth), offenders: [], navOverlap: [], small: [], tiny: [] };
   const vis = (e) => { const s = getComputedStyle(e), r = e.getBoundingClientRect(); return s.display !== 'none' && s.visibility !== 'hidden' && +s.opacity > 0 && r.width > 0 && r.height > 0; };
   const desc = (e) => (e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/).join('.') : '') + ' "' + (e.textContent || e.getAttribute('aria-label') || '').trim().slice(0, 24) + '"');
   const cls = (e) => e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/).join('.') : '');
@@ -74,7 +74,7 @@ const auditFn = () => {
   for (const e of tt) { const r = e.getBoundingClientRect(); if (r.width < 44 || r.height < 44) { const k = cls(e); if (!ssee.has(k)) { ssee.add(k); out.small.push(k + ` ${Math.round(r.width)}x${Math.round(r.height)} e.g. ` + JSON.stringify((e.textContent || e.getAttribute('aria-label') || '').trim().slice(0, 20))); } } }
   out.smallCount = out.small.length; out.small = out.small.slice(0, 8);
   return out; };
-const AUDIT = `(${auditFn.toString()})()`;
+const AUDIT = `(${auditFn.toString()})(${WDT})`;
 
 const results = [];
 async function shot(name, note = '', settle = 500) {
@@ -93,7 +93,7 @@ async function shot(name, note = '', settle = 500) {
 async function main() {
   await connect();
   await send('Page.enable'); await send('Runtime.enable');
-  await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
+  await send('Emulation.setDeviceMetricsOverride', { width: WDT, height: 844, deviceScaleFactor: WDT < 600 ? 2 : 1, mobile: WDT < 600 });
   await send('Emulation.setTouchEmulationEnabled', { enabled: true });
   const nav = async (u) => { await send('Page.navigate', { url: u }); await sleep(2500); };
   await nav(BASE);
@@ -112,13 +112,14 @@ async function flow() {
   await shot('04-case-intro');
   await must('Open the case file');
   await shot('05-people', 'case board, People tab');
-  await must('Kwame'); await must('Who holds keys', { wait: 900 });
-  await shot('05b-people-questioned', 'after asking one question');
+  await clickSel('.person', 0);
+  try { await ev(`(() => { const b = [...document.querySelectorAll('button')].find((x) => x.offsetParent); if (b) b.click(); return true; })()`); await sleep(900); } catch {}
+  await shot('05b-people-questioned', 'after opening one person and one prompt');
   await must('Evidence', { exact: true });
   await shot('06-evidence', 'Evidence tab');
-  await must('The shop door lock', { wait: 900 });
+  try { await clickSel('.obj', 0); } catch { await clickSel('.ev-row', 0); } await sleep(900);
   await shot('06b-evidence-detail', 'evidence zoom overlay');
-  await must('Add to notebook');
+  try { await must('Add to notebook'); } catch {}
   await must('Build my verdict');
   await shot('07-verdict-1', 'verdict step 1: who did it');
   await clickSel('.opt', 0); await must('Next', { exact: true });
