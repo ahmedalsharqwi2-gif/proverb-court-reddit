@@ -1,5 +1,6 @@
 /** Deterministic investigation engine: validation, session rules, scoring. No randomness, no LLM. */
 import { timelineCheck, timelinePublic } from '../../shared/puzzles.ts';
+import { scoreDeduction } from '../../shared/deduction-scoring.ts';
 import { publicSpec as v3Public, check as v3Check, recordEvidence } from './puzzles-v3/index.ts';
 
 /** Public puzzle spec for one session: the confrontation only offers evidence the player has already inspected. */
@@ -16,7 +17,7 @@ function specFor(kind: string, session?: MysterySession): unknown {
   return sp;
 }
 import type {
-  MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, ScoreBreakdown, VerdictRequest,
+  MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, VerdictRequest,
 } from '../../shared/mystery-types';
 
 /** Campaign fields on a case item. `when`: the item exists only while every listed flag is set on the
@@ -243,7 +244,6 @@ export function inspect(c: MysteryCase, s: MysterySession, evidenceId: string, f
   return { ok: true, session: { ...s, inspected: [...s.inspected, evidenceId], notebook: [...s.notebook, entry] }, entry };
 }
 
-const sameSet = (a: [Ref, Ref], b: [Ref, Ref]) => (a[0] === b[0] && a[1] === b[1]) || (a[0] === b[1] && a[1] === b[0]);
 
 /** Puzzle solving is server-authoritative: the client sends fragment ids or decoded text, never a "solved" flag.
  *  A solved puzzle records `puzzles[id] = true` in the session and returns its plaintext as a reveal.
@@ -319,38 +319,10 @@ export function deliver(c: MysteryCase, s: MysterySession, req: VerdictRequest):
   for (const [a, b] of req.contradictions) if (a === b || !known.has(a) || !known.has(b)) return { ok: false, message: 'invalid contradiction' };
 
   const sol = c.solution;
-  const decisiveFound = sol.decisive.filter((r) => known.has(r)).length;
   const verdictCorrect = req.verdictId === sol.verdictId;
-  const supported = decisiveFound >= SCORING.minDecisiveForVerdict;
-  const verdict = verdictCorrect ? (supported ? SCORING.verdict : SCORING.unsupportedVerdict) : 0;
-  const verdictNote = !verdictCorrect ? 'Not the right verdict.'
-    : supported ? 'Right verdict, backed by what you discovered.'
-    : 'Right verdict, but you found too little of the decisive evidence to support it. Half marks.';
-
-  const reasonPoints = req.reasonId === sol.reasonId ? SCORING.reason : 0;
-  const foundGroups = new Set<string>();
-  let wrong = 0;
-  for (const pair of req.contradictions) {
-    const g = sol.contradictions.find((k) => k.pairs.some((pp) => sameSet(pp, pair)));
-    if (g && !foundGroups.has(g.id)) foundGroups.add(g.id);
-    else wrong += 1;
-  }
-  const perGroup = SCORING.contradictions / sol.contradictions.length;
-  const contradictionPoints = Math.max(0, Math.round(perGroup * foundGroups.size - 4 * wrong));
-
-  const correctSupport = support.filter((r) => sol.decisive.includes(r)).length;
-  const wrongSupport = support.length - correctSupport;
-  const evidence = Math.max(0, Math.round((SCORING.evidence * (correctSupport - 0.5 * wrongSupport)) / sol.decisive.length));
-
-  const reasoning = reasonPoints + contradictionPoints;
-  const total = verdict + reasoning + evidence;
-  const breakdown: ScoreBreakdown = {
-    verdict, verdictMax: SCORING.verdict, verdictNote,
-    reasoning, reasoningMax: SCORING.reason + SCORING.contradictions, reasonPoints, contradictionPoints,
-    evidence, evidenceMax: SCORING.evidence, total,
-    contradictionsFound: foundGroups.size, contradictionsTotal: sol.contradictions.length,
-    decisiveFound, decisiveTotal: sol.decisive.length, xp: total,
-  };
+  const scored = scoreDeduction(sol, known, { verdictId: req.verdictId, reasonId: req.reasonId, support, contradictions: req.contradictions }, { hintsUsed: s.hintsUsed ?? 0 });
+  if (!scored.ok) return { ok: false, message: scored.message };
+  const { verdictTier: _vt, citedDecisive: _cd, hintsUsed: _hu, hintPenalty: _hp, tier: _t, ...breakdown } = scored.score;
   // Missed leads, derived from structure: decisive refs never discovered, plus for each contradiction the player
   // could not complete, the refs of the cheapest pair they still lacked. A completed pair of any alternative counts as found.
   const missedRefs: string[] = sol.decisive.filter((r) => !known.has(r));

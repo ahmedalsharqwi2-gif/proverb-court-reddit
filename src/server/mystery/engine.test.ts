@@ -46,7 +46,7 @@ test('budget is enforced; repeat questions are free', () => {
 test('a lucky guess with no investigation cannot score well', () => {
   const r = deliver(C, newSession(C), { verdictId: 'karim', reasonId: 'r-contradicted', support: [], contradictions: [] });
   assert.ok(r.ok);
-  if (r.ok) { assert.equal(r.reveal.breakdown.verdict, 25); assert.ok(r.reveal.breakdown.total <= 40); }
+  if (r.ok) { assert.equal(r.reveal.breakdown.verdict, 15); assert.ok(r.reveal.breakdown.total <= 40); }
 });
 
 test('clicking everything does not help: citing wrong evidence and false clashes loses points', () => {

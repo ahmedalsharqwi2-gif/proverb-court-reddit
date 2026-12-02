@@ -152,7 +152,7 @@ export function boardHint(v: HintView, b: Board, level: 1 | 2 | 3): Hint {
   const h = (text: string, pose: Hint['pose'] = 'hoot-thinking'): Hint => ({ level, text, pose });
 
   if (level === 1) {
-    if (!lead) return h('Start with an idea you can test. Form one on the Theories tab, then look for what backs it up.');
+    if (!lead) return h('Start with an idea you can test. Form one on the Ideas tab, then look for what backs it up.');
     if (lead.support.length === 0) return h('Your leading idea has nothing behind it yet. Cite what you actually found.', 'hoot-notebook');
     if (unread.length > 0) return h(`${unread.length === 1 ? 'One object is' : `${unread.length} objects are`} still unopened. Objects cannot talk, but they can disagree with people.`, 'hoot-examine');
     if (knownQ.length >= 2 && marks === 0) return h('Read two statements side by side. Do they describe the same moment in the same way?', 'hoot-notebook');

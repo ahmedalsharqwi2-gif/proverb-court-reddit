@@ -19,6 +19,9 @@ import './puzzles/puzzles-v3.css';
 import './puzzles/puzzles-v3b.css';
 import { evPropUrl, DISTRICT_BG } from './ev-art';
 import './puzzles/puzzles.css';
+import { mount as mountDeduction } from './deduction/deduction';
+import type { Board } from '../shared/deduction';
+import type { Tier } from '../shared/deduction-scoring';
 import { openSurvival } from './survival';
 import { openDuel } from './duel';
 import { play, setMuted, isMuted, setAmbient, ambientOn, unlock } from './audio';
@@ -54,7 +57,7 @@ async function post<T>(path: string, body: unknown): Promise<T> {
   return (await r.json()) as T;
 }
 
-export type Api = { get: string; ask: string; inspect: string; verdict: string; perk?: string | null; puzzle?: string };
+export type Api = { get: string; ask: string; inspect: string; verdict: string; perk?: string | null; puzzle?: string; board?: string; hint?: string };
 const rankedApi = (id: string): Api => ({ get: `/api/mystery/${id}`, ask: `/api/mystery/${id}/ask`, inspect: `/api/mystery/${id}/inspect`, verdict: `/api/mystery/${id}/verdict` });
 const personalApi = (perk: string | null): Api => ({ perk, get: '/api/personal/state', ask: '/api/personal/ask', inspect: '/api/personal/inspect', verdict: '/api/personal/verdict' });
 
@@ -65,7 +68,9 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   const m: PublicMystery = res.mystery;
   let sess: MysterySession = res.session;
   let reveal: MysteryReveal | undefined = res.reveal;
-  let tab: 'people' | 'evidence' | 'notebook' = 'people';
+  let tab: 'people' | 'evidence' | 'notebook' | 'board' = 'people';
+  let boardState: { board: Board | null; hintsUsed: number; tier: Tier } | null = null;
+  let boardTimer = 0; let boardView: { destroy: () => void } | null = null;
   let who = '';
   const clashes: Array<[Ref, Ref]> = [];
   let pickA: Ref | null = null;
@@ -120,9 +125,17 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
 
   function nav(): HTMLElement {
     const n = el('nav', 'mys-nav'); n.setAttribute('aria-label', 'Investigation sections');
-    ([['people', 'People', 'scroll'], ['evidence', 'Evidence', 'search'], ['notebook', `Notebook ${sess.notebook.length}`, 'books']] as const).forEach(([k, label, ic]) => {
+    const tabs: Array<['people' | 'evidence' | 'notebook' | 'board', string, string]> = [['people', 'People', 'scroll'], ['evidence', 'Evidence', 'search'], ['notebook', `Notebook ${sess.notebook.length}`, 'books']];
+    if (api.board) tabs.push(['board', 'Board', 'search']);
+    tabs.forEach(([k, label, ic]) => {
       const b = el('button', tab === k ? 'on' : ''); b.innerHTML = `${ico(ic, 20)}<span>${label}</span>`; b.setAttribute('aria-pressed', String(tab === k));
-      b.addEventListener('click', () => { tab = k; note = ''; render(); }); n.append(b);
+      b.addEventListener('click', async () => {
+        tab = k; note = '';
+        if (k === 'board' && !boardState && api.board) {
+          try { const r = (await (await fetch(api.board)).json()) as { status: string; board: Board | null; hintsUsed: number; tier: Tier }; boardState = r.status === 'ok' ? { board: r.board, hintsUsed: r.hintsUsed, tier: r.tier } : { board: null, hintsUsed: 0, tier: 'standard' }; } catch { boardState = { board: null, hintsUsed: 0, tier: 'standard' }; }
+        }
+        render();
+      }); n.append(b);
     });
     return n;
   }
@@ -379,13 +392,38 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     if (lensOpen) { const p = el('div', 'lens-card'); p.append(el('strong', null, `Lens: ${m.lens.kind}`), el('p', null, m.lens.text), el('small', 'muted', 'A thought about the kind of trick to watch for. It is not evidence and does not change your score.')); guide.append(p); }
   }
 
+  function boardTab(): HTMLElement {
+    const box = el('div', 'ded-host');
+    const st = boardState!; const url = api.board!;
+    boardView?.destroy();
+    boardView = mountDeduction(box, {
+      mystery: m, notebook: sess.notebook, tier: st.tier, board: st.board, hintsUsed: st.hintsUsed,
+      onChange: (b) => { st.board = b; window.clearTimeout(boardTimer); boardTimer = window.setTimeout(() => { void fetch(url, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ board: b }) }); }, 500); },
+      requestHint: async () => {
+        if (!api.hint) return { ok: false as const, message: 'Hints are not available here.' };
+        try {
+          await fetch(url, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ board: st.board }) });
+          const r = (await (await fetch(api.hint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{}' })).json()) as { status: string; hint?: never; message?: string } & Record<string, unknown>;
+          if (r.status !== 'ok') return { ok: false as const, message: String(r.message ?? 'No hint right now.') };
+          st.hintsUsed = Number(r.hintsUsed); return { ok: true as const, hint: r.hint as never, hintsUsed: st.hintsUsed };
+        } catch { return { ok: false as const, message: 'Could not reach the court. Try again.' }; }
+      },
+      onSubmit: (sub) => {
+        verdictId = sub.verdictId; reasonId = sub.reasonId; support.clear(); sub.support.forEach((r) => support.add(r));
+        clashes.length = 0; sub.contradictions.forEach((c) => clashes.push(c));
+        phase = 'verdict'; vstep = 3; render(); window.scrollTo({ top: 0 });
+      },
+    });
+    return box;
+  }
+
   function board(): void {
     root.replaceChildren(head('Investigation'));
     const top = el('section', 'mys-bar'); top.append(el('strong', null, m.title), dots()); root.append(top);
     const guide = el('div', 'hoot-guide'); const gp = tab === 'people' ? 'hoot-thinking' : tab === 'evidence' ? 'hoot-examine' : 'hoot-notebook';
-    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (!(tab === 'evidence' && sceneMode) && !(tab === 'people' && who)) { root.append(guide); lensBox(root); const sp = guide.querySelector<HTMLElement>('.hoot-sprite'); if (sp) { stopHootLife(); stopHootLife = hootLife(sp); hootMood(sp, tab === 'notebook' ? 'thinking' : 'idle'); } }
+    guide.append(hootSprite(gp, 64), el('p', null, tab === 'people' ? (who ? 'Listen for what does not fit.' : 'Who will you question first?') : tab === 'evidence' ? 'Objects cannot lie, but they can mislead. Look closely.' : 'Put two entries side by side. Do they clash?')); if (tab !== 'board' && !(tab === 'evidence' && sceneMode) && !(tab === 'people' && who)) { root.append(guide); lensBox(root); const sp = guide.querySelector<HTMLElement>('.hoot-sprite'); if (sp) { stopHootLife(); stopHootLife = hootLife(sp); hootMood(sp, tab === 'notebook' ? 'thinking' : 'idle'); } }
     if (note && tab !== 'people') root.append(el('p', 'warn', note));
-    root.append(tab === 'people' ? people() : tab === 'evidence' ? evidence() : notebook());
+    if (tab === 'board' && api.board && boardState) root.append(boardTab()); else root.append(tab === 'people' ? people() : tab === 'evidence' ? evidence() : notebook());
     root.append(nav());
     const go = el('button', 'cta', 'Build my verdict'); go.addEventListener('click', () => { phase = 'verdict'; vstep = 1; render(); window.scrollTo({ top: 0 }); });
     const wrap = el('div', 'foot'); wrap.append(go); root.append(wrap);
@@ -520,7 +558,7 @@ function showOnboarding(h: H, root: HTMLElement, done: () => void): void {
 }
 
 const PANELS: Array<[string, string[]]> = [
-  ['Scoring (out of 100)', ['Your score is worked out on the server, out of 100.', 'Verdict (50): right verdict plus at least 2 decisive clues = 50. Right verdict with fewer = 25. Wrong verdict = 0.', 'Reasoning (15): give the right reason.', 'Clashes (15): shared across the case\'s real contradictions. Each wrong or repeated pair costs 4 points. The part never goes below 0.', 'Evidence (20): scaled by how many decisive items you cite. Each non-decisive item you cite takes away half an item. The part never goes below 0.', 'Popularity is not proof. A verdict is scored on the evidence, never on how many players chose it.']],
+  ['Scoring (out of 100)', ['Your score is worked out on the server, out of 100.', 'Verdict (50): right verdict and at least 2 decisive clues cited = 50. One decisive clue cited = 38. Right verdict but you cited none of the decisive clues you held = 25. Right verdict with almost nothing found is a guess = 15. Wrong verdict = 0.', 'Reasoning (15): give the right reason. It counts in full once you cite at least one decisive clue, and half without.', 'Hints: the first is free, each later one costs 2 points, at most 6 in all.', 'Clashes (15): shared across the case\'s real contradictions. Each wrong or repeated pair costs 4 points. The part never goes below 0.', 'Evidence (20): scaled by how many decisive items you cite. Each non-decisive item you cite takes away half an item. The part never goes below 0.', 'Popularity is not proof. A verdict is scored on the evidence, never on how many players chose it.']],
   ['Support and clash', ['A support is something you found that backs your verdict: a witness statement or an object you inspected. Cite up to 3.', 'A clash is two things you found that cannot both be true: two statements, or a statement and an object. Cite up to 2 pairs. Pairs that are wrong or repeated cost points.']],
   ['Nothing is judged until the verdict', ['Moments where you present evidence are neutral. Nothing you pin or present is marked right or wrong. All of it is judged when you deliver your verdict.']],
   ['Questions, inspecting and hints', ['Inspecting objects is free and unlimited. Witness questions are limited per case (usually 6), fewer than are available, so you have to choose. Every case can be solved within its budget.', 'In a shop scene, the Hint button points to an object you have not inspected yet. It is free and does not change your score.']],

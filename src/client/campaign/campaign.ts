@@ -67,6 +67,8 @@ const campaignApi = (id: string, replay = false): Api => ({
   inspect: `/api/campaign/case/${id}/inspect`,
   verdict: `/api/campaign/case/${id}/verdict`,
   puzzle: `/api/campaign/case/${id}/puzzle`,
+  board: `/api/campaign/case/${id}/board`,
+  hint: `/api/campaign/case/${id}/hint`,
 });
 
 async function post<T>(path: string, body: unknown): Promise<T> {

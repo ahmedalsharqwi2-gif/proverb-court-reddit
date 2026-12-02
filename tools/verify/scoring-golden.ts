@@ -37,12 +37,12 @@ row('B one clash group', full, { verdictId: V, reasonId: R, support: sup, contra
 row('C wrong verdict', full, { verdictId: 'nadia', reasonId: R, support: sup, contradictions: both }, { verdict: 0, reasoning: 30, evidence: 20, total: 50 });
 // D right verdict, wrong reason: 50 + (0+15) + 20
 row('D wrong reason', full, { verdictId: V, reasonId: 'r-motive', support: sup, contradictions: both }, { verdict: 50, reasoning: 15, evidence: 20, total: 85 });
-// E right verdict, nothing investigated: unsupported verdict 25 + reason 15
-row('E guess, no evidence', newSession(C), { verdictId: V, reasonId: R, support: [], contradictions: [] }, { verdict: 25, reasoning: 15, evidence: 0, total: 40 });
+// E right verdict, nothing found: a guess, 15 + halved reasoning 7 (deduction scoring)
+row('E guess, no evidence', newSession(C), { verdictId: V, reasonId: R, support: [], contradictions: [] }, { verdict: 15, reasoning: 7, evidence: 0, total: 22 });
 // F only 2 of 3 decisive found and cited: verdict 50 (min 2 decisive), reason 15, no clashes, evidence round(20*2/3)=13
 row('F two decisive found', play(['karim-home', 'umm-dawn'], []), { verdictId: V, reasonId: R, support: ['q:umm-dawn', 'q:karim-home'], contradictions: [] }, { verdict: 50, reasoning: 15, evidence: 13, total: 78 });
-// G one decisive cited plus two wrong: evidence = round(20*(1-0.5*2)/3)=0
-row('G wrong support', play(['karim-home', 'umm-dawn'], ['lock', 'invite', 'receipt']), { verdictId: V, reasonId: R, support: ['q:umm-dawn', 'e:lock', 'e:invite'], contradictions: [] }, { verdict: 50, reasoning: 15, evidence: 0, total: 65 });
+// G one decisive cited plus two wrong: only one decisive cited, partial verdict 38; evidence 0
+row('G wrong support', play(['karim-home', 'umm-dawn'], ['lock', 'invite', 'receipt']), { verdictId: V, reasonId: R, support: ['q:umm-dawn', 'e:lock', 'e:invite'], contradictions: [] }, { verdict: 38, reasoning: 15, evidence: 0, total: 53 });
 // H one right clash group plus one false pair (max is 2 pairs): clashes round(7.5*1 - 4*1) = round(3.5) = 4 -> 50 + (15+4) + 20 = 89
 row('H one false clash', play(['karim-home', 'umm-dawn', 'karim-key'], ['receipt', 'lock', 'map']), { verdictId: V, reasonId: R, support: sup, contradictions: [both[0]!, ['e:lock', 'e:map']] }, { verdict: 50, reasoning: 19, evidence: 20, total: 89 });
 

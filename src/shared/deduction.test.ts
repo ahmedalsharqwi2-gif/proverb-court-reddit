@@ -217,7 +217,7 @@ const view: HintView = {
 };
 test('Hoot hints read only the board and public data, escalate, and never name an answer', () => {
   const empty = emptyBoard('c1');
-  assert.match(boardHint(view, empty, 1).text, /Form one on the Theories tab/);
+  assert.match(boardHint(view, empty, 1).text, /Form one on the Ideas tab/);
   const withIdea = run([{ type: 'hypothesis', verdictId: 'karim' }]);
   assert.match(boardHint(view, withIdea, 1).text, /nothing behind it/);
   const cited = run([{ type: 'cite', hypothesisId: 'h:karim', ref: 'q:a1' }], ctx(), withIdea);

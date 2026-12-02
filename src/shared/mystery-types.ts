@@ -37,6 +37,8 @@ export type MysterySession = {
   notebook: NotebookEntry[];
   /** Server-authoritative puzzle state: puzzle id -> solved. Absent on cases without puzzles. */
   puzzles?: Record<string, boolean>;
+  /** Server-owned hint counter for the deduction board (each hint after the first costs points). */
+  hintsUsed?: number;
 };
 
 export type ScoreBreakdown = {

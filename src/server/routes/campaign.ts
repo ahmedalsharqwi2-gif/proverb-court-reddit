@@ -17,6 +17,8 @@ import { bookViewFor } from '../mystery/book';
 import { FINALE_CASE_ID, evaluateHootAchievements } from '../mystery/hoot/achievements';
 import { loadHootState, saveHootState } from '../mystery/hoot/store';
 import { setHootAvailability } from './hoot';
+import { emptyBoard, validateBoard } from '../../shared/deduction';
+import { boardHint, effectiveTier, hintDecision } from '../../shared/deduction-scoring';
 import { hash32 } from '../../shared/world';
 import type { HootContent } from '../../shared/hoot-types';
 import type {
@@ -30,6 +32,7 @@ const HOOT = hootJson as unknown as HootContent;
 
 const kProg = (u: string) => `camp:p:${u}`;
 const kSess = (id: string, u: string) => `camp:s:${id}:${u}`;
+const kBoard = (id: string, u: string) => `camp:b:${id}:${u}`;
 const kRes = (id: string, u: string) => `camp:r:${id}:${u}`;
 const kLock = (id: string, u: string) => `camp:l:${id}:${u}`;
 
@@ -125,6 +128,7 @@ campaign.get('/case/:id', async (c) => {
   if (replay && session.done) {
     session = newSession(mc);
     await redis.set(kSess(id, u), JSON.stringify(session));
+    await redis.del(kBoard(id, u));
   }
   let reveal: MysteryReveal | undefined;
   if (session.done) {
@@ -261,6 +265,57 @@ campaign.post('/case/:id/puzzle/:pid', async (c) => {
   if (!r.ok) return c.json({ status: 'error', message: r.message }, 400);
   if (r.session !== s) await redis.set(kSess(id, g.u), JSON.stringify(r.session));
   return c.json({ status: 'ok', solved: r.solved, message: r.message, ...(r.detail !== undefined ? { detail: r.detail } : {}), session: r.session, ...(r.entry ? { entry: r.entry } : {}), ...(r.card ? { card: r.card } : {}) });
+});
+
+const boardCtx = (mc: (typeof CAMPAIGN_CASES)[string], s: { notebook: Array<{ ref: string }> }, flags: ReturnType<typeof flagSet>) => {
+  const pub = toPublic(mc, flags);
+  return { pub, ctx: { caseId: mc.id, known: new Set(s.notebook.map((n) => n.ref)), verdictIds: pub.verdicts.map((v) => v.id), reasonIds: pub.reasons.map((r) => r.id), maxSupport: pub.maxSupport, maxContradictions: pub.maxContradictions } };
+};
+
+/** Deduction board: stored per player and case. The server owns the hint counter and the tier. */
+campaign.get('/case/:id/board', async (c) => {
+  const id = c.req.param('id') ?? '';
+  const g = await guard(id, true);
+  if ('error' in g) return c.json({ status: 'error', message: g.error }, g.code);
+  const s = await loadSession(id, g.u, g.mc);
+  const raw = await redis.get(kBoard(id, g.u));
+  let board: unknown = null;
+  if (raw) { try { board = JSON.parse(raw); } catch { board = null; } }
+  return c.json({ status: 'ok', board, hintsUsed: s.hintsUsed ?? 0, tier: effectiveTier('campaign', undefined) });
+});
+
+campaign.put('/case/:id/board', async (c) => {
+  const id = c.req.param('id') ?? '';
+  const g = await guard(id, true);
+  if ('error' in g) return c.json({ status: 'error', message: g.error }, g.code);
+  const s = await loadSession(id, g.u, g.mc);
+  if (s.done) return c.json({ status: 'error', message: 'this case is closed' }, 409);
+  const body = await c.req.json<{ board?: unknown }>().catch(() => ({} as { board?: unknown }));
+  const { ctx } = boardCtx(g.mc, s, flagSet(g.p));
+  const r = validateBoard(body.board, ctx);
+  if (!r.ok) return c.json({ status: 'error', message: r.message }, 400);
+  await redis.set(kBoard(id, g.u), JSON.stringify(r.board));
+  return c.json({ status: 'ok' });
+});
+
+campaign.post('/case/:id/hint', async (c) => {
+  const id = c.req.param('id') ?? '';
+  const g = await guard(id, true);
+  if ('error' in g) return c.json({ status: 'error', message: g.error }, g.code);
+  const s = await loadSession(id, g.u, g.mc);
+  if (s.done) return c.json({ status: 'error', message: 'this case is closed' }, 409);
+  const d = hintDecision(effectiveTier('campaign', undefined), s.hintsUsed ?? 0);
+  if (!d.allowed) return c.json({ status: 'error', message: d.reason }, 409);
+  const raw = await redis.get(kBoard(id, g.u));
+  let stored: unknown = null;
+  if (raw) { try { stored = JSON.parse(raw); } catch { stored = null; } }
+  const { pub, ctx } = boardCtx(g.mc, s, flagSet(g.p));
+  const v = validateBoard(stored ?? emptyBoard(g.mc.id), ctx);
+  if (!v.ok) return c.json({ status: 'error', message: v.message }, 400);
+  const hint = boardHint({ evidence: pub.evidence, questions: pub.questions, characters: pub.characters, known: ctx.known }, v.board, d.level);
+  const next = { ...s, hintsUsed: (s.hintsUsed ?? 0) + 1 };
+  await redis.set(kSess(id, g.u), JSON.stringify(next));
+  return c.json({ status: 'ok', hint, hintsUsed: next.hintsUsed });
 });
 
 campaign.post('/choice', async (c) => {
