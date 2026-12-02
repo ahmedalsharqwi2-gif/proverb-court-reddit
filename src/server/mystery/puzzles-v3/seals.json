@@ -1,0 +1,29 @@
+{
+  "key": "seals",
+  "caseId": "mystery-117",
+  "title": "Check the stones against the map",
+  "prompt": "Compare the certified survey map with the photograph of the stones. Mark every line where the ground does not match the map, then say which one was disturbed.",
+  "hints": [
+    "A stone that stood for fifty years should look like it did.",
+    "Compare the position, the age of the earth and which side faces up.",
+    "The map is certified and matches the estate book."
+  ],
+  "rows": [
+    { "label": "Position", "map": "On the old oak line, marked as crosses", "ground": "A stone's throw into the younger cousin's side" },
+    { "label": "Age", "map": "Said to have stood for fifty years", "ground": "Fresh earth at the bases, with drag marks in the soil" },
+    { "label": "Faces", "map": "Weathered tops", "ground": "Weathered tops face down, pale lichen side faces up" },
+    { "label": "Number", "map": "Two stones", "ground": "Two shifted stones" }
+  ],
+  "differs": [0, 1, 2],
+  "options": [
+    { "id": "stones", "text": "The two stones" },
+    { "id": "map", "text": "The survey map" },
+    { "id": "book", "text": "The estate book" }
+  ],
+  "disturbed": "stones",
+  "finding": {
+    "title": "The stones do not match the map",
+    "glance": "The ground disagrees with the certified map.",
+    "detail": "The certified map puts the stones on the old oak line. The photograph shows them a stone's throw into the younger cousin's side, flipped lichen side up, with fresh earth and drag marks at their bases. The map and the estate book agree; the stones are what changed."
+  }
+}

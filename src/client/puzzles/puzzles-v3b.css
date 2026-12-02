@@ -1,0 +1,34 @@
+/* V3 puzzles 3, 5, 6. Builds on puzzles.css (pz- classes). Tap-first, 44px+ targets, 360px safe. */
+.pz-v3b { max-width: 100%; }
+.pz-v3b .pz-btn { min-height: 48px; }
+.pz-sub { font: 700 1.05rem Georgia, serif; color: #7a1f45; margin: 16px 0 6px; }
+.pz-cap { margin: 10px 0 6px; font-size: .95rem; color: #5a4430; }
+.pz-strong { font-weight: 700; margin: 0 0 6px; }
+.pz-rebuilt { margin: 0; padding: 10px; background: #f6e3b4; border-left: 4px solid #c9a24a; border-radius: 6px; font-family: Georgia, serif; overflow-wrap: anywhere; }
+.pz-tag-g { background: #c9a24a; color: #2b1a10; }
+.pz-detail { display: block; margin-top: 6px; font-weight: 400; color: #2b1a10; }
+.pz-v3b .pz-status { white-space: normal; overflow-wrap: anywhere; }
+
+/* marks */
+.pz-carved { display: flex; flex-direction: column; gap: 10px; }
+.pz-word { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; background: #3a2616; border-radius: 10px; }
+.pz-slot { flex: 0 0 auto; width: 44px; min-width: 44px; height: 64px; padding: 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; background: #fffaf0; }
+.pz-slot.pz-cur { background: #7a1f45; color: #fff3d6; border-color: #7a1f45; box-shadow: 0 0 0 3px #c9a24a; }
+.pz-glyph { font-size: 1.35rem; line-height: 1; }
+.pz-letter { font: 700 1rem Georgia, serif; }
+.pz-pad { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 6px; }
+.pz-key { padding: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; min-height: 56px; }
+.pz-clear { grid-column: span 2; flex-direction: row; font-size: .95rem; }
+
+/* seals */
+.pz-opts { display: grid; gap: 8px; }
+.pz-opt { width: 100%; text-align: left; }
+.pz-opt.pz-on { background: #7a1f45; color: #fff3d6; }
+
+@media (max-width: 400px) {
+  .pz-v3b { padding: 12px; }
+  .pz-slot { width: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pz-v3b *, .pz-v3b *::before, .pz-v3b *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

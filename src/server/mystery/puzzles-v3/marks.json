@@ -1,0 +1,26 @@
+{
+  "key": "marks",
+  "caseId": "mystery-s1-05",
+  "title": "Read the carved line",
+  "prompt": "Decode the line carved on the cooper's door with his table of signs. Tap a sign, then tap its letter.",
+  "hints": [
+    "The line has three groups of signs. Each group is one word.",
+    "The cooper says the line holds the count, the goods and the terms.",
+    "Check your reading against the barrels taken and the money in the tin."
+  ],
+  "table": {
+    "E": "▲", "I": "●", "G": "■", "H": "◆", "T": "◐", "B": "◑", "A": "◒",
+    "R": "◓", "L": "▼", "S": "◀", "U": "▶", "N": "✚", "P": "✖", "D": "≈"
+  },
+  "groups": ["▲●■◆◐", "◑◒◓◓▲▼◀", "▶✚✖◒●≈"],
+  "plaintext": "EIGHT BARRELS UNPAID",
+  "records": [
+    "Eight new barrels left the cooper's yard after dark.",
+    "The cash tin shows nothing was paid in on the twelfth."
+  ],
+  "finding": {
+    "title": "The carved line, decoded",
+    "glance": "The line holds the count, the goods and the terms.",
+    "detail": "Decoded with the cooper's table, the line reads EIGHT BARRELS UNPAID. It matches the eight barrels that left the yard, and the cash tin shows nothing paid in that day."
+  }
+}

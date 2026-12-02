@@ -1,0 +1,29 @@
+{
+  "key": "docs",
+  "caseId": "mystery-s1-03",
+  "title": "Rebuild the old sheet",
+  "prompt": "Put the torn pieces in order so they read as one sentence. Then mark every part of the pasted sheet that the old words do not support.",
+  "hints": [
+    "Read the three pieces aloud. One starts the sentence, one ends it.",
+    "Set the rebuilt sentence beside the pasted sheet, part by part.",
+    "The paper itself is a part too: compare the watermarks."
+  ],
+  "fragments": [
+    { "id": "f3", "text": "of the city, not of any single house" },
+    { "id": "f1", "text": "the sluice and quay tolls" },
+    { "id": "f2", "text": "remain the common charge" }
+  ],
+  "answerOrder": ["f1", "f2", "f3"],
+  "pasted": [
+    { "label": "Opening words", "text": "the sluice and quay tolls" },
+    { "label": "What happens to the tolls", "text": "fall to" },
+    { "label": "Who holds them", "text": "the keeper of the Palace stores" },
+    { "label": "Watermark", "text": "A stag" }
+  ],
+  "altered": [1, 2, 3],
+  "finding": {
+    "title": "The old words, rebuilt",
+    "glance": "The torn pieces read as one sentence.",
+    "detail": "Put in order, the pieces read: the sluice and quay tolls remain the common charge of the city, not of any single house. The pasted sheet reads: the sluice and quay tolls fall to the keeper of the Palace stores. Its watermark is a stag, not a crescent."
+  }
+}
