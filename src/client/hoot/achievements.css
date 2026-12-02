@@ -1,0 +1,78 @@
+/* Hoot arc: secret achievements (toast + collection) and ending E5.
+   Palette follows the Book of Wisdom. All motion is gated behind
+   prefers-reduced-motion: no-preference. */
+.hoot-toast, .hoot-ach, .hoot-e5-card {
+  --hoot-parch: #fff3d6; --hoot-parch-d: #f1dfb2; --hoot-burg: #7a1f45;
+  --hoot-gold: #c9a24a; --hoot-gold-l: #f2d27a; --hoot-ink: #2b1a10;
+}
+
+/* Unlock toast */
+.hoot-toast {
+  position: fixed; left: 50%; bottom: max(18px, env(safe-area-inset-bottom)); z-index: 60;
+  transform: translateX(-50%);
+  display: flex; align-items: center; gap: 10px; max-width: min(92vw, 420px);
+  padding: 10px 16px; border-radius: 14px; border: 2px solid var(--hoot-gold);
+  background: linear-gradient(180deg, var(--hoot-parch), var(--hoot-parch-d));
+  color: var(--hoot-ink); box-shadow: 0 8px 24px rgba(0, 0, 0, .4); cursor: pointer;
+  font: 15px/1.35 "Trebuchet MS", system-ui, sans-serif;
+}
+.hoot-toast-mark { color: var(--hoot-gold); font-size: 1.4rem; }
+.hoot-toast-body { display: grid; }
+.hoot-toast-kicker { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--hoot-burg); }
+.hoot-toast-name { font: 700 1.05rem Georgia, "Times New Roman", serif; }
+.hoot-toast-flavor { font-style: italic; color: #5a4430; }
+.hoot-toast.out { opacity: 0; }
+
+/* Collection surface */
+.hoot-ach { padding: 8px max(14px, env(safe-area-inset-right)) 16px max(14px, env(safe-area-inset-left)); font: 16px/1.45 "Trebuchet MS", system-ui, sans-serif; }
+.hoot-ach-head { text-align: center; padding: 6px 0 10px; }
+.hoot-ach-title { font-family: Georgia, "Times New Roman", serif; color: var(--hoot-gold); font-size: 1.5rem; margin: 0; text-shadow: 0 2px 0 rgba(0, 0, 0, .3); }
+.hoot-ach-prog { margin: 2px 0 0; color: #f3d9ae; font-weight: 700; }
+.hoot-ach-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.hoot-ach-tile {
+  display: grid; gap: 4px; justify-items: center; text-align: center; padding: 14px 10px;
+  border-radius: 14px; border: 2px solid var(--hoot-gold);
+  background: linear-gradient(180deg, var(--hoot-parch), var(--hoot-parch-d)); color: var(--hoot-ink);
+}
+.hoot-ach-tile.locked { border-style: dashed; opacity: .75; background: rgba(255, 243, 214, .55); }
+.hoot-ach-mark { font-size: 1.5rem; color: var(--hoot-gold); }
+.hoot-ach-tile.locked .hoot-ach-mark { color: #8a6b3a; }
+.hoot-ach-name { font: 700 1rem Georgia, "Times New Roman", serif; }
+.hoot-ach-tile.locked .hoot-ach-name { color: #6d5a45; }
+.hoot-ach-flavor { font-size: .9rem; font-style: italic; color: #5a4430; }
+.hoot-ach-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Ending E5: The Unwritten Page */
+.hoot-e5 {
+  position: fixed; inset: 0; z-index: 70; display: grid; place-items: center;
+  padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  background: rgba(20, 8, 14, .78);
+}
+.hoot-e5-card {
+  display: grid; gap: 8px; justify-items: center; text-align: center;
+  max-width: min(92vw, 460px); max-height: 90vh; overflow-y: auto;
+  padding: 22px 20px 18px; border-radius: 18px; border: 2px solid var(--hoot-gold);
+  background: linear-gradient(180deg, var(--hoot-parch), var(--hoot-parch-d));
+  color: var(--hoot-ink); box-shadow: 0 12px 40px rgba(0, 0, 0, .5);
+  font: 16px/1.5 "Trebuchet MS", system-ui, sans-serif;
+}
+.hoot-e5-art { width: 128px; height: 128px; object-fit: contain; }
+.hoot-e5-kicker { margin: 0; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--hoot-burg); }
+.hoot-e5-name { margin: 0; font: 700 1.5rem Georgia, "Times New Roman", serif; color: var(--hoot-burg); }
+.hoot-e5-text { margin: 4px 0 0; }
+.hoot-e5-variant { margin: 6px 0 0; padding: 8px 12px; border-left: 4px solid var(--hoot-gold); background: #fffaf0; font-family: Georgia, serif; font-style: italic; }
+.hoot-e5-continue {
+  margin-top: 10px; min-height: 48px; min-width: 48px; padding: 8px 22px;
+  font: 700 1rem inherit; color: var(--hoot-burg); background: #fffaf0;
+  border: 2px solid var(--hoot-gold); border-radius: 10px; cursor: pointer;
+}
+.hoot-e5-continue:focus-visible { outline: 3px solid var(--hoot-burg); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hoot-toast { animation: hoot-toast-in .3s ease-out; transition: opacity .24s ease; }
+  .hoot-toast-mark { animation: hoot-mark-pop .45s ease-out; }
+  .hoot-e5-card { animation: hoot-e5-in .35s ease-out; }
+  @keyframes hoot-toast-in { from { opacity: 0; transform: translate(-50%, 14px); } to { opacity: 1; transform: translate(-50%, 0); } }
+  @keyframes hoot-mark-pop { 0% { transform: scale(.4); } 70% { transform: scale(1.25); } 100% { transform: scale(1); } }
+  @keyframes hoot-e5-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+}
