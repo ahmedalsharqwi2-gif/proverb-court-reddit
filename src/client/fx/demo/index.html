@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hoot motion and sound demo</title>
+<style>
+  body { margin: 0; font-family: system-ui, sans-serif; background: #2a1620; color: #fff3d6; }
+  main { max-width: 760px; margin: 0 auto; padding: 14px; }
+  h1 { font-size: 1.2rem; margin: 4px 0 10px; } h2 { font-size: .95rem; margin: 14px 0 6px; color: #f2b431; }
+  .stage { display: flex; align-items: flex-end; justify-content: center; min-height: 190px; background: radial-gradient(#5a2a3e, #2a1620); border-radius: 16px; padding: 10px; }
+  .stage .hoot-img { max-height: 170px; max-width: 150px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .row button, select { min-height: 44px; padding: 0 14px; border-radius: 12px; border: 2px solid #d4b87a; background: #fff; color: #2b1a10; font-size: .95rem; cursor: pointer; }
+  .row button.on { background: #f2b431; }
+  .note { font-size: .82rem; opacity: .85; } #log { font: .8rem monospace; min-height: 1.4em; color: #ffd27a; }
+  .top { display: flex; justify-content: space-between; align-items: center; }
+</style>
+</head>
+<body><main>
+  <div class="top"><h1>Hoot motion and sound</h1><div id="snd"></div></div>
+  <div class="stage" id="stage"></div>
+  <p id="log" aria-live="polite"></p>
+  <h2>Mood (pose swap plus motion)</h2><div class="row" id="moods"></div>
+  <h2>Reactions (always the same, never tied to right or wrong)</h2><div class="row" id="reacts"></div>
+  <h2>Sound effects (tap once to unlock audio)</h2><div class="row" id="sfx"></div>
+  <h2>District ambience (off until you turn it on with the music button)</h2><div class="row"><select id="district" aria-label="District"></select></div>
+  <p class="note">Reduced motion: when the system asks for it, poses still swap but nothing moves.</p>
+</main><script type="module" src="demo.ts"></script></body></html>

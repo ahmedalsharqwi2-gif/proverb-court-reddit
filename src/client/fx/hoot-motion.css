@@ -1,0 +1,35 @@
+/* Hoot lightweight motion. Transform/opacity only. Pairs with art.ts hootImg() (class hoot-img). */
+.hoot-img.hm { transform-origin: 50% 100%; will-change: transform; }
+.hoot-img.hm-live, .hoot-img.hm-idle { animation: hm-breathe 4.2s ease-in-out infinite; }
+.hoot-img.hm-blink { animation: hm-blink .16s ease-in-out, hm-breathe 4.2s ease-in-out infinite; }
+@keyframes hm-breathe { 0%,100% { transform: scale(1,1); } 50% { transform: scale(1.012,1.024); } }
+/* blink: the raster poses have no separate eyelids, so the face squashes for one beat */
+@keyframes hm-blink { 0%,100% { transform: scale(1,1); } 50% { transform: scale(1.03,.955); filter: drop-shadow(0 6px 6px rgba(0,0,0,.35)) brightness(.94); } }
+
+/* moods (pose swap supplies the look; these add the motion) */
+.hoot-img.hm-thinking { animation: hm-tilt 4.5s ease-in-out infinite; }
+.hoot-img.hm-concern { animation: hm-lean 3.2s ease-in-out infinite; transform-origin: 50% 100%; }
+.hoot-img.hm-surprise { animation: hm-hop .55s cubic-bezier(.2,.9,.3,1.2) 1, hm-breathe 4.2s ease-in-out .6s infinite; }
+.hoot-img.hm-celebration { animation: hm-cheer .8s ease-out 3, hm-breathe 4.2s ease-in-out 2.4s infinite; }
+.hoot-img.hm-regret { animation: hm-droop 5s ease-in-out infinite; }
+@keyframes hm-tilt { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-4deg); } }
+@keyframes hm-lean { 0%,100% { transform: rotate(0) translateY(0); } 50% { transform: rotate(2.5deg) translateY(1px); } }
+@keyframes hm-hop { 0% { transform: translateY(0) scale(1); } 40% { transform: translateY(-12px) scale(1.04); } 100% { transform: translateY(0) scale(1); } }
+@keyframes hm-cheer { 0% { transform: translateY(0) rotate(0); } 35% { transform: translateY(-14px) rotate(-3deg); } 70% { transform: translateY(0) rotate(2deg); } 100% { transform: translateY(0) rotate(0); } }
+@keyframes hm-droop { 0%,100% { transform: translateY(0) scale(1,1); } 50% { transform: translateY(2px) scale(1,.985); } }
+
+/* short reactions */
+.hoot-img.hr-nod { animation: hr-nod .52s ease-in-out 1; }
+.hoot-img.hr-lean { animation: hr-lean .9s ease-in-out 1; }
+.hoot-img.hr-perk { animation: hr-perk .6s ease-out 1; }
+.hoot-img.hr-tilt { animation: hr-tilt 1.4s ease-in-out 1; }
+.hoot-img.hr-wing { animation: hr-wing 1.1s ease-in-out 1; transform-origin: 30% 100%; }
+@keyframes hr-nod { 0%,100% { transform: translateY(0) rotate(0); } 40% { transform: translateY(3px) rotate(2deg); } }
+@keyframes hr-lean { 0%,100% { transform: rotate(0) scale(1); } 40%,70% { transform: rotate(4deg) scale(1.05); } }
+@keyframes hr-perk { 0% { transform: translateY(0); } 35% { transform: translateY(-5px) scale(1.02); } 100% { transform: translateY(0); } }
+@keyframes hr-tilt { 0%,100% { transform: rotate(0); } 30%,70% { transform: rotate(-5deg); } }
+@keyframes hr-wing { 0%,100% { transform: rotate(0); } 30% { transform: rotate(-3deg) translateX(-2px); } 60% { transform: rotate(2deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hoot-img.hm, .hoot-img.hm-live, .hoot-img[class*="hm-"], .hoot-img[class*="hr-"] { animation: none !important; will-change: auto; }
+}

@@ -1,0 +1,6 @@
+.fx-sound { display: inline-flex; gap: 8px; }
+.fx-btn { min-width: 44px; min-height: 44px; border-radius: 50%; border: 2px solid #f2b431; background: rgba(255,255,255,.08); color: #fff3d6; font-size: 1.1rem; cursor: pointer; }
+.fx-btn[aria-pressed="true"].fx-mute { background: rgba(122,31,69,.55); }
+.fx-btn[aria-pressed="true"].fx-amb { background: rgba(242,180,49,.25); }
+.fx-btn:disabled { opacity: .4; cursor: default; }
+.fx-btn:focus-visible { outline: 3px solid #ffd27a; outline-offset: 2px; }
