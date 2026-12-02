@@ -315,6 +315,7 @@
  "lens": {
   "kind": "theft by overheard secret and borrowed pretext",
   "text": "A secret travels farther than its keeper thinks. Ask who could have known it, and what friendly story opened the door.",
-  "notEvidence": true
+  "notEvidence": true,
+  "step": "Proverb meaning: secrets leak because you cannot tell who is listening. Reasoning step: when a claim says only one person could have known something, list every way the secret could have travelled before you accept it."
  }
 }

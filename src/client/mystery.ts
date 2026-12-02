@@ -1,5 +1,5 @@
 /** Court of Mysteries: investigation client. Talks only to /api/mystery/*; holds no answer keys. */
-import { ACHIEVEMENTS } from '../shared/progress';
+import { ACHIEVEMENTS, achievementProgress } from '../shared/progress';
 import { hootImg, portraitImg, portraitsFor, propImg } from './art';
 void 0;
 import { openShareCard } from './share';
@@ -15,9 +15,11 @@ import { mount as mountBoard } from './puzzles/board';
 import './puzzles/puzzles-v3c.css';
 import './fx/hoot-motion.css';
 import { hootLife, hootMood } from './fx/hoot-motion';
+import { lensMore, lensToggle, lensView } from './lens-model';
+import type { LensStage } from './lens-model';
 import './puzzles/puzzles-v3.css';
 import './puzzles/puzzles-v3b.css';
-import { evPropUrl, DISTRICT_BG } from './ev-art';
+import { evArtSrc, DISTRICT_BG } from './ev-art';
 import './puzzles/puzzles.css';
 import { mount as mountDeduction } from './deduction/deduction';
 import type { Board } from '../shared/deduction';
@@ -188,7 +190,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   const loadScene = (): void => { if (sceneData !== undefined) return; sceneData = null; void fetch(`art/scenes/${m.id}.json`).then((r) => (r.ok ? r.json() : null)).then((sc: SceneData | null) => { sceneData = sc; if (sc?.witnesses && who) render(); }).catch(() => { /* grid fallback */ }); };
   let presenting: '' | 'pick' | { ev: Ref } = '';
   const sprites: Record<string, string> = {};
-  const artFor = (id: string, title: string, kind: string, size: number, glance = ''): string => (sprites[id] ?? evPropUrl(id)) ? `<img class="prop-img" src="${sprites[id] ?? evPropUrl(id)}" alt="" width="${size}" height="${size}" decoding="async">` : propImg(title, kind, size, '', glance);
+  const artFor = (id: string, title: string, kind: string, size: number, glance = ''): string => (sprites[id] ?? evArtSrc(id)) ? `<img class="prop-img" src="${sprites[id] ?? evArtSrc(id)}" alt="" width="${size}" height="${size}" decoding="async">` : propImg(title, kind, size, '', glance);
   function encounter(sc: SceneData): HTMLElement {
     const c = m.characters.find((x) => x.id === who)!; const base = sc.witnesses![who]!;
     const mine = m.questions.filter((q) => q.characterId === who);
@@ -382,14 +384,22 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   const labelOf = (r: Ref) => { const e = sess.notebook.find((n) => n.ref === r); return e ? `${e.who}: ${e.label}` : r; };
 
   let stopHootLife: () => void = () => undefined;
-  /** On-request wisdom lens: names a kind of deception. Not evidence, never scored. */
-  let lensOpen = false;
+  /** On-request wisdom lens, in two steps: the kind of trick to watch for, then how to use the proverb's meaning
+   *  on a reasoning step. Not evidence, never scored. */
+  let lensStage: LensStage = 0;
   function lensBox(guide: HTMLElement): void {
-    if (!m.lens) return;
-    const b = el('button', 'ghost lens-btn', lensOpen ? 'Hide the wisdom lens' : 'Ask Hoot for a wisdom lens'); b.setAttribute('aria-expanded', String(lensOpen));
-    b.addEventListener('click', () => { lensOpen = !lensOpen; render(); });
+    const v = lensView(m.lens, lensStage);
+    if (!v) return;
+    const b = el('button', 'ghost lens-btn', v.toggleLabel); b.setAttribute('aria-expanded', String(v.expanded)); b.setAttribute('aria-controls', 'lens-card');
+    b.addEventListener('click', () => { lensStage = lensToggle(lensStage); render(); });
     guide.append(b);
-    if (lensOpen) { const p = el('div', 'lens-card'); p.append(el('strong', null, `Lens: ${m.lens.kind}`), el('p', null, m.lens.text), el('small', 'muted', 'A thought about the kind of trick to watch for. It is not evidence and does not change your score.')); guide.append(p); }
+    if (v.card) {
+      const p = el('div', 'lens-card'); p.id = 'lens-card'; p.setAttribute('role', 'region'); p.setAttribute('aria-label', 'Wisdom lens');
+      p.append(el('strong', null, v.card.heading), el('p', null, v.card.text));
+      if (v.card.step) { const st = el('div', 'lens-step'); st.append(el('strong', null, v.card.stepHeading), el('p', null, v.card.step)); p.append(st); }
+      if (v.moreLabel) { const mb = el('button', 'ghost lens-more', v.moreLabel); mb.addEventListener('click', () => { lensStage = lensMore(lensStage); render(); }); p.append(mb); }
+      p.append(el('small', 'muted', v.card.note)); guide.append(p);
+    }
   }
 
   function boardTab(): HTMLElement {
@@ -655,7 +665,19 @@ export async function openHub(h: H): Promise<void> {
   const pp = el('section', 'mys-card'); pp.append(el('h3', null, 'Cultural passport'), el('p', 'muted', 'Solve a case correctly to earn its stamp.'));
   const grid = el('div', 'stamps'); res.stamps.forEach((s, i) => { const c = el('div', 'stamp-cell' + (s.earned ? '' : ' locked')); c.innerHTML = stampSvg(s.id, s.name, s.earned, i); c.append(el('div', null, s.name)); grid.append(c); }); pp.append(grid); root.append(pp);
   const ac = el('section', 'mys-card'); ac.append(el('h3', null, 'Achievements'));
-  res.achievements.forEach((a) => { const r = el('div', 'ach' + (a.earned ? '' : ' locked')); r.append(el('b', null, (a.earned ? 'Earned: ' : 'Locked: ') + a.name), el('small', null, a.desc)); ac.append(r); }); root.append(ac);
+  const earnedN = res.achievements.filter((a) => a.earned).length;
+  ac.append(el('p', 'muted ach-count', `${earnedN} of ${res.achievements.length} earned`));
+  const acl = el('ul', 'ach-list');
+  res.achievements.forEach((a) => {
+    const pr = a.earned ? null : achievementProgress(a.id, res.profile);
+    const r = el('li', 'ach ' + (a.earned ? 'earned' : 'locked'));
+    r.setAttribute('aria-label', `${a.earned ? 'Earned' : 'Locked'}: ${a.name}. ${a.desc}${pr ? ` Progress ${pr.have} of ${pr.need}.` : ''}`);
+    const txt = el('span', 'ach-text'); txt.append(el('b', null, a.name), el('small', null, a.desc));
+    if (pr) txt.append(el('small', 'ach-prog', `Progress: ${pr.have} of ${pr.need}`));
+    r.append(el('span', 'ach-state', a.earned ? 'Earned' : 'Locked'), txt);
+    acl.append(r);
+  });
+  ac.append(acl); root.append(ac);
   root.append(infoPanels(h), savedPanel(h));
   const wk = el('section', 'mys-card'); wk.append(el('h3', null, 'This week'));
   wk.append(el('p', 'muted', res.weekly.total < 5 ? `Only ${res.weekly.total} verdict${res.weekly.total === 1 ? '' : 's'} delivered this week, so this board is tiny and not a trend.` : `${res.weekly.total} verdicts delivered this week.`));

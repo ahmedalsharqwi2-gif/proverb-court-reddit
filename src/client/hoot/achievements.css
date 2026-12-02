@@ -23,24 +23,33 @@
 .hoot-toast-flavor { font-style: italic; color: #5a4430; }
 .hoot-toast.out { opacity: 0; }
 
-/* Collection surface */
-.hoot-ach { padding: 8px max(14px, env(safe-area-inset-right)) 16px max(14px, env(safe-area-inset-left)); font: 16px/1.45 "Trebuchet MS", system-ui, sans-serif; }
-.hoot-ach-head { text-align: center; padding: 6px 0 10px; }
-.hoot-ach-title { font-family: Georgia, "Times New Roman", serif; color: var(--hoot-gold); font-size: 1.5rem; margin: 0; text-shadow: 0 2px 0 rgba(0, 0, 0, .3); }
-.hoot-ach-prog { margin: 2px 0 0; color: #f3d9ae; font-weight: 700; }
-.hoot-ach-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
-.hoot-ach-tile {
-  display: grid; gap: 4px; justify-items: center; text-align: center; padding: 14px 10px;
-  border-radius: 14px; border: 2px solid var(--hoot-gold);
-  background: linear-gradient(180deg, var(--hoot-parch), var(--hoot-parch-d)); color: var(--hoot-ink);
-}
-.hoot-ach-tile.locked { border-style: dashed; opacity: .75; background: rgba(255, 243, 214, .55); }
-.hoot-ach-mark { font-size: 1.5rem; color: var(--hoot-gold); }
-.hoot-ach-tile.locked .hoot-ach-mark { color: #8a6b3a; }
+/* Collection surface. Own dark panel so contrast never depends on the host screen.
+   Text on the dark panel: #fff3d6 on #3a1626 (about 13:1). Locked tiles use a dark card and a dashed border,
+   unlocked tiles a parchment card with a gold solid border, and each says Locked or Unlocked in words. */
+.hoot-ach { background: #3a1626; border-radius: 16px; padding: 12px max(14px, env(safe-area-inset-right)) 16px max(14px, env(safe-area-inset-left)); font: 16px/1.45 "Trebuchet MS", system-ui, sans-serif; color: #fff3d6; }
+.hoot-ach-head { text-align: center; padding: 4px 0 12px; }
+.hoot-ach-title { font-family: Georgia, "Times New Roman", serif; color: var(--hoot-gold-l); font-size: 1.5rem; margin: 0; }
+.hoot-ach-prog { margin: 2px 0 6px; color: #fff3d6; font-weight: 700; }
+.hoot-ach-bar { height: 12px; border-radius: 8px; background: rgba(255, 255, 255, .2); border: 1px solid var(--hoot-gold); overflow: hidden; }
+.hoot-ach-bar-fill { height: 100%; width: 0; background: linear-gradient(90deg, #c9a24a, #f2d27a); transition: width .5s ease; }
+.hoot-ach-hidden { margin: 6px 0 0; color: #f3d9ae; font-size: .95rem; }
+.hoot-ach-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.hoot-ach-tile { display: grid; gap: 4px; justify-items: center; text-align: center; padding: 14px 10px; border-radius: 14px; }
+.hoot-ach-tile.unlocked { border: 2px solid var(--hoot-gold); background: linear-gradient(180deg, var(--hoot-parch), var(--hoot-parch-d)); color: var(--hoot-ink); }
+.hoot-ach-tile.locked { border: 2px dashed #b98f9f; background: #26101a; color: #fff3d6; }
+.hoot-ach-mark { font-size: 1.5rem; line-height: 1; }
+.hoot-ach-tile.unlocked .hoot-ach-mark { color: #8a6410; }
+.hoot-ach-tile.locked .hoot-ach-mark { color: #f2d27a; }
+.hoot-ach-badge { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 1px 8px; border-radius: 999px; }
+.hoot-ach-tile.unlocked .hoot-ach-badge { background: var(--hoot-burg); color: var(--hoot-parch); }
+.hoot-ach-tile.locked .hoot-ach-badge { border: 1px solid #b98f9f; color: #f3d9ae; }
 .hoot-ach-name { font: 700 1rem Georgia, "Times New Roman", serif; }
-.hoot-ach-tile.locked .hoot-ach-name { color: #6d5a45; }
-.hoot-ach-flavor { font-size: .9rem; font-style: italic; color: #5a4430; }
+.hoot-ach-tile.unlocked .hoot-ach-name { color: var(--hoot-burg); }
+.hoot-ach-flavor { font-size: .9rem; font-style: italic; }
+.hoot-ach-tile.unlocked .hoot-ach-flavor { color: #4a3624; }
 .hoot-ach-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.hoot-ach-tile.just-unlocked { box-shadow: 0 0 0 3px #f2d27a; }
+.hoot-toast:focus-visible { outline: 3px solid var(--hoot-burg); outline-offset: 2px; }
 
 /* Ending E5: The Unwritten Page */
 .hoot-e5 {
@@ -69,10 +78,16 @@
 .hoot-e5-continue:focus-visible { outline: 3px solid var(--hoot-burg); outline-offset: 2px; }
 
 @media (prefers-reduced-motion: no-preference) {
+  .hoot-ach-tile.just-unlocked { animation: hoot-unlock 1.4s ease-out; }
+  .hoot-ach-tile.just-unlocked .hoot-ach-mark { animation: hoot-mark-pop .6s ease-out; }
+  @keyframes hoot-unlock { 0% { transform: scale(.94) rotateY(70deg); box-shadow: 0 0 0 0 rgba(242,210,122,.9); } 45% { transform: scale(1.05); box-shadow: 0 0 22px 8px rgba(242,210,122,.9); } 100% { transform: none; box-shadow: 0 0 0 3px #f2d27a; } }
   .hoot-toast { animation: hoot-toast-in .3s ease-out; transition: opacity .24s ease; }
   .hoot-toast-mark { animation: hoot-mark-pop .45s ease-out; }
   .hoot-e5-card { animation: hoot-e5-in .35s ease-out; }
   @keyframes hoot-toast-in { from { opacity: 0; transform: translate(-50%, 14px); } to { opacity: 1; transform: translate(-50%, 0); } }
   @keyframes hoot-mark-pop { 0% { transform: scale(.4); } 70% { transform: scale(1.25); } 100% { transform: scale(1); } }
   @keyframes hoot-e5-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hoot-ach-bar-fill { transition: none; }
 }

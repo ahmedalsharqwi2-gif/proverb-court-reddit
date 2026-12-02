@@ -283,8 +283,16 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 .stamps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .stamp-cell { text-align: center; font-size: .78rem; line-height: 1.25; }
 .stamp-cell.locked { opacity: .45; filter: grayscale(1); }
-.ach { display: flex; gap: 8px; align-items: baseline; margin: 6px 0; }
-.ach.locked { opacity: .55; }
+.ach-list { list-style: none; margin: 0; padding: 0; }
+.ach { display: flex; gap: 10px; align-items: flex-start; margin: 6px 0; padding: 8px 10px; border-radius: 10px; }
+.ach .ach-text { display: grid; gap: 2px; }
+.ach-state { flex: 0 0 auto; min-width: 64px; text-align: center; font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; }
+.ach.earned { background: #fffaf0; border: 2px solid #c9a24a; }
+.ach.earned .ach-state { background: #7a1f45; color: #fff3d6; }
+.ach.locked { background: #e9d9ae; border: 2px dashed #7a5a3a; color: #2b1a10; }
+.ach.locked .ach-state { border: 1px solid #5a4430; color: #3d2a1a; }
+.ach small { color: #4a3624; }
+.ach-prog { font-weight: 700; color: #7a1f45 !important; }
 .row-btn { display: flex; justify-content: space-between; width: 100%; text-align: left; padding: 10px 12px; margin: 6px 0; border-radius: 12px; border: 2px solid #d4b87a; background: #fff; color: #2b1a10; min-height: 44px; cursor: pointer; }
 .prog { background: rgba(255,255,255,.1); border-radius: 14px; padding: 10px 12px; margin: 10px 0; text-align: center; color: #fff3d6; }
 .newstamp { display: inline-block; animation: stampin .6s cubic-bezier(.2,1.4,.4,1) both; }
@@ -449,3 +457,11 @@ a.src { min-width: 44px; padding: 0 4px; }
 /* Puzzle modal sits on the cream card: the generic .muted and .ghost colours (cream) vanish there. */
 #root .zoom p.muted { color: #5b3b2c; opacity: 1; }
 .zoom > button.ghost { color: #7a1f45; border-color: #7a1f45; background: rgba(122,31,69,.06); margin-top: 12px; }
+#root .mys-card p.ach-count { color: #4a3624; font-weight: 700; }
+.lens-btn { min-height: 44px; margin: 6px 0; }
+.lens-card { background: #fff3d6; color: #2b1a10; border: 2px solid #c9a24a; border-radius: 14px; padding: 12px 14px; margin: 8px 0; display: grid; gap: 6px; }
+.lens-card strong { color: #7a1f45; }
+.lens-card p { margin: 0; }
+.lens-step { background: #fffaf0; border-left: 4px solid #7a1f45; padding: 8px 10px; border-radius: 6px; }
+.lens-card small, .lens-card .muted { color: #4a3624; }
+.lens-more { min-height: 44px; justify-self: start; }

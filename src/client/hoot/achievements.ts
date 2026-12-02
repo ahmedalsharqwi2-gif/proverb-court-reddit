@@ -4,7 +4,7 @@
  *  (The Pupil's Name above all) stay hidden until the server reports the unlock. */
 import './achievements.css';
 import { play } from '../audio';
-import { collectionProgress, tileText } from './model';
+import { collectionSummary, newlyUnlocked, tileModel } from './model';
 import type { HootAchievementView } from './model';
 
 function h<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] {
@@ -19,10 +19,12 @@ const reducedMotion = (): boolean =>
 
 /** Transient toast for a freshly unlocked achievement. Tap to dismiss; it also
  *  dismisses itself. Announced politely to screen readers. */
-export function showHootAchievementToast(ach: { name: string; flavor?: string }, durationMs = 3200): HTMLElement {
+export function showHootAchievementToast(ach: { name: string; flavor?: string }, durationMs = 5000): HTMLElement {
   const toast = h('div', 'hoot-toast');
   toast.setAttribute('role', 'status');
   toast.setAttribute('aria-live', 'polite');
+  toast.tabIndex = 0;
+  toast.setAttribute('aria-label', `Achievement unlocked: ${ach.name}. Press Enter to dismiss.`);
   const mark = h('span', 'hoot-toast-mark', '\u2726');
   mark.setAttribute('aria-hidden', 'true');
   const body = h('span', 'hoot-toast-body');
@@ -55,6 +57,7 @@ function pumpToasts(): void {
   };
   timer = window.setTimeout(dismiss, durationMs);
   toast.addEventListener('click', dismiss);
+  toast.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ' || e.key === 'Escape') { e.preventDefault(); dismiss(); } });
 }
 
 export type HootCollectionController = {
@@ -62,35 +65,57 @@ export type HootCollectionController = {
   update(achievements: HootAchievementView[]): void;
 };
 
-/** The collection surface: one tile per secret achievement. */
+/** The collection surface: one tile per secret achievement.
+ *  Locked and unlocked read differently by word, mark and style. A progress bar shows only how many are
+ *  uncovered, never which requirement is close. update() animates tiles that just unlocked. */
 export function mountHootAchievements(root: HTMLElement, achievements: HootAchievementView[]): HootCollectionController {
   const wrap = h('section', 'hoot-ach');
-  wrap.setAttribute('aria-label', 'Secret achievements');
+  wrap.setAttribute('aria-labelledby', 'hoot-ach-title');
   const head = h('header', 'hoot-ach-head');
-  head.append(h('h2', 'hoot-ach-title', 'Secret achievements'), h('p', 'hoot-ach-prog'));
-  const grid = h('div', 'hoot-ach-grid');
+  const title = h('h2', 'hoot-ach-title', 'Secret achievements');
+  title.id = 'hoot-ach-title';
+  const prog = h('p', 'hoot-ach-prog');
+  const bar = h('div', 'hoot-ach-bar');
+  bar.setAttribute('role', 'progressbar');
+  bar.setAttribute('aria-labelledby', 'hoot-ach-title');
+  bar.setAttribute('aria-valuemin', '0');
+  const fill = h('div', 'hoot-ach-bar-fill');
+  bar.append(fill);
+  const hidden = h('p', 'hoot-ach-hidden');
+  head.append(title, prog, bar, hidden);
+  const grid = h('ul', 'hoot-ach-grid');
   const live = h('p', 'hoot-ach-live');
   live.setAttribute('role', 'status');
   live.setAttribute('aria-live', 'polite');
   wrap.append(head, grid, live);
   root.append(wrap);
 
+  let current: HootAchievementView[] = [];
   function render(list: HootAchievementView[], announce: boolean): void {
-    const prog = collectionProgress(list);
-    const progEl = head.querySelector('.hoot-ach-prog');
-    if (progEl) progEl.textContent = `${prog.unlocked} of ${prog.total} uncovered`;
+    const fresh = announce ? newlyUnlocked(current, list) : [];
+    const sum = collectionSummary(list);
+    prog.textContent = sum.text;
+    hidden.textContent = sum.hidden;
+    bar.setAttribute('aria-valuemax', String(list.length));
+    bar.setAttribute('aria-valuenow', String(list.filter((a) => a.unlocked).length));
+    bar.setAttribute('aria-valuetext', sum.text);
+    fill.style.width = `${sum.percent}%`;
     grid.replaceChildren(
-      ...list.map((a) => {
-        const t = tileText(a);
-        const tile = h('div', `hoot-ach-tile ${a.unlocked ? 'unlocked' : 'locked'}`);
-        const mark = h('span', 'hoot-ach-mark', a.unlocked ? '✦' : '?');
+      ...list.map((a, i) => {
+        const t = tileModel(a, i, list.length);
+        const li = h('li', `hoot-ach-tile ${t.state}${fresh.includes(i) ? ' just-unlocked' : ''}`);
+        li.dataset.state = t.state;
+        const mark = h('span', 'hoot-ach-mark', t.mark);
         mark.setAttribute('aria-hidden', 'true');
-        tile.append(mark, h('span', 'hoot-ach-name', t.title), h('span', 'hoot-ach-flavor', t.text));
-        tile.setAttribute('aria-label', a.unlocked ? `${t.title}: ${t.text}` : 'Secret achievement, locked');
-        return tile;
+        const badge = h('span', 'hoot-ach-badge', fresh.includes(i) ? 'New: Unlocked' : t.badge);
+        li.append(mark, badge, h('span', 'hoot-ach-name', t.title), h('span', 'hoot-ach-flavor', t.text));
+        li.setAttribute('aria-label', t.aria);
+        return li;
       }),
     );
-    if (announce) live.textContent = `${prog.unlocked} of ${prog.total} secret achievements uncovered`;
+    if (fresh.length) live.textContent = `Unlocked: ${fresh.map((i) => (list[i] as { name: string }).name).join(', ')}. ${sum.text}`;
+    else if (announce) live.textContent = sum.text;
+    current = list;
   }
 
   render(achievements, false);

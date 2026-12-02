@@ -20,6 +20,8 @@ export type BookController = {
   celebrate(id: string): void;
 };
 
+import { MASTERY_HELP, chapterProgress, itemAria, pageStateLabel } from './model';
+
 /** Labels live here, not in data. */
 export const MASTERY_LABEL: Record<Mastery, string> = { discovered: 'Discovered', understood: 'Understood', applied: 'Applied' };
 const MASTERY_RANK: Record<Mastery, number> = { discovered: 1, understood: 2, applied: 3 };
@@ -105,7 +107,8 @@ export function mountBook(root: HTMLElement, initial: BookView, handlers: BookHa
     const b = h('span', `bk-badge bk-m${MASTERY_RANK[m]}`);
     b.append(h('span', 'bk-pips', '\u25CF'.repeat(MASTERY_RANK[m]) + '\u25CB'.repeat(3 - MASTERY_RANK[m])));
     b.append(document.createTextNode(` ${MASTERY_LABEL[m]}`));
-    b.setAttribute('aria-label', `Mastery: ${MASTERY_LABEL[m]}`);
+    b.setAttribute('aria-label', `Mastery: ${MASTERY_LABEL[m]}. ${MASTERY_HELP[m]}`);
+    b.title = MASTERY_HELP[m];
     return b;
   };
 
@@ -168,12 +171,13 @@ export function mountBook(root: HTMLElement, initial: BookView, handlers: BookHa
     sheet.append(h('p', 'bk-chapter', chapter));
     if (isRec(p)) {
       sheet.setAttribute('aria-label', `Recovered page: ${p.title}`);
+      const seal = h('span', 'bk-seal', '\u2756 Recovered'); sheet.append(seal);
       sheet.append(h('h3', 'bk-page-title', p.title));
       const meta = h('p', 'bk-meta');
       meta.append(h('span', 'bk-chip', p.theme));
       if (p.language) meta.append(h('span', 'bk-chip', p.language));
       sheet.append(meta);
-      if (p.mastery) sheet.append(badge(p.mastery));
+      if (p.mastery) { sheet.append(badge(p.mastery)); sheet.append(h('p', 'bk-mastery-help', MASTERY_HELP[p.mastery])); }
       if (p.original) {
         const q = h('blockquote', 'bk-original', p.original);
         if (p.language) q.title = p.language;
@@ -237,8 +241,12 @@ export function mountBook(root: HTMLElement, initial: BookView, handlers: BookHa
       if (!pages.length) continue;
       any = true;
       const sec = h('section', 'bk-chap');
-      const rec = c.pages.filter(isRec).length;
-      sec.append(h('h3', 'bk-chap-h', `${c.name} (${rec}/${c.pages.length})`));
+      const cp = chapterProgress(c.pages);
+      sec.append(h('h3', 'bk-chap-h', c.name));
+      const cb = h('div', 'bk-chap-bar'); cb.setAttribute('role', 'progressbar'); cb.setAttribute('aria-label', `${c.name}: pages recovered`);
+      cb.setAttribute('aria-valuemin', '0'); cb.setAttribute('aria-valuemax', String(cp.total)); cb.setAttribute('aria-valuenow', String(cp.recovered)); cb.setAttribute('aria-valuetext', cp.label);
+      const cf = h('div', 'bk-chap-fill'); cf.style.width = `${cp.percent}%`; cb.append(cf);
+      sec.append(cb, h('p', 'bk-chap-prog', cp.label));
       const ul = h('ul', 'bk-items');
       for (const p of pages) {
         const li = h('li');
@@ -248,9 +256,11 @@ export function mountBook(root: HTMLElement, initial: BookView, handlers: BookHa
         b.append(h('span', 'bk-item-icon', isRec(p) ? '\u2756' : '?'));
         const txt = h('span', 'bk-item-text');
         txt.append(h('span', 'bk-item-title', isRec(p) ? p.title : 'Missing page'));
+        txt.append(h('span', `bk-item-state ${isRec(p) ? 'is-rec' : 'is-miss'}`, pageStateLabel(p)));
+        if (isRec(p) && p.translation) txt.append(h('span', 'bk-item-sub', p.translation));
         if (isRec(p) && p.mastery) txt.append(badge(p.mastery));
         b.append(txt);
-        b.setAttribute('aria-label', isRec(p) ? `${p.title}, recovered${p.mastery ? `, ${MASTERY_LABEL[p.mastery]}` : ''}` : `Missing page in ${c.name}`);
+        b.setAttribute('aria-label', itemAria(p, c.name, p.mastery ? MASTERY_LABEL[p.mastery] : undefined));
         b.addEventListener('click', () => {
           const vis = visible();
           const from = vis.findIndex((x) => x.p.id === openId);

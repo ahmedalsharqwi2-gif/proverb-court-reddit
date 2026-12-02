@@ -71,7 +71,7 @@ export type MysteryCase = {
   /** "What you learned" line, shown on the ruling screen and the recovered Book page. Case flavor only, never scored. */
   learned?: string;
   /** On-request Hoot prompt naming a kind of deception. Never evidence, never scored. */
-  lens?: { kind: string; text: string; notEvidence: true };
+  lens?: { kind: string; text: string; step?: string; notEvidence: true };
 };
 
 /** Campaign flags active for a session. Ranked/daily/personal-random play never sets any. */
@@ -172,6 +172,11 @@ export function validateCase(c: MysteryCase): string[] {
     if (cp.requiresEvidence && !c.evidence.some((e) => e.id === cp.requiresEvidence)) p.push(`cipher: requiresEvidence ${cp.requiresEvidence} is not an evidence id`);
   }
   if (c.lens && (c.lens.notEvidence !== true || !c.lens.text.trim() || !c.lens.kind.trim())) p.push('lens must carry notEvidence: true, a kind and text');
+  if (c.lens?.step !== undefined) {
+    const st = c.lens.step.toLowerCase();
+    if (!st.trim()) p.push('lens.step must not be empty');
+    for (const ch of c.characters) if (st.includes(ch.name.toLowerCase()) || st.includes(ch.id.toLowerCase())) p.push(`lens.step must not name a character (${ch.name})`);
+  }
   if (c.wisdomNote && c.wisdomNote.notEvidence !== true) p.push('wisdomNote must carry notEvidence: true');
   if (c.campaign) {
     if (!Array.isArray(c.campaign.requires) || !Array.isArray(c.campaign.sets)) p.push('campaign requires/sets must be arrays');
@@ -201,7 +206,7 @@ export function toPublic(c: MysteryCase, flags: Flags = NO_FLAGS, seed?: number,
     id: c.id, title: c.title, subtitle: c.subtitle, fiction: c.fiction, setting: c.setting, intro: c.intro,
     questionBudget: c.questionBudget, maxSupport: c.maxSupport, maxContradictions: c.maxContradictions,
     characters: c.characters,
-    ...(c.lens ? { lens: { kind: c.lens.kind, text: c.lens.text } } : {}),
+    ...(c.lens ? { lens: { kind: c.lens.kind, text: c.lens.text, ...(c.lens.step ? { step: c.lens.step } : {}) } } : {}),
     evidence: activeEvidence(c, flags).filter(unlocked).map(({ id, title, kind, glance, hotspot }) => (hotspot ? { id, title, kind, glance, hotspot } : { id, title, kind, glance })),
     questions: activeQuestions(c, flags).map(({ id, characterId, text }) => ({ id, characterId, text })),
     verdicts, reasons,

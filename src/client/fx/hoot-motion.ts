@@ -1,4 +1,4 @@
-import { MOOD_CLASS, MOOD_POSES, REACTIONS, REGRET_ENDING_POSE, blinkDelay, idleGestureDelay, isMood, pickIdleGesture, poseSrc, MOODS } from './hoot-moods.ts';
+import { MOOD_CLASS, feelingAllowed, isFeeling, newFeelingClock, MOOD_POSES, REACTIONS, REGRET_ENDING_POSE, blinkDelay, idleGestureDelay, isMood, pickIdleGesture, poseSrc, MOODS } from './hoot-moods.ts';
 import type { HootMood, HootReaction } from './hoot-moods.ts';
 export type { HootMood, HootReaction } from './hoot-moods.ts';
 
@@ -6,13 +6,13 @@ export type { HootMood, HootReaction } from './hoot-moods.ts';
  *  All motion is CSS. Under prefers-reduced-motion the pose still swaps (state stays readable) but nothing moves. */
 const reducedMq = (): boolean => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-type St = { base: string; mood: HootMood; timers: number[]; life: boolean; reactT?: number; swapT?: number };
+type St = { base: string; mood: HootMood; timers: number[]; life: boolean; reactT?: number; swapT?: number; clock: ReturnType<typeof newFeelingClock> };
 const state = new WeakMap<HTMLElement, St>();
 const imgOf = (el: HTMLElement): HTMLImageElement | null => (el instanceof HTMLImageElement ? el : el.querySelector('img.hoot-img'));
 function st(el: HTMLElement): St | null {
   const img = imgOf(el); if (!img) return null;
   let s = state.get(el);
-  if (!s) { s = { base: img.getAttribute('src') ?? '', mood: 'idle', timers: [], life: false }; state.set(el, s); img.classList.add('hm'); }
+  if (!s) { s = { base: img.getAttribute('src') ?? '', mood: 'idle', timers: [], life: false, clock: newFeelingClock() }; state.set(el, s); img.classList.add('hm'); }
   return s;
 }
 const setSrc = (img: HTMLImageElement, pose: string): void => { const src = poseSrc(pose); if (img.getAttribute('src') !== src) img.setAttribute('src', src); };
@@ -31,22 +31,25 @@ export function hootMood(el: HTMLElement, mood: HootMood, opts: { endingArt?: bo
 export const hootMoodOf = (el: HTMLElement): HootMood => state.get(el)?.mood ?? 'idle';
 
 /** One short, fixed reaction (same one every time, whatever the player marked). Returns to the current mood after. */
-export function hootReact(el: HTMLElement, what: HootReaction): void {
-  const s = st(el); const img = imgOf(el); if (!s || !img) return;
+export function hootReact(el: HTMLElement, what: HootReaction, now: number = Date.now()): boolean {
+  const s = st(el); const img = imgOf(el); if (!s || !img || !(what in REACTIONS)) return false;
+  // Narrative feelings have a cooldown so repeated triggers never make Hoot twitch. Neutral reactions do not.
+  if (isFeeling(what) && !feelingAllowed(s.clock, what, now)) return false;
   const r = REACTIONS[what];
   window.clearTimeout(s.reactT); window.clearTimeout(s.swapT);
   for (const k of Object.values(REACTIONS)) img.classList.remove(k.cls);
   void img.offsetWidth; // restart animation
   img.classList.add(r.cls);
   const restore = s.mood === 'idle' ? s.base : poseSrc(s.mood === 'regret' && img.getAttribute('src')?.includes('regretful') ? REGRET_ENDING_POSE : MOOD_POSES[s.mood]);
-  if (r.pose && s.mood === 'idle') { setSrc(img, r.pose); s.swapT = window.setTimeout(() => img.setAttribute('src', restore), reducedMq() ? 1200 : r.ms); }
+  if (r.pose && (s.mood === 'idle' || isFeeling(what))) { setSrc(img, r.pose); s.swapT = window.setTimeout(() => img.setAttribute('src', restore), reducedMq() ? 1200 : r.ms); }
   s.reactT = window.setTimeout(() => img.classList.remove(r.cls), r.ms);
   img.dataset.react = what;
+  return true;
 }
 /** Star mark placed or removed on a clue. Not tied to correctness. */
-export const hootOnStar = (el: HTMLElement): void => hootReact(el, 'star');
+export const hootOnStar = (el: HTMLElement): void => { hootReact(el, "star"); };
 /** Player opened a Thorne evidence item. Not tied to what it says. */
-export const hootOnThorne = (el: HTMLElement): void => hootReact(el, 'thorne');
+export const hootOnThorne = (el: HTMLElement): void => { hootReact(el, "thorne"); };
 
 /** Start idle life: random blinks, head tilts and wing gestures. Returns a stop function. Does nothing under reduced motion. */
 export function hootLife(el: HTMLElement, rnd: () => number = Math.random): () => void {

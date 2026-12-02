@@ -54,3 +54,12 @@ export function applyDelivery(p: Profile, d: Delivered, day: string): { profile:
   give('three-days', streak >= 3);
   return { profile: next, newAchievements: earned, newStamp };
 }
+
+/** Visible progress toward a profile achievement, or null when it is a single yes/no event.
+ *  These requirements are public (shown in the description), so showing progress exposes nothing hidden. */
+export function achievementProgress(id: string, p: { played: number; perfect: number; streak: number }): { have: number; need: number } | null {
+  if (id === 'first-case') return { have: Math.min(p.played, 1), need: 1 };
+  if (id === 'clean-sheet') return { have: Math.min(p.perfect, 1), need: 1 };
+  if (id === 'three-days') return { have: Math.min(p.streak, 3), need: 3 };
+  return null;
+}

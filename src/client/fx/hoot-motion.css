@@ -30,6 +30,18 @@
 @keyframes hr-tilt { 0%,100% { transform: rotate(0); } 30%,70% { transform: rotate(-5deg); } }
 @keyframes hr-wing { 0%,100% { transform: rotate(0); } 30% { transform: rotate(-3deg) translateX(-2px); } 60% { transform: rotate(2deg); } }
 
+/* narrative feelings: one-shot, transform only */
+.hoot-img.hr-concern { animation: hr-concern 1.3s ease-in-out 1; }
+.hoot-img.hr-hesitate { animation: hr-hesitate 1.4s ease-in-out 1; }
+.hoot-img.hr-regret { animation: hr-regret 1.5s ease-in-out 1; }
+.hoot-img.hr-relief { animation: hr-relief 1.3s ease-out 1; }
+.hoot-img.hr-pride { animation: hr-pride 1.3s ease-out 1; }
+@keyframes hr-concern { 0%,100% { transform: rotate(0) translateY(0); } 40%,75% { transform: rotate(3deg) translateY(2px) scale(1.03); } }
+@keyframes hr-hesitate { 0%,100% { transform: translateX(0) rotate(0); } 20% { transform: translateX(-3px) rotate(-2deg); } 45% { transform: translateX(2px) rotate(1.5deg); } 70% { transform: translateX(-1px) rotate(-1deg); } }
+@keyframes hr-regret { 0%,100% { transform: translateY(0) scale(1,1); } 45%,70% { transform: translateY(4px) scale(1,.97); } }
+@keyframes hr-relief { 0% { transform: translateY(-3px) scale(1.02); } 40% { transform: translateY(1px) scale(.99,.985); } 100% { transform: translateY(0) scale(1); } }
+@keyframes hr-pride { 0%,100% { transform: translateY(0) scale(1); } 40%,70% { transform: translateY(-4px) scale(1.04); } }
+
 @media (prefers-reduced-motion: reduce) {
   .hoot-img.hm, .hoot-img.hm-live, .hoot-img[class*="hm-"], .hoot-img[class*="hr-"] { animation: none !important; will-change: auto; }
 }

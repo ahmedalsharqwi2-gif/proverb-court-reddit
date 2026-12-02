@@ -88,3 +88,25 @@
 
 /* Source links: thumb-sized touch targets on mobile. */
 .bk-sources a, .bk-src-link { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Collected-page presentation and contrast */
+.bk-head { background: #3a1626; border-radius: 14px; padding: 10px 12px 14px; }
+.bk-prog-text { color: #fff3d6; }
+.bk-pos { color: #fff3d6; }
+.bk-chapter { color: #4a3624; }
+.bk-when { color: #4a3624; }
+.bk-item-miss { color: #3d2a1a; border-color: #7a5a3a; }
+.bk-item-miss .bk-item-icon { background: #5a4430; color: #fff3d6; }
+.bk-note { color: #3d2a1a; }
+.bk-seal { display: inline-block; margin: 0 0 6px; padding: 2px 12px; border-radius: 999px; background: var(--bk-burg); color: var(--bk-parch); font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.bk-rec { border: 2px solid var(--bk-gold); }
+.bk-mastery-help { margin: 4px 0 0; font-size: .9rem; color: #4a3624; }
+.bk-chap-bar { height: 8px; border-radius: 6px; background: #e0cc98; border: 1px solid #7a5a3a; overflow: hidden; margin: 0 0 4px; }
+.bk-chap-fill { height: 100%; background: var(--bk-burg); }
+.bk-chap-prog { margin: 0 0 8px; font-size: .9rem; font-weight: 700; color: #4a3624; }
+.bk-item-state { font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 0 8px; border-radius: 999px; }
+.bk-item-state.is-rec { background: var(--bk-burg); color: var(--bk-parch); }
+.bk-item-state.is-miss { border: 1px solid #5a4430; color: #3d2a1a; }
+.bk-item-sub { font-size: .9rem; font-style: italic; color: #4a3624; overflow-wrap: anywhere; }
+.bk-chap-fill { transition: width .5s ease; }
+@media (prefers-reduced-motion: reduce) { .bk-chap-fill { transition: none; } }

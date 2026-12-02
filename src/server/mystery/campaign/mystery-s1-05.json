@@ -355,6 +355,7 @@
  "lens": {
   "kind": "borrowed authority",
   "text": "Authority can be carried like a lantern. Ask whose leave was truly given, and whose was only shown.",
-  "notEvidence": true
+  "notEvidence": true,
+  "step": "Proverb meaning: only those close to the matter truly understand it. Reasoning step: for each claim, ask how the speaker could have come to know it, and whether it shows closeness to the work or only repeats what was shown."
  }
 }

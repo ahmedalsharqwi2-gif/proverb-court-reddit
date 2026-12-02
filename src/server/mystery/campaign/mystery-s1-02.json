@@ -339,6 +339,7 @@
  "lens": {
   "kind": "paper written after the act",
   "text": "A stamp tells when paper was made, not when the deed was done. Lay the hours in order, and the paper will show where it truly stands.",
-  "notEvidence": true
+  "notEvidence": true,
+  "step": "Proverb meaning: with time, honesty prevails. Reasoning step: put the events in order before you weigh anyone's word, then ask which statements still fit once the order is laid out."
  }
 }

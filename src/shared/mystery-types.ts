@@ -22,7 +22,7 @@ export type PublicMystery = {
   questions: PublicQuestion[];
   verdicts: PublicChoice[];
   reasons: PublicChoice[];
-  lens?: { kind: string; text: string };
+  lens?: { kind: string; text: string; step?: string };
   puzzles?: Array<{ id: string; kind: 'timeline' | 'docs' | 'marks' | 'seals' | 'scale' | 'inn' | 'confront' | 'board'; title: string; prompt: string; requiresEvidence: string[]; finding: string; hints: string[]; events?: Array<{ id: string; text: string }>; spec?: unknown }>;
 };
 

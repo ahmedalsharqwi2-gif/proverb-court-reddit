@@ -83,3 +83,23 @@ test('muting stops ambience and unmuting resumes it', () => {
   const a = mk(); a.s.unlock(); a.s.ambience.start('mill_village'); a.s.ambience.setEnabled(true);
   const n = a.f.log.started; a.s.setMuted(true); assert.equal(a.s.ambience.isOn(), false); a.s.setMuted(false); assert.ok(a.f.log.started > n);
 });
+
+import { COOLDOWN_ANY_MS, COOLDOWN_SAME_MS, FEELINGS, feelingAllowed, newFeelingClock } from '../client/fx/hoot-moods.ts';
+test('feelings: every one has a reaction on existing, non-ending art and a css class', () => {
+  const have = new Set(readdirSync(root + 'public/art/hoot').map((f) => f.replace('.webp', '')));
+  const css = readFileSync(root + 'fx/hoot-motion.css', 'utf8');
+  assert.deepEqual([...FEELINGS], ['concern', 'hesitation', 'regret', 'relief', 'pride']);
+  for (const f of FEELINGS) { const r = REACTIONS[f]; assert.ok(r.pose && have.has(r.pose), f); assert.notEqual(r.pose, REGRET_ENDING_POSE); assert.ok(r.ms <= 1500); assert.ok(css.includes(`.hoot-img.${r.cls}`), f); }
+});
+test('feelings: cooldown blocks repeats and bursts, then allows again', () => {
+  const c = newFeelingClock();
+  assert.equal(feelingAllowed(c, 'concern', 1000), true);
+  assert.equal(feelingAllowed(c, 'concern', 1000 + COOLDOWN_SAME_MS - 1), false);
+  assert.equal(feelingAllowed(c, 'pride', 1000 + COOLDOWN_ANY_MS - 1), false);       // burst of a different feeling
+  assert.equal(feelingAllowed(c, 'pride', 1000 + COOLDOWN_ANY_MS), true);
+  assert.equal(feelingAllowed(c, 'concern', 1000 + COOLDOWN_SAME_MS), true);
+});
+test('feelings: reduced motion still kills every new animation class', () => {
+  const css = readFileSync(root + 'fx/hoot-motion.css', 'utf8');
+  assert.match(css, /prefers-reduced-motion: reduce[\s\S]*\[class\*="hr-"\][^}]*animation: none !important/);
+});

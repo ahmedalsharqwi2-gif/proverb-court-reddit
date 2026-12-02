@@ -1,6 +1,6 @@
 import type { BoardAnswer, BoardPublic, PublicCard } from '../../shared/puzzles-v3c';
 import { h, btn, statusLine, hintBlock } from './v3b-common';
-import { evPropUrl } from '../ev-art';
+import { evArtSrc } from '../ev-art';
 
 export type Result = { correct: boolean; message?: string; detail?: unknown };
 export type Submit = (answer: BoardAnswer) => Promise<Result>;
@@ -147,10 +147,10 @@ export function mount(root: HTMLElement, spec: BoardPublic, onSubmit: Submit): v
     (stage.style as CSSStyleDeclaration & { zoom: string }).zoom = String(zoom);
     // Size the cork frame to the scaled stage so there is no dead board below the zones.
     view.style.height = `${Math.min(520, Math.max(280, Math.ceil(560 * zoom) + 8))}px`;
-    zOut.disabled = zoom <= 0.45; zIn.disabled = zoom >= 1.3;
+    zOut.disabled = zoom <= 0.36; zIn.disabled = zoom >= 1.3;
   }
-  const fit = (): void => { zoom = Math.max(0.45, Math.min(1, (view.clientWidth || 360) / 640)); applyZoom(); };
-  zOut.addEventListener('click', () => { zoom = Math.max(0.45, +(zoom - 0.15).toFixed(2)); applyZoom(); });
+  const fit = (): void => { zoom = Math.max(0.36, Math.min(1, ((view.clientWidth || 360) - 12) / 640)); applyZoom(); };
+  zOut.addEventListener('click', () => { zoom = Math.max(0.36, +(zoom - 0.15).toFixed(2)); applyZoom(); });
   zIn.addEventListener('click', () => { zoom = Math.min(1.3, +(zoom + 0.15).toFixed(2)); applyZoom(); });
   zFit.addEventListener('click', fit);
   zoomReady = fit;
@@ -160,7 +160,7 @@ export function mount(root: HTMLElement, spec: BoardPublic, onSubmit: Submit): v
     b.type = 'button'; b.dataset.card = c.id; b.style.setProperty('--cc', colorOf(c.caseId));
     b.setAttribute('aria-label', `${c.title}, from ${c.caseTitle}${pinned ? ', pinned. Tap to lift it back' : ''}`);
     b.setAttribute('aria-pressed', String(selected === c.id));
-    const art = evPropUrl(c.id);
+    const art = evArtSrc(c.id);
     if (art) { const im = h('img', 'cb-art'); im.src = art; im.alt = ''; im.loading = 'lazy'; b.append(im); } else b.append(h('span', 'cb-art cb-art-none', '\u25C8'));
     b.append(h('span', 'cb-nt', c.title), h('span', 'cb-nc', c.caseTitle));
     b.disabled = busy || solved;
