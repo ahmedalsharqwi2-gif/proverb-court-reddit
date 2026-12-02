@@ -1,5 +1,8 @@
 # Completion matrix
 
+> SUPERSEDED 2026-12-02 by `FINAL_RELEASE_MATRIX.md`. This file is kept for
+> history; its status entries below are historical and no longer authoritative.
+
 Legend: DONE = verified with the evidence linked; PENDING = not started or
 blocked on an external step; date = when the evidence was produced.
 
