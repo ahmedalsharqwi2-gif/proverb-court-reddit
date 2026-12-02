@@ -137,14 +137,26 @@ export function validateCase(c: MysteryCase): string[] {
   return p;
 }
 
-export function toPublic(c: MysteryCase, flags: Flags = NO_FLAGS): PublicMystery {
+/** Deterministic seeded shuffle (mulberry32). Same seed, same order; used so no player
+ *  always sees the correct option in the same position. */
+export function shuffled<T>(items: readonly T[], seed: number): T[] {
+  let t = seed >>> 0;
+  const rnd = () => { t = (t + 0x6d2b79f5) >>> 0; let r = Math.imul(t ^ (t >>> 15), 1 | t); r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r; return ((r ^ (r >>> 14)) >>> 0) / 4294967296; };
+  const a = [...items];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j]!, a[i]!]; }
+  return a;
+}
+
+export function toPublic(c: MysteryCase, flags: Flags = NO_FLAGS, seed?: number): PublicMystery {
+  const verdicts = seed === undefined ? c.verdicts : shuffled(c.verdicts, seed ^ 0x9e3779b9);
+  const reasons = seed === undefined ? c.reasons : shuffled(c.reasons, seed ^ 0x85ebca6b);
   return {
     id: c.id, title: c.title, subtitle: c.subtitle, fiction: c.fiction, setting: c.setting, intro: c.intro,
     questionBudget: c.questionBudget, maxSupport: c.maxSupport, maxContradictions: c.maxContradictions,
     characters: c.characters,
     evidence: activeEvidence(c, flags).map(({ id, title, kind, glance, hotspot }) => (hotspot ? { id, title, kind, glance, hotspot } : { id, title, kind, glance })),
     questions: activeQuestions(c, flags).map(({ id, characterId, text }) => ({ id, characterId, text })),
-    verdicts: c.verdicts, reasons: c.reasons,
+    verdicts, reasons,
   };
 }
 

@@ -40,42 +40,48 @@
    "title": "The tide table",
    "kind": "document",
    "glance": "The harbor's tide table for the eleventh and twelfth.",
-   "detail": "A loaded barge can clear the shoals at the harbor mouth only at high water. High water fell at the second bell after midnight on the twelfth, and again after the noon hour."
+   "detail": "A loaded barge can clear the shoals at the harbor mouth only at high water. High water fell at the second bell after midnight on the twelfth, and again after the noon hour.",
+   "hotspot": "stone arcade building"
   },
   {
    "id": "gatelog",
    "title": "The gate log",
    "kind": "register",
    "glance": "The harbor master's log of departures.",
-   "detail": "Entry for the twelfth, second bell after midnight: 'Heron away on the night tide, forty sacks, on a clerk's word. Order to follow.' It is written in plain ink in Brask's hand."
+   "detail": "Entry for the twelfth, second bell after midnight: 'Heron away on the night tide, forty sacks, on a clerk's word. Order to follow.' It is written in plain ink in Brask's hand.",
+   "hotspot": "hanging brass lantern under the awning"
   },
   {
    "id": "order",
    "title": "The release order",
    "kind": "document",
    "glance": "The order releasing forty sacks to the Heron.",
-   "detail": "Forty sacks from the city salt store to the barge Heron, dated the twelfth, 'at noon', stamped with the Courthouse seal and signed by E. Pryce, clerk."
+   "detail": "Forty sacks from the city salt store to the barge Heron, dated the twelfth, 'at noon', stamped with the Courthouse seal and signed by E. Pryce, clerk.",
+   "hotspot": "stacked wooden crates (right)"
   },
   {
    "id": "weighslip",
    "title": "The weigh-house slip",
    "kind": "document",
    "glance": "The slip for the sacks weighed out.",
-   "detail": "Forty sacks weighed out on the evening of the eleventh for a city store transfer. The weigher's line is signed by Joss. The witness line is signed 'E. Pryce, clerk'."
+   "detail": "Forty sacks weighed out on the evening of the eleventh for a city store transfer. The weigher's line is signed by Joss. The witness line is signed 'E. Pryce, clerk'.",
+   "hotspot": "wooden barrel with coiled rope (front right)"
   },
   {
    "id": "pass",
    "title": "Lena's toll pass",
    "kind": "object",
    "glance": "Her pass from the outer chain.",
-   "detail": "Stamped at the outer chain at the third bell after midnight on the twelfth, outbound: 'forty sacks, quay's leave'."
+   "detail": "Stamped at the outer chain at the third bell after midnight on the twelfth, outbound: 'forty sacks, quay's leave'.",
+   "hotspot": "lateen-sailed boat (left, moored)"
   },
   {
    "id": "cashbook",
    "title": "The harbor cash book",
    "kind": "register",
    "glance": "The quay's takings for two days.",
-   "detail": "The takings for the eleventh and twelfth match the dockets. No stray deposit and no sum unaccounted for."
+   "detail": "The takings for the eleventh and twelfth match the dockets. No stray deposit and no sum unaccounted for.",
+   "hotspot": "large red-lidded jar"
   },
   {
    "id": "seal2",
@@ -84,7 +90,8 @@
    "glance": "A very small mark. Optional.",
    "detail": "Tilt the release order toward the lantern and a tiny star shows, pricked into the corner of the seal. It does not change what the order says.",
    "optional": true,
-   "setsFlag": "seal_2"
+   "setsFlag": "seal_2",
+   "hotspot": "stacked wooden crates (right)"
   }
  ],
  "questions": [

@@ -1,6 +1,6 @@
 {
  "title": "The Book of Wisdom: proverb pages",
- "note": "A fictional storytelling device. Pages are drafts (reviewStatus draft) built only from the delivered provenance CSVs and the Season One case sources. No origin, quote or translation was invented. No Arabic translations are included. Page numbers apply to Season One cases only.",
+ "note": "A fictional storytelling device. Pages are drafts (reviewStatus draft) built only from the delivered provenance CSVs and the Season One case sources. No origin, quote or translation was invented. No Arabic translations are included. Page numbers apply to Season One cases only. The story-tie label 'wisdom' is not a Book theme; it maps to the Book themes knowledge and humility, which proverbs 127 and 133 carry.",
  "count": 43,
  "themes": [
   "appearance-vs-reality",
@@ -931,7 +931,7 @@
     "proverb-s1-04"
    ],
    "sourceUrls": [
-    "http://idioms.tsu.ge/?p=17773",
+    "https://idioms.tsu.ge/?p=17773",
     "https://www.geofl.ge/lego/qartuliAndazebi.php?menu="
    ],
    "sourceNote": "A Georgian proverb. The Tbilisi State University database of Georgian idioms and proverbs enters 'ტყუილს მოკლე ფეხები აქვს' with English equivalents including 'Lies have short legs', and the GeoFL collection lists the same saying with the gloss that a lie is quickly and easily exposed.",
@@ -1255,10 +1255,10 @@
     "proverb-114"
    ],
    "sourceUrls": [
-    "https://www.daltai.com/proverbs/proverbs/?query=S%27suil",
-    "https://www.irisharoundtheworld.com/irish-proverbs.php"
+    "https://daltai.com/is-maith-an-scathan-suil-charad-2/",
+    "https://www.shandongaeltacht.ie/seanfhocal-na-seachtaine/is-maith-an-scathan-suil-charad"
    ],
-   "sourceNote": "An Irish proverb. Daltai's proverb collection lists 'Is maith an scáthán súil charad' with the gloss 'a friend's eye is a good mirror', and Irish Around the World's collection gives the same saying and reading.",
+   "sourceNote": "An Irish proverb (seanfhocal). Daltai na Gaeilge lists 'Is maith an scathan suil charad' with the gloss 'a friend's eye is a good mirror', and the Gaeltacht An tSeanduin proverb-of-the-week page gives the same saying with the same translation and a word-by-word breakdown. No origin story is used.",
    "attributionStatus": "shared-tradition",
    "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the two listed sources.",
    "reviewStatus": "draft",
@@ -1296,10 +1296,10 @@
     "proverb-131"
    ],
    "sourceUrls": [
-    "https://www.rmg.co.uk/stories/topics/origin-symbol-sankofa",
-    "https://www.bartramsgarden.org/farm/"
+    "https://www.rmg.co.uk/stories/maritime-history/sankofa-looking-back-move-forward",
+    "https://norfolkblackhistorymonth.org.uk/history/sankofa.html"
    ],
-   "sourceNote": "An Akan proverb in the Twi language, the saying behind the Sankofa symbol. The Royal Museums Greenwich account of Sankofa quotes it with the literal meaning 'it is not taboo to go back and fetch what you forgot', and Bartram's Garden's account gives the same wording and reading.",
+   "sourceNote": "An Akan proverb in the Twi language, the saying behind the Sankofa symbol. Royal Museums Greenwich quotes 'Se wo were fi na wosan kofa a yenkyi' and renders it 'it is not wrong to go back for that which you have forgotten'; Norfolk Black History Month gives the literal translation 'it is not taboo to go back and fetch what you forgot'. No origin story is used.",
    "attributionStatus": "shared-tradition",
    "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the two listed sources.",
    "reviewStatus": "draft",
@@ -1415,10 +1415,10 @@
     "proverb-134"
    ],
    "sourceUrls": [
-    "https://www.markocaka.net/fjale-te-urta/",
-    "https://lajmpress.org/?p=4712"
+    "https://albanica.al/gjurmealbanlogjike/article/download/11278/15669/19198",
+    "https://lajmpress.org/kryetarja-shqiptare-e-kantonit-lucern-mysafiret-i-pret-me-buke-krype-e-zemer/"
    ],
-   "sourceNote": "An Albanian saying of welcome. Marko Caka's collection of Albanian wise sayings explains it as the host's full welcome, given even when the house is poor, and Lajmpress glosses it as bread for the table, salt for good company and heart for a warm home.",
+   "sourceNote": "An Albanian saying of welcome. Bashkim Lajci's study of the guest tradition (Gjurmime Albanologjike, 2020) quotes the Kanuni of Leke Dukagjinit, paragraph 609: 'Buka e krypa e zemra' (bread, salt and heart) among the things kept ready for a guest at any hour, and describes 'buke e kripe e zemer' as what the host offers. A Gazeta Lajm report on the motto explains the salt as good conversation and the heart as the joy of a full house. No origin story is used.",
    "attributionStatus": "shared-tradition",
    "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the two listed sources.",
    "reviewStatus": "draft",
@@ -1456,10 +1456,10 @@
     "proverb-134"
    ],
    "sourceUrls": [
-    "https://www.nzherald.co.nz/hawkes-bay-today/news/hawkes-bay-today-editorial-people-of-the-world-unite/5OMFXDZHMVDCDGYGOW6ZGSXFYU/",
-    "https://teakareo.nz/whakatauki.html"
+    "https://www.nzherald.co.nz/kahu/up-to-speed-with-te-reo-stacey-morrison-follows-wisdom-in-words-proverbs/FQXL5TFJQJED3OA2YHWTV5BDTE/",
+    "https://proverbary.com/en/proverb/he-tangata/"
    ],
-   "sourceNote": "A Maori whakatauki. The New Zealand Herald quotes it with the translation 'What is the most important thing in the world? It is people, it is people, it is people', and Te Aka Reo's whakatauki collection lists the same saying.",
+   "sourceNote": "A Maori whakatauki. The New Zealand Herald's te reo column quotes 'He aha te mea nui o te ao? He tangata, he tangata, he tangata' with the translation 'what is the most important thing in the world, it is people, it is people, it is people', and Proverbary's entry gives the same saying and reading and records it as a saying handed down orally with no single author. No origin story is claimed.",
    "attributionStatus": "shared-tradition",
    "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the two listed sources.",
    "reviewStatus": "draft",
@@ -1563,7 +1563,7 @@
    "originalText": "열 길 물속은 알아도 한 길 사람 속은 모른다",
    "originalLanguage": "Korean",
    "transliteration": null,
-   "literalTranslation": null,
+   "literalTranslation": "You can know ten fathoms of water, but not the inside of a person one fathom tall.",
    "naturalTranslation": "You can fathom deep water, but not a person's heart.",
    "arabicTranslation": null,
    "arabicNote": "No Arabic translation provided; none verified.",
@@ -1585,7 +1585,7 @@
     "https://learn.k-plaza.com/en/phrases/proverbs-idioms/yeol-gil-mulsogeun-arado-han-gil-saram-sogeun-moreunda/",
     "https://proverbary.com/en/proverb/yeol-gil-mul-sok/"
    ],
-   "sourceNote": "K-Plaza and Proverbary agree: the inside of a person is harder to know than deep water.",
+   "sourceNote": "K-Plaza renders it as 'you can fathom deep water, but not a person's heart'; Proverbary gives the literal reading 'you can know ten fathoms of water, but not the inside of a person one fathom tall'. The two sources agree on the meaning.",
    "attributionStatus": "shared-tradition",
    "attributionNote": "No author or origin story is claimed. The wording and meaning are attested by the two listed sources.",
    "reviewStatus": "draft",

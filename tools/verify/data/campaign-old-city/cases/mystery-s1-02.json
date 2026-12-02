@@ -1,0 +1,274 @@
+{
+ "id": "mystery-s1-02",
+ "title": "The Order After the Tide",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "Saltgate Quay, a made-up harbor town where barges load salt for the inland markets",
+ "intro": "Forty sacks of salt left the city store for the barge Heron, and the paper that makes the sale lawful is stamped with the Courthouse seal. Something about that paper bothers the harbor. Four people handled the salt, the barge or the order. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "pryce",
+   "name": "Edmund Pryce",
+   "role": "The clerk",
+   "blurb": "A Courthouse clerk who stamps release orders for the city's stores."
+  },
+  {
+   "id": "brask",
+   "name": "Teodor Brask",
+   "role": "The harbor master",
+   "blurb": "Keeps the gate log and the quay's cash book."
+  },
+  {
+   "id": "lena",
+   "name": "Lena Voss",
+   "role": "The bargewoman",
+   "blurb": "Master of the barge Heron; carried the salt downriver."
+  },
+  {
+   "id": "joss",
+   "name": "Joss",
+   "role": "The weigh-house hand",
+   "blurb": "Weighs every sack that leaves the quay."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "tide",
+   "title": "The tide table",
+   "kind": "document",
+   "glance": "The harbor's tide table for the eleventh and twelfth.",
+   "detail": "A loaded barge can clear the shoals at the harbor mouth only at high water. High water fell at the second bell after midnight on the twelfth, and again after the noon hour."
+  },
+  {
+   "id": "gatelog",
+   "title": "The gate log",
+   "kind": "register",
+   "glance": "The harbor master's log of departures.",
+   "detail": "Entry for the twelfth, second bell after midnight: 'Heron away on the night tide, forty sacks, on a clerk's word. Order to follow.' It is written in plain ink in Brask's hand."
+  },
+  {
+   "id": "order",
+   "title": "The release order",
+   "kind": "document",
+   "glance": "The order releasing forty sacks to the Heron.",
+   "detail": "Forty sacks from the city salt store to the barge Heron, dated the twelfth, 'at noon', stamped with the Courthouse seal and signed by E. Pryce, clerk."
+  },
+  {
+   "id": "weighslip",
+   "title": "The weigh-house slip",
+   "kind": "document",
+   "glance": "The slip for the sacks weighed out.",
+   "detail": "Forty sacks weighed out on the evening of the eleventh for a city store transfer. The weigher's line is signed by Joss. The witness line is signed 'E. Pryce, clerk'."
+  },
+  {
+   "id": "pass",
+   "title": "Lena's toll pass",
+   "kind": "object",
+   "glance": "Her pass from the outer chain.",
+   "detail": "Stamped at the outer chain at the third bell after midnight on the twelfth, outbound: 'forty sacks, quay's leave'."
+  },
+  {
+   "id": "cashbook",
+   "title": "The harbor cash book",
+   "kind": "register",
+   "glance": "The quay's takings for two days.",
+   "detail": "The takings for the eleventh and twelfth match the dockets. No stray deposit and no sum unaccounted for."
+  },
+  {
+   "id": "seal2",
+   "title": "A pricked star",
+   "kind": "mark",
+   "glance": "A very small mark. Optional.",
+   "detail": "Tilt the release order toward the lantern and a tiny star shows, pricked into the corner of the seal. It does not change what the order says.",
+   "optional": true,
+   "setsFlag": "seal_2"
+  }
+ ],
+ "questions": [
+  {
+   "id": "pryce-order",
+   "characterId": "pryce",
+   "text": "When did you stamp the release order?",
+   "answer": "At noon on the twelfth, the day it bears. I stamp each order the day it is written, and the barge sailed on it."
+  },
+  {
+   "id": "pryce-quay",
+   "characterId": "pryce",
+   "text": "Were you at the quay before the order was stamped?",
+   "answer": "Never. I do not leave the copy office until a stamp is dry. The quay is no place for a clerk."
+  },
+  {
+   "id": "pryce-store",
+   "characterId": "pryce",
+   "text": "Whose salt was it?",
+   "answer": "The city store's, forty sacks, moved on lawful paper. The paper speaks for itself."
+  },
+  {
+   "id": "brask-log",
+   "characterId": "brask",
+   "text": "What does your gate log say about the Heron?",
+   "answer": "Away on the night tide at the second bell after midnight on the twelfth. I wrote it down as it happened."
+  },
+  {
+   "id": "brask-word",
+   "characterId": "brask",
+   "text": "Why did you let her go?",
+   "answer": "On a clerk's word, given on the evening of the eleventh. I did not see any paper until the next day."
+  },
+  {
+   "id": "brask-purse",
+   "characterId": "brask",
+   "text": "Were you paid for it?",
+   "answer": "Not a coin. My cash book shows the quay's takings as ever, and I signed my log in plain ink."
+  },
+  {
+   "id": "lena-sail",
+   "characterId": "lena",
+   "text": "When did you sail?",
+   "answer": "At the night tide, before dawn on the twelfth. The shoals will not pass a loaded barge at any other hour that day, so I sailed on the harbor master's say."
+  },
+  {
+   "id": "lena-chit",
+   "characterId": "lena",
+   "text": "What did you carry as proof?",
+   "answer": "My toll pass, stamped at the outer chain, and the harbor master's word. A weighed cargo with the quay's leave is no theft."
+  },
+  {
+   "id": "lena-order",
+   "characterId": "lena",
+   "text": "Did you see the release order?",
+   "answer": "Not until I came back on the thirteenth. It was waiting for me, already stamped."
+  },
+  {
+   "id": "joss-weigh",
+   "characterId": "joss",
+   "text": "Who was at the weigh-house on the eleventh?",
+   "answer": "I weighed forty sacks out that evening for a city store transfer. A clerk stood by as witness, as the rules say."
+  },
+  {
+   "id": "joss-sacks",
+   "characterId": "joss",
+   "text": "Did any sacks go missing?",
+   "answer": "Forty weighed, forty loaded, by my count and the barge's. Nothing went astray."
+  },
+  {
+   "id": "joss-clerk",
+   "characterId": "joss",
+   "text": "Which clerk was it?",
+   "answer": "I never learn their names. They sign and go. The slip has the signature."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "pryce",
+   "text": "Pryce papered the removal after the barge had gone"
+  },
+  {
+   "id": "lena",
+   "text": "Lena carried the salt away without leave"
+  },
+  {
+   "id": "brask",
+   "text": "Brask was paid to let the barge go"
+  },
+  {
+   "id": "joss",
+   "text": "Joss kept sacks back at the weigh-house"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-backdate",
+   "text": "Pryce said he stamped the order at noon on the day the barge sailed, but the gate log has the barge gone on the night tide hours before, and the weigh-house slip carries his own signature as witness the evening before the sailing."
+  },
+  {
+   "id": "r-lena",
+   "text": "She carried the salt away, so she must have taken it without leave."
+  },
+  {
+   "id": "r-brask",
+   "text": "He let the barge go, so he must have been paid to look away."
+  },
+  {
+   "id": "r-joss",
+   "text": "He weighed out the sacks, so he must have kept some back."
+  }
+ ],
+ "solution": {
+  "verdictId": "pryce",
+  "reasonId": "r-backdate",
+  "decisive": [
+   "e:gatelog",
+   "e:weighslip",
+   "q:pryce-order"
+  ],
+  "contradictions": [
+   {
+    "id": "c-noon",
+    "summary": "Pryce says he stamped the order at noon and the barge sailed on it, but the gate log has the Heron gone on the night tide, hours before noon.",
+    "pairs": [
+     [
+      "q:pryce-order",
+      "e:gatelog"
+     ]
+    ]
+   },
+   {
+    "id": "c-quay",
+    "summary": "Pryce says he never left the copy office before the stamp was dry, but the weigh-house slip carries his signature as witness on the evening before the sailing.",
+    "pairs": [
+     [
+      "q:pryce-quay",
+      "e:weighslip"
+     ]
+    ]
+   }
+  ],
+  "truth": "The salt was moved first and papered after. Pryce stood witness at the weigh-house on the evening of the eleventh, passed the harbor master a clerk's word, and let the Heron sail on the night tide. Only then did he date an order for noon on the twelfth and stamp it, so the removal would look lawful. The tide table shows no loaded barge could have left at noon, and Brask's gate log says 'order to follow'. Lena carried a weighed cargo on the quay's leave, with a stamped toll pass. Brask logged everything in plain ink and his cash book is clean. Joss weighed forty and loaded forty.",
+  "missed": {
+   "e:gatelog": "The Heron sailed on the night tide, before any order existed.",
+   "e:weighslip": "Pryce witnessed the weighing the evening before.",
+   "q:pryce-order": "Ask Pryce when he stamped; the gate log answers him.",
+   "q:pryce-quay": "Ask Pryce about the quay; the slip answers him.",
+   "e:tide": "No loaded barge could leave at noon.",
+   "e:cashbook": "No money moved to the harbor master."
+  }
+ },
+ "proverb": {
+  "ar": "Il tempo è galantuomo",
+  "en": "Time is a gentleman.",
+  "note": "An Italian proverb. Wiktionary enters 'il tempo è galantuomo' as a proverb meaning that with the passing of time honesty and integrity prevail, and Fast Italian Learning glosses it as time eventually revealing the truth and delivering justice. No origin story is used.",
+  "sources": [
+   "https://en.wiktionary.org/wiki/il_tempo_%C3%A8_galantuomo",
+   "https://fastitalianlearning.com/proverbs/nazionale/il-tempo-e-galantuomo"
+  ]
+ },
+ "explanation": "The case is an order that arrived late. A forged date can sit on a paper, but the tide, the gate log and the weigh-house slip kept their own hours, and they would not agree with it. Lena, Brask and Joss all stand where their records put them. A paper can be backdated, but the tide cannot be asked to come twice.",
+ "campaign": {
+  "arc": "old-city",
+  "requires": [
+   "s1_bazaar_done"
+  ],
+  "sets": [
+   "s1_harbor_done"
+  ],
+  "page": {
+   "number": 2,
+   "title": "The Page of the Late Hour"
+  },
+  "theme": "patience",
+  "themes": [
+   "patience",
+   "consequences"
+  ]
+ },
+ "mechanic": {
+  "proverb": "Il tempo è galantuomo",
+  "kind": "wait-and-compare",
+  "effect": "The case rewards waiting for the records to line up: the order, the tide and the gate log each hold a fixed hour, and the answer appears when they are set in order. A hurried accusation of the bargewoman is refuted by her toll pass.",
+  "engine": "TODAY (timeline on the deduction desk as pinned cards)"
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "id": "mystery-s1-04",
+ "title": "The Grey Case",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "The Gull and Lantern, a made-up harbor inn where the rooms are divided by thin boards",
+ "intro": "A guest at the Gull and Lantern says his grey leather letter case was taken from his locked room while he dined. Nothing in the room was broken. Four people had reason to be near it. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "mara",
+   "name": "Mara Quill",
+   "role": "The innkeeper",
+   "blurb": "Runs the inn and keeps the spare keys behind her counter."
+  },
+  {
+   "id": "wren",
+   "name": "Tobias Wren",
+   "role": "The guest",
+   "blurb": "A messenger from the Palace steward's house, lodged in Room 6."
+  },
+  {
+   "id": "dunn",
+   "name": "Garrick Dunn",
+   "role": "The lodger",
+   "blurb": "Lodged in Room 7; says he runs plain errands for the Courthouse."
+  },
+  {
+   "id": "davin",
+   "name": "Davin Quill",
+   "role": "The inn hand",
+   "blurb": "Mara's brother; hands out keys and runs errands to the harbor."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "register",
+   "title": "The inn register",
+   "kind": "register",
+   "glance": "The inn's book of rooms and guests.",
+   "detail": "Room 6: T. Wren. Room 7: G. Dunn, 'Courthouse errands', in since the fourth. Wren dined at the common table from the sixth bell to the eighth, with ten other diners round him."
+  },
+  {
+   "id": "keyslate",
+   "title": "Davin's key slate",
+   "kind": "register",
+   "glance": "The chalk slate behind the counter.",
+   "detail": "Entry in chalk: 'Seventh bell, key 6 out to the Room 7 guest (a coat for Wren). Back before the half bell.' Every key out and back is written here."
+  },
+  {
+   "id": "grate",
+   "title": "The scrap from the Room 7 grate",
+   "kind": "document",
+   "glance": "Half a note, scorched at the edge.",
+   "detail": "Written on one scrap: 'D., the grey case in room six, before the ninth bell. Bring it to the usual door. E.P.' It was found in the grate of Room 7."
+  },
+  {
+   "id": "lock",
+   "title": "The Room 6 lock",
+   "kind": "object",
+   "glance": "The lock of Wren's door.",
+   "detail": "A plain ward lock with no force marks. Only Wren's own key or the spare key from Mara's box opens it."
+  },
+  {
+   "id": "boards",
+   "title": "The boards between Rooms 6 and 7",
+   "kind": "object",
+   "glance": "The thin planks between the two rooms.",
+   "detail": "The planks are so thin that every word spoken in Room 6 carries into Room 7. At the fourth bell Wren was heard to say he carried the steward's letter in a grey case."
+  },
+  {
+   "id": "case",
+   "title": "The recovered grey case",
+   "kind": "object",
+   "glance": "Found empty behind the stable.",
+   "detail": "The letter is gone. A drip of blue-dyed tallow is on the lid, and Mara says only Room 7's candles are dyed blue."
+  },
+  {
+   "id": "seal4",
+   "title": "A pricked star",
+   "kind": "mark",
+   "glance": "A very small mark. Optional.",
+   "detail": "Inside the case's lid, a very small star is pricked into the lining. It does not change who took it.",
+   "optional": true,
+   "setsFlag": "seal_4"
+  }
+ ],
+ "questions": [
+  {
+   "id": "mara-boards",
+   "characterId": "mara",
+   "text": "What can you hear from one room to the next?",
+   "answer": "Everything through those boards. I have asked the carpenter to fix them since spring. Rooms 6 and 7 share them."
+  },
+  {
+   "id": "mara-keys",
+   "characterId": "mara",
+   "text": "Who can reach the spare keys?",
+   "answer": "Davin and I. The box hangs behind my counter. Davin writes each key out and back on his slate."
+  },
+  {
+   "id": "mara-dunn",
+   "characterId": "mara",
+   "text": "What do you say of the guest in Room 7?",
+   "answer": "Garrick Dunn paid in advance, kept to himself, and asked after Room 6's guest twice. A courier, he says, for Courthouse errands."
+  },
+  {
+   "id": "wren-case",
+   "characterId": "wren",
+   "text": "What was in the grey case?",
+   "answer": "A sealed letter from the Palace steward's house, for the harbor office. Nothing to sell, a great deal to lose."
+  },
+  {
+   "id": "wren-dinner",
+   "characterId": "wren",
+   "text": "Where were you between the sixth and eighth bells?",
+   "answer": "At the common table, with ten diners round me. I never left."
+  },
+  {
+   "id": "wren-coat",
+   "characterId": "wren",
+   "text": "Did you send anyone for a coat?",
+   "answer": "No one. I wore it to dinner."
+  },
+  {
+   "id": "dunn-room",
+   "characterId": "dunn",
+   "text": "Where were you that evening?",
+   "answer": "In Room 7 with a headache, all evening. I did not set foot in Room 6."
+  },
+  {
+   "id": "dunn-letter",
+   "characterId": "dunn",
+   "text": "Do you carry messages for anyone?",
+   "answer": "For no one. I am a plain lodger."
+  },
+  {
+   "id": "dunn-courier",
+   "characterId": "dunn",
+   "text": "What is your work?",
+   "answer": "Courthouse errands. Plain ones, with nothing sealed or hidden in them."
+  },
+  {
+   "id": "davin-slate",
+   "characterId": "davin",
+   "text": "What does your slate say?",
+   "answer": "Seventh bell, key 6 out to the Room 7 guest, who said Wren wanted his coat. Back before the half bell. I write every key as I hand it."
+  },
+  {
+   "id": "davin-side",
+   "characterId": "davin",
+   "text": "Do you carry messages outside the inn?",
+   "answer": "Only to the harbor, now and then, for coin. Honest errands."
+  },
+  {
+   "id": "davin-room",
+   "characterId": "davin",
+   "text": "Did you go into any guest room?",
+   "answer": "Not once. I hand keys over the counter and that is all."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "dunn",
+   "text": "Dunn fetched the key and took the case"
+  },
+  {
+   "id": "davin",
+   "text": "Davin took the case after handing out the key"
+  },
+  {
+   "id": "mara",
+   "text": "Mara took the case with her own spare key"
+  },
+  {
+   "id": "wren",
+   "text": "Wren hid his own case and called it stolen"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-lodger",
+   "text": "Dunn said he stayed in Room 7 and carries messages for no one, but the key slate sends the Room 6 key to the Room 7 guest at the seventh bell, and a note found in his own grate tells 'D.' to fetch the grey case from Room 6."
+  },
+  {
+   "id": "r-davin",
+   "text": "He handed out the key and the note says D, so he must have taken the case."
+  },
+  {
+   "id": "r-mara",
+   "text": "Only she and Davin reach the spare keys, so she must have taken it."
+  },
+  {
+   "id": "r-wren",
+   "text": "He lost nothing but raised the cry, so he must have staged the theft."
+  }
+ ],
+ "solution": {
+  "verdictId": "dunn",
+  "reasonId": "r-lodger",
+  "decisive": [
+   "e:keyslate",
+   "e:grate",
+   "q:dunn-room"
+  ],
+  "contradictions": [
+   {
+    "id": "c-room",
+    "summary": "Dunn says he never left Room 7, but the key slate sends the Room 6 key to the Room 7 guest at the seventh bell.",
+    "pairs": [
+     [
+      "q:dunn-room",
+      "e:keyslate"
+     ]
+    ]
+   },
+   {
+    "id": "c-note",
+    "summary": "Dunn says he carries messages for no one, but a note found in his own grate orders 'D.' to fetch the grey case from Room 6.",
+    "pairs": [
+     [
+      "q:dunn-letter",
+      "e:grate"
+     ]
+    ]
+   }
+  ],
+  "truth": "Dunn heard Wren say through the boards that he carried the steward's letter in a grey case. At the seventh bell he asked Davin for the Room 6 key, saying Wren wanted his coat, took the case, and brought it back to the stable, where the blue-dyed tallow from his candles marks the lid. The scrap in his grate is an order from 'E.P.' to a 'D.' to fetch the case before the ninth bell. Davin's slate shows the key went to Room 7, and Davin never entered a guest room. Mara's spare keys are accounted for by that slate. Wren was at the common table with ten diners and lost the letter.",
+  "missed": {
+   "e:keyslate": "The Room 6 key went out to the Room 7 guest.",
+   "e:grate": "A note in Dunn's grate orders the grey case fetched.",
+   "q:dunn-room": "Ask Dunn about his evening; the slate answers him.",
+   "q:dunn-letter": "Ask Dunn about messages; his grate answers him.",
+   "e:case": "Blue-dyed tallow on the case lid points to Room 7.",
+   "e:register": "Wren was at the common table."
+  }
+ },
+ "proverb": {
+  "ar": "壁に耳あり障子に目あり",
+  "en": "Walls have ears, screens have eyes.",
+  "note": "A Japanese proverb. NACOS renders 'Kabe ni mimi ari, shouji ni me ari' as 'Walls have ears, screens have eyes', and Japanese Wiktionary glosses it as a warning that secrets leak because one cannot tell who is seeing or hearing. No origin story is used.",
+  "sources": [
+   "https://www.nacos.org/en/rensaikiji_kotowaza_saykabe.html",
+   "https://ja.wiktionary.org/wiki/%E5%A3%81%E3%81%AB%E8%80%B3%E3%81%82%E3%82%8A%E9%9A%9C%E5%AD%90%E3%81%AB%E7%9B%AE%E3%81%82%E3%82%8A"
+  ]
+ },
+ "explanation": "The case is a thin partition. What Wren said in his own room was heard in the next one, and that was enough to send a key, a case and a note on their way. Each piece of paper and chalk in the inn put Dunn at the right door at the right bell. A private word travels farther than its speaker means it to.",
+ "campaign": {
+  "arc": "old-city",
+  "requires": [
+   "s1_harbor_done",
+   "s1_library_done"
+  ],
+  "sets": [
+   "s1_inn_done"
+  ],
+  "page": {
+   "number": 4,
+   "title": "The Page of the Thin Boards"
+  },
+  "theme": "prudence",
+  "themes": [
+   "prudence",
+   "deception"
+  ]
+ },
+ "mechanic": {
+  "proverb": "壁に耳あり障子に目あり",
+  "kind": "overheard",
+  "effect": "Ask Mara what carries between the rooms and the boards card makes sense: what was said aloud in Room 6 reached Room 7. The proverb is the motive for the theft and the way the thief learned what to take.",
+  "engine": "TODAY (a conceptual unlock, no gating): the question mara-boards is the natural first question, and the boards card is optional supporting evidence"
+ },
+ "wisdomNote": {
+  "fromPages": [
+   1
+  ],
+  "theme": "prudence",
+  "text": "Earlier page, the Market Cry: a loud claim without proof does not move a deal. Here, think about what was said aloud and who could have heard it, then look for what can be proved.",
+  "notEvidence": true,
+  "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
+ }
+}

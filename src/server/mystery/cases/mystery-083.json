@@ -61,7 +61,7 @@
     { "id": "v-thief", "text": "A night thief entered and left without trace" }
   ],
   "reasons": [
-    { "id": "r-dice", "text": "The dice-house tally dates his losses to the night before, the ferry log puts him at the port landing that evening, and the empty belt was sewn in his own saddle-bag's lining, relaxed from long emptiness." },
+    { "id": "r-dice", "text": "His losses sit in the dice-house tally on the night before, the ferry log puts him at the port landing that evening, and the empty belt was sewn in his own saddle-bag's lining, relaxed from long emptiness." },
     { "id": "r-keeper", "text": "One second key exists and one man holds it; a locked room under his roof is his doing." },
     { "id": "r-servant", "text": "The serving woman passed the room twice nightly; opportunity wears an apron." },
     { "id": "r-thief", "text": "Thieves leave no trace when they are good; a good thief is invisible by definition." }

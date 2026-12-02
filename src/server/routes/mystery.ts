@@ -2,7 +2,8 @@ import { Hono } from 'hono';
 import type { Context } from 'hono';
 import { reddit, redis } from '@devvit/web/server';
 import { MYSTERIES, mysteryForDay, mysteryIndexForDay, MYSTERY_EPOCH_MS, utcDate } from '../mystery/registry';
-import { ask, deliver, inspect, newSession, toPublic } from '../mystery/engine';
+import { ask, deliver, inspect, newSession, NO_FLAGS, toPublic } from '../mystery/engine';
+import { hash32 } from '../../shared/world';
 import type { MysteryCase } from '../mystery/engine';
 import { ACHIEVEMENTS, applyDelivery, emptyProfile, rankFor } from '../../shared/progress';
 import type { Profile } from '../../shared/progress';
@@ -95,7 +96,7 @@ mystery.get('/:id', async (c) => {
   const stored = session.done ? await redis.get(kRes(mc.id, u)) : null;
   const reveal = stored ? (JSON.parse(stored) as MysteryReveal) : undefined;
   if (reveal) reveal.community = await community(mc);
-  return c.json<MysteryApi>({ status: 'ok', mystery: toPublic(mc), session, ...(reveal ? { reveal } : {}) });
+  return c.json<MysteryApi>({ status: 'ok', mystery: toPublic(mc, NO_FLAGS, hash32(`daily|${mc.id}`)), session, ...(reveal ? { reveal } : {}) });
 });
 
 async function step(c: Context, kind: 'ask' | 'inspect') {

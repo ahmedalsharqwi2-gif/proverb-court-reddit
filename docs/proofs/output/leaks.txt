@@ -1,0 +1,13 @@
+$ node --import ./tools/register.mjs --experimental-strip-types --no-warnings tools/verify/leaks.ts
+LEAKS  cases=113 checks=5909
+FAILURES (6):
+  FAIL mystery-079: text of missed e:basket appears
+  FAIL mystery-020: text of missed e:tally appears
+  FAIL mystery-081: text of missed e:loaves appears
+  FAIL mystery-083: text of missed e:dice appears
+  FAIL mystery-042: text of missed e:debtchit appears
+  FAIL mystery-099: text of missed e:clinic appears
+cases with clean public projection: 107/113
+bias (informational): correct reason is uniquely longest in 113/113, correct verdict uniquely longest in 63/113; correct reason listed first in 113/113, verdict first in 104/113
+NOTE: the solution verdict/reason ids appear in the public verdict/reason lists by design (all options are listed); that is not counted as a leak unless an option is marked or has extra fields.
+[exit code: 1]

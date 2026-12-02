@@ -1,0 +1,267 @@
+{
+ "id": "mystery-117",
+ "title": "The Flipped Stones",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the estate and the events are invented. Only the proverb is real folklore.",
+ "setting": "Vale do Sobreiro, a made-up cork estate, where a grandfather's grove was to be divided between two cousins along the old oak line",
+ "intro": "The notary came to measure the divided grove and found two boundary stones shifted a stone's throw into the younger cousin's side. The stones were said to have stood for fifty years. Four hands were near that boundary. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "rui",
+   "name": "Rui",
+   "role": "The elder cousin",
+   "blurb": "Takes the upper parcel of the grove and gains by the shifted stones."
+  },
+  {
+   "id": "beatriz",
+   "name": "Beatriz",
+   "role": "The notary clerk",
+   "blurb": "Drew the survey map at the grandfather's death and came to measure."
+  },
+  {
+   "id": "tiago",
+   "name": "Tiago",
+   "role": "The younger cousin",
+   "blurb": "Takes the lower parcel and is wronged by the shifted stones."
+  },
+  {
+   "id": "mafalda",
+   "name": "Mafalda",
+   "role": "The neighbor shepherd",
+   "blurb": "Grazes her flock on the common below the ridge."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "survey",
+   "title": "The survey map",
+   "kind": "document",
+   "glance": "The notary's survey map, drawn at the grandfather's death.",
+   "detail": "The boundary runs by the old oak line, with the stones marked as crosses. The map is certified and matches the estate book."
+  },
+  {
+   "id": "stones",
+   "title": "The photograph of the stones",
+   "kind": "photograph",
+   "glance": "A photograph of the two shifted stones.",
+   "detail": "The weathered tops face down and the pale lichen side faces up. Fresh earth lies at their bases, with drag marks in the soil."
+  },
+  {
+   "id": "mill",
+   "title": "The olive mill tally",
+   "kind": "register",
+   "glance": "The olive mill's tally book for the week.",
+   "detail": "Tiago pressed his harvest at the mill the whole week of the measuring, each day's slip dated and signed by the miller."
+  },
+  {
+   "id": "vet",
+   "title": "The vet's register",
+   "kind": "register",
+   "glance": "The vet's register in the next village.",
+   "detail": "Mafalda's flock was treated there for two days around the measuring, her mark beside each line."
+  },
+  {
+   "id": "boots",
+   "title": "The clay on the boots",
+   "kind": "object",
+   "glance": "A photograph of Rui's boots by his door.",
+   "detail": "Red clay is caked in the tread, the same red clay found only on the north ridge where the boundary stones stand."
+  },
+  {
+   "id": "book",
+   "title": "The appointment book",
+   "kind": "register",
+   "glance": "The notary's appointment book.",
+   "detail": "The measuring was set a month ahead. A margin note reads: the elder cousin asked twice whether the old stones would stand as the marks."
+  },
+  {
+   "id": "seal6",
+   "title": "A pricked star",
+   "kind": "mark",
+   "glance": "A very small mark. Optional.",
+   "detail": "On the underside of one flipped stone, a tiny star is pricked into the base. It does not change where the stones stood or who moved them.",
+   "optional": true,
+   "setsFlag": "seal_6"
+  }
+ ],
+ "questions": [
+  {
+   "id": "rui-ridge",
+   "characterId": "rui",
+   "text": "Have you been up the north ridge lately?",
+   "answer": "Not in months. My parcel lies low."
+  },
+  {
+   "id": "rui-stones",
+   "characterId": "rui",
+   "text": "Did anyone move the boundary stones?",
+   "answer": "Not that I know. They have stood fifty years."
+  },
+  {
+   "id": "rui-share",
+   "characterId": "rui",
+   "text": "How was the grove divided?",
+   "answer": "Half and half, by the old oak line. I asked for nothing more."
+  },
+  {
+   "id": "beatriz-map",
+   "characterId": "beatriz",
+   "text": "Whose line does the survey show?",
+   "answer": "The old oak line, drawn at the grandfather's death. I drew it myself."
+  },
+  {
+   "id": "beatriz-check",
+   "characterId": "beatriz",
+   "text": "Did the stones match the map?",
+   "answer": "They did not. Two stones stood a stone's throw into the younger cousin's side."
+  },
+  {
+   "id": "beatriz-report",
+   "characterId": "beatriz",
+   "text": "Who reported the shift?",
+   "answer": "I did, the day of the measuring."
+  },
+  {
+   "id": "tiago-week",
+   "characterId": "tiago",
+   "text": "Where were you that week?",
+   "answer": "At the mill, pressing my harvest. The tally is dated and signed."
+  },
+  {
+   "id": "tiago-stones",
+   "characterId": "tiago",
+   "text": "Did you touch the stones?",
+   "answer": "They mark my loss, not my gain. Why would I move them?"
+  },
+  {
+   "id": "tiago-map",
+   "characterId": "tiago",
+   "text": "Did you see the survey map?",
+   "answer": "At the reading. The line ran by the oaks."
+  },
+  {
+   "id": "mafalda-flock",
+   "characterId": "mafalda",
+   "text": "Where was your flock that week?",
+   "answer": "With the vet in the next village, two days and a night. The register shows it."
+  },
+  {
+   "id": "mafalda-grove",
+   "characterId": "mafalda",
+   "text": "Do you graze the grove?",
+   "answer": "Only the common, below the ridge. The grove is not mine to enter."
+  },
+  {
+   "id": "mafalda-stones",
+   "characterId": "mafalda",
+   "text": "Did you see anyone on the ridge?",
+   "answer": "No one. I was away with the flock."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "rui",
+   "text": "Rui moved the boundary stones to enlarge his parcel"
+  },
+  {
+   "id": "beatriz",
+   "text": "Beatriz drew a false map for a fee"
+  },
+  {
+   "id": "tiago",
+   "text": "Tiago moved the stones to take his cousin's land"
+  },
+  {
+   "id": "mafalda",
+   "text": "Mafalda moved the stones for grazing room"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-clay",
+   "text": "Rui said he had not been on the north ridge in months and knew of no moved stones, but his boots carry the ridge's red clay, and the stones sit flipped with fresh earth at their bases."
+  },
+  {
+   "id": "r-map",
+   "text": "The clerk drew the map, so she must have drawn it to suit a buyer."
+  },
+  {
+   "id": "r-cousin",
+   "text": "The cousin shared the grove, so he must have shifted the line his way."
+  },
+  {
+   "id": "r-shepherd",
+   "text": "The shepherd wanted grazing room, so she must have shifted the stones."
+  }
+ ],
+ "solution": {
+  "verdictId": "rui",
+  "reasonId": "r-clay",
+  "decisive": [
+   "e:stones",
+   "e:boots",
+   "q:rui-ridge"
+  ],
+  "contradictions": [
+   {
+    "id": "c-ridge",
+    "summary": "Rui says he has not been on the north ridge in months, but his boots are caked with the red clay found only on that ridge.",
+    "pairs": [
+     [
+      "q:rui-ridge",
+      "e:boots"
+     ]
+    ]
+   },
+   {
+    "id": "c-stones",
+    "summary": "Rui says he knows of no moved stones, yet the stones sit flipped, lichen side up, with fresh earth and drag marks at their bases.",
+    "pairs": [
+     [
+      "q:rui-stones",
+      "e:stones"
+     ]
+    ]
+   }
+  ],
+  "truth": "The grandfather's grove was to split along the old oak line, and Beatriz's survey says exactly where. Before the measuring, Rui walked the north ridge in his clay-caked boots, flipped two boundary stones a stone's throw into Tiago's side, and counted on fifty years of habit to hide the shift. The fresh earth and the flipped lichen gave him away. Beatriz reported the mismatch herself, Tiago stood to lose by the shift and spent the week at the mill, and Mafalda was two days away with her flock.",
+  "missed": {
+   "e:stones": "The stones sit flipped, lichen side up, in fresh earth.",
+   "e:boots": "Rui's boots carry the red clay of the north ridge.",
+   "q:rui-ridge": "Ask Rui about the ridge; his boots can answer him.",
+   "q:rui-stones": "Ask Rui about the stones; the photograph can answer him.",
+   "e:survey": "The certified map runs the boundary by the old oak line."
+  }
+ },
+ "proverb": {
+  "ar": "quem tudo quer, tudo perde",
+  "en": "Whoever wants everything loses everything.",
+  "note": "A Portuguese proverb. Ditos.pt gives the sense: greed punishes itself; whoever is not content with a fair share risks ending with nothing. The Cervantes refranero lists it as very common, with the same warning. No origin story is used.",
+  "sources": [
+   "https://ditos.pt/proverbios/quem-tudo-quer-tudo-perde/",
+   "https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=6&Par=58835"
+  ]
+ },
+ "explanation": "Half a grove was his by right, and he reached for more. The flipped stones would have cost him nothing but the lie, and the lie cost him the claim itself. His boots and the fresh earth answered the questions he had already answered falsely. The clerk, the cousin and the shepherd each have records that clear them.",
+ "campaign": {
+  "arc": "old-city",
+  "requires": [
+   "s1_oldtown_done"
+  ],
+  "sets": [
+   "s1_stones_done"
+  ],
+  "page": {
+   "number": 6,
+   "title": "The Page of the Moved Stones"
+  },
+  "theme": "greed",
+  "themes": [
+   "greed",
+   "consequences"
+  ]
+ }
+}

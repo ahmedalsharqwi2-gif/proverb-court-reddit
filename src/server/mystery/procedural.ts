@@ -2,22 +2,10 @@
 import type { MysteryCase } from './engine.ts';
 import { MYSTERIES } from './registry.ts';
 import { generate, TEMPLATES } from './gen/generate.ts';
-import type { Proverb } from './gen/assemble.ts';
-
-const SKIP = new Set(['لا دخان بدون نار']);
-let pool: Proverb[] | null = null;
-/** Proverbs come only from the approved hand-written cases that carry cited sources. */
-function proverbPool(): Proverb[] {
-  if (pool) return pool;
-  const seen = new Set<string>(); const out: Proverb[] = [];
-  for (const m of MYSTERIES) {
-    const p = m.proverb as unknown as Proverb;
-    if (!p?.ar || !p.en || !p.note || !Array.isArray(p.sources) || !p.sources.length || SKIP.has(p.ar) || seen.has(p.ar)) continue;
-    seen.add(p.ar); out.push({ ar: p.ar, en: p.en, note: p.note, sources: p.sources });
-  }
-  return (pool = out);
-}
-export const TEMPLATE_IDS = Object.keys(TEMPLATES);
+import { proverbPool } from './gen/proverbs.ts';
+/** Templates live in personal play. New templates stay out of the pool until each generated case passes human review. */
+const LIVE_TEMPLATES = ['means-presence', 'timeline-window', 'trace-match', 'arrival-order', 'ledger-sum'];
+export const TEMPLATE_IDS = LIVE_TEMPLATES.filter((t) => TEMPLATES[t]);
 export const PROCEDURAL_PER_TEMPLATE = 12;
 
 function h32(s: string): string { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }

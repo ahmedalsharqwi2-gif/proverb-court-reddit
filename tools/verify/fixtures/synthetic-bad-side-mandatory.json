@@ -1,0 +1,108 @@
+{
+ "_label": "SYNTHETIC BROKEN: only way from c1 is through side case s1",
+ "start": "c1",
+ "cases": [
+  {
+   "id": "c1",
+   "choices": [
+    {
+     "id": "mercy",
+     "sets": [
+      "route_mercy"
+     ]
+    },
+    {
+     "id": "firm",
+     "sets": [
+      "route_firm"
+     ]
+    }
+   ],
+   "next": [
+    {
+     "to": "s1",
+     "requires": []
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "side": true,
+   "sets": [
+    "met_clerk"
+   ],
+   "next": [
+    {
+     "to": "c2m",
+     "requires": [
+      "route_mercy"
+     ]
+    },
+    {
+     "to": "c2f",
+     "requires": [
+      "route_firm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2m",
+   "next": [
+    {
+     "to": "c3",
+     "requires": []
+    }
+   ]
+  },
+  {
+   "id": "c2f",
+   "next": [
+    {
+     "to": "c3",
+     "requires": []
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "requires": [],
+   "next": [
+    {
+     "to": "end_m",
+     "requires": [
+      "route_mercy"
+     ]
+    },
+    {
+     "to": "end_f",
+     "requires": [
+      "route_firm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end_m",
+   "ending": "mercy_ending"
+  },
+  {
+   "id": "end_f",
+   "ending": "firm_ending"
+  }
+ ],
+ "routes": [
+  {
+   "id": "mercy",
+   "flag": "route_mercy"
+  },
+  {
+   "id": "firm",
+   "flag": "route_firm"
+  }
+ ],
+ "endings": [
+  "mercy_ending",
+  "firm_ending"
+ ]
+}

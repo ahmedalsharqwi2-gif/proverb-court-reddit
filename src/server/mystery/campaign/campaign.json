@@ -191,8 +191,8 @@
  ],
  "palaceGate": {
   "flag": "palace_open",
-  "rule": "set when at least 4 of seal_1..seal_7 are set at the time case 7 is solved",
-  "note": "Palace unlocks at 4 Seal Marks. If fewer than 4, the player may replay earlier cases to find more marks; the finale stays locked. seal_8 is a bonus and not counted."
+  "rule": "set when at least 4 of seal_1..seal_7 are set at the time case 7 is solved; any 4 of the 7 count, including seal_7",
+  "note": "Palace unlocks at 4 Seal Marks: any 4 of seal_1 to seal_7 count, and seal_7 counts if its card was inspected before the case-7 verdict. If fewer than 4, the player may replay earlier cases to find more marks; the finale stays locked. seal_8 is a bonus and not counted."
  },
  "choices": [
   {

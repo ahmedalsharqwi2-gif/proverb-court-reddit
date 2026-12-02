@@ -1,0 +1,341 @@
+{
+ "id": "mystery-s1-08",
+ "title": "The Founding Ledger",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "The Palace district of a made-up old city, by its gold gates, where the grain stores and the Founding Ledger are kept",
+ "intro": "An audit of the Palace stores shows the Founding Ledger's pledge entry has been changed. The tolls and the stores were once the city's common charge. Now they read as the Palace's alone. Four people stand near the change. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "thorne",
+   "name": "Aurelian Thorne",
+   "role": "The Magistrate",
+   "blurb": "Your sponsor; a senior judge who oversees the records."
+  },
+  {
+   "id": "marr",
+   "name": "Isolde Marr",
+   "role": "The Palace steward",
+   "blurb": "Runs the Palace stores and its house accounts."
+  },
+  {
+   "id": "halloway",
+   "name": "Corin Halloway",
+   "role": "The Registrar",
+   "blurb": "Led the audit of the stores."
+  },
+  {
+   "id": "pryce",
+   "name": "Edmund Pryce",
+   "role": "The clerk",
+   "blurb": "A Courthouse clerk who stamps and carries orders."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "pledge",
+   "title": "The Palace pledge entry",
+   "kind": "document",
+   "glance": "The Palace copy of the pledge entry.",
+   "detail": "The pledge entry now reads that the tolls and the stores belong to the Palace stores alone. It is written on stag paper pasted over the original sheet.",
+   "hotspot": "sphinx statue"
+  },
+  {
+   "id": "debtnote",
+   "title": "The steward house's debt note",
+   "kind": "document",
+   "glance": "A note found tucked under the lantern bench.",
+   "detail": "A note records that Magistrate Thorne owes the Palace steward's house a large sum due at midsummer, with the line: 'to be cleared on the transfer of the tolls and stores'.",
+   "hotspot": "lantern bench"
+  },
+  {
+   "id": "requisition",
+   "title": "The stag paper requisition",
+   "kind": "document",
+   "glance": "A requisition posted at the gold gates.",
+   "detail": "Twelve sheets of stag paper requisitioned for the copy office on the third, countersigned with the Magistrate's sponsor stamp.",
+   "hotspot": "gold gates"
+  },
+  {
+   "id": "punch",
+   "title": "The star punch",
+   "kind": "object",
+   "glance": "A small punch drawn from the lily pool.",
+   "detail": "A fine steel punch with a nicked tip, found in the lily pool. Its mark is a star with one blunt point, the same as the pricked stars found across the city. It carries the engraved initials 'A.T.'.",
+   "hotspot": "lily pool"
+  },
+  {
+   "id": "wages",
+   "title": "The audit of payments",
+   "kind": "register",
+   "glance": "The audit's list of private payments.",
+   "detail": "Each quarter, payments to Pryce and to Fenn were made from the Magistrate's private purse, not from the Courthouse accounts.",
+   "hotspot": "gold gates"
+  },
+  {
+   "id": "marrbook",
+   "title": "The steward's letter book",
+   "kind": "register",
+   "glance": "The steward's copied letters.",
+   "detail": "A letter from Thorne offers the steward's house the tolls and stores 'when the Ledger is brought into order'. Marr's reply refuses until it is shown to be lawful. She reported the changed entry to the Registrar the day she found it.",
+   "hotspot": "lantern bench"
+  },
+  {
+   "id": "oldwords-f",
+   "title": "The Courthouse certified copy",
+   "kind": "document",
+   "glance": "The certified copy of the old sheet.",
+   "detail": "The Courthouse's certified copy of the old sheet reads: 'the sluice and quay tolls remain the common charge of the city, not of any single house.'",
+   "hotspot": "sphinx statue",
+   "when": [
+    "page_filed"
+   ]
+  },
+  {
+   "id": "oldwords-h",
+   "title": "The Library custody sheet",
+   "kind": "document",
+   "glance": "Selene Arkwright's rebuilt sheet.",
+   "detail": "The Library's rebuilt old sheet, put together from the torn pieces, reads: 'the sluice and quay tolls remain the common charge of the city, not of any single house.'",
+   "hotspot": "sphinx statue",
+   "when": [
+    "page_held"
+   ]
+  },
+  {
+   "id": "seal8",
+   "title": "A pricked star",
+   "kind": "mark",
+   "glance": "A very small mark. Optional.",
+   "detail": "The ring of stars: seven pricked stars in a ring at the pool's edge, one for each of the city's records that were changed. It does not change who made them.",
+   "hotspot": "lily pool",
+   "optional": true,
+   "setsFlag": "seal_8"
+  }
+ ],
+ "questions": [
+  {
+   "id": "thorne-ledger",
+   "characterId": "thorne",
+   "text": "What do you say of the pledge entry?",
+   "answer": "The Palace has held those stores for ages. If the entry was tidied, it was tidied by the book."
+  },
+  {
+   "id": "thorne-debt",
+   "characterId": "thorne",
+   "text": "Do you owe the steward's house anything?",
+   "answer": "Nothing. I owe the Palace no debt of any kind."
+  },
+  {
+   "id": "thorne-agents",
+   "characterId": "thorne",
+   "text": "Did you give orders to clerks of the copy office?",
+   "answer": "I never gave an order to any clerk of the copy office. They answer to the Registrar."
+  },
+  {
+   "id": "marr-debt",
+   "characterId": "marr",
+   "text": "Is anyone in debt to your house?",
+   "answer": "I do not name debtors. The house's books are in the letter book."
+  },
+  {
+   "id": "marr-offer",
+   "characterId": "marr",
+   "text": "Were you offered the stores?",
+   "answer": "I was. I refused until it could be shown to be lawful, and I said so in writing."
+  },
+  {
+   "id": "marr-page-f",
+   "characterId": "marr",
+   "text": "What of the old sheet filed with the Courthouse?",
+   "answer": "The Courthouse's certified copy shows the old words. I wish I had seen it before the change.",
+   "when": [
+    "page_filed"
+   ]
+  },
+  {
+   "id": "marr-page-h",
+   "characterId": "marr",
+   "text": "What of the old sheet kept in the Library?",
+   "answer": "The Library's rebuilt sheet shows the old words. I wish the Courthouse had asked for it sooner.",
+   "when": [
+    "page_held"
+   ]
+  },
+  {
+   "id": "halloway-audit",
+   "characterId": "halloway",
+   "text": "What did your audit find?",
+   "answer": "Every change ended in the same small mark, and every payment to the copy office came from one private purse."
+  },
+  {
+   "id": "halloway-punch",
+   "characterId": "halloway",
+   "text": "Where did the punch come from?",
+   "answer": "A gardener drew it from the lily pool. Its tip is nicked, and the stars across the city share that nick."
+  },
+  {
+   "id": "halloway-key-s",
+   "characterId": "halloway",
+   "text": "Did the shared cipher table help?",
+   "answer": "It let my clerks read the cooper's line, and the star on it matches the stars on the seals.",
+   "when": [
+    "key_shared"
+   ]
+  },
+  {
+   "id": "halloway-key-k",
+   "characterId": "halloway",
+   "text": "What of the cooper's table?",
+   "answer": "The cooper kept it. We have his signed word that his line says eight barrels unpaid, and the star beside it.",
+   "when": [
+    "key_kept"
+   ]
+  },
+  {
+   "id": "pryce-orders",
+   "characterId": "pryce",
+   "text": "Who gave you your orders?",
+   "answer": "I stamp what I am handed. I do not ask whose purse pays me."
+  },
+  {
+   "id": "pryce-fenn",
+   "characterId": "pryce",
+   "text": "Who pays Fenn?",
+   "answer": "The same hand that pays me. I never asked whose it was."
+  },
+  {
+   "id": "pryce-star",
+   "characterId": "pryce",
+   "text": "Do you know the star mark?",
+   "answer": "I have seen it on orders. I never made it."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "thorne",
+   "text": "Thorne changed the pledge entry through his agents"
+  },
+  {
+   "id": "marr",
+   "text": "Marr changed the entry to take the stores"
+  },
+  {
+   "id": "halloway",
+   "text": "Halloway changed the entry to hide his own audit"
+  },
+  {
+   "id": "pryce",
+   "text": "Pryce planned the whole change on his own"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-wright",
+   "text": "Thorne said he owes no debt and gave no orders to the copy office, but a debt note shows he owes the steward's house, to be cleared on the transfer, and his private purse paid Pryce and Fenn, whose stag paper came by a requisition bearing his sponsor stamp."
+  },
+  {
+   "id": "r-steward",
+   "text": "She would gain the stores, so she must have changed the entry."
+  },
+  {
+   "id": "r-registrar",
+   "text": "He led the audit and held the records, so he must have changed the entry."
+  },
+  {
+   "id": "r-clerk",
+   "text": "He stamped the orders, so he must have planned it alone."
+  }
+ ],
+ "solution": {
+  "verdictId": "thorne",
+  "reasonId": "r-wright",
+  "decisive": [
+   "e:debtnote",
+   "e:wages",
+   "q:thorne-agents"
+  ],
+  "contradictions": [
+   {
+    "id": "c-debt",
+    "summary": "Thorne says he owes the Palace nothing, but the debt note records that he owes the steward's house, to be cleared on the transfer of the tolls and stores.",
+    "pairs": [
+     [
+      "q:thorne-debt",
+      "e:debtnote"
+     ]
+    ]
+   },
+   {
+    "id": "c-agents",
+    "summary": "Thorne says he never gave orders to the copy office, but the audit shows his private purse paid Pryce and Fenn each quarter.",
+    "pairs": [
+     [
+      "q:thorne-agents",
+      "e:wages"
+     ]
+    ]
+   }
+  ],
+  "truth": "Thorne owed the steward's house a large sum, to be cleared if the tolls and stores passed to the Palace. The Ledger said they belonged to the city's common charge, so he paid Pryce and Fenn from his private purse to change the records around it: the order, the sheet, the tally and the stones, each marked with a star from a nicked punch engraved A.T. The stag paper came by a requisition under his sponsor stamp. Marr refused his offer in writing and reported the change. Halloway led the audit that found the pattern. Pryce stamped what he was handed.",
+  "missed": {
+   "e:debtnote": "Thorne owes the steward's house, to be cleared on the transfer.",
+   "e:wages": "His private purse paid Pryce and Fenn.",
+   "q:thorne-agents": "Ask Thorne about orders; the audit answers him.",
+   "q:thorne-debt": "Ask Thorne about debt; the note answers him.",
+   "e:marrbook": "Marr refused the offer and reported the change.",
+   "e:punch": "The punch carries the initials A.T."
+  }
+ },
+ "proverb": {
+  "ar": "La verdad, como el aceite, quedan encima siempre",
+  "en": "Truth, like oil, always stays on top.",
+  "note": "A Spanish proverb. The Cervantes Virtual Refranero enters 'La verdad, como el aceite, quedan encima siempre' as a proverb, and a Catalan proverb database (PCCD) lists its Catalan counterpart with the Castilian wording. No origin story is used.",
+  "sources": [
+   "https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=0&Par=58914",
+   "https://pccd.dites.cat/p/La_veritat_sempre_sura"
+  ]
+ },
+ "explanation": "The case is a record that rose again. The pledge entry was changed, but the payments, the stag paper, the star punch and the debt note stayed afloat, and each one pointed at the same purse. What was pressed down came back up, one record after another.",
+ "campaign": {
+  "arc": "old-city",
+  "requires": [
+   "s1_courthouse_done",
+   "palace_open"
+  ],
+  "sets": [
+   "s1_palace_done"
+  ],
+  "page": {
+   "number": 8,
+   "title": "The Page of the Surfacing"
+  },
+  "theme": "honesty",
+  "themes": [
+   "honesty",
+   "greed",
+   "consequences",
+   "appearance-vs-reality"
+  ]
+ },
+ "mechanic": {
+  "proverb": "La verdad, como el aceite, quedan encima siempre",
+  "kind": "surfacing",
+  "effect": "Every wrong verdict sinks under a specific record, and the right one stays on top because the debt note, the payments and the requisition all point at one purse. The evidence board pins the season's records so shared marks surface.",
+  "engine": "TODAY as a standalone case. NEEDS: seal tracking for the full payoff"
+ },
+ "wisdomNote": {
+  "fromPages": [
+   3,
+   6,
+   7
+  ],
+  "theme": "honesty",
+  "text": "Earlier pages, the Unseen Inside, the Moved Stones and the Lasting Mark: what seems settled can be redone, whoever wants everything may lose it, and what is recorded stays. Here, ask which records still agree.",
+  "notEvidence": true,
+  "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
+ }
+}

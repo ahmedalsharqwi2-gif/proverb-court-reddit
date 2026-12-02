@@ -40,42 +40,48 @@
    "title": "The inn register",
    "kind": "register",
    "glance": "The inn's book of rooms and guests.",
-   "detail": "Room 6: T. Wren. Room 7: G. Dunn, 'Courthouse errands', in since the fourth. Wren dined at the common table from the sixth bell to the eighth, with ten other diners round him."
+   "detail": "Room 6: T. Wren. Room 7: G. Dunn, 'Courthouse errands', in since the fourth. Wren dined at the common table from the sixth bell to the eighth, with ten other diners round him.",
+   "hotspot": "wooden tables (foreground table with the pitcher and bowl)"
   },
   {
    "id": "keyslate",
    "title": "Davin's key slate",
    "kind": "register",
    "glance": "The chalk slate behind the counter.",
-   "detail": "Entry in chalk: 'Seventh bell, key 6 out to the Room 7 guest (a coat for Wren). Back before the half bell.' Every key out and back is written here."
+   "detail": "Entry in chalk: 'Seventh bell, key 6 out to the Room 7 guest (a coat for Wren). Back before the half bell.' Every key out and back is written here.",
+   "hotspot": "wooden mantel with brass jugs, plate and bowls"
   },
   {
    "id": "grate",
    "title": "The scrap from the Room 7 grate",
    "kind": "document",
    "glance": "Half a note, scorched at the edge.",
-   "detail": "Written on one scrap: 'D., the grey case in room six, before the ninth bell. Bring it to the usual door. E.P.' It was found in the grate of Room 7."
+   "detail": "Written on one scrap: 'D., the grey case in room six, before the ninth bell. Bring it to the usual door. E.P.' It was found in the grate of Room 7.",
+   "hotspot": "stone fireplace with fire"
   },
   {
    "id": "lock",
    "title": "The Room 6 lock",
    "kind": "object",
    "glance": "The lock of Wren's door.",
-   "detail": "A plain ward lock with no force marks. Only Wren's own key or the spare key from Mara's box opens it."
+   "detail": "A plain ward lock with no force marks. Only Wren's own key or the spare key from Mara's box opens it.",
+   "hotspot": "upper gallery balustrade"
   },
   {
    "id": "boards",
    "title": "The boards between Rooms 6 and 7",
    "kind": "object",
    "glance": "The thin planks between the two rooms.",
-   "detail": "The planks are so thin that every word spoken in Room 6 carries into Room 7. At the fourth bell Wren was heard to say he carried the steward's letter in a grey case."
+   "detail": "The planks are so thin that every word spoken in Room 6 carries into Room 7. At the fourth bell Wren was heard to say he carried the steward's letter in a grey case.",
+   "hotspot": "tapestries over the balcony rail (red, blue)"
   },
   {
    "id": "case",
    "title": "The recovered grey case",
    "kind": "object",
    "glance": "Found empty behind the stable.",
-   "detail": "The letter is gone. A drip of blue-dyed tallow is on the lid, and Mara says only Room 7's candles are dyed blue."
+   "detail": "The letter is gone. A drip of blue-dyed tallow is on the lid, and Mara says only Room 7's candles are dyed blue.",
+   "hotspot": "large storage jar by the stairs"
   },
   {
    "id": "seal4",
@@ -84,7 +90,8 @@
    "glance": "A very small mark. Optional.",
    "detail": "Inside the case's lid, a very small star is pricked into the lining. It does not change who took it.",
    "optional": true,
-   "setsFlag": "seal_4"
+   "setsFlag": "seal_4",
+   "hotspot": "large storage jar by the stairs"
   }
  ],
  "questions": [

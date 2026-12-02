@@ -96,7 +96,9 @@ export function recordSeal(p: CampaignProgress, caseId: string, evidenceId: stri
   const c = CAMPAIGN_CASES[caseId];
   const card = c?.evidence.find((e) => e.id === evidenceId && e.optional && e.setsFlag);
   if (!card) return null;
-  return { ...p, flags: { ...p.flags, [card.setsFlag!]: true } };
+  // Replays must be able to open the palace: the gate is any 4 of seal_1..seal_7,
+  // whenever they are collected.
+  return maybeOpenPalace({ ...p, flags: { ...p.flags, [card.setsFlag!]: true } });
 }
 
 /** A campaign choice is exactly-one and permanent. */

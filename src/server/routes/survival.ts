@@ -3,7 +3,8 @@ import type { Context } from 'hono';
 import { reddit, redis } from '@devvit/web/server';
 import { MYSTERIES } from '../mystery/registry';
 import { caseById, proceduralIds } from '../mystery/procedural';
-import { ask, deliver, inspect, newSession, toPublic } from '../mystery/engine';
+import { ask, deliver, inspect, newSession, NO_FLAGS, toPublic } from '../mystery/engine';
+import { hash32 } from '../../shared/world';
 import { advance, BOARD_SIZE, migrateSurvival, rankBoard, recordVerdict, SURVIVAL_LIVES } from '../../shared/survival';
 import type { SurvivalState } from '../../shared/survival';
 import type { MysteryReveal, MysterySession, VerdictRequest } from '../../shared/mystery-types';
@@ -74,7 +75,7 @@ async function view(u: string, s: SurvivalState) {
       over: s.over, cleared: s.cleared, caseNo: s.played.length,
       board: await board(s.best),
     },
-    ...(mc && cur ? { mystery: toPublic(mc), session, ...(reveal ? { reveal } : {}) } : {}),
+    ...(mc && cur ? { mystery: toPublic(mc, NO_FLAGS, hash32(`survival|${u}|${mc.id}`)), session, ...(reveal ? { reveal } : {}) } : {}),
   };
 }
 

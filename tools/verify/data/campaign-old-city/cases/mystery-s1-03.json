@@ -1,0 +1,325 @@
+{
+ "id": "mystery-s1-03",
+ "title": "The Pasted Sheet",
+ "subtitle": "The Court of Mysteries",
+ "fiction": "A fictional case written for this game. The people, the town and the events are invented. Only the proverb is real folklore.",
+ "setting": "The Great Reading Room of Quillgate Library, in a made-up old city, where the city's records are kept as long scrolls",
+ "intro": "A scholar unrolled the Weights scroll and found one sheet thicker than the rest, with paste bubbling at its edge. The words on it read well. Four people had a hand in that scroll this week. You may ask six questions in all, so choose with care. Evidence is free to inspect.",
+ "questionBudget": 6,
+ "maxSupport": 3,
+ "maxContradictions": 2,
+ "characters": [
+  {
+   "id": "selene",
+   "name": "Selene Arkwright",
+   "role": "The librarian",
+   "blurb": "Keeps the slips, the keys and the stock of paper."
+  },
+  {
+   "id": "fenn",
+   "name": "Ambrose Fenn",
+   "role": "The visiting copyist",
+   "blurb": "On loan from the Courthouse copy office to copy the tolls."
+  },
+  {
+   "id": "ilsa",
+   "name": "Ilsa Moren",
+   "role": "The student scholar",
+   "blurb": "Found the thick sheet on the seventh."
+  },
+  {
+   "id": "caleb",
+   "name": "Caleb Rudd",
+   "role": "The binder",
+   "blurb": "Mends and rolls the library's scrolls with his own materials."
+  }
+ ],
+ "evidence": [
+  {
+   "id": "fragments",
+   "title": "Torn pieces from the stove bucket",
+   "kind": "object",
+   "glance": "Three torn pieces, saved from the ash.",
+   "detail": "Three pieces of laid paper with a crescent watermark, in an old hand. Caleb saved them in the small chest. Put in order they read as one sentence; use the ordering puzzle.",
+   "hotspot": "small chest"
+  },
+  {
+   "id": "newsheet",
+   "title": "The pasted sheet",
+   "kind": "document",
+   "glance": "The thick sheet in the Weights scroll.",
+   "detail": "A cream sheet pasted into the scroll with flour paste. Its watermark is a stag, not a crescent. It reads: 'the sluice and quay tolls fall to the keeper of the Palace stores.'",
+   "hotspot": "scroll bundle on the low pedestal"
+  },
+  {
+   "id": "slips",
+   "title": "The reading slips",
+   "kind": "register",
+   "glance": "Slips signed at the keeper's desk.",
+   "detail": "Weights scroll: a slip for 'A. Fenn' on the fifth and another on the sixth, each signed at the desk. The next slip for it is Ilsa Moren's, on the seventh.",
+   "hotspot": "writing desk with scroll and lantern"
+  },
+  {
+   "id": "binderlog",
+   "title": "The binder's tally card",
+   "kind": "register",
+   "glance": "A card tied to the crate of rolled scrolls.",
+   "detail": "Fourth: Weights scroll rolled and counted, every sheet present. Sixth, at close: torn paper found in the stove bucket and saved in the small chest.",
+   "hotspot": "crate of rolled scrolls"
+  },
+  {
+   "id": "issueslip",
+   "title": "The Courthouse stores slip",
+   "kind": "document",
+   "glance": "A slip dropped behind the cat statue.",
+   "detail": "Stag-watermark paper is issued only to the Courthouse copy office. The slip reads: 'twelve sheets, stag, to A. Fenn', dated the third.",
+   "hotspot": "cat statue"
+  },
+  {
+   "id": "stock",
+   "title": "The library's paper stock",
+   "kind": "object",
+   "glance": "The paper on the ladder shelf.",
+   "detail": "Every sheet on the shelf is laid paper with a crescent watermark. There is no stag paper anywhere in the library.",
+   "hotspot": "ladder shelf"
+  },
+  {
+   "id": "seal3",
+   "title": "A pricked star",
+   "kind": "mark",
+   "glance": "A very small mark. Optional.",
+   "detail": "Under the globe's stand lies a blotter with a mirror-printed pricked star, as if a stamped sheet had been pressed against it. It does not change who handled the scroll.",
+   "hotspot": "armillary globe",
+   "optional": true,
+   "setsFlag": "seal_3"
+  }
+ ],
+ "fragmentPuzzle": {
+  "id": "fp-old-sheet",
+  "prompt": "Put the torn pieces in order so they read as one sentence. Use move up and move down.",
+  "type": "order",
+  "fragments": [
+   {
+    "id": "f3",
+    "text": "of the city, not of any single house"
+   },
+   {
+    "id": "f1",
+    "text": "the sluice and quay tolls"
+   },
+   {
+    "id": "f2",
+    "text": "remain the common charge"
+   }
+  ],
+  "answerOrder": [
+   "f1",
+   "f2",
+   "f3"
+  ],
+  "plaintext": "the sluice and quay tolls remain the common charge of the city, not of any single house",
+  "purpose": "The rebuilt sentence is the original wording; it differs from the pasted sheet, which proves what was removed."
+ },
+ "questions": [
+  {
+   "id": "selene-keys",
+   "characterId": "selene",
+   "text": "Who can reach the Weights scroll?",
+   "answer": "Only through me. Each reader signs a slip at my desk, and I note who has it. My slips are open."
+  },
+  {
+   "id": "selene-paper",
+   "characterId": "selene",
+   "text": "What paper does the library keep?",
+   "answer": "Laid paper with a crescent mark, from the ladder shelf. We have never held any other."
+  },
+  {
+   "id": "selene-away",
+   "characterId": "selene",
+   "text": "Did you leave your desk that week?",
+   "answer": "For one afternoon, to the guild hall on the sixth. The reading room stayed open and the slips kept running."
+  },
+  {
+   "id": "fenn-volume",
+   "characterId": "fenn",
+   "text": "Which scrolls did you read?",
+   "answer": "The Tolls scroll, only that one. I have no business with the Weights scroll."
+  },
+  {
+   "id": "fenn-paper",
+   "characterId": "fenn",
+   "text": "What do you write on?",
+   "answer": "The library's own sheets, borrowed from the desk. I carry no paper from my office."
+  },
+  {
+   "id": "fenn-office",
+   "characterId": "fenn",
+   "text": "Why are you here?",
+   "answer": "On loan from the Courthouse copy office, to make a fair copy of the tolls. A dull errand."
+  },
+  {
+   "id": "ilsa-page",
+   "characterId": "ilsa",
+   "text": "How did you find the sheet?",
+   "answer": "On the seventh the sheet felt thick at the edge and the paste was bumpy. I sent for the keeper at once."
+  },
+  {
+   "id": "ilsa-read",
+   "characterId": "ilsa",
+   "text": "Had you read that scroll before?",
+   "answer": "Never. I first asked for it on the seventh, my first slip of the week."
+  },
+  {
+   "id": "ilsa-hand",
+   "characterId": "ilsa",
+   "text": "Did the lines look right?",
+   "answer": "Even, too even. Every line the same height, like a copy rather than a record."
+  },
+  {
+   "id": "caleb-rebind",
+   "characterId": "caleb",
+   "text": "When did you last see the scroll whole?",
+   "answer": "I rolled and counted it on the fourth. My tally card has the count."
+  },
+  {
+   "id": "caleb-glue",
+   "characterId": "caleb",
+   "text": "How do you paste?",
+   "answer": "Hide glue, hot, from my own pot. Never flour paste in this house; mice love it."
+  },
+  {
+   "id": "caleb-ash",
+   "characterId": "caleb",
+   "text": "Anything odd in the stove?",
+   "answer": "On the sixth, at close, torn bits of old paper in the ash bucket. I saved them in the small chest."
+  }
+ ],
+ "verdicts": [
+  {
+   "id": "fenn",
+   "text": "Fenn removed the old sheet and pasted in a new one"
+  },
+  {
+   "id": "selene",
+   "text": "Selene swapped the sheet herself"
+  },
+  {
+   "id": "ilsa",
+   "text": "Ilsa swapped the sheet and then reported it"
+  },
+  {
+   "id": "caleb",
+   "text": "Caleb pasted in a new sheet while rolling the scroll"
+  }
+ ],
+ "reasons": [
+  {
+   "id": "r-copyist",
+   "text": "Fenn said he never touched the Weights scroll, but the reading slips show him asking for it twice, and the replacement is on stag paper that the Courthouse stores issued to him alone."
+  },
+  {
+   "id": "r-keeper",
+   "text": "She held the keys, so she must have swapped it."
+  },
+  {
+   "id": "r-student",
+   "text": "She was the one who found it, so she must have swapped it first."
+  },
+  {
+   "id": "r-binder",
+   "text": "He handled the scroll's sheets, so he must have pasted in the new one."
+  }
+ ],
+ "solution": {
+  "verdictId": "fenn",
+  "reasonId": "r-copyist",
+  "decisive": [
+   "e:slips",
+   "e:issueslip",
+   "q:fenn-volume"
+  ],
+  "contradictions": [
+   {
+    "id": "c-volume",
+    "summary": "Fenn says he never read the Weights scroll, but the reading slips show his signed slips for it on the fifth and the sixth.",
+    "pairs": [
+     [
+      "q:fenn-volume",
+      "e:slips"
+     ]
+    ]
+   },
+   {
+    "id": "c-paper",
+    "summary": "Fenn says he carries no paper from his office, but the replacement sheet is stag paper, issued by the Courthouse stores to him on the third.",
+    "pairs": [
+     [
+      "q:fenn-paper",
+      "e:issueslip"
+     ],
+     [
+      "q:fenn-paper",
+      "e:newsheet"
+     ]
+    ]
+   }
+  ],
+  "truth": "Fenn asked for the Weights scroll on the fifth and the sixth, tore out the old sheet and burned it, and pasted in a new one on stag paper from his own office stock. The binder's tally card shows the scroll whole on the fourth and torn scraps in the stove on the sixth, so the swap happened between his two slips. The old words, rebuilt from the pieces, say the sluice and quay tolls are the common charge of the city. The new words hand them to the keeper of the Palace stores. Selene's shelves hold no stag paper at all. Ilsa first asked for the scroll on the seventh, after the scraps were already in the ash. Caleb pastes with hide glue, and the new sheet is flour paste.",
+  "missed": {
+   "e:slips": "Fenn signed for the Weights scroll twice.",
+   "e:issueslip": "Stag paper was issued to Fenn.",
+   "q:fenn-volume": "Ask Fenn about the scroll; the slips answer him.",
+   "q:fenn-paper": "Ask Fenn about his paper; the stores slip answers him.",
+   "e:stock": "The library holds no stag paper.",
+   "e:binderlog": "The scroll was whole on the fourth."
+  }
+ },
+ "proverb": {
+  "ar": "열 길 물속은 알아도 한 길 사람 속은 모른다",
+  "en": "You can fathom ten lengths of deep water, but not the inside of one person.",
+  "note": "A Korean proverb. K-Plaza renders it as 'you can fathom deep water, but not a person's heart', and Proverbary gives the literal reading 'you can know ten fathoms of water, but not the inside of a person one fathom tall'. The two sources agree on the meaning. No origin story is used.",
+  "sources": [
+   "https://learn.k-plaza.com/en/phrases/proverbs-idioms/yeol-gil-mulsogeun-arado-han-gil-saram-sogeun-moreunda/",
+   "https://proverbary.com/en/proverb/yeol-gil-mul-sok/"
+  ]
+ },
+ "explanation": "The case is a dull errand that was not dull. The copyist said he barely touched the scroll, yet only he had it in his hands when the sheet changed. Every scrap of the old sheet and every sheet of the new one told its own source, even though he did not. A river can be measured with a rope, but the one who holds the pen stays hard to read.",
+ "campaign": {
+  "arc": "old-city",
+  "requires": [
+   "s1_bazaar_done"
+  ],
+  "sets": [
+   "s1_library_done"
+  ],
+  "choice": {
+   "id": "page_disposition",
+   "prompt": "What do you do with the old pieces and the pasted sheet?",
+   "options": [
+    {
+     "label": "File them with the Courthouse records office",
+     "setsFlag": "page_filed"
+    },
+    {
+     "label": "Keep them in the Library's custody",
+     "setsFlag": "page_held"
+    }
+   ]
+  },
+  "page": {
+   "number": 3,
+   "title": "The Page of the Unseen Inside"
+  },
+  "theme": "appearance-vs-reality",
+  "themes": [
+   "appearance-vs-reality",
+   "trust"
+  ]
+ },
+ "mechanic": {
+  "proverb": "열 길 물속은 알아도 한 길 사람 속은 모른다",
+  "kind": "inner-vs-outer",
+  "effect": "The most open-seeming witness is not cleared by manner. The player must separate what each person shows (a calm answer) from what the records show (slips, stock, issue slip). No suspect is guilty because of how they speak.",
+  "engine": "TODAY"
+ }
+}

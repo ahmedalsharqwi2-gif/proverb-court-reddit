@@ -3,11 +3,11 @@ import type { Context } from 'hono';
 import { reddit, redis } from '@devvit/web/server';
 import { MYSTERIES, utcDate } from '../mystery/registry';
 import { proceduralCase, proceduralIds } from '../mystery/procedural';
-import { ask, deliver, inspect, newSession, toPublic } from '../mystery/engine';
+import { ask, deliver, inspect, newSession, NO_FLAGS, toPublic } from '../mystery/engine';
 import type { MysteryCase } from '../mystery/engine';
 import { applyDelivery, emptyProfile } from '../../shared/progress';
 import type { Profile } from '../../shared/progress';
-import { mapOf, migrateWorld, pickNext, seedFor, SPECIALIZATIONS, TIER_RULES, tierFor } from '../../shared/world';
+import { hash32, mapOf, migrateWorld, pickNext, seedFor, SPECIALIZATIONS, TIER_RULES, tierFor } from '../../shared/world';
 import type { PlayerWorld, SpecId } from '../../shared/world';
 import { answerOffer, decide, leaning, letterFor, playerTitle, SIDE } from '../../shared/story';
 import type { Choice } from '../../shared/story';
@@ -91,7 +91,7 @@ async function state(u: string, w: PlayerWorld) {
       map: mapOf(w.history, w.spec).map((d) => ({ ...d, cases: d.cases.map((id) => caseOf(id)?.title ?? id) })),
       history: w.history.map((h) => ({ id: h.id, title: caseOf(h.id)?.title ?? h.id, score: h.score, tier: h.tier })),
     },
-    ...(mc && cur ? { mystery: toPublic(tuned(mc, cur.tier)), session, ...(reveal ? { reveal } : {}) } : {}),
+    ...(mc && cur ? { mystery: toPublic(tuned(mc, cur.tier), NO_FLAGS, hash32(`personal|${u}|${mc.id}`)), session, ...(reveal ? { reveal } : {}) } : {}),
   };
 }
 

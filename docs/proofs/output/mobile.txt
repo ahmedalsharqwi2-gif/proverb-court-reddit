@@ -1,0 +1,43 @@
+$ node tools/verify/mobile-shots.mjs docs/proofs/mobile
+captured 01-home-first-load.png  buttons: ["Show me around","Skip"]
+captured 02-home.png  buttons: ["Mute sound","Quick Verdict","Mill Village","Harbor","Caravan Road","Today's case","Weavers' Quarter","Festival Fairground","Enter the case","Start your adventure","Start a survival run","Open the duel hall","Courtroom ambience (quiet loop)Off"]
+captured 03-personal-hub.png  buttons: ["Mute sound","Back","Enter your case","Map of regions1 open","Investigatorthe notebook shows how many ","Judgethe verdict screen shows a checklis","Explorermap districts open one solved ca","Strategistshows questions left for each "]
+captured 04-case-intro.png  buttons: ["Mute sound","Back","Open the case file"]
+captured 05-people.png  buttons: ["Mute sound","Back","KwameThe merchant","KenjiHis assistant","ElenaCloth seller next door","Auntie MeiBread seller","People","Evidence","Notebook 0","Build my verdict"]
+captured 05b-people-questioned.png  buttons: ["Mute sound","Back","All people","Who knew the chest was full?Costs 1 ques","Any quarrels lately?Costs 1 question","Present evidence","People","Evidence","Notebook 1","Build my verdict"]
+captured 06-evidence.png  buttons: ["Mute sound","Back","Show as a list","The shop door lock. Iron lock with a bra","Kwame's ledger. A worn account book.","Sketch map of the lane. A hand-drawn map","A paper from the sweepings. A creased sl","Wedding invitation. A card on Elena's co","The back room shelf. A shelf where the c","Hint (6 left)","People","Evidence","Notebook 1","Build my verdict"]
+captured 06b-evidence-detail.png  buttons: ["Mute sound","Back","Show as a list","The shop door lock. Iron lock with a bra","Kwame's ledger. A worn account book.","Sketch map of the lane. A hand-drawn map","A paper from the sweepings. A creased sl","Wedding invitation. A card on Elena's co","The back room shelf. A shelf where the c","Hint (6 left)","People","Evidence","Notebook 1","Build my verdict"]
+captured 07-verdict-1.png  buttons: ["Mute sound","Back","Kenji, the assistant, took the chest","Elena, the neighbor, took the chest","Kwame staged the theft himself","A stranger broke in and took it","Next","Back to the case"]
+captured 07b-verdict-2.png  buttons: ["Mute sound","Back","His own account is contradicted: a key c","He had a motive: his wages were docked t","They quarreled with the merchant and wer","The door was not forced, so the owner mu","Next","Previous step"]
+captured 07c-verdict-3.png  buttons: ["Mute sound","Back","KwameWho holds keys to the shop?Only me.","EvidenceThe shop door lockNo scratches a","Deliver verdict","Previous step"]
+captured 08-result.png  buttons: ["Mute sound","Back","Source","Source","Start my investigation","Share result (no spoilers)","Back to the courthouse"]
+
+| screen | horizontal overflow | overlaps bottom nav | text <12px | touch targets <44px |
+|---|---|---|---|---|
+| 01-home-first-load | no | 0 | 0 | 0 |
+| 02-home | no | 0 | 3 | 0 |
+| 03-personal-hub | no | 0 | 1 | 0 |
+| 04-case-intro | no | 0 | 1 | 0 |
+| 05-people | no | 0 | 0 | 0 |
+| 05b-people-questioned | no | 0 | 0 | 0 |
+| 06-evidence | no | 0 | 0 | 0 |
+| 06b-evidence-detail | no | 0 | 0 | 0 |
+| 07-verdict-1 | no | 0 | 0 | 0 |
+| 07b-verdict-2 | no | 0 | 0 | 0 |
+| 07c-verdict-3 | no | 0 | 0 | 0 |
+| 08-result | YES sw=515 (no element currently wider than 390; layout viewport innerWidth=515 stayed widened, likely by a past transient) | 0 | 0 | 1 |
+
+[02-home] details (first items)
+  tiny: span.pin-name 11px e.g. "Mill Village"
+  tiny: small 11.52px e.g. "Investigate. Deduce."
+  tiny: div 11.52px e.g. "The Missing Merchant"
+
+[03-personal-hub] details (first items)
+  tiny: small 11.52px e.g. "Practice mode"
+
+[04-case-intro] details (first items)
+  tiny: small 11.52px e.g. "The Court of Mysteri"
+
+[08-result] details (first items)
+  small: a.src 43x18 e.g. "Source"
+[exit code: 0]

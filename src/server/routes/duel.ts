@@ -4,7 +4,8 @@ import { reddit, redis } from '@devvit/web/server';
 import { randomBytes } from 'node:crypto';
 import { MYSTERIES } from '../mystery/registry';
 import { caseById } from '../mystery/procedural';
-import { ask, deliver, inspect, newSession, toPublic } from '../mystery/engine';
+import { ask, deliver, inspect, newSession, NO_FLAGS, toPublic } from '../mystery/engine';
+import { hash32 } from '../../shared/world';
 import type { MysteryReveal, MysterySession, VerdictRequest } from '../../shared/mystery-types';
 import {
   codeFromBytes, joinDuel, kDone, kLock, kMeta, kMine, kRes, kSess, newDuel, opponentOf, outcomeFor, parseInvite, roleOf,
@@ -116,7 +117,7 @@ duel.get('/state', async (c) => {
   if (!mc) return err(c, 404, 'case unavailable');
   const session = await sessionOf(meta, u, mc);
   const reveal = session.done ? parse<MysteryReveal>(await redis.get(kRes(meta.id, u))) : null;
-  return c.json({ status: 'ok', mystery: toPublic({ ...mc, questionBudget: meta.budget }), session, ...(reveal ? { reveal } : {}), duel: await info(meta, u) });
+  return c.json({ status: 'ok', mystery: toPublic({ ...mc, questionBudget: meta.budget }, NO_FLAGS, hash32(`duel|${meta.id}`)), session, ...(reveal ? { reveal } : {}), duel: await info(meta, u) });
 });
 
 async function step(c: Context, kind: 'ask' | 'inspect') {

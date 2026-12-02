@@ -1,0 +1,370 @@
+$ npm run test:unit
+
+> proverb-verdict@0.1.0 test:unit
+> node --experimental-strip-types --no-warnings=ExperimentalWarning --test "src/**/*.test.ts"
+
+TAP version 13
+# Subtest: merchant chest passes schema and solvability validation
+ok 1 - merchant chest passes schema and solvability validation
+  ---
+  duration_ms: 1.722929
+  type: 'test'
+  ...
+# Subtest: public projection never contains the solution, answers or evidence detail
+ok 2 - public projection never contains the solution, answers or evidence detail
+  ---
+  duration_ms: 0.37186
+  type: 'test'
+  ...
+# Subtest: perfect investigation scores 100
+ok 3 - perfect investigation scores 100
+  ---
+  duration_ms: 0.720509
+  type: 'test'
+  ...
+# Subtest: alternative valid path (ask Kwame about keys instead) also scores 100
+ok 4 - alternative valid path (ask Kwame about keys instead) also scores 100
+  ---
+  duration_ms: 0.231013
+  type: 'test'
+  ...
+# Subtest: budget is enforced; repeat questions are free
+ok 5 - budget is enforced; repeat questions are free
+  ---
+  duration_ms: 0.322502
+  type: 'test'
+  ...
+# Subtest: a lucky guess with no investigation cannot score well
+ok 6 - a lucky guess with no investigation cannot score well
+  ---
+  duration_ms: 0.216053
+  type: 'test'
+  ...
+# Subtest: clicking everything does not help: citing wrong evidence and false clashes loses points
+ok 7 - clicking everything does not help: citing wrong evidence and false clashes loses points
+  ---
+  duration_ms: 0.327358
+  type: 'test'
+  ...
+# Subtest: cannot cite what was not discovered; duplicates and double delivery rejected
+ok 8 - cannot cite what was not discovered; duplicates and double delivery rejected
+  ---
+  duration_ms: 0.340246
+  type: 'test'
+  ...
+# Subtest: wrong verdict scores no verdict points; motive-only reason scores no reason points
+ok 9 - wrong verdict scores no verdict points; motive-only reason scores no reason points
+  ---
+  duration_ms: 0.413487
+  type: 'test'
+  ...
+# Subtest: missed leads explain what the player skipped
+ok 10 - missed leads explain what the player skipped
+  ---
+  duration_ms: 1.701793
+  type: 'test'
+  ...
+# Subtest: missed leads derive from pair structure: any completed alternative counts as found
+ok 11 - missed leads derive from pair structure: any completed alternative counts as found
+  ---
+  duration_ms: 0.292627
+  type: 'test'
+  ...
+# Subtest: every mystery passes schema and solvability validation
+ok 12 - every mystery passes schema and solvability validation
+  ---
+  duration_ms: 4.864891
+  type: 'test'
+  ...
+# Subtest: every mystery: public projection leaks nothing; optimal path scores 100; pure guess does not
+ok 13 - every mystery: public projection leaks nothing; optimal path scores 100; pure guess does not
+  ---
+  duration_ms: 7.930978
+  type: 'test'
+  ...
+# Subtest: daily rotation is deterministic, UTC based and cycles through every case
+ok 14 - daily rotation is deterministic, UTC based and cycles through every case
+  ---
+  duration_ms: 0.283798
+  type: 'test'
+  ...
+# Subtest: codes use only the safe alphabet and the fixed length
+ok 15 - codes use only the safe alphabet and the fixed length
+  ---
+  duration_ms: 0.905899
+  type: 'test'
+  ...
+# Subtest: parseInvite accepts codes, dashed codes, links and rejects junk
+ok 16 - parseInvite accepts codes, dashed codes, links and rejects junk
+  ---
+  duration_ms: 0.430139
+  type: 'test'
+  ...
+# Subtest: pickCaseId is deterministic and in range; empty pool gives null
+ok 17 - pickCaseId is deterministic and in range; empty pool gives null
+  ---
+  duration_ms: 0.183191
+  type: 'test'
+  ...
+# Subtest: newDuel gives one case and the same budget for both players
+ok 18 - newDuel gives one case and the same budget for both players
+  ---
+  duration_ms: 0.174148
+  type: 'test'
+  ...
+# Subtest: join: second player joins, repeats are idempotent, a third is refused
+ok 19 - join: second player joins, repeats are idempotent, a third is refused
+  ---
+  duration_ms: 0.294919
+  type: 'test'
+  ...
+# Subtest: outcome: waits for both, higher server score wins, tie-breaks, draw
+ok 20 - outcome: waits for both, higher server score wins, tie-breaks, draw
+  ---
+  duration_ms: 0.207906
+  type: 'test'
+  ...
+# Subtest: ranks follow XP thresholds
+ok 21 - ranks follow XP thresholds
+  ---
+  duration_ms: 1.921352
+  type: 'test'
+  ...
+# Subtest: first perfect delivery grants stamp and achievements
+ok 22 - first perfect delivery grants stamp and achievements
+  ---
+  duration_ms: 0.746689
+  type: 'test'
+  ...
+# Subtest: wrong verdict gives no stamp; same stamp is never duplicated
+ok 23 - wrong verdict gives no stamp; same stamp is never duplicated
+  ---
+  duration_ms: 0.253879
+  type: 'test'
+  ...
+# Subtest: streak resets after a gap and same-day play does not inflate it
+ok 24 - streak resets after a gap and same-day play does not inflate it
+  ---
+  duration_ms: 0.267563
+  type: 'test'
+  ...
+# Subtest: epoch is 2026-12-01 UTC
+ok 25 - epoch is 2026-12-01 UTC
+  ---
+  duration_ms: 1.199097
+  type: 'test'
+  ...
+# Subtest: day 0 picks the first case and rotation wraps
+ok 26 - day 0 picks the first case and rotation wraps
+  ---
+  duration_ms: 0.200952
+  type: 'test'
+  ...
+# Subtest: rotation is stable within a day (UTC reset at midnight)
+ok 27 - rotation is stable within a day (UTC reset at midnight)
+  ---
+  duration_ms: 0.138276
+  type: 'test'
+  ...
+# Subtest: days before the epoch wrap without crashing
+ok 28 - days before the epoch wrap without crashing
+  ---
+  duration_ms: 0.117129
+  type: 'test'
+  ...
+# Subtest: streak counts consecutive days ending today
+ok 29 - streak counts consecutive days ending today
+  ---
+  duration_ms: 0.216565
+  type: 'test'
+  ...
+# Subtest: streak allows today unanswered if yesterday holds
+ok 30 - streak allows today unanswered if yesterday holds
+  ---
+  duration_ms: 0.119539
+  type: 'test'
+  ...
+# Subtest: a gap breaks the streak
+ok 31 - a gap breaks the streak
+  ---
+  duration_ms: 0.185667
+  type: 'test'
+  ...
+# Subtest: no answers means zero streak
+ok 32 - no answers means zero streak
+  ---
+  duration_ms: 0.103821
+  type: 'test'
+  ...
+# Subtest: content: at least 30 well-formed sourced cases
+ok 33 - content: at least 30 well-formed sourced cases
+  ---
+  duration_ms: 2.390165
+  type: 'test'
+  ...
+# Subtest: content: scenario/evidence never names the answer proverb's distinctive Coptic month or place
+ok 34 - content: scenario/evidence never names the answer proverb's distinctive Coptic month or place
+  ---
+  duration_ms: 0.593133
+  type: 'test'
+  ...
+# Subtest: ranked share includes case, score, questions and rank
+ok 35 - ranked share includes case, score, questions and rank
+  ---
+  duration_ms: 0.955572
+  type: 'test'
+  ...
+# Subtest: personal share is labeled practice and never shows a rank
+ok 36 - personal share is labeled practice and never shows a rank
+  ---
+  duration_ms: 0.234608
+  type: 'test'
+  ...
+# Subtest: missed verdict is shown as missed
+ok 37 - missed verdict is shown as missed
+  ---
+  duration_ms: 0.129418
+  type: 'test'
+  ...
+# Subtest: rank omitted when absent or invalid
+ok 38 - rank omitted when absent or invalid
+  ---
+  duration_ms: 0.197691
+  type: 'test'
+  ...
+# Subtest: inputs are clamped and sanitized
+ok 39 - inputs are clamped and sanitized
+  ---
+  duration_ms: 0.161857
+  type: 'test'
+  ...
+# Subtest: output is spoiler free: only fixed words and numbers, extra fields ignored
+ok 40 - output is spoiler free: only fixed words and numbers, extra fields ignored
+  ---
+  duration_ms: 0.302497
+  type: 'test'
+  ...
+# Subtest: deterministic
+ok 41 - deterministic
+  ---
+  duration_ms: 0.623335
+  type: 'test'
+  ...
+# Subtest: one decision per case, counts and relationships persist
+ok 42 - one decision per case, counts and relationships persist
+  ---
+  duration_ms: 0.88519
+  type: 'test'
+  ...
+# Subtest: side quest is offered once, at two matching decisions, and can be declined
+ok 43 - side quest is offered once, at two matching decisions, and can be declined
+  ---
+  duration_ms: 0.202598
+  type: 'test'
+  ...
+# Subtest: different paths give different letters and different pools
+ok 44 - different paths give different letters and different pools
+  ---
+  duration_ms: 0.440665
+  type: 'test'
+  ...
+# Subtest: old worlds migrate with an empty story; garbage story is repaired
+ok 45 - old worlds migrate with an empty story; garbage story is repaired
+  ---
+  duration_ms: 0.782013
+  type: 'test'
+  ...
+# Subtest: first advance starts run 1 with a case
+ok 46 - first advance starts run 1 with a case
+  ---
+  duration_ms: 1.014525
+  type: 'test'
+  ...
+# Subtest: unfinished case is never replaced
+ok 47 - unfinished case is never replaced
+  ---
+  duration_ms: 0.152675
+  type: 'test'
+  ...
+# Subtest: correct verdicts extend the run and never repeat a case
+ok 48 - correct verdicts extend the run and never repeat a case
+  ---
+  duration_ms: 0.276633
+  type: 'test'
+  ...
+# Subtest: first wrong verdict ends the run, keeps best, next advance starts a fresh run
+ok 49 - first wrong verdict ends the run, keeps best, next advance starts a fresh run
+  ---
+  duration_ms: 0.257025
+  type: 'test'
+  ...
+# Subtest: verdict after run is over or case done is ignored
+ok 50 - verdict after run is over or case done is ignored
+  ---
+  duration_ms: 0.139946
+  type: 'test'
+  ...
+# Subtest: pick is deterministic and differs by run
+ok 51 - pick is deterministic and differs by run
+  ---
+  duration_ms: 0.118109
+  type: 'test'
+  ...
+# Subtest: migrate tolerates junk
+ok 52 - migrate tolerates junk
+  ---
+  duration_ms: 0.771702
+  type: 'test'
+  ...
+# Subtest: board ranks by best, drops zeros, stable ties
+ok 53 - board ranks by best, drops zeros, stable ties
+  ---
+  duration_ms: 6.413641
+  type: 'test'
+  ...
+# Subtest: seed is deterministic and per user/case/attempt
+ok 54 - seed is deterministic and per user/case/attempt
+  ---
+  duration_ms: 0.892023
+  type: 'test'
+  ...
+# Subtest: pickNext never repeats a finished case and is stable
+ok 55 - pickNext never repeats a finished case and is stable
+  ---
+  duration_ms: 0.613377
+  type: 'test'
+  ...
+# Subtest: different players get different orders
+ok 56 - different players get different orders
+  ---
+  duration_ms: 0.307971
+  type: 'test'
+  ...
+# Subtest: tier rule is transparent and bounded
+ok 57 - tier rule is transparent and bounded
+  ---
+  duration_ms: 0.200735
+  type: 'test'
+  ...
+# Subtest: migration keeps progress and survives garbage
+ok 58 - migration keeps progress and survives garbage
+  ---
+  duration_ms: 0.885048
+  type: 'test'
+  ...
+# Subtest: map: districts open with progress, explorer one earlier, deterministic, every case placed once
+ok 59 - map: districts open with progress, explorer one earlier, deterministic, every case placed once
+  ---
+  duration_ms: 0.594182
+  type: 'test'
+  ...
+1..59
+# tests 59
+# suites 0
+# pass 59
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1081.599271
+[exit code: 0]

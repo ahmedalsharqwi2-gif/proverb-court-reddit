@@ -4,7 +4,7 @@
 
 ## Engine status
 - Each case as a standalone case with objects, witnesses, desk and verdict: TODAY
-- Hotspots on painted objects (Library, Old District, Court, Palace lists): TODAY as touchable objects in the existing scene; the case JSON carries a hotspot string per evidence card
+- Hotspots on painted objects (Library, Old District, Court, Palace, Harbor and Inn lists; every evidence card in cases 2 and 4 now carries a hotspot from the integrator's painted lists): TODAY as touchable objects in the existing scene; the case JSON carries a hotspot string per evidence card
 - Campaign folder, case order, requires/sets flags, palace gate at 4 seals, endings lookup by flag set (campaign.json): NEEDS: campaign runner
 - Two real choices (cases 3 and 5) that set flags: NEEDS: choice step and saved flags
 - when:[flag] filtering of evidence and witness answers (cases 7, 8): NEEDS: when filter
@@ -65,7 +65,7 @@ Hoot twist: HELD pending Ahmed's answer: that Hoot once guided Thorne. Nothing i
 |---|---|---|---|---|---|---|---|
 | 1 | mystery-122 | REUSED: The Heavy Bales (Finnish: crying does not help at the market) | Bazaar | 1 The Page of the Market Cry | responsibility | - | s1_bazaar_done |
 | 2 | mystery-s1-02 | NEW: The Order After the Tide (Italian: il tempo è galantuomo) | Harbor | 2 The Page of the Late Hour | patience | s1_bazaar_done | s1_harbor_done |
-| 3 | mystery-s1-03 | NEW: The Pasted Sheet (Korean: ten fathoms of water, not one person's heart) | Library | 3 The Page of the Unseen Inside | appearance-vs-reality | s1_bazaar_done | s1_library_done |
+| 3 | mystery-s1-03 | NEW: The Pasted Sheet (Korean: you can fathom deep water, but not a person's heart) | Library | 3 The Page of the Unseen Inside | appearance-vs-reality | s1_bazaar_done | s1_library_done |
 | 4 | mystery-s1-04 | NEW: The Grey Case (Japanese: walls have ears, screens have eyes) | Inn | 4 The Page of the Thin Boards | prudence | s1_harbor_done, s1_library_done | s1_inn_done |
 | 5 | mystery-s1-05 | NEW: The Cooper's Carved Line (Swahili: the secret of the jar is known by the ladle) | Old District | 5 The Page of the Closest Hand | trust | s1_inn_done | s1_oldtown_done |
 | 6 | mystery-117 | REUSED: The Flipped Stones (Portuguese: whoever wants everything loses everything) | Old District to Palace gate | 6 The Page of the Moved Stones | greed | s1_oldtown_done | s1_stones_done |
@@ -93,7 +93,7 @@ Hoot twist: HELD pending Ahmed's answer: that Hoot once guided Thorne. Nothing i
   - final verdict: 3-step verdict
 - Proverb mechanic (wait-and-compare): The case rewards waiting for the records to line up: the order, the tide and the gate log each hold a fixed hour, and the answer appears when they are set in order. A hurried accusation of the bargewoman is refuted by her toll pass.. Engine: TODAY (timeline on the deduction desk as pinned cards)
 
-### Case 3: NEW: The Pasted Sheet (Korean: ten fathoms of water, not one person's heart) (Library)
+### Case 3: NEW: The Pasted Sheet (Korean: you can fathom deep water, but not a person's heart) (Library)
 - Page 3: The Page of the Unseen Inside. Theme: appearance-vs-reality (appearance-vs-reality, trust).
 - Role: A sheet of the Weights scroll was replaced. The old words made the tolls the city's common charge. Culprit Fenn. Names the plan's goal. CHOICE: file the pieces with the Courthouse (page_filed) or keep them in the Library (page_held). Seal card seal3.
 - Engine: TODAY as cards. NEEDS: order puzzle block; NEEDS: choice step.
@@ -179,9 +179,9 @@ Hoot twist: HELD pending Ahmed's answer: that Hoot once guided Thorne. Nothing i
 
 ## Locations
 - **Bazaar**: Teaches touchable evidence; small frauds hide in daily trade. Case 1.
-- **Harbor**: Holds the movement records. Teaches timelines. Case 2.
+- **Harbor**: Holds the movement records. Teaches timelines. Case 2. Hotspots: mooring bollard with coiled rope (front left), second bollard (mid-quay), lateen-sailed boat (left, moored), second sailboat with raised sails (center), stacked wooden crates (right), wooden barrel with coiled rope (front right), canvas tarp over crates, large red-lidded jar, clay amphorae by the archway, hanging brass lantern under the awning, canvas awning, stone arcade building, lighthouse across the water, setting sun, distant city walls and palms, mooring ropes.
 - **Library**: Holds the record copies and the means to rebuild a damaged page. Case 3. Hotspots: writing desk with scroll and lantern, ladder shelf, small chest, crate of rolled scrolls, armillary globe, cat statue, scroll bundle on the low pedestal.
-- **Inn**: The gossip exchange. Teaches what people say they heard against what the records show. Case 4.
+- **Inn**: The gossip exchange. Teaches what people say they heard against what the records show. Case 4. Hotspots: stone fireplace with fire, fire irons, wooden mantel with brass jugs, plate and bowls, potted plant on the mantel, painted papyrus panel above the mantel, large pierced-brass hanging lantern (center), two small hanging lanterns (right), wall sconces, wooden staircase, upper gallery balustrade, tapestries over the balcony rail (red, blue), night window with palm, painted wooden columns, wooden tables (left, center, right), benches and a stool, woven table runners, pottery shelves with jugs and amphorae, large storage jar by the stairs, potted palm by the stairs, candle lantern on the right table, pitcher and bowl on the foreground table, floor rugs, stone flag floor.
 - **Old District**: Private trade and coded tallies. Teaches decoding. Cases 5 and 6. Hotspots: stone well and bucket, pots, carved door, hanging cloths, street archway.
 - **Courthouse**: Where records are stamped. Teaches signature comparison and custody. Case 7. Hotspots: judge's bench with scales, witness stand, floor star medallion, bird statues with torches.
 - **Palace district**: Unlocked at 4 Seal Marks. Holds the Founding Ledger. Finale. Hotspots: gold gates, sphinx statue, lily pool, lantern bench.

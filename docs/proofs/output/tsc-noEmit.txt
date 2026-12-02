@@ -1,0 +1,2 @@
+$ npx tsc --noEmit -p .
+[exit code: 0]
