@@ -1,0 +1,21 @@
+.fin { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px 22px 28px; background: radial-gradient(ellipse at 50% 30%, #4a1a30 0%, #1d0a14 70%); color: #fff3d6; text-align: center; font-family: Georgia, serif; overflow: hidden; }
+.fin-glow { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 50% 38%, rgba(242,180,49,.0), rgba(242,180,49,.0) 40%); transition: background 1.2s ease; }
+.fin[data-kind="verdict"] .fin-glow, .fin[data-kind="proverb"] .fin-glow { background: radial-gradient(circle at 50% 38%, rgba(242,180,49,.28), rgba(242,180,49,0) 62%); }
+.fin-dots { position: absolute; top: 14px; left: 0; right: 0; display: flex; gap: 5px; justify-content: center; }
+.fin-dots i { width: 18px; height: 4px; border-radius: 2px; background: rgba(255,243,214,.2); }
+.fin-dots i.on { background: #f2b431; }
+.fin-skip { position: absolute; top: 24px; right: 14px; background: none; border: 1px solid rgba(255,243,214,.35); color: #fff3d6; border-radius: 999px; padding: 6px 14px; font-size: .8rem; min-height: 36px; }
+.fin-stage { position: relative; max-width: 340px; width: 100%; min-height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+.fin-label { font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: #f2b431; min-height: 1em; }
+.fin-text { font-size: 1.3rem; line-height: 1.45; margin: 0; }
+.fin[data-kind="clash"] .fin-text { color: #ffb3c6; text-decoration: line-through; text-decoration-color: rgba(255,179,198,.55); text-decoration-thickness: 2px; }
+.fin[data-kind="verdict"] .fin-text { font-size: 1.5rem; font-weight: 900; color: #f2b431; }
+.fin[data-kind="proverb"] .fin-text { font-style: italic; font-size: 1.35rem; }
+.fin-sub { margin: 0; font-size: 1rem; opacity: .75; }
+.fin-art { display: flex; justify-content: center; min-height: 0; }
+.fin-art .portrait-img, .fin-art .hoot-img { border-radius: 50%; border: 3px solid #f2b431; box-shadow: 0 0 28px rgba(242,180,49,.45); }
+.fin-card { animation: fin-in .7s ease both; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.fin-next { margin-top: 22px; background: #f2b431; color: #3d0f24; border: 0; border-radius: 999px; font-weight: 800; padding: 14px 30px; font-size: 1rem; min-height: 48px; min-width: 160px; }
+.fin-hint { position: absolute; bottom: 10px; font-size: .7rem; opacity: .5; }
+@keyframes fin-in { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .fin-card { animation: none; } .fin-glow { transition: none; } }

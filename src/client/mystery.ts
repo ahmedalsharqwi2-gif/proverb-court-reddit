@@ -4,6 +4,7 @@ import { hootImg, portraitImg, portraitsFor, propImg } from './art';
 void 0;
 import { openShareCard } from './share';
 import { openCampaign } from './campaign/campaign';
+import { mountFinale } from './finale/finale';
 import { mount as mountTimeline } from './puzzles/timeline';
 import { mount as mountDocs } from './puzzles/docs';
 import { mount as mountMarks } from './puzzles/marks';
@@ -79,6 +80,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
   const clashes: Array<[Ref, Ref]> = [];
   let pickA: Ref | null = null;
   let verdictId = '', reasonId = '';
+  let finalePending = false;
   const support = new Set<Ref>();
   let phase: 'intro' | 'board' | 'verdict' | 'result' = reveal ? 'result' : (sess.notebook.length ? 'board' : 'intro');
   let note = '';
@@ -475,7 +477,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     go.addEventListener('click', async () => {
       go.disabled = true;
       const r = await post<VerdictApi>(api.verdict, { verdictId, reasonId, support: [...support], contradictions: clashes });
-      if (r.status === 'ok') { sess = r.session; reveal = r.reveal; phase = 'result'; play('gavel'); setTimeout(() => { play(r.reveal.verdictCorrect ? 'correct' : 'incorrect'); if (r.reveal.progress?.newStamp) setTimeout(() => play('stamp'), 700); if (r.reveal.progress?.newAchievements.length) setTimeout(() => play('achievement'), 1200); if (r.reveal.verdictCorrect && id === 'mystery-s1-08') setTimeout(() => play('revelation'), 1900); }, 450); } else note = r.message;
+      if (r.status === 'ok') { sess = r.session; reveal = r.reveal; phase = 'result'; finalePending = r.reveal.verdictCorrect && id === 'mystery-s1-08'; play('gavel'); setTimeout(() => { play(r.reveal.verdictCorrect ? 'correct' : 'incorrect'); if (r.reveal.progress?.newStamp) setTimeout(() => play('stamp'), 700); if (r.reveal.progress?.newAchievements.length) setTimeout(() => play('achievement'), 1200); }, 450); } else note = r.message;
       render(); window.scrollTo({ top: 0 });
     });
     row.append(go, back); root.append(row);
@@ -483,6 +485,15 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
 
   function result(): void {
     const rv = reveal!; const b = rv.breakdown;
+    if (finalePending) {
+      finalePending = false;
+      const vk = portraits[verdictId]; const vc = m.characters.find((c) => c.id === verdictId);
+      mountFinale(document.body, { explanation: rv.explanation, genuineContradictions: rv.genuineContradictions, truth: rv.truth, verdictText: rv.correctVerdict.text, proverb: rv.proverb, learned: rv.learned }, {
+        verdictArtHtml: vk ? portraitImg(vk, 96, vc ? `Portrait of ${vc.name}` : '') : undefined,
+        onBeat: (bt) => { if (bt.kind === 'verdict') play('revelation'); else if (bt.kind !== 'rise') play('flip'); },
+        onDone: () => result(),
+      });
+    }
     root.replaceChildren(head('The ruling'));
     const hero = el('section', 'mys-result ' + (rv.verdictCorrect ? 'win' : 'lose'));
     hero.append(hootSprite(rv.verdictCorrect ? 'hoot-celebrate' : 'hoot-idea', 110));
