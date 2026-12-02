@@ -18,6 +18,7 @@ run unit npm run test:unit
 run tsc-noEmit npx tsc --noEmit -p .
 run tsc-build npx tsc --build
 run vite-build npx vite build
+{ echo '$ grep hidden puzzle keys in dist/client (brief point 3: JS must not carry them)'; for pat in '"mass"' 'canOpenRoom6At7thBell' 'deflectLine' 'holdLine' 'answerOrder'; do if grep -rq "$pat" dist/client/ 2>/dev/null; then echo "FAIL $pat present in client bundle"; else echo "clean: $pat absent from client bundle"; fi; done; } > docs/proofs/output/bundle-leaks.txt
 $N tools/devserver.ts > /tmp/verify-dev.log 2>&1 & DEV=$!
 sleep 2
 run mobile node tools/verify/mobile-shots.mjs docs/proofs/mobile

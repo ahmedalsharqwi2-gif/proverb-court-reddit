@@ -1,5 +1,6 @@
 // Leak check: toPublic(case) must not expose the solution before delivery.
 import { toPublic } from '../../src/server/mystery/engine.ts';
+import { publicSpec as v3PublicSpec } from '../../src/server/mystery/puzzles-v3/index.ts';
 import { loadAll } from './lib.ts';
 
 const FORBIDDEN_KEYS = ['solution', 'decisive', 'truth', 'missed', 'explanation', 'proverb', 'sources', 'answer', 'detail', 'verdictId', 'reasonId', 'contradictions', 'note', 'stamp'];
@@ -35,6 +36,15 @@ for (const { c } of cases) {
   checks++; if (pub.reasons.some((v) => Object.keys(v).some((x) => x !== 'id' && x !== 'text'))) bad.push('reason choice has extra field');
   if (bad.length) bad.forEach((b) => failures.push(`${c.id}: ${b}`)); else clean++;
 }
+// V3 puzzle public specs (scale, inn, confront, board, docs, marks, seals): hidden key data
+// (real masses, room-key truth, crack tables, fragment order, cipher text) must never project.
+// Note: confront statements legitimately carry the witness's spoken "answer" text; that is public by design.
+const V3_FORBIDDEN = ['"mass"', 'canOpenRoom6At7thBell', '"cracks"', 'deflectLine', 'holdLine', 'answerOrder', '"plaintext"'];
+for (const kind of ['scale', 'inn', 'confront', 'board', 'docs', 'marks', 'seals']) {
+  const j = JSON.stringify(v3PublicSpec(kind));
+  for (const f of V3_FORBIDDEN) { checks++; if (j.includes(f)) failures.push(`v3 ${kind}: public spec contains ${f}`); }
+}
+
 // Informational bias stats: is the correct option guessable by position or length?
 let rLongest = 0, vLongest = 0, rFirst = 0, vFirst = 0, nr = 0;
 for (const { c } of cases) {

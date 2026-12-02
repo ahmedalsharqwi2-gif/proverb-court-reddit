@@ -87,3 +87,15 @@ engine, never taken from client-shaped payloads.
   8 random bytes, unguessable in practice, and non-participants cannot read duel state.
 - **Mod menu actions** (`post-today`, `post-case-form`) rely on Devvit's moderator-only enforcement for
   menu items; they perform no app-level role check.
+- **Puzzle answers are brute-forceable through free retries (low).** A wrong puzzle answer costs nothing
+  and changes nothing, so a determined player can enumerate choices (e.g. pick each scale weight in turn,
+  at most 4 tries; the inn's wrong-count feedback shortens its search further). This bypasses the puzzle
+  *experience* only: the finding card is never decisive evidence (`validateCase` enforces it), scoring
+  draws exclusively from decisive refs, and no XP/score/reward follows from a puzzle solve. Fixing this
+  would mean an attempt cost or lockout — a game-design decision, left to the owner.
+- **Hidden puzzle keys are server-only by construction and by test.** Real masses, the scale answer, the
+  inn's room-key truth, the confrontation crack tables, fragment order and cipher plaintext live only in
+  `puzzles-v3/*.json` (server bundle). `publicSpec` projects stamps/sides, rooms/bells/records and
+  statement texts only. Locked by `puzzle-security.test.ts` (route level), `case-puzzles.test.ts`
+  (engine level), the v3 section of `tools/verify/leaks.ts`, and a `dist/client` bundle grep in
+  `tools/verify/run-all.sh` (`docs/proofs/output/bundle-leaks.txt`).
