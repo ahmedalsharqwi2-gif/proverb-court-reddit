@@ -12,7 +12,7 @@ blocked on an external step; date = when the evidence was produced.
 | 3 | Core gameplay: fictional scenario + evidence cards + 3-4 proverb options + verdict + explanation + sources + difficulty | DONE (2026-12-01) | `src/shared/types.ts`, 30 cases in `src/shared/cases.json`; screenshots |
 | 4 | Content system: >= 30 validated, sourced cases; nothing invented | DONE (2026-12-01) | 30 cases, 41 proverbs, each verbatim-verified against its sources by `tools/build_cases.py` (fails the build on mismatch); see `docs/CONTENT.md` |
 | 5 | Deterministic daily selection | DONE (2026-12-01) | `caseForDay` = epoch + modular index; seeded per-case option shuffle |
-| 6 | Reddit integration: daily scheduler post, menu action, install trigger | DONE (install trigger verified live 2026-12-01); cron post PENDING (first scheduled run is 00:05 UTC) | `devvit.json` cron `5 0 * * *`, `routes/menu.ts`, `routes/triggers.ts`; the install trigger created the live post in r/proverb_verdict_dev |
+| 6 | Reddit integration: daily scheduler post, menu action, install trigger | DONE (2026-12-02) | `devvit.json` cron `5 0 * * *`, `routes/menu.ts`, `routes/triggers.ts`; the daily case for 2026-12-02 UTC ("The Missing Savings Pool") was delivered and locked live on r/proverb_verdict_dev (build 0.1.2): "Verdict delivered. Score 0/100. One scored attempt per case." |
 | 7 | Social mechanics: community distribution, streak, reasoning tags, archive | DONE (live, 2026-12-01; archive view not yet exercised live) | `core/store.ts`; a real verdict was submitted on Reddit and the results showed 1 verdict, reasoning tag, streak 1 day, next-case countdown: `docs/screenshots/live-reddit-results.png` |
 | 8 | Visual design: readable on mobile + desktop, courtroom identity | DONE (2026-12-01) | real renders in `docs/screenshots/` (390px and 1280px, case/results/splash) |
 | 9 | Security: no answer leakage before verdict, no secrets in repo | DONE (2026-12-01) | `toPublic()` strips answer/explanation/sources; reveal gated; repo grep: no secrets |
@@ -26,17 +26,19 @@ blocked on an external step; date = when the evidence was produced.
 |---|---|---|
 | Public GitHub repo with README | DONE (2026-12-01) | https://github.com/ahmedalsharqwi2-gif/proverb-court-reddit |
 | Working Devvit app (uploaded) | DONE (2026-12-01) | app `proverb-verdict`: https://developers.reddit.com/apps/proverb-verdict ; upload log ended "Finishing upload... done" |
-| Public test subreddit (< 200 members) | Created 2026-12-01; PUBLIC status unconfirmed | https://www.reddit.com/r/proverb_verdict_dev ; created Private, a request to change to public was submitted (Reddit said reviews take under 24 h); the mod sidebar later showed Public, not verified from a logged-out view |
+| Public test subreddit (< 200 members) | DONE (2026-12-02) | https://www.reddit.com/r/proverb_verdict_dev ; sidebar shows Public |
 | Playtested on Reddit | DONE (2026-12-01) | full flow played live as the subreddit mod: `docs/screenshots/live-reddit-choices.png`, `live-reddit-results.png` |
 | Demo video (< 1 min, optional) | PENDING | optional per rules; decide after playtest |
 | Devpost submission + legal attestations | PENDING (owner action) | requires Ahmed's own approval and account; never submitted by an agent |
 
 ## Known limitations (honest list)
 
-- Verified live on a Reddit test subreddit: install-trigger post, verdict
-  submission, Redis persistence of the vote, results view, streak. Not yet
-  verified live: the daily cron post and multi-user vote counts (only one
-  verdict exists), and the archive view.
+- Verified live on r/proverb_verdict_dev: install-trigger post, daily case
+  delivery + one-attempt lock, verdict submission, Redis persistence, results
+  view, streak, survival, duel hall, personal adventure (2026-12-02, 0.1.2).
+  Not yet verified live: multi-user vote counts and two-account isolation
+  (no second Reddit account available); automated isolation tests stand in,
+  labeled as automated.
 - The Egyptian-press sources are usage attestations in news articles, not the
   printed Taymur collection; this is stated in each affected case's sources.
 - Weather-lore proverbs are folklore. The app says so in every explanation; it
@@ -63,7 +65,7 @@ Version 0.0.4 is on r/proverb_verdict_dev only; r/DailyVerdict is still on 0.0.3
 | Content: hand-written cases with sources | DONE locally, 113 cases | Provenance in `docs/provenance/`. Each proverb source was re-fetched; dead links were replaced (132, 133, 137, 138) or dropped (124 second source). Skipped as same-idea or exact duplicates: 123 (first and Georgian drafts), 125, 130 (first draft); see `docs/provenance`. |
 | First-time onboarding and info panels | DONE locally | 797b57e; seen-flag `dv-onboarded-v1`. |
 | Performance: first personal state call | DONE locally | 5.2 s to about 10 ms (1612ba3). Real Reddit latency not measured. |
-| Real-Reddit playtest of V4 | PENDING | No deploy authorized. |
+| Real-Reddit playtest | DONE (2026-12-02, build 0.1.2) | Full Season One campaign played live as u/OkLimit6592 on r/proverb_verdict_dev: 8/8 cases 100/100, 7/7 Seal Marks + seal_8, Book of Wisdom 8/8, endings E1 + E5 verified by name. See the live-verification section below. |
 | Recorded gameplay video | PENDING | Handled by a separate harness agent. |
 
 ## V5: The Lost Book of Wisdom (in progress)
@@ -106,3 +108,36 @@ All rows verified locally (dev server, headless browser at 390 px unless noted).
 | Real human playtest | NOT DONE | needs real players |
 | Fresh Reddit post and deploy of this branch | NOT DONE | needs an explicit go |
 | Videos | NOT DONE | Video B on hold |
+
+## Season One campaign: live verification on real Reddit (2026-12-02, build 0.1.2, r/proverb_verdict_dev, account u/OkLimit6592)
+
+All evidence is real Reddit screenshots (`cloud-browser-20261202-*.png` in the audit package); automated items are labeled automated.
+
+| Item | Status | Evidence |
+|---|---|---|
+| Case 1 scale puzzle (weighing, wrong-then-right path) | DONE | 100/100; wrong placement produced meaningful imbalance feedback without revealing the answer |
+| Case 2 timeline puzzle | DONE | 100/100; wrong order rejected with a logical contradiction, correct order accepted |
+| Case 3 document reconstruction | DONE | 100/100; fragment order + altered marks |
+| Case 4 inn/board puzzle | DONE | 100/100; wrong key assignment rejected |
+| Case 5 substitution cipher | DONE | 100/100; decoded text submitted, server-side check |
+| Case 6 Seal Marks puzzle | DONE | 100/100; incomplete answer silently rejected, completed answer accepted (screenshot 162209) |
+| Case 7 confrontation puzzle + flag page_filed | DONE | 100/100 (162810); flag live-verified in Halloway flag-gated dialogue and evidence alternates |
+| Case 8 deduction-board puzzle + flag key_shared | DONE | 100/100 (163412); correct strand mapping first try; key_shared re-confirmed in Halloway dialogue |
+| Book of Wisdom 8/8 pages | DONE | all 8 pages displayed (163616); page-8 note appeared only after case 8 (163608) |
+| Ending E1 "The Open Ledger" | DONE, by name | E1 card + "ACHIEVEMENT UNLOCKED: Second Perch" + hoot_path outcome line (163741); hoot_path "Stay at my shoulder." confirmed on the permanence dialog (163726) |
+| Ending E5 "The Unwritten Page" | DONE, by name | bonus card after E1 (163755): all-8-seals + hoot_path gate passed |
+| Cinematic ending sequence | DONE | 8/8 epilogue frames incl. Hoot confession (163637) and "teacher's worst forgery" (163654) |
+| Daily case delivery + one-attempt enforcement | DONE | 2026-12-02 daily locked after verdict: "One scored attempt per case"; ruling breakdown Verdict 0/50, Reasoning 0/30, Decisive 0/20 for a wrong verdict (163904) |
+| Survival / duel / personal adventure / Quick Verdict | DONE (load + behavior) | 163917, 163926; adventure isolation copy "Results here never touch the daily, weekly or ranked boards" |
+| Proverbs / Book integration review | DONE | docs/PROVERBS_BOOK_REVIEW.md: 8/8 page-case matches, 8/8 proverb text matches, sources 2/2 per page, one cosmetic wisdomNote theme-label mismatch (case 8) logged |
+| Hidden weights/answer keys never reach the browser before solve | DONE (automated) | leaks verifier exit 0 incl. v3 public specs + client bundle grep |
+| Server owns weighing/scores/rewards; answer-inference + attempt-count tampering | DONE (automated) | 19-test security suite + scoring-golden verifier exit 0; live wrong-verdict scored 0/100 server-side |
+| Concurrent double verdict, no duplicate rewards | DONE (automated) | race test in the security suite; live re-entry shows "Verdict delivered" lock |
+| Corrupt records fail safe | DONE (automated) | corrupt-state tests in the security suite |
+| Two-account live isolation | PENDING | needs a second Reddit account; automated isolation tests stand in, labeled automated |
+| Puzzle brute-force oracle | LOW, documented | scale-pick oracle documented in SECURITY_REVIEW.md; accepted as LOW |
+
+## Known issues for the audit notes
+
+- Cosmetic: stale card-detail `.overlay` elements can stack over later screens; dismissible, no score impact.
+- Cosmetic: case 8 wisdomNote theme label does not match its referenced pages' themes (see PROVERBS_BOOK_REVIEW.md section 4).
