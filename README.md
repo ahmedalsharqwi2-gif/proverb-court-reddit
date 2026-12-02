@@ -4,6 +4,19 @@ A daily Reddit detective game with a judge owl called Hoot. Every day a new fict
 
 Built for the **Reddit Game of the Day Hackathon** (Devvit Web). Free and open source (MIT). Entry category: daily game.
 
+## Try it
+
+- Demo post (public test subreddit): https://www.reddit.com/r/proverb_verdict_dev/comments/1yatbxg/
+- App listing: https://developers.reddit.com/apps/proverb-verdict
+- Open the post and tap to play. First time, Hoot gives a short tour. No sign-up and nothing to pay.
+
+## Against the four judging criteria
+
+- **Delightful UX**: illustrated Old City map, hands-on puzzles (scales, harbor timeline, torn documents, cipher, inn floor plan, seal marks), Hoot hints, mobile first.
+- **Polish**: 242 of 242 tests pass; 119 of 119 cases pass solvability and answer-leak checks; hidden puzzle keys never reach the client.
+- **Reddity**: one shared case per day in a Reddit post, community vote, weekly board, share card, async duels.
+- **Daily Content**: 30 weather-lore daily cases, 111 investigation cases, an 8-case campaign, 56 sourced proverb pages.
+
 ## How to play
 
 1. **Open today's case** from the post. A new case opens every day at 00:00 UTC. The first time, Hoot gives a short tour.
