@@ -521,7 +521,7 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     const line = (l: string, v: number, mx: number, n?: string) => { const r = el('div', 'bd'); const top = el('div', 'bd-top'); top.append(el('span', null, l), el('b', null, `${v} / ${mx}`)); const bar = el('div', 'bd-bar'); const f = el('i'); f.style.width = `${(100 * v) / mx}%`; bar.append(f); r.append(top, bar); if (n) r.append(el('small', null, n)); bd.append(r); };
     line('Verdict', b.verdict, b.verdictMax, b.verdictNote);
     line('Reasoning', b.reasoning, b.reasoningMax, `Reason ${b.reasonPoints}/15, clashes ${b.contradictionsFound} of ${b.contradictionsTotal} found (${b.contradictionPoints}/15)`);
-    line('Decisive evidence', b.evidence, b.evidenceMax, `You found ${b.decisiveFound} of ${b.decisiveTotal} decisive clues.`);
+    line('Decisive evidence', b.evidence, b.evidenceMax, `You found ${b.decisiveFound} of ${b.decisiveTotal} decisive clues. Only the ones you cited as proof in your verdict earn evidence points.`);
     root.append(bd);
     const tr = el('section', 'mys-card'); tr.append(el('h3', null, 'What happened'), el('p', null, rv.truth), el('p', 'muted', `Right verdict: ${rv.correctVerdict.text}.`));
     rv.genuineContradictions.forEach((g) => tr.append(el('p', 'clue', g))); root.append(tr);

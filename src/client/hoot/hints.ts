@@ -14,7 +14,12 @@ function mk<K extends keyof HTMLElementTagNameMap>(t: K, cls: string, text?: str
 
 /** No-op when the case has no hint line (or content cannot load). Safe to call without awaiting. */
 export function renderHintOverlay(container: HTMLElement, caseId: string, where: 'intro' | 'outro'): void {
+  // A late overlay would shift the page under the player's finger and swallow their click, so if they
+  // already interacted while it loaded, skip it (the hint is optional flavor).
+  let touched = false;
+  container.addEventListener('pointerdown', () => { touched = true; }, { once: true, capture: true });
   void loadContent().then((content) => {
+    if (touched) return;
     const h = content ? findHint(content.hintLines, caseId, where) : undefined;
     if (!h) return;
     if (container.querySelector(`.hoot-hint[data-hint="${hintId(caseId, where)}"]`)) return;

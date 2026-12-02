@@ -67,3 +67,4 @@
   .cp-node-available { box-shadow: 0 0 0 3px rgba(242,210,122,.55); }
 }
 .cp-chip-btn{cursor:pointer;font:inherit;min-height:44px;display:inline-flex;align-items:center;}
+.cp-modal .ghost { color: #7a1f45; background: transparent; border: 2px solid #7a1f45; font-weight: 700; min-height: 44px; }
