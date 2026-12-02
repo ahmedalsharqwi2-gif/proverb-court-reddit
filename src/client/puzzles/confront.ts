@@ -31,6 +31,7 @@ export function mount(root: HTMLElement, spec: ConfrontPublic, submit: Submit, o
     b.append(h('span', 'pv3-q', s.text), h('span', 'pv3-a', `"${s.answer}"`));
     b.addEventListener('click', () => { stmt = s.id; render(); }); sBox.append(b); return { s, b };
   });
+  if (!spec.statements.length) sBox.append(h('p', 'pv3-empty', `${spec.witnessName} has not said anything yet. Close this, open People, and ask him his questions. What he says will be listed here to challenge.`));
   card.append(sBox, h('h4', 'pv3-sub', '2. Lay evidence before him'));
   const eBox = h('div', 'pv3-evs'); eBox.setAttribute('role', 'radiogroup'); eBox.setAttribute('aria-label', 'Evidence');
   const eBtns = spec.evidence.map((e) => {

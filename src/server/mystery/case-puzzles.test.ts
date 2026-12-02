@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { inspect, newSession, solvePuzzle, toPublic, validateCase } from './engine.ts';
+import { ask, inspect, newSession, solvePuzzle, toPublic, validateCase } from './engine.ts';
 import { CAMPAIGN_CASES } from './campaign.ts';
 import type { MysterySession } from '../../shared/mystery-types.ts';
 
@@ -95,4 +95,16 @@ test('finale board only lists records from evidence the player inspected', () =>
   const more = cards({ ...own, seen: ['mystery-122:weights', 'mystery-s1-02:order', 'mystery-s1-04:nope'] });
   assert.ok(more.includes('weights') && more.includes('order') && !more.includes('nope'));
   assert.ok(more.length < 19);
+});
+
+test('case 7 confrontation lists a statement once the clerk has been asked, and a challenge then solves', () => {
+  const c7 = CAMPAIGN_CASES['mystery-s1-07']!;
+  let s = inspectAll(c7, ['inkbook', 'roster']);
+  const none = (toPublic(c7, undefined, 1, s).puzzles![0]!.spec as { statements: unknown[] }).statements.length;
+  assert.equal(none, 0);
+  const r = ask(c7, s, 'pryce-ink'); assert.ok(r.ok); if (r.ok) s = r.session;
+  const st = (toPublic(c7, undefined, 1, s).puzzles![0]!.spec as { statements: Array<{ id: string }> }).statements;
+  assert.deepEqual(st.map((x) => x.id), ['pryce-ink']);
+  const out = solvePuzzle(c7, s, c7.puzzles![0]!.id, { challenges: [{ statement: 'pryce-ink', evidence: 'inkbook' }] });
+  assert.ok(out.ok);
 });
