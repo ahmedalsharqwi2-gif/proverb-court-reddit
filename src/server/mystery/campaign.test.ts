@@ -35,6 +35,7 @@ test('campaign cases are in no ranked, daily, survival, duel or personal pool', 
 export function optimalScore(c: MysteryCase): number {
   let s: MysterySession = newSession(c);
   for (const e of c.evidence) {
+    if (e.unlockedBy) continue; // puzzle findings unlock by solving the puzzle
     const r = inspect(c, s, e.id);
     assert.ok(r.ok, `inspect ${e.id}`);
     s = r.session;

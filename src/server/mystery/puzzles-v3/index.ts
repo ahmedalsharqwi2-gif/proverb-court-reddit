@@ -32,3 +32,8 @@ export function findingOf(kind: string): { title: string; glance: string; detail
   const k = (keysA[kind] ?? ({ docs, marks, seals } as Record<string, unknown>)[kind]) as { finding?: { title: string; glance: string; detail: string } } | undefined;
   return k?.finding ?? null;
 }
+/** Inn records are only shown once the evidence they come from has been inspected. */
+export function recordEvidence(kind: string): Record<string, string> {
+  if (kind !== 'inn') return {};
+  return Object.fromEntries((inn as unknown as { records: Array<{ id: string; evidence: string }> }).records.map((r) => [r.id, r.evidence]));
+}

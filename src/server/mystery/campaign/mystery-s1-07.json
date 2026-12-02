@@ -128,6 +128,14 @@
    "hotspot": "floor star medallion",
    "optional": true,
    "setsFlag": "seal_7"
+  },
+  {
+   "id": "clerkbroken",
+   "title": "The clerk's account breaks",
+   "kind": "document",
+   "glance": "His own statements fail against the roster and the ink book.",
+   "detail": "Pryce says the Registrar signed the order in his chamber at the fourth bell, but the roster has the Registrar in the Great Hall from the third bell to the fifth. Pryce says he uses the Registrar's black ink, but the ink issue book gives Pryce's desk only brown, and the Palace order is in brown.",
+   "unlockedBy": "confront-mystery-s1-07"
   }
  ],
  "questions": [
@@ -348,5 +356,20 @@
   "text": "Earlier pages, the Late Hour and the Moved Stones: hours keep their order, and overreach has a price. Here, a record keeps what was done, whatever is said about it afterward.",
   "notEvidence": true,
   "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
- }
+ },
+ "puzzles": [
+  {
+   "id": "confront-mystery-s1-07",
+   "kind": "confront",
+   "title": "The clerk's account breaks",
+   "prompt": "Face the clerk. Pick one of his statements, then lay one piece of evidence before him. He answers only from what he has already said.",
+   "requiresEvidence": [
+    "inkbook",
+    "roster"
+   ],
+   "hints": [],
+   "success": "His own statements fail against the roster and the ink book.",
+   "finding": "clerkbroken"
+  }
+ ]
 }

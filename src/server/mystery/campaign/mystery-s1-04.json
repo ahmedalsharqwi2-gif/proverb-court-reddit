@@ -92,6 +92,14 @@
    "optional": true,
    "setsFlag": "seal_4",
    "hotspot": "large storage jar by the stairs"
+  },
+  {
+   "id": "floorplan",
+   "title": "The floor plan and the key",
+   "kind": "document",
+   "glance": "Only one person could open Room 6 at the seventh bell.",
+   "detail": "Wren sat at the common table with ten diners from the sixth bell to the eighth. Only Wren's own key or the spare from Mara's box opens the Room 6 lock, and every key out and back is chalked on Davin's slate. The slate sends key 6 out to the Room 7 guest at the seventh bell.",
+   "unlockedBy": "inn-mystery-s1-04"
   }
  ],
  "questions": [
@@ -287,5 +295,20 @@
   "text": "Earlier page, the Market Cry: a loud claim without proof does not move a deal. Here, think about what was said aloud and who could have heard it, then look for what can be proved.",
   "notEvidence": true,
   "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
- }
+ },
+ "puzzles": [
+  {
+   "id": "inn-mystery-s1-04",
+   "kind": "inn",
+   "title": "The floor plan and the key",
+   "prompt": "Rooms 6 and 7 share thin boards. Read the records on the plan, then say who could open Room 6 at the seventh bell.",
+   "requiresEvidence": [
+    "register",
+    "keyslate"
+   ],
+   "hints": [],
+   "success": "Only one person could open Room 6 at the seventh bell.",
+   "finding": "floorplan"
+  }
+ ]
 }

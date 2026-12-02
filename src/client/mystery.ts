@@ -8,6 +8,10 @@ import { mount as mountTimeline } from './puzzles/timeline';
 import { mount as mountDocs } from './puzzles/docs';
 import { mount as mountMarks } from './puzzles/marks';
 import { mount as mountSeals } from './puzzles/seals';
+import { mount as mountScale } from './puzzles/scale';
+import { mount as mountInn } from './puzzles/inn';
+import { mount as mountConfront } from './puzzles/confront';
+import './puzzles/puzzles-v3.css';
 import './puzzles/puzzles-v3b.css';
 import { evPropUrl, DISTRICT_BG } from './ev-art';
 import './puzzles/puzzles.css';
@@ -268,7 +272,11 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
     box.append(sec);
   }
 
-  function openPuzzle(pz: NonNullable<PublicMystery['puzzles']>[number]): void {
+  async function openPuzzle(pz: NonNullable<PublicMystery['puzzles']>[number]): Promise<void> {
+    if (pz.kind !== 'timeline') { // the server only sends the puzzle's content after its evidence is inspected (and refreshes it as you find more)
+      try { const fresh = (await (await fetch(api.get)).json()) as MysteryApi; if (fresh.status === 'ok') { sess = fresh.session; const np = fresh.mystery.puzzles?.find((x) => x.id === pz.id); if (np) { pz = np; if (fresh.mystery.puzzles) m.puzzles = fresh.mystery.puzzles; } } } catch { /* use what we have */ }
+      if (!pz.spec) return;
+    }
     const ov = el('div', 'overlay'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', pz.title);
     const card = el('div', 'zoom pz-modal'); card.append(el('h3', null, pz.title), el('p', 'muted', pz.prompt));
     const host = el('div'); card.append(host);
@@ -283,9 +291,12 @@ export async function openMystery(h: H, id: string, onBack: () => void, api: Api
         const see = el('button', 'cta', 'See what it shows'); see.addEventListener('click', () => { ov.remove(); render(); if (r.entry && r.card) zoom(r.card.kind, r.card.title, r.entry, r.card.id); });
         card.insertBefore(see, close);
       }
-      return { correct: r.solved, message: r.message };
+      return { correct: r.solved, message: r.message, detail: r.detail };
     };
-    if (pz.kind === 'docs') mountDocs(host, pz.spec as never, submit as never);
+    if (pz.kind === 'scale') mountScale(host, pz.spec as never, submit as never);
+    else if (pz.kind === 'inn') mountInn(host, pz.spec as never, submit as never);
+    else if (pz.kind === 'confront') mountConfront(host, pz.spec as never, submit as never);
+    else if (pz.kind === 'docs') mountDocs(host, pz.spec as never, submit as never);
     else if (pz.kind === 'marks') mountMarks(host, pz.spec as never, submit as never);
     else if (pz.kind === 'seals') mountSeals(host, pz.spec as never, submit as never);
     else mountTimeline(host, { id: pz.id, purpose: '', hints: pz.hints, events: pz.events ?? [] }, submit as never);

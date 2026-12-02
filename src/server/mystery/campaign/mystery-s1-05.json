@@ -84,6 +84,14 @@
    "hotspot": "carved door",
    "optional": true,
    "setsFlag": "seal_5"
+  },
+  {
+   "id": "carvedline",
+   "title": "The carved line, decoded",
+   "kind": "document",
+   "glance": "The line holds the count, the goods and the terms.",
+   "detail": "Decoded with the cooper's table, the line reads EIGHT BARRELS UNPAID. It matches the eight barrels that left the yard, and the cash tin shows nothing paid in that day.",
+   "unlockedBy": "marks-mystery-s1-05"
   }
  ],
  "cipher": {
@@ -323,5 +331,24 @@
   "text": "Earlier page, the Unseen Inside: how a person seems tells you little about their reasons. Here, weigh who can read the work, and who you let hold the key.",
   "notEvidence": true,
   "note": "Conceptual only. Shown in a notes panel. Not an evidence card, not a witness answer, never referenced by the solution."
- }
+ },
+ "puzzles": [
+  {
+   "id": "marks-mystery-s1-05",
+   "kind": "marks",
+   "title": "Read the carved line",
+   "prompt": "Decode the line carved on the cooper's door with his table of signs. Tap a sign, then tap its letter.",
+   "requiresEvidence": [
+    "tally",
+    "key"
+   ],
+   "hints": [
+    "The line has three groups of signs. Each group is one word.",
+    "The cooper says the line holds the count, the goods and the terms.",
+    "Check your reading against the barrels taken and the money in the tin."
+   ],
+   "success": "The line holds the count, the goods and the terms.",
+   "finding": "carvedline"
+  }
+ ]
 }

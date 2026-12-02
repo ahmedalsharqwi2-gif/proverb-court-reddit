@@ -66,3 +66,21 @@ test('case 2 timeline and case 6 seals: right answer solves, adds the finding, t
   const good = solvePuzzle(c6, s6, p6.id, { differs: [0, 1, 2], disturbed: 'stones' });
   assert.ok(good.ok && good.solved && good.session.notebook.some((n) => n.ref === `e:${p6.finding}`));
 });
+
+test('puzzle content is withheld until its evidence is inspected, then shows only what the player found', () => {
+  for (const c of withPuzzles) {
+    const pz = c.puzzles![0]!;
+    if (pz.kind === 'timeline') continue;
+    assert.equal(toPublic(c, undefined, 1, newSession(c)).puzzles![0]!.spec, null, pz.id);
+  }
+  const c7 = CAMPAIGN_CASES['mystery-s1-07']!;
+  const s = inspectAll(c7, ['inkbook', 'roster']);
+  const spec1 = toPublic(c7, undefined, 1, s).puzzles![0]!.spec as { statements: unknown[]; evidence: Array<{ id: string }> };
+  assert.equal(spec1.statements.length, 0); // nothing asked yet
+  assert.deepEqual(spec1.evidence.map((e) => e.id).sort(), ['inkbook', 'roster']);
+  assert.equal(solvePuzzle(c7, s, c7.puzzles![0]!.id, { challenges: [{ statement: 'pryce-ink', evidence: 'oathbook' }] }).ok, false);
+  const c4 = CAMPAIGN_CASES['mystery-s1-04']!;
+  const r0 = (toPublic(c4, undefined, 1, inspectAll(c4, ['register', 'keyslate'])).puzzles![0]!.spec as { records: unknown[] }).records.length;
+  const r1 = (toPublic(c4, undefined, 1, inspectAll(c4, ['register', 'keyslate', 'boards', 'lock'])).puzzles![0]!.spec as { records: unknown[] }).records.length;
+  assert.ok(r1 > r0 && r1 === 6);
+});

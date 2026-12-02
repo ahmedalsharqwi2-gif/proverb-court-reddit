@@ -260,7 +260,7 @@ campaign.post('/case/:id/puzzle/:pid', async (c) => {
   const r = solvePuzzle(g.mc, s, pid, body.answer);
   if (!r.ok) return c.json({ status: 'error', message: r.message }, 400);
   if (r.session !== s) await redis.set(kSess(id, g.u), JSON.stringify(r.session));
-  return c.json({ status: 'ok', solved: r.solved, message: r.message, session: r.session, ...(r.entry ? { entry: r.entry } : {}), ...(r.card ? { card: r.card } : {}) });
+  return c.json({ status: 'ok', solved: r.solved, message: r.message, ...(r.detail !== undefined ? { detail: r.detail } : {}), session: r.session, ...(r.entry ? { entry: r.entry } : {}), ...(r.card ? { card: r.card } : {}) });
 });
 
 campaign.post('/choice', async (c) => {

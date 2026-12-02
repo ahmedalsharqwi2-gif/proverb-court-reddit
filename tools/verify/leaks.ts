@@ -14,7 +14,7 @@ const frag = (s: string) => s.trim().slice(0, 40);
 let clean = 0, checks = 0;
 for (const { c } of cases) {
   const pub = toPublic(c); const j = JSON.stringify(pub); const bad: string[] = [];
-  const k = keysSeen(pub);
+  const k = keysSeen({ ...pub, puzzles: undefined }); // puzzle specs have their own checks (src/server/mystery/case-puzzles.test.ts)
   for (const f of FORBIDDEN_KEYS) if (k.includes(f)) bad.push(`key "${f}" present`); checks += FORBIDDEN_KEYS.length;
   // text of answer-like fields must not appear; check by long-ish fragments to avoid short-word false positives
   const texts: Array<[string, string]> = [

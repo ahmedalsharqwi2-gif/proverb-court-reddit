@@ -22,7 +22,7 @@ export type PublicMystery = {
   questions: PublicQuestion[];
   verdicts: PublicChoice[];
   reasons: PublicChoice[];
-  puzzles?: Array<{ id: string; kind: 'timeline' | 'docs' | 'marks' | 'seals'; title: string; prompt: string; requiresEvidence: string[]; finding: string; hints: string[]; events?: Array<{ id: string; text: string }>; spec?: unknown }>;
+  puzzles?: Array<{ id: string; kind: 'timeline' | 'docs' | 'marks' | 'seals' | 'scale' | 'inn' | 'confront'; title: string; prompt: string; requiresEvidence: string[]; finding: string; hints: string[]; events?: Array<{ id: string; text: string }>; spec?: unknown }>;
 };
 
 export type NotebookEntry = { ref: Ref; label: string; text: string; who: string };
@@ -85,7 +85,7 @@ export type MysteryApi =
   | { status: 'ok'; mystery: PublicMystery; session: MysterySession; reveal?: MysteryReveal }
   | { status: 'error'; message: string };
 export type PuzzleApi =
-  | { status: 'ok'; solved: boolean; message: string; session: MysterySession; entry?: NotebookEntry; card?: { id: string; title: string; kind: string; glance: string } }
+  | { status: 'ok'; solved: boolean; message: string; detail?: unknown; session: MysterySession; entry?: NotebookEntry; card?: { id: string; title: string; kind: string; glance: string } }
   | { status: 'error'; message: string };
 export type AskApi =
   | { status: 'ok'; session: MysterySession; entry: NotebookEntry }

@@ -92,6 +92,14 @@
    "hotspot": "armillary globe",
    "optional": true,
    "setsFlag": "seal_3"
+  },
+  {
+   "id": "oldwords",
+   "title": "The old words, rebuilt",
+   "kind": "document",
+   "glance": "The torn pieces read as one sentence.",
+   "detail": "Put in order, the pieces read: the sluice and quay tolls remain the common charge of the city, not of any single house. The pasted sheet reads: the sluice and quay tolls fall to the keeper of the Palace stores. Its watermark is a stag, not a crescent.",
+   "unlockedBy": "docs-mystery-s1-03"
   }
  ],
  "fragmentPuzzle": {
@@ -321,5 +329,24 @@
   "kind": "inner-vs-outer",
   "effect": "The most open-seeming witness is not cleared by manner. The player must separate what each person shows (a calm answer) from what the records show (slips, stock, issue slip). No suspect is guilty because of how they speak.",
   "engine": "TODAY"
- }
+ },
+ "puzzles": [
+  {
+   "id": "docs-mystery-s1-03",
+   "kind": "docs",
+   "title": "Rebuild the old sheet",
+   "prompt": "Put the torn pieces in order so they read as one sentence. Then mark every part of the pasted sheet that the old words do not support.",
+   "requiresEvidence": [
+    "fragments",
+    "newsheet"
+   ],
+   "hints": [
+    "Read the three pieces aloud. One starts the sentence, one ends it.",
+    "Set the rebuilt sentence beside the pasted sheet, part by part.",
+    "The paper itself is a part too: compare the watermarks."
+   ],
+   "success": "The torn pieces read as one sentence.",
+   "finding": "oldwords"
+  }
+ ]
 }

@@ -85,6 +85,14 @@
    "detail": "Under the stall scale's pan, a tiny star is pricked into the wood. It does not change what the weights, the receipt or the witnesses show.",
    "optional": true,
    "setsFlag": "seal_1"
+  },
+  {
+   "id": "weighing",
+   "title": "The weighing at the balance",
+   "kind": "document",
+   "glance": "One stall weight tips against its own reference.",
+   "detail": "Set against the board's stamped reference weights on a true balance, one of Ahti's stamped weights pulls heavy. One stamped weight has been drilled and filled with lead, the plug polished to match.",
+   "unlockedBy": "scale-mystery-122"
   }
  ],
  "questions": [
@@ -261,5 +269,19 @@
    "responsibility",
    "prudence"
   ]
- }
+ },
+ "puzzles": [
+  {
+   "id": "scale-mystery-122",
+   "kind": "scale",
+   "title": "The weighing at the balance",
+   "prompt": "Ahti's stall weights each carry a stamp. The board's reference set carries the same stamps. Load the balance and find the stall weight that does not match.",
+   "requiresEvidence": [
+    "weights"
+   ],
+   "hints": [],
+   "success": "One stall weight tips against its own reference.",
+   "finding": "weighing"
+  }
+ ]
 }

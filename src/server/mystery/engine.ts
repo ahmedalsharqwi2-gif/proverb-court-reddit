@@ -1,6 +1,20 @@
 /** Deterministic investigation engine: validation, session rules, scoring. No randomness, no LLM. */
 import { timelineCheck, timelinePublic } from '../../shared/puzzles.ts';
-import { publicSpec as v3Public, check as v3Check } from './puzzles-v3/index.ts';
+import { publicSpec as v3Public, check as v3Check, recordEvidence } from './puzzles-v3/index.ts';
+
+/** Public puzzle spec for one session: the confrontation only offers evidence the player has already inspected. */
+function specFor(kind: string, session?: MysterySession): unknown {
+  const sp = v3Public(kind) as Record<string, unknown> | null;
+  if (sp && kind === 'inn' && Array.isArray(sp.records)) { const gate = recordEvidence('inn'); return { ...sp, records: (sp.records as Array<{ id: string }>).filter((r) => !gate[r.id] || session?.inspected.includes(gate[r.id]!)) }; }
+  if (sp && kind === 'confront' && Array.isArray(sp.evidence) && Array.isArray(sp.statements)) {
+    return {
+      ...sp,
+      evidence: (sp.evidence as Array<{ id: string }>).filter((e) => session?.inspected.includes(e.id)),
+      statements: (sp.statements as Array<{ id: string }>).filter((x) => session?.notebook.some((n) => n.ref === `q:${x.id}`)),
+    };
+  }
+  return sp;
+}
 import type {
   MysteryReveal, MysterySession, NotebookEntry, PublicMystery, Ref, ScoreBreakdown, VerdictRequest,
 } from '../../shared/mystery-types';
@@ -18,7 +32,7 @@ export type CipherPuzzle = { type: 'substitution'; title: string; prompt: string
  *  and, when it is right, records the puzzle as solved and puts `finding` (an evidence card with `unlockedBy` = this id) in the notebook.
  *  The finding is made only of facts already in the case's evidence. */
 export type CasePuzzle = {
-  id: string; kind: 'timeline' | 'docs' | 'marks' | 'seals'; title: string; prompt: string; requiresEvidence: string[]; hints: string[];
+  id: string; kind: 'timeline' | 'docs' | 'marks' | 'seals' | 'scale' | 'inn' | 'confront'; title: string; prompt: string; requiresEvidence: string[]; hints: string[];
   /** timeline only */ events?: Array<{ id: string; text: string }>; order?: string[]; success: string; finding: string;
 };
 export type CampaignChoice = { id: string; prompt: string; options: Array<{ label: string; setsFlag: string }> };
@@ -181,7 +195,7 @@ export function toPublic(c: MysteryCase, flags: Flags = NO_FLAGS, seed?: number,
     evidence: activeEvidence(c, flags).filter(unlocked).map(({ id, title, kind, glance, hotspot }) => (hotspot ? { id, title, kind, glance, hotspot } : { id, title, kind, glance })),
     questions: activeQuestions(c, flags).map(({ id, characterId, text }) => ({ id, characterId, text })),
     verdicts, reasons,
-    ...(c.puzzles?.length ? { puzzles: c.puzzles.map((pz) => ({ id: pz.id, kind: pz.kind, title: pz.title, prompt: pz.prompt, requiresEvidence: pz.requiresEvidence, finding: pz.finding, hints: pz.hints, ...(pz.kind === 'timeline' ? { events: timelinePublic({ id: pz.id, purpose: '', hints: pz.hints, events: pz.events ?? [], order: pz.order ?? [] }, `${c.id}|${pz.id}`).events } : { spec: v3Public(pz.kind) as never }) })) } : {}),
+    ...(c.puzzles?.length ? { puzzles: c.puzzles.map((pz) => ({ id: pz.id, kind: pz.kind, title: pz.title, prompt: pz.prompt, requiresEvidence: pz.requiresEvidence, finding: pz.finding, hints: pz.hints, ...(pz.kind === 'timeline' ? { events: timelinePublic({ id: pz.id, purpose: '', hints: pz.hints, events: pz.events ?? [], order: pz.order ?? [] }, `${c.id}|${pz.id}`).events } : { spec: (pz.requiresEvidence.every((id) => session?.inspected.includes(id)) ? specFor(pz.kind, session) : null) as never }) })) } : {}),
   };
 }
 
@@ -256,7 +270,7 @@ export function solveCipher(c: MysteryCase, s: MysterySession, text: string): Pu
   return { ok: true, session: markSolved(s, id), reveal: cp.plaintext };
 }
 
-export type PuzzleSolve = { ok: true; session: MysterySession; solved: boolean; message: string; entry?: NotebookEntry; card?: { id: string; title: string; kind: string; glance: string } } | { ok: false; message: string };
+export type PuzzleSolve = { ok: true; session: MysterySession; solved: boolean; message: string; detail?: unknown; entry?: NotebookEntry; card?: { id: string; title: string; kind: string; glance: string } } | { ok: false; message: string };
 /** Check an arrangement for a case puzzle. A wrong answer changes nothing and costs nothing. */
 export function solvePuzzle(c: MysteryCase, s: MysterySession, puzzleId: string, answer: unknown): PuzzleSolve {
   const pz = c.puzzles?.find((x) => x.id === puzzleId);
@@ -269,16 +283,22 @@ export function solvePuzzle(c: MysteryCase, s: MysterySession, puzzleId: string,
   if (solved(s, pz.id)) return { ok: true, session: s, solved: true, message: pz.success, ...(have ? { entry: have } : {}), card: pub };
   const missing = pz.requiresEvidence.filter((id) => !s.inspected.includes(id));
   if (missing.length) return { ok: false, message: 'Look at the related evidence first: ' + missing.map((id) => c.evidence.find((e) => e.id === id)?.title ?? id).join(', ') + '.' };
+  let det: unknown;
   if (pz.kind !== 'timeline') {
+    if (pz.kind === 'confront') {
+      const ch = (answer as { challenges?: Array<{ evidence?: string }> } | null)?.challenges;
+      if (Array.isArray(ch) && ch.some((x) => typeof x?.evidence !== 'string' || !s.inspected.includes(x.evidence))) return { ok: false, message: 'You can only lay down evidence you have inspected.' };
+    }
     const v = v3Check(pz.kind, answer);
-    if (!v.correct) return { ok: true, session: s, solved: false, message: v.message ?? 'Not quite.' };
+    if (!v.correct) return { ok: true, session: s, solved: false, message: v.message ?? '', ...(v.detail !== undefined ? { detail: v.detail } : {}) };
+    det = v.detail;
   } else {
   const r = timelineCheck({ id: pz.id, purpose: '', hints: pz.hints, events: pz.events ?? [], order: pz.order ?? [] }, answer);
   if (!r.correct) return { ok: true, session: s, solved: false, message: r.firstWrongIndex >= 0 ? 'The records do not agree with that order yet. Look again at the time each one names.' : 'Put every record in the order its own time gives.' };
   }
   const entry = entryFor(c, `e:${card.id}`)!;
   const next = markSolved({ ...s, inspected: [...s.inspected, card.id], notebook: [...s.notebook, entry] }, pz.id);
-  return { ok: true, session: next, solved: true, message: pz.success, entry, card: pub };
+  return { ok: true, session: next, solved: true, message: pz.success, entry, card: pub, ...(det !== undefined ? { detail: det } : {}) };
 }
 
 export type Verdict = { ok: true; session: MysterySession; reveal: MysteryReveal } | { ok: false; message: string };
