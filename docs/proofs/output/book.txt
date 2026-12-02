@@ -1,7 +1,7 @@
 $ node tools/verify/book-check.mjs src/server/mystery/book/content.json src/server/mystery/campaign/campaign.json
-BOOK DATA (src/server/mystery/book/content.json): 43 records, reviewStatus values ["draft"], 8 Season One pages
-data checks: 328, failures 0
-URL check (GET, follow redirects, 2026-12-02T00:37:59.233Z): 86 unique URLs, 72 returned 2xx, 14 did not
+BOOK DATA (src/server/mystery/book/content.json): 56 records, reviewStatus values ["draft"], 8 Season One pages
+data checks: 420, failures 0
+URL check (GET, follow redirects, 2026-12-02T20:55:42.729Z): 113 unique URLs, 94 returned 2xx, 19 did not
   NON-2XX proverb-114: https://www.wordyguru.com/a/%E0%B8%84%E0%B8%B3%E0%B8%9E%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%A2/q/%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%99%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%84%E0%B8%AB%E0%B8%A5%E0%B8%A5%E0%B8%B6%E0%B8%81 -> 403 
   NON-2XX proverb-115: https://jagokata.com/peribahasa/arti-ada+gula+ada+semut.html -> 403 
   NON-2XX proverb-117: https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=6&Par=58835 -> 404 
@@ -16,6 +16,11 @@ URL check (GET, follow redirects, 2026-12-02T00:37:59.233Z): 86 unique URLs, 72 
   NON-2XX proverb-140: https://www.ucl.ac.uk/atlas/lithuanian/proverbs.html -> 403 
   NON-2XX proverb-s1-07: https://archive.grunwald.ca/records/GR-REC-NOS1852-0935/ -> 403 
   NON-2XX proverb-s1-08: https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=0&Par=58914 -> 404 
-records with fewer than 2 working URLs: 12 => proverb-114(1), proverb-115(1), proverb-117(1), proverb-126(1), proverb-127(1), proverb-132(0), proverb-133(0), proverb-135(1), proverb-137(1), proverb-140(1), proverb-s1-07(1), proverb-s1-08(1)
+  NON-2XX proverb-016: https://sabq.org/article/7CyEoem -> 403 
+  NON-2XX proverb-016: https://www.alkhaleej.ae/2023-03-22/%D8%A7%D9%84%D9%84%D9%8A-%D9%85%D8%A7-%D9%8A%D8%B9%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D9%82%D8%B1-%D9%8A%D8%B4%D9%88%D9%8A%D9%87/%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D8%A7%D8%A6%D9%85 -> 403 
+  NON-2XX proverb-016: https://idiomingo.com/idioms/illi-ma-ya-rif-al-saqr-yishwih -> 429 
+  NON-2XX proverb-019: https://www.arabicterminology.com/content/%D8%A8%D9%90%D9%8A%D8%B1%D9%92-%D8%AA%D9%90%D8%B4%D9%92%D8%B1%D9%8E%D8%A8%D9%92-%D9%85%D9%90%D9%86%D9%91%D9%8F%D9%87%D9%92-%D9%85%D9%8E%D8%A7-%D8%AA%D9%90%D8%B1%D9%92%D9%85%D9%90%D9%8A%D8%B4%D9%92-%D9%81%D9%90%D9%8A%D9%87%D9%92-%D8%AD%D9%8E%D8%AC%D9%8E%D8%B1%D9%92 -> 403 
+  NON-2XX proverb-099: https://www.babmsr.com/%D9%85%D9%82%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%91%D9%8E%D9%90%D9%84%D9%8A-%D9%85%D9%84%D9%88%D8%B4-%D9%83%D8%A8%D9%8A%D8%B1-%D9%8A%D8%B4%D8%AA%D8%B1%D9%8A%D9%84/ -> no response This operation was aborted
+records with fewer than 2 working URLs: 15 => proverb-114(1), proverb-115(1), proverb-117(1), proverb-126(1), proverb-127(1), proverb-132(0), proverb-133(0), proverb-135(1), proverb-137(1), proverb-140(1), proverb-s1-07(1), proverb-s1-08(1), proverb-016(0), proverb-019(1), proverb-099(1)
 NOTE: the draft has no "missing/recovered" status field, so "no missing page carries text" cannot be tested as stated; all 43 records carry text and all are reviewStatus draft.
 [exit code: 1]

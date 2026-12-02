@@ -8,11 +8,11 @@ E1-E4 epilogue text per hoot_path: provided as 3 epilogues in the choice options
 seals in order[]: seal_1,seal_2,seal_3,seal_4,seal_5,seal_6,seal_7,seal_8 (seal_8 comes from case 8: check below)
 Italian record: proverb-105: Between saying and doing lies the sea. | proverb-s1-02: Time is a gentleman.
 implemented? hoot_path: shared/hoot-types.ts, client/campaign/campaign.ts, client/hoot/confession.ts, client/hoot/ending.ts, server/routes/campaign.ts, server/routes/hoot.ts, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
-implemented? hoot_stay: shared/hoot-types.ts, client/hoot/confession.ts, client/hoot/model.ts, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
+implemented? hoot_stay: shared/hoot-types.ts, shared/hoot-ui.test.ts, client/hoot/confession.ts, client/hoot/model.ts, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
 implemented? hoot_time: shared/hoot-types.ts, client/hoot/confession.ts, client/hoot/model.ts, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
 implemented? hoot_part: shared/hoot-types.ts, client/hoot/confession.ts, client/hoot/hoot.css, client/hoot/model.ts, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/content.json
 implemented? seal_8: client/hoot/ending.ts, server/mystery/campaign.ts, server/routes/campaign.ts, server/mystery/campaign/campaign.json, server/mystery/campaign/mystery-s1-08.json, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
-implemented? plain-words: server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
+implemented? plain-words: shared/hoot-ui.test.ts, server/mystery/hoot/achievements.test.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
 implemented? The Unwritten Page: client/hoot/achievements.css, client/hoot/ending.ts, client/hoot/model.ts, server/mystery/hoot/achievements.ts, server/mystery/hoot/content.json
 HOOT ARC CONSISTENCY  (src/server/mystery/hoot/content.json)  checks=240
 FAILURES (0):

@@ -1,19 +1,29 @@
 $ node tools/verify/mobile-shots.mjs docs/proofs/mobile
 captured 01-home-first-load.png  buttons: ["Show me around","Skip"]
-captured 02-home.png  buttons: ["Mute sound","Quick Verdict","Mill Village","Harbor","Caravan Road","Today's case","Weavers' Quarter","Festival Fairground","Enter the case","Enter the Old City","The Missing Merchant's ChestNot played","Start your adventure","Start a survival run","Open the duel hall"]
-captured 03-personal-hub.png  buttons: ["Mute sound","Back","Enter your case","Map of regions1 open","Investigatorthe notebook shows how many ","Judgethe verdict screen shows a checklis","Explorermap districts open one solved ca","Strategistshows questions left for each "]
-captured 04-case-intro.png  buttons: ["Mute sound","Back","Open the case file"]
-captured 05-people.png  buttons: ["Mute sound","Back","Umm KarimThe baker","FathyThe delivery boy","NabaweyaA neighbor","Aunt SaneyaThe washerwoman","People","Evidence","Notebook 0","Build my verdict"]
-SCRIPT FAILED: click target not found: Kwame
+captured 02-home.png  buttons: ["Mute sound","Turn district ambience on","Quick Verdict","Mill Village","Harbor","Caravan Road","Today's case","Weavers' Quarter","Festival Fairground","Enter the case","Enter the Old City","The Missing Merchant's ChestNot played","Start your adventure","Start a survival run"]
+captured 03-personal-hub.png  buttons: ["Mute sound","Turn district ambience on","Back","Enter your case","Map of regions1 open","Investigatorthe notebook shows how many ","Judgethe verdict screen shows a checklis","Explorermap districts open one solved ca","Strategistshows questions left for each "]
+captured 04-case-intro.png  buttons: ["Mute sound","Turn district ambience on","Back","Open the case file"]
+captured 05-people.png  buttons: ["Mute sound","Turn district ambience on","Back","Umm KarimThe baker","FathyThe delivery boy","NabaweyaA neighbor","Aunt SaneyaThe washerwoman","People","Evidence","Notebook 0","Build my verdict"]
+captured 05b-people-questioned.png  buttons: ["Turn sound on","Turn district ambience on","Back","All people","Who knew where the box was hidden?Costs ","What was in the box, exactly?Costs 1 que","Walk me through your morning.Costs 1 que","People","Evidence","Notebook 0","Build my verdict"]
+captured 06-evidence.png  buttons: ["Turn sound on","Turn district ambience on","Back","Back to the room","The hiding placeFlour sacks in the bakeh","The spilled flourA burst handful of flou","The tally chitA creased chit the baker k","The empty boxThe pool box, found among t","Sandals by the tapA pair of worn sandals","The paper in the drainA damp paper the c","People","Evidence","Notebook 0","Build my verdict"]
+captured 06b-evidence-detail.png  buttons: ["Turn sound on","Turn district ambience on","Back","Back to the room","The hiding placeFlour sacks in the bakeh","The spilled flourA burst handful of flou","The tally chitA creased chit the baker k","The empty boxThe pool box, found among t","Sandals by the tapA pair of worn sandals","The paper in the drainA damp paper the c","People","Evidence","Notebook 0","Build my verdict"]
+captured 07-verdict-1.png  buttons: ["Turn sound on","Turn district ambience on","Back","Nabaweya took the coins to erase her twe","A stranger slipped in from the lane","Fathy, the delivery boy, took the pool m","Umm Karim hid the pool from her own alle","Next","Back to the case"]
+captured 07b-verdict-2.png  buttons: ["Turn sound on","Turn district ambience on","Back","The keeper is always the first suspect; ","The paper in the lane drain means someon","Only three people knew the hiding place,","A borrower's note was in the box; taking","Next","Previous step"]
+captured 07c-verdict-3.png  buttons: ["Turn sound on","Turn district ambience on","Back","EvidenceThe hiding placeThe box lived be","Deliver verdict","Previous step"]
+captured 08-result.png  buttons: ["Turn sound on","Turn district ambience on","Back","Egyptian Arabic Wikipedia, article on th","Masrawy (Egyptian press) on the 'feather","Start my investigation","Share result (no spoilers)","Back to the courthouse"]
 
 | screen | horizontal overflow | overlaps bottom nav | text <12px | touch targets <44px |
 |---|---|---|---|---|
 | 01-home-first-load | no | 0 | 0 | 0 |
-| 02-home | no | 0 | 1 | 0 |
+| 02-home | no | 0 | 0 | 0 |
 | 03-personal-hub | no | 0 | 0 | 0 |
 | 04-case-intro | no | 0 | 0 | 0 |
 | 05-people | no | 0 | 0 | 0 |
-
-[02-home] details (first items)
-  tiny: div 11.52px e.g. "The Missing Merchant"
-[exit code: 1]
+| 05b-people-questioned | no | 0 | 0 | 0 |
+| 06-evidence | no | 0 | 0 | 0 |
+| 06b-evidence-detail | no | 0 | 0 | 0 |
+| 07-verdict-1 | no | 0 | 0 | 0 |
+| 07b-verdict-2 | no | 0 | 0 | 0 |
+| 07c-verdict-3 | no | 0 | 0 | 0 |
+| 08-result | no | 0 | 0 | 0 |
+[exit code: 0]

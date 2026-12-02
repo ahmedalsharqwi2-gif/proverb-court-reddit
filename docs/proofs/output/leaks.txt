@@ -1,7 +1,8 @@
 $ node --import ./tools/register.mjs --experimental-strip-types --no-warnings tools/verify/leaks.ts
-LEAKS  cases=119 checks=6244
+LEAKS  cases=119 checks=6301
 FAILURES (0):
 cases with clean public projection: 119/119
-bias (informational): correct reason is uniquely longest in 119/119, correct verdict uniquely longest in 65/119; correct reason listed first in 119/119, verdict first in 110/119
+bias (informational): correct reason is uniquely longest in 112/119, correct verdict uniquely longest in 65/119; correct reason listed first in 119/119, verdict first in 110/119
 NOTE: the solution verdict/reason ids appear in the public verdict/reason lists by design (all options are listed); that is not counted as a leak unless an option is marked or has extra fields.
+bundle scan: dist/client checked
 [exit code: 0]

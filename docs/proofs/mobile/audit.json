@@ -26,16 +26,14 @@
    "offenders": [],
    "navOverlap": [],
    "small": [],
-   "tiny": [
-    "div 11.52px e.g. \"The Missing Merchant\""
-   ],
+   "tiny": [],
    "wide": [
     "div.bg \"\" R401 pos=absolute parentOverflowX=hidden"
    ],
    "innerWidth": 390,
    "offenderCount": 0,
    "barCount": 0,
-   "tinyCount": 1,
+   "tinyCount": 0,
    "smallCount": 0,
    "scrollable": 0
   },
@@ -101,5 +99,138 @@
    "scrollable": 1
   },
   "note": "case board, People tab"
+ },
+ {
+  "name": "05b-people-questioned",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [],
+   "wide": [],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 1,
+   "tinyCount": 0,
+   "smallCount": 0,
+   "scrollable": 1
+  },
+  "note": "after opening one person and one prompt"
+ },
+ {
+  "name": "06-evidence",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [],
+   "wide": [],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 1,
+   "tinyCount": 0,
+   "smallCount": 0,
+   "scrollable": 1
+  },
+  "note": "Evidence tab"
+ },
+ {
+  "name": "06b-evidence-detail",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [],
+   "wide": [],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 1,
+   "tinyCount": 0,
+   "smallCount": 0,
+   "scrollable": 1
+  },
+  "note": "evidence zoom overlay"
+ },
+ {
+  "name": "07-verdict-1",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [],
+   "wide": [],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 0,
+   "tinyCount": 0,
+   "smallCount": 0,
+   "scrollable": 0
+  },
+  "note": "verdict step 1: who did it"
+ },
+ {
+  "name": "07b-verdict-2",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [],
+   "wide": [],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 0,
+   "tinyCount": 0,
+   "smallCount": 0,
+   "scrollable": 0
+  },
+  "note": "verdict step 2: reason"
+ },
+ {
+  "name": "07c-verdict-3",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [],
+   "wide": [],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 0,
+   "tinyCount": 0,
+   "smallCount": 0,
+   "scrollable": 0
+  },
+  "note": "verdict step 3: cite evidence"
+ },
+ {
+  "name": "08-result",
+  "audit": {
+   "overflowX": false,
+   "scrollWidth": 390,
+   "offenders": [],
+   "navOverlap": [],
+   "small": [],
+   "tiny": [],
+   "wide": [],
+   "innerWidth": 390,
+   "offenderCount": 0,
+   "barCount": 0,
+   "tinyCount": 0,
+   "smallCount": 0,
+   "scrollable": 0
+  },
+  "note": "result screen, after the 3s stamp animation settles"
  }
 ]

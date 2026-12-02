@@ -1,0 +1,6 @@
+$ grep hidden puzzle keys in dist/client (brief point 3: JS must not carry them)
+clean: "mass" absent from client bundle
+clean: canOpenRoom6At7thBell absent from client bundle
+clean: deflectLine absent from client bundle
+clean: holdLine absent from client bundle
+clean: answerOrder absent from client bundle

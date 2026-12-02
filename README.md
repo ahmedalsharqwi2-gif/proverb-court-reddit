@@ -19,7 +19,7 @@ Answers, scores and progress live on the server, under your Reddit username. The
 ## What is in the game
 
 - Investigation engine: server-checked verdicts, deterministic scoring, solvability and leak checks over every case (`tools/verify/`).
-- A weather-lore daily set of 30 cases plus 100+ investigation cases and an eight-case campaign. Every proverb is recorded with its sources (`docs/provenance/`). No invented origins or translations; religious-text attributions and real people are excluded.
+- A weather-lore daily set of 30 cases plus 111 investigation cases and an eight-case campaign (119 of 119 pass the solvability and leak checks). Every proverb is recorded with its sources (`docs/provenance/`). No invented origins or translations; religious-text attributions and real people are excluded.
 - Hoot: animated mascot with moods, a hint system, and an on-request wisdom lens that names the kind of trick to watch for without being evidence.
 - Mobile first: checked at 360 and 390 px wide.
 
@@ -28,7 +28,7 @@ Answers, scores and progress live on the server, under your Reddit username. The
 The commit history (`git log`) is the record; the repo's first commit is the weather-lore daily game. Major additions since then:
 
 - **Investigation engine** with witnesses, evidence, notebook, deduction scoring, ranks, XP, stamps, weekly board.
-- **100+ new cases** with provenance, plus a procedural generator for personal mode.
+- **111 investigation cases** with provenance, plus a procedural generator for personal mode.
 - **Season One campaign**: Old City map, eight campaign cases, Book of Wisdom, endings, Hoot story arc with a choice.
 - **Case puzzles** for the campaign cases, server-authoritative and gated by inspected evidence.
 - **Deduction board** and fairer scoring with hints.
@@ -75,6 +75,10 @@ Real renders of the built client in local mock mode:
 | Case | docs/screenshots/case-mobile.png | docs/screenshots/case-desktop.png |
 | Verdict + community results | docs/screenshots/results-mobile.png | docs/screenshots/results-desktop.png |
 | Splash | docs/screenshots/splash-mobile.png | |
+
+## Verification (Dec 2, 2026)
+
+242 of 242 unit tests pass; `tsc --build` and `vite build` are clean; scoring golden 21/21; solvability and leak checks 119/119 cases; hidden puzzle keys are absent from the client bundle. Raw output is in `docs/proofs/output/`. The Book of Wisdom holds 56 sourced proverb pages.
 
 ## Docs
 

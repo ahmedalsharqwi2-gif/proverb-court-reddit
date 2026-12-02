@@ -6,5 +6,5 @@ combinations enumerated: 1024 (128 seal subsets of seal_1..7 x 2 page x 2 key x 
   palace gate open (>=4 seals): 512, locked: 512 (finale locked; player must replay earlier cases to find marks)
   open combinations resolving to exactly one ending: 512/512; per ending: {"E1":128,"E2":128,"E3":128,"E4":128}
   gate-rule ambiguity: if seal_7 does NOT count at the moment case 7 is solved, the gate result changes for 160 of 1024 combinations (those with exactly 4 seals including seal_7)
-engine words not found in src/server/mystery/engine.ts or routes/mystery.ts: ["palace","seal"] => the engine does not implement flags, when-filters, optional seal cards, the palace gate or ending lookup yet
+engine words not found in src/server/mystery/engine.ts or routes/mystery.ts: ["palace"] => the engine does not implement flags, when-filters, optional seal cards, the palace gate or ending lookup yet
 [exit code: 0]
