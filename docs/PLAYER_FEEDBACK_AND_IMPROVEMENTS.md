@@ -6,7 +6,7 @@ Feedback source post: https://www.reddit.com/r/Devvit/comments/1ybbiws/ (r/Devvi
 
 ## F1 — drmabry (2026-12-03, ~00:00 Cairo) | thread: https://www.reddit.com/r/Devvit/comments/1ybbiws/feedback_wanted_daily_verdict_a_devvit_web/19tjaeykxqwe9/
 
-- Original note: no tutorial; did not understand how to start playing. (Comment permalink: to be filled from live read, 14:00 session.)
+- Original note: no tutorial; did not understand how to start playing. (Comment permalink in heading.)
 - Problem revealed: onboarding did not explain the 5 stages or the player's job.
 - Fix implemented: 3-step tour rewritten + "Your job" intro with Skip + explicit task line on the case screen (commit faf9aa6, deployed 0.1.17+).
 - Proving test: 28-screenshot full playthrough set (tour steps 1-3 with new copy), 275/275 tests.
@@ -14,7 +14,7 @@ Feedback source post: https://www.reddit.com/r/Devvit/comments/1ybbiws/ (r/Devvi
 
 ## F2 — arkeidolon (2026-12-03, ~02:00 Cairo) | thread: https://www.reddit.com/r/Devvit/comments/1ybbiws/feedback_wanted_daily_verdict_a_devvit_web/19tjfdsipcrk0/
 
-- Original note: "has potential"; criticized the gavel animation and answer choices that leaked the correct answer. (Comment permalink: to be filled from live read, 14:00 session.)
+- Original note: "has potential"; criticized the gavel animation and answer choices that leaked the correct answer. (Comment permalink in heading.)
 - Problem revealed: (a) gavel looked wrong; (b) decoys were structurally detectable (only-answer-on-theme in 9 of 30 daily cases, answer-length outliers).
 - Fix implemented: gavel redrawn (commit 9961178, 0.1.17/0.1.18); daily decoy rebalance tranche 1 — 15 verbatim sourced-proverb swaps across 12 cases (ce0c63f, 0.1.19), independent re-audit fixes (40c3a2d, 0.1.20; 5b93250, 0.1.21). All decoys are verbatim sourced proverbs; no invented content.
 - Proving test: 275/275 tests at every commit; keyword-leak metric 9 -> 2 cases (003 accepted residual, 025 frozen for trailer filming); length outliers 0; independent Sanad audit: tranche-1 closes clean (2026-12-03).
@@ -22,15 +22,15 @@ Feedback source post: https://www.reddit.com/r/Devvit/comments/1ybbiws/ (r/Devvi
 
 ## F3 — u/Acrobatic_Quiet_4833 (2026-12-03, ~09:30 Cairo) | thread: https://www.reddit.com/r/Devvit/comments/1ybbiws/feedback_wanted_daily_verdict_a_devvit_web/19tjzy0c9zt6q/
 
-- Original note (positive + suggestion): numbered 1-5 tracker, "Your job" intro with Skip, tactile card flips, consistent art all praised; case text is dense on a phone-sized view — a bold key line in each clue would help skimming. (Comment permalink: to be filled from live read, 14:00 session.)
+- Original note (positive + suggestion): numbered 1-5 tracker, "Your job" intro with Skip, tactile card flips, consistent art all praised; case text is dense on a phone-sized view — a bold key line in each clue would help skimming. (Comment permalink in heading.)
 - Problem revealed: mobile readability of clue text.
 - Fix implemented: bold key sentence per evidence card with answer-word carve-out guard, short paragraphs, line-height and font tuning (commit 12c8b62, deployed 0.1.22).
 - Proving test: width tests at 320/360/390/430px (no horizontal scroll, no overlap, screenshots in /downloads/readability-widths/); full fairness suite re-run 275/275 after text-rendering change.
-- Player re-test status: reply with Ahmed's verbatim text scheduled in the 14:00 session; player re-test pending.
+- Player re-test status: Ahmed's verbatim reply posted and persistence-verified after reload (2026-12-03 ~14:25): https://www.reddit.com/r/Devvit/comments/1ybbiws/comment/19tkcmxyfq2rm/ — player re-test pending.
 - REVIEW CYCLE (2026-12-03 11:10): Ahmed rejected the first readability build (0.1.22) after catching evidence-card text clipping in the 320px screenshot that the 275 automated tests missed. P0 fix (commit pending): adaptive card heights measured from content (no fixed-height clipping, no overflow scroll/hidden), vertical card stacking at <=360px, clause-level bolding for single-sentence clues (Regular body / Bold key line only), painted-sprite Judge Hoot on all screens (approved identity), home-screen spacing. Visual regression harness tools/visual-regression.mjs: 7 viewports (320/360/375/390/430/768/1280) x checks for the 8 failure classes (clipping, vertical/horizontal overflow, overlap, hidden content, card heights, content loss after flip, font-scaling layout) — ALL CLEAN; shortest (case-020, 30 chars) and longest (case-008, 109 chars) daily clues clean at 320/390.
 
 ## Open items
 
-- 5-10 new playtesters via Ahmed's approved recruitment post (goes out after the 14:00 non-moderator visibility test).
+- 5-10 new playtesters: recruitment post live with Feedback Request flair (2026-12-03 ~14:10): https://www.reddit.com/r/Devvit/comments/1ybsybh/looking_for_honest_playtesters_for_a_redditnative/ — r/playtesters skipped (its rules page renders empty). Non-moderator visibility of game posts confirmed logged-out the same day (demo post t3_1yatbxg fully visible, 68+ views).
 - Re-test of return-next-day intent and FULL case completion (not only first steps) for every tester.
-- Comment permalinks for F1-F3 to be recorded from the live thread at the 14:00 session.
+- 0.1.25 follow-up (2026-12-03): bold-tuning fairness pass (11 clues suppressed where every bold span mirrored the answer, commit 9a7eff1) + leak-carve fix so the guard fires without server answer data (was a silent no-op pre-verdict) — response to the same F2/F3 fairness-readability theme. SFX in-Reddit investigated the same day: NOT a bug — full audio path proven live via storage-based counters on a temporary debug build (unlock/play/ctxMade/played all fired), earlier "silence" was an instrumentation artifact (app runs in a separate JS realm from page-level probes).
