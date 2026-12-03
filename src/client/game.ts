@@ -166,7 +166,7 @@ function judge(mood: Mood, size = 120): HTMLElement {
  *  The handle never stands vertically above the head. */
 export const GAVEL_PIVOT = '204px 110px';
 function gavelSvg(): string {
-  return '<svg viewBox="-15 0 230 200" width="195" height="170" aria-hidden="true"><g class="g-arm"><rect x="100" y="104" width="104" height="12" rx="6" fill="#8a5a2b"/><rect x="79" y="70" width="42" height="80" rx="9" fill="#4a2c1a"/><rect x="79" y="70" width="42" height="12" rx="5" fill="#f2b431"/><rect x="79" y="138" width="42" height="12" rx="5" fill="#f2b431"/><rect x="86" y="86" width="5" height="48" rx="2.5" fill="#6b4226"/></g><rect x="30" y="150" width="140" height="26" rx="8" fill="#7a4a24"/><rect x="38" y="150" width="124" height="8" rx="4" fill="#f2b431"/></svg>';
+  return '<svg viewBox="-15 0 230 200" width="195" height="170" aria-hidden="true"><g class="g-arm"><rect x="100" y="104" width="104" height="12" rx="6" fill="#8a5a2b"/><rect x="73" y="72" width="54" height="78" rx="9" fill="#4a2c1a"/><rect x="73" y="72" width="54" height="12" rx="5" fill="#f2b431"/><rect x="73" y="138" width="54" height="12" rx="5" fill="#f2b431"/><rect x="88" y="88" width="5" height="44" rx="2.5" fill="#6b4226"/></g><rect x="30" y="150" width="140" height="26" rx="8" fill="#7a4a24"/><rect x="38" y="160" width="124" height="8" rx="4" fill="#f2b431"/></svg>';
 }
 
 const EV_ICONS: Array<[RegExp, string]> = [
