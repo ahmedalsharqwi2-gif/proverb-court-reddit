@@ -5,8 +5,7 @@ import { openHub, openMystery } from './mystery';
 import { showTour } from './tour';
 import { tourSeen, setTourPlayer } from './tour-steps';
 import { play, unlock, isMuted, setMuted } from './audio';
-import { CASES } from '../shared/content';
-import { caseForDay, utcMidnight, DAY_MS } from '../shared/rotation';
+import { utcMidnight, DAY_MS } from '../shared/rotation';
 import type {
   AnswerResponse,
   ArchiveResponse,
@@ -18,7 +17,9 @@ import type {
 } from '../shared/types';
 
 const root = document.getElementById('root')!;
-const MOCK = new URLSearchParams(location.search).has('mock');
+// MOCK is a build-time flag (DV_MOCK=1) plus ?mock; in the production build it is the constant false and the mock module is dropped.
+declare const __DV_MOCK__: boolean;
+const MOCK = typeof __DV_MOCK__ !== 'undefined' && __DV_MOCK__ && new URLSearchParams(location.search).has('mock');
 
 const REASONING_LABELS: Record<Reasoning, string> = {
   experience: 'I have seen this happen',
@@ -61,70 +62,8 @@ const st: State = {
   error: null,
 };
 
-// ---------- mock API for local screenshots (never used on Reddit) ----------
-function mockCase(): { c: (typeof CASES)[number]; date: string } {
-  return caseForDay(CASES, Date.now());
-}
-async function mockApi(path: string, init?: RequestInit): Promise<unknown> {
-  await new Promise((r) => setTimeout(r, 60));
-  const { c, date } = mockCase();
-  const pub: PublicCase = {
-    id: c.id, title: c.title, region: c.region, scenario: c.scenario,
-    evidence: c.evidence, options: c.options, difficulty: c.difficulty, date,
-  };
-  const dist: Record<string, number> = {};
-  c.options.forEach((o, i) => { dist[o.id] = [41, 27, 19, 13][i] ?? 5; });
-  if (path === '/api/init') {
-    const answered = new URLSearchParams(location.search).get('mock') === '2';
-    if (answered) {
-      return {
-        status: 'ok', postId: 'mock', username: 'court_reporter',
-        caseData: pub, answered: true, serverTime: new Date().toISOString(),
-        results: {
-          choice: c.options[1]?.id ?? 'a', correct: (c.options[1]?.id ?? 'a') === c.answer,
-          explanation: c.explanation, sources: c.sources, answer: c.answer,
-          distribution: dist, totalVotes: 100, reasons: { experience: 30, pattern: 25, logic: 33, gut: 12 },
-          streak: 4, answeredDates: [],
-        },
-      };
-    }
-    return { status: 'ok', postId: 'mock', username: 'court_reporter', caseData: pub, answered: false, totalVotes: 87, serverTime: new Date().toISOString() };
-  }
-  if (path === '/api/answer') {
-    const req = JSON.parse(String(init?.body ?? '{}')) as { choice: string };
-    return {
-      status: 'ok',
-      results: {
-        choice: req.choice, correct: req.choice === c.answer,
-        explanation: c.explanation, sources: c.sources, answer: c.answer,
-        distribution: dist, totalVotes: 100, reasons: { experience: 30, pattern: 25, logic: 33, gut: 12 },
-        streak: 4, answeredDates: [],
-      },
-    };
-  }
-  if (path === '/api/archive') {
-    return {
-      status: 'ok',
-      entries: CASES.slice(0, 5).map((x, i) => ({
-        id: x.id, date: `2026-11-2${i}`, title: x.title, region: x.region,
-        answered: i % 2 === 0, correct: i % 2 === 0 ? i === 0 : null,
-      })),
-    };
-  }
-  if (path.startsWith('/api/reveal/')) {
-    const x = CASES.find((k) => k.id === path.split('/').pop()) ?? c;
-    return {
-      status: 'ok',
-      caseData: { id: x.id, title: x.title, region: x.region, scenario: x.scenario, evidence: x.evidence, options: x.options, difficulty: x.difficulty, date: '2026-11-20' },
-      explanation: x.explanation, sources: x.sources, answer: x.answer,
-      distribution: dist, totalVotes: 64,
-    };
-  }
-  return { status: 'error', message: 'mock: unknown path' };
-}
-
 async function api<T>(path: string, init?: RequestInit): Promise<T> {
-  if (MOCK) return (await mockApi(path, init)) as T;
+  if (MOCK) return ((await (await import('./mock-api')).mockApi(path, init))) as T;
   const res = await fetch(path, {
     headers: { 'Content-Type': 'application/json' },
     ...init,
