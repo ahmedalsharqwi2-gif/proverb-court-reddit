@@ -134,24 +134,29 @@ function judge(mood: Mood, size = 120): HTMLElement {
       ? '<path d="M60 74 l26 -6" stroke="#4a2c1a" stroke-width="5" stroke-linecap="round"/><path d="M114 68 l26 4" stroke="#4a2c1a" stroke-width="5" stroke-linecap="round"/>'
       : '';
   const tear = mood === 'sad' ? '<path class="tear" d="M70 108 q-6 12 0 16 q6 -4 0 -16z" fill="#4cc3e8"/>' : '';
+  // Judge Hoot, unified with the painted hoot-* sprites: no spectacles, cream facial discs,
+  // burgundy robe with gold trim, white cravat, scales medallion, banded mini-gavel.
   wrap.innerHTML = `<svg viewBox="0 0 200 210" width="${size}" height="${size * 1.05}" aria-hidden="true">
     <path d="M30 210 q0 -58 70 -62 q70 4 70 62z" fill="#7a1f45"/>
+    <path d="M42 210 q2 -40 26 -52 M158 210 q-2 -40 -26 -52" fill="none" stroke="#5f1836" stroke-width="6" stroke-linecap="round"/>
+    <path d="M100 152 L100 210" stroke="#f2b431" stroke-width="4"/>
     <path d="M78 150 l22 26 l22 -26 l-10 -6 h-24z" fill="#fff3d6"/>
-    <circle cx="100" cy="164" r="6" fill="#f2b431"/>
+    <circle cx="100" cy="168" r="8" fill="#f2b431" stroke="#c98a12" stroke-width="2"/>
+    <path d="M100 163.5 v9 M96 166 h8 M96 166 l-2.2 4.4 h4.4 z M104 166 l-2.2 4.4 h4.4 z" fill="none" stroke="#7a1f45" stroke-width="1.5"/>
     <path d="M44 60 l-14 -26 l34 14z M156 60 l14 -26 l-34 14z" fill="#b9733a"/>
     <ellipse cx="100" cy="100" rx="62" ry="58" fill="#d9944f"/>
-    <ellipse cx="100" cy="116" rx="40" ry="30" fill="#f6d9a8"/>
+    <ellipse cx="79" cy="96" rx="27" ry="32" fill="#f6d9a8"/>
+    <ellipse cx="121" cy="96" rx="27" ry="32" fill="#f6d9a8"/>
+    <ellipse cx="100" cy="128" rx="30" ry="20" fill="#f6d9a8"/>
     <g fill="#fff" stroke="#e3d2b0" stroke-width="3">
       <circle cx="46" cy="70" r="16"/><circle cx="34" cy="96" r="16"/><circle cx="38" cy="124" r="14"/>
       <circle cx="154" cy="70" r="16"/><circle cx="166" cy="96" r="16"/><circle cx="162" cy="124" r="14"/>
       <circle cx="72" cy="46" r="17"/><circle cx="100" cy="40" r="18"/><circle cx="128" cy="46" r="17"/>
     </g>
     <circle cx="76" cy="92" r="21" fill="#fff"/><circle cx="124" cy="92" r="21" fill="#fff"/>
-    <circle cx="76" cy="92" r="23" fill="none" stroke="#f2b431" stroke-width="4"/><circle cx="124" cy="92" r="23" fill="none" stroke="#f2b431" stroke-width="4"/>
-    <path d="M99 92 h2" stroke="#f2b431" stroke-width="4"/>
     <g class="eyes">${eyes}</g>${brows}${tear}
     <path d="M90 112 l10 18 l10 -18z" fill="#f2b431" stroke="#c98a12" stroke-width="2" stroke-linejoin="round"/>
-    <g class="mini-gavel"><rect x="150" y="150" width="34" height="16" rx="4" fill="#4a2c1a" transform="rotate(-35 167 158)"/><rect x="158" y="160" width="7" height="40" rx="3" fill="#7a4a24" transform="rotate(-35 167 158)"/></g>
+    <g class="mini-gavel"><rect x="150" y="150" width="34" height="16" rx="4" fill="#4a2c1a" transform="rotate(-35 167 158)"/><rect x="150" y="156" width="34" height="4" fill="#f2b431" transform="rotate(-35 167 158)"/><rect x="158" y="160" width="7" height="40" rx="3" fill="#7a4a24" transform="rotate(-35 167 158)"/></g>
   </svg>`;
   return wrap;
 }
