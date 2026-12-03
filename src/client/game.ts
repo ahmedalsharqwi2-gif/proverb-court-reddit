@@ -120,44 +120,20 @@ function ico(name: string, size = 22): string {
 
 type Mood = 'think' | 'happy' | 'sad';
 
-/** Original mascot: Judge Hoot, an owl in a wig and robe. */
+/** Judge Hoot: the approved painted identity (art/hoot sprites), mood-mapped. */
+const HOOT_IMG: Record<Mood, string> = { think: 'hoot-thinking', happy: 'hoot-celebrate', sad: 'face-stern' };
 function judge(mood: Mood, size = 120): HTMLElement {
   const wrap = el('div', `judge judge-${mood}`);
   wrap.setAttribute('role', 'img');
   wrap.setAttribute('aria-label', 'Judge Hoot, the owl judge');
-  const eyes = mood === 'happy'
-    ? '<path d="M64 92 q12 -16 24 0" fill="none" stroke="#2b1a10" stroke-width="6" stroke-linecap="round"/><path d="M112 92 q12 -16 24 0" fill="none" stroke="#2b1a10" stroke-width="6" stroke-linecap="round"/>'
-    : `<circle cx="76" cy="92" r="9" fill="#2b1a10"/><circle cx="124" cy="92" r="9" fill="#2b1a10"/><circle cx="79" cy="88" r="3" fill="#fff"/><circle cx="127" cy="88" r="3" fill="#fff"/>`;
-  const brows = mood === 'sad'
-    ? '<path d="M58 70 l28 8" stroke="#4a2c1a" stroke-width="5" stroke-linecap="round"/><path d="M142 70 l-28 8" stroke="#4a2c1a" stroke-width="5" stroke-linecap="round"/>'
-    : mood === 'think'
-      ? '<path d="M60 74 l26 -6" stroke="#4a2c1a" stroke-width="5" stroke-linecap="round"/><path d="M114 68 l26 4" stroke="#4a2c1a" stroke-width="5" stroke-linecap="round"/>'
-      : '';
-  const tear = mood === 'sad' ? '<path class="tear" d="M70 108 q-6 12 0 16 q6 -4 0 -16z" fill="#4cc3e8"/>' : '';
-  // Judge Hoot, unified with the painted hoot-* sprites: no spectacles, cream facial discs,
-  // burgundy robe with gold trim, white cravat, scales medallion, banded mini-gavel.
-  wrap.innerHTML = `<svg viewBox="0 0 200 210" width="${size}" height="${size * 1.05}" aria-hidden="true">
-    <path d="M30 210 q0 -58 70 -62 q70 4 70 62z" fill="#7a1f45"/>
-    <path d="M42 210 q2 -40 26 -52 M158 210 q-2 -40 -26 -52" fill="none" stroke="#5f1836" stroke-width="6" stroke-linecap="round"/>
-    <path d="M100 152 L100 210" stroke="#f2b431" stroke-width="4"/>
-    <path d="M78 150 l22 26 l22 -26 l-10 -6 h-24z" fill="#fff3d6"/>
-    <circle cx="100" cy="168" r="8" fill="#f2b431" stroke="#c98a12" stroke-width="2"/>
-    <path d="M100 163.5 v9 M96 166 h8 M96 166 l-2.2 4.4 h4.4 z M104 166 l-2.2 4.4 h4.4 z" fill="none" stroke="#7a1f45" stroke-width="1.5"/>
-    <path d="M44 60 l-14 -26 l34 14z M156 60 l14 -26 l-34 14z" fill="#b9733a"/>
-    <ellipse cx="100" cy="100" rx="62" ry="58" fill="#d9944f"/>
-    <ellipse cx="79" cy="96" rx="27" ry="32" fill="#f6d9a8"/>
-    <ellipse cx="121" cy="96" rx="27" ry="32" fill="#f6d9a8"/>
-    <ellipse cx="100" cy="128" rx="30" ry="20" fill="#f6d9a8"/>
-    <g fill="#fff" stroke="#e3d2b0" stroke-width="3">
-      <circle cx="46" cy="70" r="16"/><circle cx="34" cy="96" r="16"/><circle cx="38" cy="124" r="14"/>
-      <circle cx="154" cy="70" r="16"/><circle cx="166" cy="96" r="16"/><circle cx="162" cy="124" r="14"/>
-      <circle cx="72" cy="46" r="17"/><circle cx="100" cy="40" r="18"/><circle cx="128" cy="46" r="17"/>
-    </g>
-    <circle cx="76" cy="92" r="21" fill="#fff"/><circle cx="124" cy="92" r="21" fill="#fff"/>
-    <g class="eyes">${eyes}</g>${brows}${tear}
-    <path d="M90 112 l10 18 l10 -18z" fill="#f2b431" stroke="#c98a12" stroke-width="2" stroke-linejoin="round"/>
-    <g class="mini-gavel"><rect x="150" y="150" width="34" height="16" rx="4" fill="#4a2c1a" transform="rotate(-35 167 158)"/><rect x="150" y="156" width="34" height="4" fill="#f2b431" transform="rotate(-35 167 158)"/><rect x="158" y="160" width="7" height="40" rx="3" fill="#7a4a24" transform="rotate(-35 167 158)"/></g>
-  </svg>`;
+  const img = el('img', 'judge-img') as HTMLImageElement;
+  img.src = `art/hoot/${HOOT_IMG[mood]}.webp`;
+  img.alt = '';
+  img.setAttribute('aria-hidden', 'true');
+  img.width = size;
+  img.height = Math.round(size * 1.125); // painted sprites are ~273x307
+  img.decoding = 'async';
+  wrap.append(img);
   return wrap;
 }
 
@@ -225,6 +201,17 @@ function answerLeakWords(cd: NonNullable<typeof st.caseData>): Set<string> {
 /** Short paragraphs (<=2 sentences). One key sentence per clue is bolded, but words that match the correct answer specifically are never bolded (Ahmed 2026-12-03). */
 function renderClueText(box: HTMLElement, text: string, leak: ReadonlySet<string> | null): void {
   const sentences = splitSentences(text);
+  if (leak && sentences.length === 1) {
+    // single-sentence clue: bold the leading clause only, so emphasis stays meaningful (Ahmed: Regular body, Bold key line only)
+    const s = sentences[0]!;
+    const p = el('p', 'clue-p');
+    const cut = s.search(/[,;:\u060C]/);
+    const headLen = cut > 0 ? cut + 1 : s.split(' ').slice(0, 8).join(' ').length;
+    appendCarved(p, s.slice(0, headLen), leak);
+    p.append(document.createTextNode(s.slice(headLen)));
+    box.append(p);
+    return;
+  }
   let keyIdx = -1;
   if (leak) {
     keyIdx = sentences.findIndex((s) => { for (const w of clueWords(s)) { if (leak.has(w)) return false; } return true; });
@@ -370,7 +357,13 @@ function stageEvidence(): void {
     front.append((() => { const ic = el('span', 'ev-icon'); ic.innerHTML = ico(evIcon(ev.title, i), 56); return ic; })(), el('strong', null, ev.title), el('small', null, 'Tap to flip'));
     const back = el('span', 'face back');
     const backTxt = el('span', 'clue');
-    if (st.seen.has(i)) renderClueText(backTxt, ev.text, leak);
+    if (st.seen.has(i)) {
+      renderClueText(backTxt, ev.text, leak);
+      requestAnimationFrame(() => {
+        const titleH = (back.querySelector('strong') as HTMLElement | null)?.offsetHeight ?? 0;
+        card.style.height = `${Math.max(120, titleH + backTxt.offsetHeight + 34)}px`;
+      });
+    }
     back.append(el('strong', null, ev.title), backTxt);
     back.setAttribute('aria-hidden', st.seen.has(i) ? 'false' : 'true');
     const inner = el('div', 'flip-in'); inner.append(front, back); card.append(inner);
@@ -383,6 +376,15 @@ function stageEvidence(): void {
       st.seen.add(i);
       card.setAttribute('aria-pressed', 'true');
       back.setAttribute('aria-hidden', card.classList.contains('flipped') ? 'false' : 'true');
+      if (card.classList.contains('flipped')) {
+        // adaptive height: fit the card to the clue content so every word is visible (no clipping, no inner scroll, no dead space)
+        requestAnimationFrame(() => {
+          const titleH = (back.querySelector('strong') as HTMLElement | null)?.offsetHeight ?? 0;
+          card.style.height = `${Math.max(120, titleH + backTxt.offsetHeight + 34)}px`;
+        });
+      } else {
+        card.style.height = '';
+      }
       if (navigator.vibrate) { try { navigator.vibrate(12); } catch { /* ignore */ } }
     });
     grid.append(card);

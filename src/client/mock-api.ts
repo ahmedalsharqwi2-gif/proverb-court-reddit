@@ -6,7 +6,10 @@ import type { PublicCase } from '../shared/types';
 // bundle never contains the case data (answers and explanations stay on the server).
 // ---------- mock API for local screenshots (never used on Reddit) ----------
 function mockCase(): { c: (typeof CASES)[number]; date: string } {
-  return caseForDay(CASES, Date.now());
+  const today = caseForDay(CASES, Date.now());
+  const forced = new URLSearchParams(location.search).get('case'); // dev screenshots: ?case=case-NNN
+  if (forced) { const c = CASES.find((x) => x.id === forced); if (c) return { c, date: today.date }; }
+  return today;
 }
 export async function mockApi(path: string, init?: RequestInit): Promise<unknown> {
   await new Promise((r) => setTimeout(r, 60));

@@ -65,8 +65,8 @@ a.cta-link { text-align: center; text-decoration: none; box-sizing: border-box; 
 .foot { margin-top: 14px; text-align: center; }
 
 /* evidence flip cards */
-.ev-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 14px 0; perspective: 900px; }
-.flip { position: relative; height: 190px; padding: 0; background: none; border: 0; cursor: pointer; animation: dealin .5s ease both; animation-delay: var(--d); }
+.ev-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 14px 0; perspective: 900px; align-items: start; }
+.flip { position: relative; height: 190px; padding: 0; background: none; border: 0; cursor: pointer; animation: dealin .5s ease both; animation-delay: var(--d); transition: height .35s ease; }
 .flip-in { position: absolute; inset: 0; transform-style: preserve-3d; -webkit-transform-style: preserve-3d; transition: transform .55s cubic-bezier(.2,.8,.2,1); }
 .flip.flipped .flip-in { transform: rotateY(180deg); }
 @media (prefers-reduced-motion: reduce) { .flip-in { transition: none; } }
@@ -75,7 +75,7 @@ a.cta-link { text-align: center; text-decoration: none; box-sizing: border-box; 
 .front strong { font-size: 1rem; }
 .front small { opacity: .85; }
 .ev-icon { font-size: 3rem; filter: drop-shadow(0 3px 0 rgba(0,0,0,.2)); }
-.back { transform: rotateY(180deg); background: var(--parch); color: var(--ink); font-size: .92rem; line-height: 1.5; justify-content: flex-start; overflow: auto; text-align: left; }
+.back { transform: rotateY(180deg); background: var(--parch); color: var(--ink); font-size: .92rem; line-height: 1.5; justify-content: flex-start; overflow: visible; text-align: left; }
 .clue { display: block; width: 100%; }
 .clue-p { margin: 0 0 8px; } .clue-p:last-child { margin-bottom: 0; }
 .key-s { font-weight: 800; color: var(--burg-d); }
@@ -90,6 +90,13 @@ a.cta-link { text-align: center; text-decoration: none; box-sizing: border-box; 
   .flip { height: 220px; }
   .back { font-size: .92rem; }
 }
+@media (max-width: 360px) {
+  .ev-grid { grid-template-columns: 1fr; }
+}
+.judge-img { display: block; height: auto; }
+.judge { display: inline-block; }
+.mys-sub { margin-top: 10px; padding: 0 10px; }
+.big-cta { margin-bottom: 4px; }
 .back strong { color: var(--burg); }
 .ev-grid:has(> :last-child:nth-child(odd)) > :last-child { grid-column: 1 / -1; }
 

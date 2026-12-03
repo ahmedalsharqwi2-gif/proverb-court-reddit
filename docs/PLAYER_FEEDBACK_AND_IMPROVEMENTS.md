@@ -27,6 +27,7 @@ Feedback source post: https://www.reddit.com/r/Devvit/comments/1ybbiws/ (r/Devvi
 - Fix implemented: bold key sentence per evidence card with answer-word carve-out guard, short paragraphs, line-height and font tuning (commit 12c8b62, deployed 0.1.22).
 - Proving test: width tests at 320/360/390/430px (no horizontal scroll, no overlap, screenshots in /downloads/readability-widths/); full fairness suite re-run 275/275 after text-rendering change.
 - Player re-test status: reply with Ahmed's verbatim text scheduled in the 14:00 session; player re-test pending.
+- REVIEW CYCLE (2026-12-03 11:10): Ahmed rejected the first readability build (0.1.22) after catching evidence-card text clipping in the 320px screenshot that the 275 automated tests missed. P0 fix (commit pending): adaptive card heights measured from content (no fixed-height clipping, no overflow scroll/hidden), vertical card stacking at <=360px, clause-level bolding for single-sentence clues (Regular body / Bold key line only), painted-sprite Judge Hoot on all screens (approved identity), home-screen spacing. Visual regression harness tools/visual-regression.mjs: 7 viewports (320/360/375/390/430/768/1280) x checks for the 8 failure classes (clipping, vertical/horizontal overflow, overlap, hidden content, card heights, content loss after flip, font-scaling layout) — ALL CLEAN; shortest (case-020, 30 chars) and longest (case-008, 109 chars) daily clues clean at 320/390.
 
 ## Open items
 
