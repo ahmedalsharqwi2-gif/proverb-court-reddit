@@ -61,10 +61,10 @@
     { "id": "v-jabir", "text": "Jabir staged the dust to claim compensation from the caravan" }
   ],
   "reasons": [
-    { "id": "r-stitch", "text": "The whole wax hides a re-knotted cord, the bottom is re-stitched in black goat hair, and the real pepper waits in the well ruin under a goat-hair cloth." },
-    { "id": "r-rival", "text": "The quarrel gives a motive, since a rival who sells in the same market profits from a competitor's dust in the sacks and from his public shame." },
-    { "id": "r-customs", "text": "The seals came from the border post, so the easiest theft is the one by the man who holds the scale in his hand and the warm wax at his elbow." },
-    { "id": "r-owner", "text": "A staged loss collects the caravan's compensation and keeps the pepper both, so the owner gains twice from the story he tells the court." }
+    { "id": "r-stitch", "text": "The wax hides a re-knotted cord, the bottom is stitched in black goat hair, and the pepper lay under a goat-hair cloth, so Awwad swapped the sacks." },
+    { "id": "r-rival", "text": "The quarrel is a motive and a rival who sells in the same market profits from dust in the sacks, so Tammam swapped them to ruin Jabir's name." },
+    { "id": "r-customs", "text": "The cord is a customs cord and the seals came from the border post, so the border men skimmed the pepper at sealing with the warm wax at hand." },
+    { "id": "r-owner", "text": "A staged loss collects the caravan's compensation and keeps the pepper both, so Jabir gains twice from the story he tells the court." }
   ],
   "solution": {
     "verdictId": "v-awwad",

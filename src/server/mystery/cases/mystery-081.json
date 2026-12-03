@@ -61,10 +61,10 @@
     { "id": "v-flour", "text": "The week's flour was bad; no one is at fault" }
   ],
   "reasons": [
-    { "id": "r-heat", "text": "Cold fire, not skimmed dough: the fallen loaves still weigh full, the stack is green sycamore under a show layer of oak, and the bill charged oak prices." },
-    { "id": "r-skim", "text": "A new assistant, a scale and small loaves: the lane's arithmetic needed no tally to name the one who skimmed it, loaf by loaf and week by week, in plain sight of everyone." },
-    { "id": "r-baker", "text": "A baker whose bread fails invents a wood story before the lane invents a worse one for him, so the blame for the fallen loaves is his own alone this week and last." },
-    { "id": "r-flour", "text": "One bad flour lot explains a bad week with no villain at all, and flour merchants sell poor sacks every season, and nobody stands in court for a bad sack of it." }
+    { "id": "r-heat", "text": "The fallen loaves weigh full, the stack is green sycamore under a show layer of oak, and the bill charged oak prices, so Fahhad delivered green wood." },
+    { "id": "r-skim", "text": "A new assistant, a scale and small loaves, and the tally columns agree to the crust, so Rizq skimmed the lane's dough, loaf by loaf, week by week." },
+    { "id": "r-baker", "text": "A baker whose bread fails may invent a wood story to save his name, so Ayoub baked badly and blamed his wood, and the fallen loaves were his own doing." },
+    { "id": "r-flour", "text": "One bad flour lot explains a bad week, and flour merchants sell poor sacks every season, so the week's flour was bad and nobody is at fault." }
   ],
   "solution": {
     "verdictId": "v-fahhad",

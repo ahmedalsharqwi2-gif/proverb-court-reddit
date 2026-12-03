@@ -61,10 +61,10 @@
     { "id": "v-zafaran", "text": "Zafaran invented the theft to ruin a rival who happens to be his son" }
   ],
   "reasons": [
-    { "id": "r-craft", "text": "The chest is sealed under a season of dust, the two crimsons are made by different mordants, and the son's waste pits hold two years of failed trials." },
-    { "id": "r-son", "text": "Only the son ever knew the color as a boy, so knowledge carried out of the workshop is theft carried out, and the thief names himself by it in the end." },
-    { "id": "r-apprentice", "text": "The apprentice had the grievance, the literacy and the visit, so a bought boy carries a bought secret out the door to the son's waste pits." },
-    { "id": "r-father", "text": "A father watching his market slip year by year invents a theft to burn a rival, and the old dyer has every reason and every season to try it." }
+    { "id": "r-craft", "text": "The chest is sealed under a season of dust, the two crimsons use different mordants, and the son's pits hold years of failed trials, so none was stolen." },
+    { "id": "r-son", "text": "Only the son knew the color as a boy and knowledge carried out of the workshop is theft, so Basil stole his father's formula before the quarrel." },
+    { "id": "r-apprentice", "text": "The apprentice had a grievance and made the visit to the son's door, so Wasif carried the secret to the son out of the workshop by hand." },
+    { "id": "r-father", "text": "A father watching his market slip year by year may invent a theft to burn a rival, so Zafaran invented it to ruin his own son this season." }
   ],
   "solution": {
     "verdictId": "v-none",
