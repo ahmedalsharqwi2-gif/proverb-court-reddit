@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-minutes",
-   "text": "Wiremu said the committee voted the carving and the families were paid first, but the purchase page is pasted into the minute book in a copied hand, and the housing list shows no household paid."
+   "text": "The purchase page is pasted into the minute book in a copied hand, and the housing list shows no household paid, so Wiremu forged the vote."
   },
   {
    "id": "r-spokeswoman",
-   "text": "The families' money is gone and Aroha kept the only list of who was owed, so she must have spent the housing fund on her own debts and then blamed the carving to cover the purse."
+   "text": "The families' money is gone and Aroha kept the only list of who was owed, so she spent the housing fund on her own debts and blamed the carving."
   },
   {
    "id": "r-carver",
-   "text": "The carver took the fund's whole sum in one clean cheque, so he must have overpriced a common lintel to bleed the housing money dry, receipt or no receipt in his book."
+   "text": "The carver took the fund's whole sum in one clean cheque, so he overpriced a common lintel to bleed the housing money dry and left the families unpaid."
   },
   {
    "id": "r-secretary",
-   "text": "The purchase stands written in the minute book she alone keeps, so the secretary must have falsified the record herself to cover her own hand in the missing money before anyone asked."
+   "text": "The purchase stands written in the minute book she alone keeps, so the secretary falsified the record to cover her own hand in the missing money."
   }
  ],
  "solution": {

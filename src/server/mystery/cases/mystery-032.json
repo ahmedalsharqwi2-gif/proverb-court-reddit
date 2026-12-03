@@ -61,10 +61,10 @@
     { "id": "corsairs", "text": "Corsairs took the cargo as Jaber says" }
   ],
   "reasons": [
-    { "id": "r-contradicted", "text": "Jaber says pirates took everything, yet his boat sold the cargo at Silver Bay and a penniless castaway does not hide a belt of foreign bank notes." },
+    { "id": "r-contradicted", "text": "His boat sold the cargo at Silver Bay and a penniless castaway does not hide a belt of foreign bank notes, so Jaber sold it and hid the money." },
     { "id": "r-motive", "text": "Half the profit was owed away, so a robbery story would keep it whole, and a man in debt has every reason to lie about the cargo and the sale." },
-    { "id": "r-crew", "text": "The crew mutinied and sold the cargo themselves, then left Jaber stranded so he could never testify against them in any court anywhere on the whole coast." },
-    { "id": "r-frame", "text": "The documents were forged to shift the blame onto Jaber, and someone with a grudge had every reason to forge them well enough to pass." }
+    { "id": "r-crew", "text": "The crew mutinied and sold the cargo themselves, and left Jaber stranded so he could never testify against them, so the crew took the cargo." },
+    { "id": "r-frame", "text": "The documents were forged to shift the blame onto Jaber, and someone with a grudge had every reason to forge them well, so Amin invented the loss." }
   ],
   "solution": {
     "verdictId": "jaber",

@@ -173,7 +173,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "He was never at the coffee house, yet the keeper and his named cushion say otherwise, and the ledger shows partner's advances, not a porter's wages."
+      "text": "The keeper and his named cushion put him at the coffee house, and the ledger shows partner's advances, not a porter's wages, so Shehata denies the deal."
     },
     {
       "id": "r-motive",
@@ -181,11 +181,11 @@
     },
     {
       "id": "r-porter",
-      "text": "Carrying baskets is porter's work, and a wage is not a share, so whatever Rizq did with the baskets, he did it as a hired man and not a partner in the profit."
+      "text": "Carrying baskets is porter's work and a wage is not a share, so Rizq did it as a hired man and not as a partner in the season's profit."
     },
     {
       "id": "r-forgery",
-      "text": "A napkin and a mark are easily made after the fact, and a handshake with no witness can be written up by anyone later who holds a pen and a grudge."
+      "text": "A napkin and a mark are easily made after the fact and a handshake has no witness, so someone with a pen and a grudge wrote the note up later."
     }
   ],
   "solution": {

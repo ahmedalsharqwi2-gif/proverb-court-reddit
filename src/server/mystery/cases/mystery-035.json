@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Naji says a squall holed the boat, yet the night was calm, his borrowed nets were never cast, and the hull carries green stake paint from the creek."
+      "text": "The keeper's log records a calm night with no squall, the borrowed nets were never cast, and the hull carries green stake paint from the creek."
     },
     {
       "id": "r-motive",
-      "text": "Untaxed salt pays better than fish and asks only a borrowed boat, so a man short of money had every reason to take the risk and say nothing."
+      "text": "Untaxed salt pays better than fish and Naji needed money, and the bilge holds caked bay salt, so the motive and the cargo are all the court needs."
     },
     {
       "id": "r-storm",
-      "text": "Storms rise suddenly on this coast and the sea keeps no calendar, so a squall could have driven any boat onto the harbor rocks."
+      "text": "Storms rise suddenly on this coast and a squall can push a boat onto the harbor rocks within a watch, so Naji's account stands as he told it."
     },
     {
       "id": "r-owner",
-      "text": "The owner gains a new hull from the repair work by blaming family, and a cousin can always claim that the damage was done at sea."
+      "text": "Salim stands to gain a new hull from the repair work by blaming his cousin, and the boat is his whole living, so he is the one who holed her to shame Naji."
     }
   ],
   "solution": {

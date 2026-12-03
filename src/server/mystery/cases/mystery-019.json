@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-wool",
-   "text": "Dalia says she never went near the channel head, but the gate board chalks her flock in at twenty to five and her blue-dyed wool hangs on the hatch latch beside the heap."
+   "text": "The gate board chalks Dalia's flock in at twenty to five, and her blue-dyed wool hangs on the hatch latch beside the heap of rubble."
   },
   {
    "id": "r-key",
-   "text": "The sluice key was only in one man's hands all that day, so the person who held it must have done it, and nobody else could open the hatch or close it behind them afterward either."
+   "text": "One man held the sluice key all that day and nobody else could open or close the hatch behind him, so the key-holder is the one who did it."
   },
   {
    "id": "r-loss",
-   "text": "The one who lost the most from the dry cistern had the strongest motive to act, and motive is what decides a channel case when the water is gone and the fields are dry."
+   "text": "The one who lost most from the dry cistern had the strongest motive and the fields are dry, so the biggest loser is the one who did it."
   },
   {
    "id": "r-ledger",
-   "text": "The one who keeps the water ledger could write any entry to cover himself, so whoever holds the pen is the one who did it, since a pen can open a sluice as surely as any key."
+   "text": "The one who keeps the water ledger can write any entry to cover himself, and a pen opens a sluice as well as a key, so he did it."
   }
  ],
  "solution": {

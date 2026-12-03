@@ -173,7 +173,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Ragab says the cauldron came and went untouched, yet the baker cooked the wedding in borrowed pots, and the smith's ledger holds a hurry copy job, cash down."
+      "text": "The baker cooked in borrowed pots because the big cauldron was spoiled, and the smith's ledger holds a hurry copy job, cash down, so Ragab had it copied."
     },
     {
       "id": "r-metal",
@@ -181,11 +181,11 @@
     },
     {
       "id": "r-boy",
-      "text": "The boy's guilt is written on his face whenever he is asked, and a blushing boy explains everything the court needs to know, so why look any further than a red face?"
+      "text": "Shahata carried the pot over the roof after dark and was gone before a word was spoken, and the scrape and beans mark where it slipped, so the boy did it."
     },
     {
       "id": "r-oldwoman",
-      "text": "Old owners tire of old things, and a complaint about weight is an easy way to make a neighbor pay for a new one while the old one still cooks well enough for anyone."
+      "text": "Umm Kamel has lifted that cauldron since she was a girl and knows its weight, yet she alone complained of it, so she made a neighbor pay for a new one."
     }
   ],
   "solution": {

@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-wall",
-   "text": "A kiosk receipt put the lodger out at 10:35 and his own phone sent the exact theme phrase to a rival member at 10:40, though he said he turned in by nine."
+   "text": "A harbor kiosk receipt puts the lodger out at 10:35 on his card, and his own phone sent the exact theme phrase to a rival member at 10:40."
   },
   {
    "id": "r-self",
-   "text": "It was her theme and her phone call, so the chairwoman must have let it out herself by accident and blamed the room for her own loose tongue."
+   "text": "It was her theme and her phone call, and the chairwoman wrote the phrase herself, so she let it out by accident and blamed the room for her loose tongue."
   },
   {
    "id": "r-window",
-   "text": "The gardener worked under the open office window all through the committee meeting, so he could have caught the theme and sold it on that same day."
+   "text": "The gardener worked under the open office window through the whole committee meeting, so he caught the theme and sold it on that same day."
   },
   {
    "id": "r-copy",
-   "text": "The secretary typed the only minutes holding the theme, so she could have copied it and passed it to the rival member who asked for it."
+   "text": "The secretary typed the only minutes holding the theme and a rival member asked her for them, so she copied the theme and passed it on."
   }
  ],
  "solution": {

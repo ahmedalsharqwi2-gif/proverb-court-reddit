@@ -173,7 +173,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Fadl says he never cut a thread of any cargo, yet his satchel held clipped gold thread and the bales were resealed with his chipped die."
+      "text": "Fadl's satchel held clipped gold thread and the bales were resealed with his chipped die, so the appraiser swapped the gold himself at customs."
     },
     {
       "id": "r-motive",
@@ -181,11 +181,11 @@
     },
     {
       "id": "r-warehouse",
-      "text": "The warehouse night was the only unlocked window, so the agent's own bales were the ones that could have been opened and sealed again by morning."
+      "text": "The warehouse night was the only unlocked window and the agent's own bales were in it, so they were opened and sealed again by morning."
     },
     {
       "id": "r-river",
-      "text": "The river is dark and long, and anyone on the barge could switch a bale between the quay and the customs shed unseen in the dark hours before the morning count."
+      "text": "The river is dark and long and a bale is easily switched on the barge before the morning count, so the barge master swapped the cargo there."
     }
   ],
   "solution": {

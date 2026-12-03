@@ -61,10 +61,10 @@
     { "id": "lost", "text": "The will was simply lost in the house disorder" }
   ],
   "reasons": [
-    { "id": "r-contradicted", "text": "He says he never entered the study, yet his sandal print stands in the box's wax, and a lender holds his note against the inheritance." },
-    { "id": "r-motive", "text": "Debts already spent against an inheritance the will cut in half give him a motive, and motive is all a court needs here." },
-    { "id": "r-ward", "text": "The ward gains most if the will is gone and could easily hide the paper, so she is the one who made it vanish from the shelf." },
-    { "id": "r-draft", "text": "A draft is only a draft and the sealed will may have differed, so the notary could have falsified it against the true one." }
+    { "id": "r-contradicted", "text": "His sandal print stands in the wax of the study box and a lender holds his note against the inheritance, so Anis stole and burned the will." },
+    { "id": "r-motive", "text": "Debts already spent against an inheritance the will cut in half give him a motive, and the lender's note shows the debt, so motive is all a court needs." },
+    { "id": "r-ward", "text": "Zainab gains most if the will is gone and has easy access to the shelf, and the paper vanished from it, so she is the one who made it vanish." },
+    { "id": "r-draft", "text": "A draft is only a draft and the sealed will was not in hand to compare it with, so the notary falsified the draft against the true will." }
   ],
   "solution": {
     "verdictId": "anis",

@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-samples",
-   "text": "Malee's own ledger shows silver thread weighed out three times, and the lock log shows her boat with a parcel at the second bell, though she said she went nowhere."
+   "text": "Malee's own ledger shows silver thread weighed out three times as samples, and the lock log shows her boat with a parcel, so Malee took the spool."
   },
   {
    "id": "r-weaver",
-   "text": "The weaver wanted the thread loudly and quarreled over its price for weeks, so he must have taken it in the night to settle the quarrel and finish his cloth in secret."
+   "text": "Chai begged for the thread loudly and quarreled over its price for weeks, and the lock was untouched, so he took it to finish his cloth in secret."
   },
   {
    "id": "r-elder",
-   "text": "The elder alone held the cabinet key on her cord, so she must have opened the cabinet herself and taken the silver thread, then sworn the lock was never touched by her."
+   "text": "Suda alone held the cabinet key on her cord and the lock shows no force, so she opened the cabinet herself and took the silver thread."
   },
   {
    "id": "r-lock",
-   "text": "The lock keeper logged the boat and the bell himself, so he could have written any entry he liked, and a share of the silver was reason enough to write a false one."
+   "text": "Niran logged the boat and the bell himself and a share of the silver was reason enough, so the entry in his log is false and he let the thief through."
   }
  ],
  "solution": {

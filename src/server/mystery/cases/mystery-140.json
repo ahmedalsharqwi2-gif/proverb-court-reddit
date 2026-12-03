@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-finished",
-   "text": "Martynas's loom holds warp for twelve, half of it unwoven, and the rolls in his stall carry Jurgis's selvage mark, though he said his twenty rolls were ready."
+   "text": "Martynas's loom holds warp for twelve rolls, half of it unwoven, and the rolls in his stall carry Jurgis's selvage mark, so he stole them to fill orders."
   },
   {
    "id": "r-weaver",
-   "text": "The rolls were Jurgis's own work with his own mark, so he must have hidden them himself to sell them twice, once at the fair and once quietly after the fair closed."
+   "text": "The rolls were Jurgis's own work with his own mark, so he hid them himself to sell them twice, once at the fair and once quietly after it closed."
   },
   {
    "id": "r-dyer",
-   "text": "The rolls are woven from the dyer's yarn and she owed money on it, so she must have taken them to cover her debts before the fair opened and the dye-house books were checked."
+   "text": "The rolls are woven from the dyer's yarn and she owed money on it, so she took them to cover her debts before the fair opened and the books were checked."
   },
   {
    "id": "r-clerk",
-   "text": "The rolls entered the fairground after dark when only the gate was watching, so the gate clerk must have waved them through for a share of whatever price they fetched at the fair."
+   "text": "The rolls entered the fairground after dark when only the gate was watching, so the gate clerk waved them through for a share of the price."
   }
  ],
  "solution": {
