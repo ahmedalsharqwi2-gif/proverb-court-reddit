@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-tracks",
-   "text": "The narrow iron-tyred track lies under the broad wooden one, and Pilar's peg carries the yellow grease of Julian's cart, so Julian moved her peg."
+   "text": "The narrow iron-tyred track lies under the broad wooden one, and Pilar's peg carries the yellow grease of Julian's cart."
   },
   {
    "id": "r-board",
-   "text": "The turn board shows Julian's peg in the first hole and the miller's book follows it, so Julian arrived first and Pilar invented her story."
+   "text": "The board shows Julian's peg first, so he arrived first, and nobody else touched a peg after the miller hung the board."
   },
   {
    "id": "r-ledger",
-   "text": "The miller wrote Julian first in his book at the first bell, and that book decides the turn at the stone, so Julian arrived first that day."
+   "text": "The miller wrote Julian first in his book, and the miller's book decides who has the turn at the stone that day."
   },
   {
    "id": "r-boy",
-   "text": "The boy was up before everyone and alone near the board, and he keeps the mill door, so the miller's boy moved the pegs to favor one of them."
+   "text": "The miller's boy was up before everyone and alone near the board, so only he could have moved a peg without being seen."
   }
  ],
  "solution": {

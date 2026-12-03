@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-note",
-   "text": "The plan reads 4.80 and the joiner's own notebook reads 4.08, and the saw log shows two minutes to cut, so Anton misread it."
+   "text": "The plan reads 4.80 and the joiner's own notebook reads 4.08, and the saw log shows two minutes from clamping to sawing."
   },
   {
    "id": "r-draw",
-   "text": "The plan was the starting point, so the draftswoman's figure was wrong, and Dasha drew the wrong length whatever the joiner copied from it."
+   "text": "The plan was the starting point, so the draftswoman's figure must have been wrong, whatever the joiner copied from it that morning."
   },
   {
    "id": "r-foreman",
-   "text": "The foreman assigned the job and signs the log, so Mikhail ordered the saw run at the wrong length and answers for the cut that day."
+   "text": "The foreman assigned the job and signs the log, so he is responsible for any cut that was wrong on his watch that day."
   },
   {
    "id": "r-checker",
-   "text": "The checker is the last to see a plan, so Katya passed a wrong plan and any error in it went through her hands unnoticed."
+   "text": "The checker is the last to see a plan, so any error in it passed through her hands unnoticed and signed off that way."
   }
  ],
  "solution": {

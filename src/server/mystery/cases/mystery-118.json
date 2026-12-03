@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-pier",
-   "text": "The kiosk stamped Otto's coffee at the pier at the dawn bell, and the register shows her saw lent to him and returned dull, so Otto sawed it."
+   "text": "The kiosk stamped Otto's coffee at the pier at the dawn bell, and the carpenter's register shows her fine saw lent to him and returned dull."
   },
   {
    "id": "r-boy",
-   "text": "The crossing was the boy's own job from first rope to last knot, so Franz faked the failure to hide his poor seamanship, whatever his master says."
+   "text": "The crossing was the boy's own job from first rope to last knot, so the failure must be his own doing and nobody else's fault, whatever his master says."
   },
   {
    "id": "r-carpenter",
-   "text": "The carpenter checked the boat last before it went out, so Klara left the pin weak on purpose and let it sail with the fault still in it, unseen."
+   "text": "The carpenter checked the boat last before it went out, so she must have left the pin weak and let it sail with the fault still in it."
   },
   {
    "id": "r-harbor",
-   "text": "The harbormaster logged the morning and every crossing in it, so Josef staged the failure to scare off the novice and wrote the log to hide it."
+   "text": "The harbormaster logged the morning and every crossing in it, so he could have written the log to hide a lapse of his own making that dawn."
   }
  ],
  "solution": {

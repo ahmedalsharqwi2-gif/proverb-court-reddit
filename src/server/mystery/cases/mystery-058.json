@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Emad saw the crew's ladder at the hut window and the crew's toolbox holds a green-glass lantern, so Tarek took the cash box from the hut."
+      "text": "His claims of being asleep and owning no lantern are contradicted by the watchman and by what is in his toolbox."
     },
     {
       "id": "r-empty",
-      "text": "The box held only small change when it was opened, so it was an inside job by someone who knew, and Hajja Samira staged the theft herself."
+      "text": "The box was empty when it was opened, so it was an inside job by someone who knew where the money had gone."
     },
     {
       "id": "r-key",
-      "text": "Dalia had a key to the hut and could go in and out at any hour of the night without being noticed, so she took the cash box from the hut."
+      "text": "They had a key to the hut, so they could have gone in and out at any hour of the night without being noticed."
     },
     {
       "id": "r-quarrel",
-      "text": "The watchman quarrelled with the committee over the takings and stopped at the ironmonger's at midnight, so Emad had a grudge and emptied it."
+      "text": "They quarrelled with the committee over the takings this year, so they had a grudge and a reason to empty the box."
     }
   ],
   "solution": {

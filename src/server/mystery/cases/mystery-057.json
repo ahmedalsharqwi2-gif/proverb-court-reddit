@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Gad saw the red-wheeled cart come in near midnight and the tally shows three rams in and four out, so Nour swapped the ram."
+      "text": "His claims of arriving at dawn with three rams are contradicted by the gate tally and by the gatekeeper's assistant."
     },
     {
       "id": "r-past",
-      "text": "He was fined for a similar trick before, so a man with that record is the likeliest to have tried it again and Gad swapped the ram."
+      "text": "He was fined for a similar trick before, so a man with that record is the likeliest to have tried it again."
     },
     {
       "id": "r-dye",
-      "text": "Dye on the fleece shows who dyed it, so whoever owns the dye pot swapped the ram away, and Hamdi let it happen for pay."
+      "text": "Dye on the fleece proves who dyed it, so whoever owns the dye pot is the one who swapped the ram away."
     },
     {
       "id": "r-rival",
-      "text": "Umm Saad is the rival who loses most if her ram wins, so she has the strongest reason to stage the swap herself."
+      "text": "He is the rival who loses most if she wins, so he is the one with the strongest reason to take her ram."
     }
   ],
   "solution": {

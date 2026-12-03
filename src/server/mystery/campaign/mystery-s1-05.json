@@ -216,19 +216,19 @@
  "reasons": [
   {
    "id": "r-courier",
-   "text": "The watch slate has Dunn's signature on a cart at the archway at the second bell, and the carved line reads eight barrels unpaid with the cash tin empty, so Dunn took them."
+   "text": "Dunn said he never came here after dark and always pays in coin at once, but the watch slate has his signature on a cart at the archway at the second bell, and the cooper's carved line reads eight barrels unpaid, the cash tin empty that day."
   },
   {
    "id": "r-cooper",
-   "text": "The tally is carved in signs only Stave can read and his own table is the only proof the line says unpaid, so he sold eight barrels and carved a line no one can check."
+   "text": "The tally is carved in signs only Stave can read, and his own table is the only proof the line says unpaid; a cooper who sold eight barrels on the quiet need only carve a line no one can check and name a buyer no one can find."
   },
   {
    "id": "r-widow",
-   "text": "Hale supplied the staves and knows the yard bundle by bundle, and her tally cloth proves only that her own yard is square, so she knew which bundles would not be missed."
+   "text": "Hale supplied the staves the barrels are built from and knows the yard bundle by bundle, and her tally cloth proves only that her own yard is square, not where her staves went after the first; a supplier who knows the bundles knows which would not be missed."
   },
   {
    "id": "r-watch",
-   "text": "Mira's slate is the only account of the cart and she stood at the archway all night, so she wrote one false name, kept the barrels and let the cart through."
+   "text": "Mira's slate is the only account of the cart, written by the one person who stood at the archway all night; a watch who kept the barrels would need to write only one false name, and the Courthouse lantern is her word alone."
   }
  ],
  "solution": {

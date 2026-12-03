@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-chain",
-   "text": "Each load weighed full at the yard and again at the bridge, the store scale shows the loss, and the cart hides a trough, so Baraka skimmed on the road."
+   "text": "Each load weighed full at the yard and again at the bridge, the store scale shows the loss, and the carter's cart hides a trough and loses fifty minutes."
   },
   {
    "id": "r-risk",
-   "text": "The contract passes the risk to the buyer when the load is weighed at the yard gate, so the grower is clear and the buyer must pay for any later loss."
+   "text": "The contract says the risk passes at the yard gate, so the grower is clear and the buyer must pay for whatever goes missing after."
   },
   {
    "id": "r-trust",
-   "text": "Baraka has driven for eleven years without a single complaint and a long record counts in court, so he cannot be the one who skimmed the loads."
+   "text": "Baraka has driven for eleven years without a single complaint, so he cannot be the one, and a long record counts for everything in a court."
   },
   {
    "id": "r-store",
-   "text": "The loss shows only in the store book, so the store-keeper is taking it between the weighing and the bins, line by line in his own book."
+   "text": "The loss only shows up in the store book, so the store-keeper must be the one who is taking it between the weighing and the bins, book line by book line."
   }
  ],
  "solution": {

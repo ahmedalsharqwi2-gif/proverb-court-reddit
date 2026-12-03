@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Qamar says he owns no hoods or feed, yet he bought a falconer's hood and quail meat that day and the crate was pried open after dark, so he took it."
+      "text": "Qamar said he kept no falconer's gear, yet he bought a hood and feed that very day and knew exactly what the crate was worth."
     },
     {
       "id": "r-motive",
-      "text": "Mazin says Qamar offered fifty dirhams within the hour and said he would regret the refusal, so Qamar had a reason to act, and Qamar took the crate."
+      "text": "He was refused the crate and told the buyer she would regret it, and a man who says that has a reason to act on it."
     },
     {
       "id": "r-seller",
-      "text": "Bahr says he believed the cage held gulls, but he knew the bird screeched the whole voyage, so Bahr stole back what he sold once the money was spent."
+      "text": "The seller knew the cargo's true worth and wanted the bird back, so he came for it as soon as the money was spent."
     },
     {
       "id": "r-staging",
-      "text": "Mazin says he looped the yard chain himself at the bell, and an empty crate proves nothing, so Mazin staged the loss to claim more than he paid."
+      "text": "The loss was staged by the owner himself to claim more money than was paid, since an empty crate proves nothing."
     }
   ],
   "solution": {

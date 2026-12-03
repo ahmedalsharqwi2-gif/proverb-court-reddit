@@ -61,10 +61,10 @@
     { "id": "v-siraj", "text": "Siraj staged the loss to dodge his inn bill" }
   ],
   "reasons": [
-    { "id": "r-method", "text": "One hooked stick worked the pantry bars for eggs and the lattice for the purse, and the hook carries blue silk, so Ghanim took it from the wash-house." },
-    { "id": "r-boy", "text": "The stable boy was beaten for the eggs, so one hand for both thefts is the simplest account, and Naji took the purse as he took the eggs." },
-    { "id": "r-inside", "text": "The purse was cut from a sleeping man's belt, so only someone sleeping in the dormitory beside him could have reached it, from inside the room." },
-    { "id": "r-bill", "text": "The merchant's bill was marked paid the evening before, and a traveler crying loss pays nothing at the inn, so Siraj staged it all to dodge his bill." }
+    { "id": "r-method", "text": "The same hooked-stick trick worked the pantry bars for eggs and the lattice for the purse; the hook carries blue silk and egg white." },
+    { "id": "r-boy", "text": "The boy was beaten for the eggs, so one hand for both thefts is the simplest account, and he had a reason to try the purse next." },
+    { "id": "r-inside", "text": "The purse was cut from a sleeping man's belt, so only someone sleeping in the dormitory with him could have reached it." },
+    { "id": "r-bill", "text": "A traveler crying loss pays no bill at the inn, so a staged theft costs nothing and pays well enough to be worth the risk." }
   ],
   "solution": {
     "verdictId": "v-ghanim",

@@ -61,10 +61,10 @@
     { "id": "v-carter", "text": "Salman the carter lightened the loads on the road" }
   ],
   "reasons": [
-    { "id": "r-know", "text": "He named the loose board and the shed before any search, the box is locked by his hand alone, and one weight is hollowed, so Hanna did it." },
-    { "id": "r-boy", "text": "The scale boy stands nearest the box from morning to dusk, so opportunity needs no lock and Saftawi bled the box into the shed sack all month." },
-    { "id": "r-season", "text": "A dry season grinds poor flour and every farmer came up short at the weighing stone, so the farmers made a bad season into a theft at the mill." },
-    { "id": "r-road", "text": "Loads pass through one pair of hands between the villages and the mill, so Salman the carter lightened every sack on the road and kept the grain." }
+    { "id": "r-know", "text": "He described the loose board and the shed before any search; the box is locked by his hand alone; the weight is hollowed and the shaving is steady and month-long." },
+    { "id": "r-boy", "text": "The boy stands nearest the box all day from morning to dusk, so opportunity needs no lock, and the nearest hand is the likeliest hand, as every miller knows." },
+    { "id": "r-season", "text": "A dry season grinds poor flour, and hungry villages see theft in honest loss when the sacks come up short at the weighing stone, as happens." },
+    { "id": "r-road", "text": "Loads pass through one pair of hands between the villages and the mill, so the carter shorted every sack on the road and kept the grain for himself." }
   ],
   "solution": {
     "verdictId": "v-hanna",

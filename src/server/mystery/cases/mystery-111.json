@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-sold",
-   "text": "Dara sold two sacks the second week of spring, the market tally shows, and his field was never plowed, though he said he sowed every grain."
+   "text": "Dara sold two sacks the second week of spring, the market tally shows, and his field was never plowed at all, though he said he sowed every grain."
   },
   {
    "id": "r-keeper",
-   "text": "The granary keeper held the grain, so Rostam never handed it over, and it simply stayed in his store the whole spring untouched and unweighed."
+   "text": "The granary keeper held the grain, so he must never have handed it over, and the grain simply stayed in his store the whole spring untouched and unweighed."
   },
   {
    "id": "r-clerk",
-   "text": "The market clerk kept the tally, so the sale line is Shirin's invention, written to make the farmer look guilty, since a tally book says what she likes."
+   "text": "The market clerk kept the tally, so the sale line must be her invention, written to make the farmer look guilty, and a tally book can be made to say anything she likes."
   },
   {
    "id": "r-plowman",
-   "text": "The plowman worked every field, so Parviz plowed this one badly and hid it, and the farmer is not at fault for any of it, furrow by furrow."
+   "text": "The plowman worked every field, so a badly worked field is his doing and the farmer is not at fault for any of it, field by field, furrow by furrow."
   }
  ],
  "solution": {

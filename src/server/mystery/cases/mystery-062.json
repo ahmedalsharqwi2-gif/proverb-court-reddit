@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "The carter says sacks were taken behind the screen and the beam holds a fresh plug of solder near the pivot, so Selim skimmed the sacks."
+      "text": "His claim of weighing everything in the open is contradicted by the carter, and the beam itself was altered."
     },
     {
       "id": "r-trust",
-      "text": "The master is the most trusted man in the valley and has never been caught short, so the beam cannot be to blame, and Onsi skimmed the load."
+      "text": "He is the most trusted man in the valley and has never been caught short, so the beam cannot be to blame."
     },
     {
       "id": "r-weights",
-      "text": "The guild weights are false, so every sack weighed against them came out light through no fault of anyone, and Farida miscounted her own sacks."
+      "text": "The guild weights are false, so every sack weighed against them came out light through no fault of anyone."
     },
     {
       "id": "r-check",
-      "text": "The guild check was incomplete that week, so a fault in the scale could have gone unnoticed, and Rabab tampered with the scale at the pivot."
+      "text": "The guild check was incomplete that week, so a fault in the scale could have gone unnoticed by anyone at all."
     }
   ],
   "solution": {

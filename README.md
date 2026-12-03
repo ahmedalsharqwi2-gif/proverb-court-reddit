@@ -93,6 +93,10 @@ Real renders of the built client in local mock mode:
 
 275 of 275 unit tests pass; `tsc --build` and `vite build` are clean; scoring golden 21/21; solvability and leak checks 119/119 cases; hidden puzzle keys are absent from the client bundle. Raw output is in `docs/proofs/output/`. The Book of Wisdom holds 56 sourced proverb pages.
 
+## Known limit: reason options are style-guessable
+
+A blind test (30 cases, ids hidden, shuffled) was read correctly 28/30 (93%) on style alone; chance is 25%. Our own models score 63.5% (hand cues) and 97.5% (naive Bayes). Details in `docs/CASE_QUALITY_LOG.md`. We make no claim that the reason options are balanced.
+
 ## Docs
 
 - `docs/ARCHITECTURE.md` - app structure, data model, rotation and posting flow

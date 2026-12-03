@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "A man who enters every loan in the village book kept this one secret for two winters, and the granary's paid tally answers his new note, so Thawr invented it."
+      "text": "A man who enters every loan in the village book kept this one secret for two winters, and his fresh note is answered by the granary's paid tally."
     },
     {
       "id": "r-motive",
-      "text": "His own ox died at ploughing time and a kept ox is worth more than an old debt, so he had every reason to hold on to the ox all through the winter."
+      "text": "His own ox died at ploughing time, and a kept ox is worth more than an old debt, so he had every reason to hold on to it through the winter."
     },
     {
       "id": "r-debt",
-      "text": "A signed note is proof enough of a debt, and a man who signs a note cannot later say he did not owe the grain, so Hamdan owes the grain and must pay."
+      "text": "A signed note is proof enough of a debt, and a man who signs a note cannot later say that he did not owe the grain in the first place."
     },
     {
       "id": "r-tally",
-      "text": "Sabah keeps the granary book and can change any line after the counting, so the paid tally was rewritten to shame the man and it proves nothing at all."
+      "text": "The grain tallies could have been rewritten to shame him, and whoever keeps the granary book can change any line in it after the counting is done."
     }
   ],
   "solution": {

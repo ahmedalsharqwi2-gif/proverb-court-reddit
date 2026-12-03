@@ -173,7 +173,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "The coffee-keeper watched his bench stand empty twice and fresh rope chalk is ground into his cuff, so Zaqzouq cut the rope and fouled the tin."
+      "text": "Zaqzouq says he sat all day in view, yet the coffee-keeper watched his bench stand empty twice, and fresh rope chalk is ground into his cuff."
     },
     {
       "id": "r-craft",
@@ -181,11 +181,11 @@
     },
     {
       "id": "r-boy",
-      "text": "The boy had the gear in his hands all day and the nearest hand is the likeliest to have cut a rope or fouled a tin, so the boy did it."
+      "text": "The boy had the gear in his hands all day, and the nearest hand is the likeliest hand to have cut a rope or fouled a tin between the rounds."
     },
     {
       "id": "r-chance",
-      "text": "Ropes part and tins go bad on any fair day, and the crowd sees plots in plain accidents, so old rope and a bad tin failed together."
+      "text": "Ropes part and tins go bad on any fair day, and the crowd is superstitious and sees plots in what are plain accidents of the fair."
     }
   ],
   "solution": {

@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "The courier says it was not handed over on Monday and the rival's entry shows twenty coins paid to the clerk, so Hesham delayed the bid."
+      "text": "His claims of handing the bid over on Monday and of talking to no one are contradicted by the courier's account and by the rival's cash book."
     },
     {
       "id": "r-keys",
-      "text": "The clerk held the shop keys on his belt and the copybook shows a late delivery, so Karam delayed his own bid to keep the other men waiting."
+      "text": "He held the shop keys and kept them on his belt, so the one man who could open every door is the one to blame for the missing bid and its price."
     },
     {
       "id": "r-late",
-      "text": "The courier delivered it on Wednesday morning, so the delay gave someone time to open it, and Taha is to blame for that late bid."
+      "text": "The courier delivered it late, so the delay gave someone time to open it, and he is to blame for that delay and its whole cost."
     },
     {
       "id": "r-seal",
-      "text": "The seal is whole, so nobody tampered with the parcel and the figures were wrong from the start, and Rawya mislogged the bid on arrival."
+      "text": "The seal is whole, so no one tampered with the parcel, and the contents must have been wrong from the very start of the journey."
     }
   ],
   "solution": {

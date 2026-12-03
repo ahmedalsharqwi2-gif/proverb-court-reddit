@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "The mender's tally sends Fwaz away before the second watch on all three nights, and brass filings sit in his skiff's tar, so Fwaz bored the second hole."
+      "text": "Fwaz says he passed the nights upriver, yet the mender's tally sends him away before the second watch, and fresh brass filings sit in his skiff's tar."
     },
     {
       "id": "r-timing",
-      "text": "The clock ran slow in the early mornings, so someone with a stake in the first berths set it on purpose, and that is who Lunja sold the hours to."
+      "text": "The clock failed only at dawn and only against Tadrus's booked berth; a sickness that keeps a rival's working hours is not a sickness but a timetable set on purpose."
     },
     {
       "id": "r-keeper",
-      "text": "The keeper alone touched the vessel every night, and where there is a keeper there is a door for suspicion, so the keeper rigged the clock himself."
+      "text": "The keeper alone touched the vessel every night, and where there is a keeper there is always a door for suspicion, and a keeper's reason to walk through it."
     },
     {
       "id": "r-river",
-      "text": "Rivers silt and old pots age, so the cheapest explanation is mud in the channel and a slow clock, and nobody is to blame for it at all."
+      "text": "Rivers silt and old pots age, so the cheapest explanation is mud in the channel, and mud needs no trial, no culprit and no one to blame for it at all."
     }
   ],
   "solution": {

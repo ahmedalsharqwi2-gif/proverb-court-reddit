@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "The courier says the sum was forty when he took it and iron-gall ink stands on her own kitchen shelf, so Layla changed the letter."
+      "text": "Her account of the letter is contradicted by the courier's account and by the ink on her own kitchen shelf."
     },
     {
       "id": "r-paid",
-      "text": "She paid the bill in full at the gate, so the one who handled the money gained from the change, and Hajj Ibrahim changed it to cheat the seller."
+      "text": "She paid the bill in full at the gate, so the one who handled the money is the one who gained from the change."
     },
     {
       "id": "r-seal",
-      "text": "The broken seal shows the courier opened it on the road, since only the man who carried it could have broken it, and Rashad changed the letter."
+      "text": "The broken seal proves the courier opened it on the road, since only the man who carried it could have broken it."
     },
     {
       "id": "r-away",
-      "text": "The master was away when the letter came, so the household is guilty of whatever was done, and Mona wrote the wrong sum herself in haste."
+      "text": "The master was away when the letter came, so the household is guilty of whatever was done while he was gone."
     }
   ],
   "solution": {

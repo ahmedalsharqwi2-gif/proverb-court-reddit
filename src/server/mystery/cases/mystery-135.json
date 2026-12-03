@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-letter",
-   "text": "The scribe's box shows two letters in Mikel's hand, and the factor's letter agrees a price for the book, so Mikel sold the ledger."
+   "text": "The scribe's box shows two letters in Mikel's hand, and the factor's letter agrees a price for the book and calls the quarrel his gain."
   },
   {
    "id": "r-grandmother",
-   "text": "She held the ledger and the sitting, so Aitane hid the book to deny him his share of the farm and the rents she gathered in his name."
+   "text": "She held the ledger and the sitting, so she must have hidden the book to deny him his share of the farm and the rents she gathered in his name."
   },
   {
    "id": "r-factor",
-   "text": "The ledger reached his office, so Gorka stole it to squeeze the valley for better terms at the next count, as factors do every single year."
+   "text": "The ledger reached his office, so he must have stolen it to squeeze the valley for better terms at the next count, as factors do."
   },
   {
    "id": "r-scribe",
-   "text": "She keeps the message box, so Leire carried the ledger to town for a fee from a town buyer, quietly, and said nothing of it to the house."
+   "text": "She keeps the message box, so she must have carried the ledger to town for a fee from a town buyer, quietly, and said nothing of it."
   }
  ],
  "solution": {

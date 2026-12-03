@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-rag",
-   "text": "The scale was perfect at noon, the key was signed out in his hand from four to six, and a rag with acid and sand was in his bucket, so Fadl did it."
+   "text": "The scale was perfect at noon, the key was signed out in the caretaker's own hand from four until six, and a rag with acid and sand was in his bucket."
   },
   {
    "id": "r-trade",
-   "text": "The metalworker has the skill and the tools to scour brass, so Ramy scoured the scale before the restoration, and no child or apprentice did it."
+   "text": "The metalworker is the only one with the skill and the tools to scour brass, so the damage must be his work and no apprentice's or child's."
   },
   {
    "id": "r-hall",
-   "text": "The registrar works in the same hall and keeps late hours, so Salma slipped in after the lessons while nobody watched the door and scoured it."
+   "text": "The registrar works in the same hall and keeps late hours, so he could have slipped in after the lessons while no one was watching the door."
   },
   {
    "id": "r-class",
-   "text": "The children were the last known to be in the room at noon, so one of them scoured the brass before leaving, by mischief or by accident."
+   "text": "The children were the last known to be in the room, so one of them scoured the brass before leaving for the day, by mischief or by accident."
   }
  ],
  "solution": {

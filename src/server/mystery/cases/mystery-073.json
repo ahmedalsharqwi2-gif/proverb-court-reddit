@@ -61,10 +61,10 @@
     { "id": "v-labib", "text": "Ustadh Labib sold it quietly and raised a false alarm" }
   ],
   "reasons": [
-    { "id": "r-label", "text": "The label is scraped and reused, a thick volume's gap holds a thin volume, and the bookseller's receipt lay in her basket, so Warqa swapped the labels." },
-    { "id": "r-senior", "text": "The fees quarrel is a motive on the shelf, and the senior scribe knew what the treatise was worth and where to sell it, so Maqdisi took it." },
-    { "id": "r-reader", "text": "The register shows no reader signed for it, and a reader with a cloak and an unwatched door is simple, so a stranger walked out with it unseen." },
-    { "id": "r-chief", "text": "The keeper of keys and register can move any volume and count it missing later, so Ustadh Labib sold it quietly and raised a false alarm himself." }
+    { "id": "r-label", "text": "The label is scraped and reused, a thick volume's gap holds a thin volume, and the bookseller's receipt sits in the junior scribe's basket beside her rent money." },
+    { "id": "r-senior", "text": "The fees quarrel is a motive on the shelf, and the senior scribe had the skill to know what the treatise was worth and where a rare book finds a buyer with coin." },
+    { "id": "r-reader", "text": "The simplest theft is a reader, a cloak and an unwatched door, so a stranger took the treatise on a quiet afternoon and walked out under his cloak unseen." },
+    { "id": "r-chief", "text": "The keeper of keys and register can move any volume and then count it missing at the next check, so the chief of the library did it and wrote the gap himself in the register." }
   ],
   "solution": {
     "verdictId": "v-warqa",

@@ -61,10 +61,10 @@
     { "id": "v-thieves", "text": "River thieves took the sacks toward the far bank" }
   ],
   "reasons": [
-    { "id": "r-tally", "text": "The ferry tallied two crossings he denies, the coffee seat held only a cloak, and his guild staff stood in the yard mud by the sacks, so Anis took them." },
-    { "id": "r-boat", "text": "Grain goes missing by water and the sacks stood near the water stairs, where only a boat could take them, so a boat crew landed and carried them off." },
-    { "id": "r-master", "text": "The master of a guild store is the first suspect for its loss, and a few skimmed sacks pass as spoilage in a busy season, so Bassem skimmed his own grain." },
-    { "id": "r-river", "text": "River thieves work this reach and six sacks left by the reeds is how they usually take grain, so river thieves took the sacks toward the reeds." }
+    { "id": "r-tally", "text": "The ferry tallied two crossings he denies, the coffee seat held only a cloak, and his own guild-stamped staff stood in yard mud beside the sacks." },
+    { "id": "r-boat", "text": "Grain goes missing by water, a boat crew landed that night, and the sacks stood near the stairs where only a boat could take them away." },
+    { "id": "r-master", "text": "The master of a guild store is always the first suspect for its loss, and a few skimmed sacks are easily written off as spoilage in any busy season." },
+    { "id": "r-river", "text": "River thieves work this reach, everyone on the landing says so, and six sacks left by the reeds is how they usually take grain when they can." }
   ],
   "solution": {
     "verdictId": "v-anis",

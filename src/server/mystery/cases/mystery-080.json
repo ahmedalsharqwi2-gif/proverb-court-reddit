@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-hatch", "text": "A second door latched from the wood side, the keeper's book putting the fuel girl at the pegs in the empty half-hour, and a snapped link in her kindling." },
-    { "id": "r-attendant", "text": "The attendant held the room alone all that evening and dozed at her post, and this was the first loss in twenty years, so no hidden hatch is needed to explain it." },
-    { "id": "r-bather", "text": "Pegs hang side by side in the dressing room all evening, and a neighbor's hand is quicker than any hidden door in the wall, so a bather palmed it." },
-    { "id": "r-bride", "text": "A bride who fears her mother-in-law sells a bell and invents a theft, and the chain on her neck was lighter at the wedding feast, so Nafisa sold it herself." }
+    { "id": "r-attendant", "text": "The dozing attendant alone held the room all that evening, so the first loss in twenty years needs no hidden hatch to explain it away to anyone." },
+    { "id": "r-bather", "text": "Pegs hang side by side in the dressing room all evening, so a neighbor's hand is quicker than any hatch or hidden door in the wall could ever be." },
+    { "id": "r-bride", "text": "A bride who fears her mother-in-law sells a bell and invents a theft to explain the lighter chain on her neck at the wedding feast, before anyone asks." }
   ],
   "solution": {
     "verdictId": "v-qamar",

@@ -173,7 +173,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "The hirer's book and brand say the mare was not his, and his place at the feast stood empty through the late songs, so Ghanim swapped her back."
+      "text": "He claims he raised the mare, but her hirer's book and brand say otherwise, and his place at the feast stood empty through the late songs."
     },
     {
       "id": "r-motive",
@@ -181,11 +181,11 @@
     },
     {
       "id": "r-keeper",
-      "text": "The keeper wanted his horse back and an owner has the easiest way into his own stable at night, so he took her before dawn and left the nag."
+      "text": "The keeper wanted his horse back and took her in the night, and an owner always has the easiest way into his own stable at night or before dawn."
     },
     {
       "id": "r-boy",
-      "text": "The boy slept in the yard and led horses out of the gate at any hour without anyone looking twice, so he sold the mare in the night."
+      "text": "The boy who slept in the yard had the easiest hand, and nobody would have thought twice to see him lead a horse out of the gate at any hour."
     }
   ],
   "solution": {

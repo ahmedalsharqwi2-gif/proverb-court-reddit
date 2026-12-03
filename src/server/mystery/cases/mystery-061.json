@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "A witness saw Waleed with Hala's draft and the clean copy repeats the slip in spelling that only her draft explains, so Waleed copied it."
+      "text": "His claim of writing it alone is contradicted by a witness and by a slip in spelling that only her draft explains."
     },
     {
       "id": "r-burned",
-      "text": "He has no draft of his own to show, so he must have copied the poem from someone else's work and burned the proof, and Hala copied it."
+      "text": "He has no draft of his own to show, so he must have copied the poem from someone else's work and burned the proof."
     },
     {
       "id": "r-accuse",
-      "text": "He accused first before the stamp book was opened, so he must be right, and Mariam, who copied from both, is the only copier."
+      "text": "He accused first before the stamp book was opened, so he must be right and the other pupil must be the copier."
     },
     {
       "id": "r-stamp",
-      "text": "Only one stamped draft exists and it is hers, so she wrote it honestly, and the teacher mixed up the drafts when stamping the pupils' work."
+      "text": "Only the stamped draft is hers and nothing of his is stamped at all, so she is the honest one and he is not."
     }
   ],
   "solution": {

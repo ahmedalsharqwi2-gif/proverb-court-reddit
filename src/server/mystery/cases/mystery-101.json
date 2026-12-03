@@ -173,7 +173,7 @@
  "reasons": [
   {
    "id": "r-key",
-   "text": "Leandro says he left at half past six, yet his card opened the catalog room at twelve past nine and a pen with matching modern ink sat in his tray."
+   "text": "His card opened the catalog room at twelve past nine and a pen with the matching modern ink was in his tray, though he said he never used a pen on the map."
   },
   {
    "id": "r-owner",
@@ -181,11 +181,11 @@
   },
   {
    "id": "r-frame",
-   "text": "The framer handled the map closely while it was out of its frame, so Tomasz added the line when it was off the wall and nobody watched."
+   "text": "The framer handled the map closely while it was out of its frame and could easily have added the line then, with steady hands and his own ink."
   },
   {
    "id": "r-cons",
-   "text": "The conservator is the only one trained to work on old paper and her training makes a false line hard to detect, so Ingrid added it while she worked."
+   "text": "The conservator is the only one trained to work on old paper, so she is the one who added the line, and her training would make the false line undetectable."
   }
  ],
  "solution": {

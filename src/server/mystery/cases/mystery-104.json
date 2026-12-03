@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-radio",
-   "text": "The winch counter did not move and the patrol logged no answer to two warnings, so Rafael did not close the gate in time."
+   "text": "The winch counter did not move, and the patrol logged no answer to two warnings, though the operator claimed he wound the gate at one."
   },
   {
    "id": "r-buyer",
-   "text": "The neighbor wanted to buy the beds for his own house and the price fell after the ruin, so he opened the gate to lower the price."
+   "text": "The neighbor wanted to buy the beds for his own house, so he ruined them to get a lower price from the owner that same week in autumn."
   },
   {
    "id": "r-owner",
-   "text": "The owner is responsible for the gate, so the loss of the beds is hers whoever walked through it that night or after."
+   "text": "The owner is responsible for the gate, so the loss of the beds is hers and nobody else's, whoever walked through it that night or after."
   },
   {
    "id": "r-inspect",
-   "text": "The inspector saw the gate open last, so she should have closed it herself, and the blame for the night is hers to carry."
+   "text": "The inspector saw the gate open last, so she should have closed it herself, and the blame for the night is hers to carry home."
   }
  ],
  "solution": {

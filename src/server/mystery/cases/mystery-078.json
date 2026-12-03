@@ -61,10 +61,10 @@
     { "id": "v-qasim", "text": "Qasim staged the loss to dodge the freight and press a false claim" }
   ],
   "reasons": [
-    { "id": "r-tally", "text": "Marked jars at the press, a tally dated before the storm, hammer-broken bellies and a sliced anchor rope, so Masoud staged the wreck." },
-    { "id": "r-boy", "text": "An unpaid deckhand was seen at the press with a motive and the moment to sell the cargo, so Nafea broke the jars and sold them for his wages." },
-    { "id": "r-river", "text": "Rivers take cargo in storms every season and the gale blew that night, so the storm took the jars at the bend, and the press stack is a coincidence." },
-    { "id": "r-merchant", "text": "A merchant who cries loss collects twice, sympathy from the court and freight from the boatman, so Qasim staged the whole loss to dodge the freight." }
+    { "id": "r-tally", "text": "Marked jars at the press, a tally dated the evening before the storm, hammer-broken bellies, and a sliced anchor rope." },
+    { "id": "r-boy", "text": "An unpaid deckhand seen at the press had both motive and moment, so he is the one who broke the jars that night by the press." },
+    { "id": "r-river", "text": "Rivers take cargo in storms every season, so the press stack is a coincidence and the tally is a coincidence twice over." },
+    { "id": "r-merchant", "text": "A merchant who cries loss collects twice, sympathy from the court and freight from the boatman, so he staged the whole thing." }
   ],
   "solution": {
     "verdictId": "v-masoud",

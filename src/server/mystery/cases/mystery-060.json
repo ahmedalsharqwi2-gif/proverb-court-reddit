@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "A witness saw him in the lane on Saturday and the stamped twist with saffron threads lay in his cart, so Mahrous took the saffron."
+      "text": "His claim of never being near the lane on Saturday is contradicted by a witness, and the stamped twist was in his cart."
     },
     {
       "id": "r-key",
-      "text": "Basma held a key to the shop, so she could take a pinch of saffron at any hour of the day without breaking in, and it was she who took it."
+      "text": "They held a key to the shop, so they could take a pinch of saffron at any hour of the day without breaking in."
     },
     {
       "id": "r-rival",
-      "text": "Soad competes with the herbalist for the same buyers, so thinning his stock is a way to ruin his name in the lane for good, and she took it."
+      "text": "They compete with the herbalist for the same buyers, so thinning his stock is a way to ruin his name in the lane for good."
     },
     {
       "id": "r-count",
-      "text": "The count shows someone inside took it, since saffron cannot go missing from a closed shop, and Attar Wahba only miscounted his own jar."
+      "text": "The count proves someone inside took it, since saffron cannot go missing from a closed shop by any other way."
     }
   ],
   "solution": {

@@ -61,10 +61,10 @@
     { "id": "v-merchants", "text": "The merchants held back their dues on purpose" }
   ],
   "reasons": [
-    { "id": "r-notice", "text": "The notice carries a clumsy copy of the head's seal, the noon column was rewritten, and the box wax is in the clerk's pouch, so Fikri forged it." },
-    { "id": "r-oddhour", "text": "The visitor stood at the dues bench at an hour no local would choose and was the only stranger there, so Suleiman the visitor took the box and its dues." },
-    { "id": "r-head", "text": "The head keeps the seal and the strongroom, and nobody else had a way to touch the box, so he skimmed his own market and let the clerk take the blame." },
-    { "id": "r-slowweek", "text": "The takings were light in a thin week and merchants hold back some dues in thin weeks every year, so the merchants held back their dues on purpose." }
+    { "id": "r-notice", "text": "The collection was moved on a forged order, the register's noon column was rewritten smaller, and the box's red wax sits in the clerk's own pouch." },
+    { "id": "r-oddhour", "text": "A man at the dues bench at an hour no local would choose is a man up to something, and the visitor was the only stranger there." },
+    { "id": "r-head", "text": "The head keeps the seal and the strongroom, so the head keeps the money too, and nobody else had a reason or a way to touch the box." },
+    { "id": "r-slowweek", "text": "A slow week explains a light take better than a forged notice does, and merchants hold back some dues in thin weeks every year." }
   ],
   "solution": {
     "verdictId": "v-fikri",

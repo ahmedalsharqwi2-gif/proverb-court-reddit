@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-card",
-   "text": "The lock log shows the stage manager's master card on both rooms at 8:34 and 8:41, and the cue sheet shows him out of the booth, so Viktor did it."
+   "text": "The lock log shows the stage manager's master card on both rooms at 8:34 and 8:41, and the cue sheet shows him out of the booth while the assistant ran the headset."
   },
   {
    "id": "r-key",
-   "text": "The cleaner has access to the third floor and the stairs at every hour, so Tomas used the closets to reach both rooms and carried the violins down."
+   "text": "The cleaner has access to the third floor and the stairs at every hour, so he used it to reach the rooms and take the violins down the stairs unseen."
   },
   {
    "id": "r-stage",
-   "text": "The cellist knew the violins and the building best of all and slipped away between pieces, so Oluwaseun tried for both violins that night."
+   "text": "The cellist knew the violins and the building best of all, so he is the one who took them while the others rehearsed the second half with the doors closed."
   },
   {
    "id": "r-desk",
-   "text": "The concierge sees everyone who enters the building, so Marta left the desk and let the thief in, and looked away at the right moment for a coin."
+   "text": "The concierge sees everyone who enters the building, so she is the one who let the thief in at night and looked away at the right moment for a coin."
   }
  ],
  "solution": {

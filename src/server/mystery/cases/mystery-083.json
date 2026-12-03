@@ -61,10 +61,10 @@
     { "id": "v-thief", "text": "A night thief entered and left without trace" }
   ],
   "reasons": [
-    { "id": "r-dice", "text": "His losses sit in the dice-house tally the night before, the ferry log puts him at the port, and the belt is in his saddle-bag, so Ayyash staged it." },
-    { "id": "r-keeper", "text": "One second key exists and the innkeeper holds it on his ring, so a locked room under his roof is his doing and Karam opened it with that key." },
-    { "id": "r-servant", "text": "The serving woman passed the room twice nightly with her lamp and had the chance, so Durra took the belt and the coin on her water rounds." },
-    { "id": "r-thief", "text": "Thieves leave no trace when they are good at the trade and the room shows none, so a night thief came and left and nobody in the house is to blame." }
+    { "id": "r-dice", "text": "His losses sit in the dice-house tally the night before, the ferry log puts him at the port landing that evening, and the empty belt is sewn in his saddle-bag." },
+    { "id": "r-keeper", "text": "One second key exists and one man holds it on his ring, so a locked room under his roof is his doing and nobody else's, whatever the dice-house says." },
+    { "id": "r-servant", "text": "The serving woman passed the room twice nightly with her lamp, so opportunity wears an apron and she is the one to blame for the empty belt and the coin in it." },
+    { "id": "r-thief", "text": "Thieves leave no trace when they are good at the trade, so a good thief is invisible by definition and no suspect in the house is needed at all, and the house sleeps easy." }
   ],
   "solution": {
     "verdictId": "v-ayyash",

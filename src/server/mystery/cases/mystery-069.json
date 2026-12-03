@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "The guest above the kitchen heard him and his own ledger margin names the road, so Tawfik sold the route he swore he never heard."
+      "text": "His claims of hearing nothing and writing nothing down are contradicted by the guest above the kitchen and by his own ledger margin."
     },
     {
       "id": "r-walls",
-      "text": "The partition to the kitchen is thin and a pipe runs through it, so Ziad overheard the route in the common room and sold it that night."
+      "text": "The walls are thin, so he must have overheard the sum being counted through the wall and decided to take it that same night."
     },
     {
       "id": "r-trust",
-      "text": "The courier was trusted by the whole house, so he is above blame and the innkeeper is the only suspect left by elimination."
+      "text": "The courier was trusted by the whole house, so the innkeeper is the only suspect left to blame for the loss of the letter and its seal."
     },
     {
       "id": "r-sum",
-      "text": "The sum was large enough to tempt anyone who knew of it, so any guest under that roof could have sold the route and denied it."
+      "text": "The sum was large enough that anyone who knew of it would be tempted, so any guest under that roof could have done it and denied it."
     }
   ],
   "solution": {

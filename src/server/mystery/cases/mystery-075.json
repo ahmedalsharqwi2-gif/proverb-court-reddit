@@ -61,10 +61,10 @@
     { "id": "v-mix", "text": "An honest mix-up: two ewers exchanged on the examination table" }
   ],
   "reasons": [
-    { "id": "r-solder", "text": "White southern solder no city furnace uses, a foreign stamp ghost under a fresh punch, and a ledger line for one ewer, so Saalim bought it." },
-    { "id": "r-envy", "text": "A senior smith watched a young man rise past him and spoke up before the vote, so Jurjis invented the foreign-solder story out of envy." },
-    { "id": "r-ledger", "text": "The ledger line names a guild candidate as buyer, and a merchant's pen can name anyone, so Miqdad forged it to ruin the guild's name." },
-    { "id": "r-mix", "text": "Tables and wrappings mix at a busy fair and two ewers sat on one table all day, so it was an honest mix-up and nobody committed any crime." }
+    { "id": "r-solder", "text": "White southern solder no city furnace uses, a foreign maker's ghost under a fresh punch, and a ledger line for one fine ewer sold to a guild candidate." },
+    { "id": "r-envy", "text": "A senior smith watching a young man rise past him has every reason to cry bought work before the guild votes on the candidate's bowl." },
+    { "id": "r-ledger", "text": "A merchant's pen can name any buyer's trade, so the ledger is just an accusation dressed up as paper and ink, written when it suited him." },
+    { "id": "r-mix", "text": "Tables and wrappings mix at a busy fair all day, so an honest exchange of ewers explains the whole affair without any crime at all, as fairs go." }
   ],
   "solution": {
     "verdictId": "v-saalim",

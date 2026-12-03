@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-log",
-   "text": "His receipt says only scheduled, and the bank log shows he cancelled it from his own phone the next morning, so Matteo never paid."
+   "text": "His receipt only says scheduled, and the bank log shows he cancelled the transfer from his own phone the next morning, with no credit on the statement."
   },
   {
    "id": "r-books",
-   "text": "The treasurer keeps the books and every pen that touches them, so Giulia took the pledged money from the fund and the fault lies in her records."
+   "text": "The treasurer keeps the books and every pen that touches them, so the missing money is hers to explain, and the fault lies in her records."
   },
   {
    "id": "r-baker",
-   "text": "The baker's pledge was ticked before anyone checked it, so Chiara withheld hers and the baker's two thousand covered for her silence."
+   "text": "The baker's pledge was ticked before anyone checked, so the baker must have taken the other one and kept it for himself and his ovens."
   },
   {
    "id": "r-mason",
-   "text": "The stonemason stands to gain the money for his unfinished work, so Lorenzo took an advance early from the fund and let the others take the blame."
+   "text": "The stonemason stands to gain the money for his unfinished work, so he took it early from the box and let the others take the blame for it."
   }
  ],
  "solution": {

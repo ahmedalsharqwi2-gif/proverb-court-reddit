@@ -61,10 +61,10 @@
     { "id": "v-stranger", "text": "A stranger thief took the only paper in the box by chance" }
   ],
   "reasons": [
-    { "id": "r-niche", "text": "A wax key-pressing was brought to the smith by a young man of the borrower's house and the note sits in the son's lamp niche, so Shibl stole it." },
-    { "id": "r-clerk", "text": "A clerk in debt with the keys on his errands had the chance every day that week, so Anbar took the note to trade it against his own debt." },
-    { "id": "r-lender", "text": "A hidden note makes the court pity the lender, so Faris hid his own note to make the court enforce a loan nobody witnessed." },
-    { "id": "r-stranger", "text": "A box was opened and one paper taken, and a passing thief takes whatever lies in a box, so a stranger took the only paper by chance." }
+    { "id": "r-niche", "text": "A wax key-pressing was brought to the smith by a young man of the borrower's house, and the note sits behind the loose brick of the son's lamp niche." },
+    { "id": "r-clerk", "text": "A clerk in debt with the keys on his errands is a thief the shop already pays for, and he had the chance on every errand through the whole week." },
+    { "id": "r-lender", "text": "A hidden note manufactures outrage, and the court enforces what it pities, so the lender made the whole story up to move the court's pity to his side." },
+    { "id": "r-stranger", "text": "A box opened and one paper taken: chance is a strange thief's whole toolkit, so a passing stranger did it and vanished down the road before anyone thought to look." }
   ],
   "solution": {
     "verdictId": "v-shibl",

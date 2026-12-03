@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Kiro's slip shows a bundle sold to the sweet stall and Boro saw a woman at the tea shelf, so Sela spoiled the tea."
+      "text": "Her denials are contradicted by the gatherer's slip and by a witness at the tea shelf."
     },
     {
       "id": "r-rival",
-      "text": "The sweet seller competes with the healer for customers and the tea turned patients away, so Sela gains and she spoiled the tea."
+      "text": "She competes with the healer for customers, so she gains when the tea turns patients away."
     },
     {
       "id": "r-supplier",
-      "text": "Kiro supplied the herb and the bundle was his to weigh, so anything wrong began with his bundle and he sold bad herbs on purpose."
+      "text": "She supplied the herb in the first place, so anything wrong started with her bundle."
     },
     {
       "id": "r-access",
-      "text": "The jar stood open within reach of the waiting bench all day, so Boro had every chance to put the herb in the jar himself."
+      "text": "The jar stood open within anyone's reach all day, so anyone could have mixed something in."
     }
   ],
   "solution": {
