@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { monthNote, splitProverb } from './option-view.ts';
+
+const COPTIC_PREFIX_TEST = 'Egypt (Coptic calendar lore). ';
 import cases from './cases.json' with { type: 'json' };
 
 test('monthNote keeps the month window and drops the country', () => {
@@ -30,3 +32,19 @@ test('no pre-answer note names a country', () => {
     if (n) assert.ok(!/Egypt|Scotland|France|Spain|Italy|Germany|China/.test(n), n);
   }
 });
+
+// Format alone must not identify the answer: Coptic options render with Arabic + a month line, foreign ones plain.
+// If every case with Coptic options had a Coptic answer, the card format would split the field for free.
+// Keep a healthy share of trap cases where the Coptic-looking option is NOT the answer (currently 3 of 7).
+test('cases with Coptic options keep at least 25% non-Coptic answers', () => {
+  const withCoptic = (cases as Array<{ id: string; answer: string; options: Array<{ id: string; origin: string }> }>)
+    .filter((c) => c.options.some((o) => o.origin.startsWith(COPTIC_PREFIX_TEST)));
+  let trap = 0;
+  for (const c of withCoptic) {
+    const a = c.options.find((o) => o.id === c.answer)!;
+    if (!a.origin.startsWith(COPTIC_PREFIX_TEST)) trap += 1;
+  }
+  assert.ok(withCoptic.length >= 5, `only ${withCoptic.length} cases with Coptic options`);
+  assert.ok(trap / withCoptic.length >= 0.25, `trap share ${trap}/${withCoptic.length}`);
+});
+
