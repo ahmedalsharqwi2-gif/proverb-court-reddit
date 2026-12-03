@@ -61,10 +61,10 @@
     { "id": "unclear", "text": "Nothing can be proven; the shop goes to blood" }
   ],
   "reasons": [
-    { "id": "r-contradicted", "text": "Aziz says he remembers nothing, yet he repeated the promise that very night, and his crushing debt was settled through a hidden hand after the death." },
-    { "id": "r-motive", "text": "A spoken gift halves Shakir's blood inheritance, so Shakir had the motive to deny that any promise was ever made at all, and half a shop is no small thing." },
-    { "id": "r-invention", "text": "A hopeful apprentice could invent a generous promise after a death, and nobody but the dead man in his grave could ever have confirmed or denied it to this court." },
-    { "id": "r-memory", "text": "Two-year-old coffee-house talk is no foundation for a shop, and a court should not hang a family's whole property on old talk that nobody wrote down or witnessed." }
+    { "id": "r-contradicted", "text": "Aziz repeated the promise at the coffee house that night and his crushing debt was settled through a hidden hand after the death, so Shakir bought his silence." },
+    { "id": "r-motive", "text": "A spoken gift halves Shakir's blood inheritance, so Shakir had the motive to deny that any promise was ever made, and half a shop is no small thing." },
+    { "id": "r-invention", "text": "Safta's wages stopped two years before Rustom died and she held the shop key, so she invented the promise after his death to take the whole shop." },
+    { "id": "r-memory", "text": "Two-year-old coffee-house talk is no foundation for a shop and nobody wrote it down or witnessed it, so Aziz lies now and there was never a promise." }
   ],
   "solution": {
     "verdictId": "shakir",

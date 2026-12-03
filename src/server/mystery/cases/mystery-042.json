@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "The ink on the will reached this port after the will's own date, and the witness describes a steady hand the dead man never had."
+      "text": "The ink on the will reached this port eight days after the will's own date, and the witness describes a steady hand the dead man never had, so Zohair forged it."
     },
     {
       "id": "r-money",
-      "text": "Follow the money: forty dinars reached Marzouk days after the will surfaced, paid by a hand no one would name."
+      "text": "Forty dinars reached Marzouk days after the will surfaced, paid by a hand no one would name, so Marzouk sold his ink and his witness for money."
     },
     {
       "id": "r-envy",
-      "text": "Zohair always envied the shop, and envy is enough explanation for any paper that turns up after a funeral, whatever it says."
+      "text": "Zohair always envied the shop and envy explains a paper that turns up after a funeral, so Zohair forged the will himself without any help at all."
     },
     {
       "id": "r-grief",
-      "text": "This is a family quarrel swollen by grief, and the court should leave both papers alone and let the family settle it."
+      "text": "This is a family quarrel swollen by grief, and the court should leave both papers alone and let the family settle it, since neither one is proven false."
     }
   ],
   "solution": {

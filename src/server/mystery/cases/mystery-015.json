@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-slip",
-   "text": "The thief knew the bag held only coins, a fact only the treasurer and the bank slip knew, and the tent-door stool was empty from the start."
+   "text": "The thief knew the bag held only coins, which only the treasurer and the bank slip knew, and the door stool was empty from the start, so Dalia left her post."
   },
   {
    "id": "r-door",
-   "text": "The thief had to pass the door of the tent, and the girl on the stool is the only one assigned to watch it all night, waking or sleeping."
+   "text": "The thief had to pass the door of the tent and Dalia was the only one assigned to watch it all night, so the thief passed her while she slept at the door."
   },
   {
    "id": "r-alone",
-   "text": "The treasurer alone had the key to the bag and knew its contents, so he staged the theft to hide a shortfall of his own making and counting."
+   "text": "The treasurer alone had the key to the bag and knew its contents, and the purse was in his care, so he staged the theft to hide a shortfall of his own making."
   },
   {
    "id": "r-sweets",
-   "text": "Honey crumbs were found in the bag, which proves the sweets seller handled it, and no one else sells anything that sticky on the whole market row."
+   "text": "Honey crumbs were found in the bag and no one else on the row sells anything that sticky, so Fawzia handled it and took the bag from the tent door."
   }
  ],
  "solution": {

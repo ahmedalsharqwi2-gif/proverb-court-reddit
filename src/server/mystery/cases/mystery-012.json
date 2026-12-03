@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-hand-paper",
-   "text": "Master Lin's hand could not hold a brush, and the paper of the second will did not exist until two days after its date and was bought on Mei's own account."
+   "text": "Master Lin's hand could not hold a brush, and the second will's paper was cut two days after its date and signed for on Mei's account, so Mei had it written."
   },
   {
    "id": "r-late",
-   "text": "A will that appears only after the funeral is always false, and nobody in the family had heard a word of a second will while the master lived, nor seen any draft of one."
+   "text": "The second will appeared only after the funeral and nobody in the family had heard of it while the master lived, so it is false and no draft was ever seen."
   },
   {
    "id": "r-seal",
-   "text": "The seal is on the second will, and only the master kept that seal, so he must have pressed it himself in his last days and given the garden away by his own hand."
+   "text": "The seal is on the second will and only the master kept that seal, and the key hung in plain view at the bed's foot, so he pressed it himself in his last days."
   },
   {
    "id": "r-gain",
-   "text": "Mei gains the whole garden under the second will, so she must be the forger, and whoever gains most from a paper is usually the hand that wrote it in the first place."
+   "text": "Mei gains the whole garden under the second will and whoever gains most from a paper is often the hand that wrote it in the first place, so Mei is the forger."
   }
  ],
  "solution": {

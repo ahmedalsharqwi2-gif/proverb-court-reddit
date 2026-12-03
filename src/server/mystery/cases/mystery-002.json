@@ -61,10 +61,10 @@
     { "id": "v-ummkarim", "text": "Umm Karim hid the pool from her own alley" }
   ],
   "reasons": [
-    { "id": "r-paper", "text": "Only three people knew the hiding place, the flour kept his sandal print, and he protested about a paper nobody had mentioned." },
-    { "id": "r-debt", "text": "A borrower's note was in the box, and taking coins and note together would cancel her twenty-coin debt at a stroke." },
-    { "id": "r-gate", "text": "A folded paper turned up in the lane drain, so someone carried the box out through the busy gate and away from the lane." },
-    { "id": "r-keeper", "text": "The keeper is always the first suspect for a lost pool, and she alone gains by staging the loss so the payout is never made at all." }
+    { "id": "r-paper", "text": "Only three people knew the hiding place, the flour holds his crescent-patched sandal print, and he named the paper unasked, so Fathy took the money." },
+    { "id": "r-debt", "text": "A borrower's note was in the box and the neighbor's twenty was never cancelled, so Nabaweya took coins and note together to erase her debt." },
+    { "id": "r-gate", "text": "A folded note was found in the lane drain and the box was empty and wiped clean, so a stranger carried it out through the busy gate." },
+    { "id": "r-keeper", "text": "The pool money was Umm Karim's to hold and she alone gains if no payout is made, so she hid the pool from her own alley and staged the loss." }
   ],
   "solution": {
     "verdictId": "v-fathy",
