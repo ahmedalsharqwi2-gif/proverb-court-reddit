@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-craft", "text": "The chest is sealed under a season of dust, the two crimsons are made by different mordants, and the son's waste pits hold two years of failed trials." },
-    { "id": "r-son", "text": "Only the son knew the color as a boy, so knowledge carried out of the workshop is theft carried out by him." },
-    { "id": "r-apprentice", "text": "The apprentice had the grievance, the literacy and the visit, so a bought boy carries a bought secret out the door to the son's waste pits and his trials." },
-    { "id": "r-father", "text": "A father watching his market slip invents a theft to burn a rival, and the old dyer has every reason to try it." }
+    { "id": "r-son", "text": "Only the son ever knew the color as a boy, so knowledge carried out of the workshop is theft carried out, and the thief names himself by it." },
+    { "id": "r-apprentice", "text": "The apprentice had the grievance, the literacy and the visit, so a bought boy carries a bought secret out the door to the son's waste pits." },
+    { "id": "r-father", "text": "A father watching his market slip year by year invents a theft to burn a rival, and the old dyer has every reason and every season to try it." }
   ],
   "solution": {
     "verdictId": "v-none",

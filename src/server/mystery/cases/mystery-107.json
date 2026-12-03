@@ -177,15 +177,15 @@
   },
   {
    "id": "r-truck",
-   "text": "The courier handled the crate last before the shop, so he is the one who broke it on the road or at the door and said nothing when he handed it over."
+   "text": "The courier handled the crate last before the shop, so he is the one who broke it on the road or at the door and said nothing when he handed it over to her."
   },
   {
    "id": "r-pack",
-   "text": "The packer is responsible for the packing and answerable for every shock along the road, so the loss is his, whatever the crate looked like when it arrived at the shop."
+   "text": "The packer is responsible for the packing, so the loss is his, whatever the crate looked like when it arrived at the shop; bad fill breaks on any road."
   },
   {
    "id": "r-customs",
-   "text": "The inspector is the only one who ever took the vase out of its crate, so she damaged it at the bench and hid the cracks before sealing it again."
+   "text": "The inspector is the only one who ever took the vase out of its crate, so she damaged it at the bench and hid the cracks, then sealed it again and logged it sound for the road."
   }
  ],
  "solution": {

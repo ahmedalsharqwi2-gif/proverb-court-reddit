@@ -181,11 +181,11 @@
   },
   {
    "id": "r-foreman",
-   "text": "The foreman assigned the job and signs the log, so he is responsible for any cut that was wrong."
+   "text": "The foreman assigned the job and signs the log, so he is responsible for any cut that was wrong on his watch."
   },
   {
    "id": "r-checker",
-   "text": "The checker is the last to see a plan, so any error in it passed through her hands unnoticed."
+   "text": "The checker is the last to see a plan, so any error in it passed through her hands unnoticed and signed."
   }
  ],
  "solution": {

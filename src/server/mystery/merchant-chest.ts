@@ -66,9 +66,9 @@ export const MERCHANT_CHEST: MysteryCase = {
   ],
   reasons: [
     { id: 'r-contradicted', text: 'His own account is contradicted: a key copy was cut by the shop\'s errand boy, and a witness saw him at dawn with the cart.' },
-    { id: 'r-motive', text: 'He had a clear motive: his wages were docked twice this month, and the ledger shows both deductions.' },
+    { id: 'r-motive', text: 'He had a clear motive: his wages were docked twice this month, and the ledger shows both deductions in the owner's own hand.' },
     { id: 'r-quarrel', text: 'They quarreled with the merchant over rent and were near the lane at midnight, with no one to confirm where they went after.' },
-    { id: 'r-noforce', text: 'The door was not forced and the lock turns cleanly, so the owner must have opened it himself with his own key.' },
+    { id: 'r-noforce', text: 'The door was not forced and the lock turns cleanly, so the owner must have opened it himself with his own key and blamed a passing thief.' },
   ],
   solution: {
     verdictId: 'karim',

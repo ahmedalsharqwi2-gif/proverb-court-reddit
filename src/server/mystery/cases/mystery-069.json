@@ -172,7 +172,7 @@
     },
     {
       "id": "r-walls",
-      "text": "The walls are thin, so he must have overheard the sum being counted and decided to take it that night."
+      "text": "The walls are thin, so he must have overheard the sum being counted through the wall and decided to take it that night."
     },
     {
       "id": "r-trust",
@@ -180,7 +180,7 @@
     },
     {
       "id": "r-sum",
-      "text": "The sum was large enough that anyone who knew of it would be tempted, so any guest could have done it."
+      "text": "The sum was large enough that anyone who knew of it would be tempted, so any guest under that roof could have done it and denied it."
     }
   ],
   "solution": {

@@ -177,15 +177,15 @@
   },
   {
    "id": "r-trade",
-   "text": "The metalworker is the only one with the skill and the tools to scour brass, so the damage must be his work."
+   "text": "The metalworker is the only one with the skill and the tools to scour brass, so the damage must be his work and no apprentice's."
   },
   {
    "id": "r-hall",
-   "text": "The registrar works in the same hall and keeps late hours, so he could have slipped in after the lessons while no one was watching the door at all that day."
+   "text": "The registrar works in the same hall and keeps late hours, so he could have slipped in after the lessons while no one was watching the door."
   },
   {
    "id": "r-class",
-   "text": "The children were the last known to be in the room, so one of them scoured the brass before leaving."
+   "text": "The children were the last known to be in the room, so one of them scoured the brass before leaving for the day, by mischief or by accident."
   }
  ],
  "solution": {

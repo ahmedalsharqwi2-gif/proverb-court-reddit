@@ -172,15 +172,15 @@
     },
     {
       "id": "r-box",
-      "text": "The box was locked by him and handed over, so whatever was missing from it is on his hands alone."
+      "text": "The box was locked by him and handed over sealed, so whatever was missing from it is on his hands alone, whatever the lock says."
     },
     {
       "id": "r-light",
-      "text": "The box was light when it arrived, so the gold was swapped on the road by someone who handled the parcel."
+      "text": "The box was light when it arrived at the second house, so the gold was swapped on the road by someone who handled the parcel."
     },
     {
       "id": "r-trust",
-      "text": "He is the family jeweller and has served for years, so he is above suspicion and the fault lies elsewhere in the family or the workshop."
+      "text": "He is the family jeweller and has served for years, so he is above suspicion and the fault lies elsewhere in the family or the workshop, as always."
     }
   ],
   "solution": {

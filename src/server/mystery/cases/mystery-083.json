@@ -62,8 +62,8 @@
   ],
   "reasons": [
     { "id": "r-dice", "text": "His losses sit in the dice-house tally the night before, the ferry log puts him at the port landing that evening, and the empty belt is sewn in his saddle-bag." },
-    { "id": "r-keeper", "text": "One second key exists and one man holds it on his ring at all hours, so a locked room under his roof is his doing and nobody else's, whatever the dice-house says." },
-    { "id": "r-servant", "text": "The serving woman passed the room twice nightly with her lamp, so opportunity wears an apron and she is the one to blame for the empty belt." },
+    { "id": "r-keeper", "text": "One second key exists and one man holds it on his ring, so a locked room under his roof is his doing and nobody else's, whatever the dice-house says." },
+    { "id": "r-servant", "text": "The serving woman passed the room twice nightly with her lamp, so opportunity wears an apron and she is the one to blame for the empty belt and the coin in it." },
     { "id": "r-thief", "text": "Thieves leave no trace when they are good at the trade, so a good thief is invisible by definition and no suspect in the house is needed at all." }
   ],
   "solution": {

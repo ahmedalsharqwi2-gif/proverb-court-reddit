@@ -62,8 +62,8 @@
   ],
   "reasons": [
     { "id": "r-tally", "text": "The ferry tallied two crossings he denies, the coffee seat held only a cloak, and his own guild-stamped staff stood in yard mud beside the sacks." },
-    { "id": "r-boat", "text": "Grain goes missing by water, a boat crew landed that night, and the sacks stood near the stairs where only a boat could take them away before the morning tally." },
-    { "id": "r-master", "text": "The master of a guild store is always the first suspect for its loss, and a few skimmed sacks are easily written off as spoilage." },
+    { "id": "r-boat", "text": "Grain goes missing by water, a boat crew landed that night, and the sacks stood near the stairs where only a boat could take them." },
+    { "id": "r-master", "text": "The master of a guild store is always the first suspect for its loss, and a few skimmed sacks are easily written off as spoilage in any busy season." },
     { "id": "r-river", "text": "River thieves work this reach, everyone on the landing says so, and six sacks left by the reeds is how they usually take grain." }
   ],
   "solution": {

@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-contradicted", "text": "Jaber says pirates took everything, yet his boat sold the cargo at Silver Bay and a penniless castaway does not hide a belt of foreign bank notes." },
-    { "id": "r-motive", "text": "Half the profit was owed away, so a robbery story would keep all of it whole, and that gives him every reason to lie." },
-    { "id": "r-crew", "text": "The crew mutinied and sold the cargo themselves, then left Jaber stranded so he could never testify against them in any court of the coast or the guild." },
-    { "id": "r-frame", "text": "The documents were forged to shift the blame onto Jaber, and someone with a grudge had every reason to forge them well." }
+    { "id": "r-motive", "text": "Half the profit was owed away, so a robbery story would keep all of it whole, and that gives a man in debt every reason to lie about the cargo." },
+    { "id": "r-crew", "text": "The crew mutinied and sold the cargo themselves, then left Jaber stranded so he could never testify against them in any court." },
+    { "id": "r-frame", "text": "The documents were forged to shift the blame onto Jaber, and someone with a grudge had every reason to forge them well enough to pass." }
   ],
   "solution": {
     "verdictId": "jaber",

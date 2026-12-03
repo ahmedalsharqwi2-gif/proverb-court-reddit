@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-heat", "text": "Cold fire, not skimmed dough: the fallen loaves still weigh full, the stack is green sycamore under a show layer of oak, and the bill charged oak prices." },
-    { "id": "r-skim", "text": "A new assistant, a scale and small loaves: the lane's arithmetic needed no tally to name the one who skimmed it." },
-    { "id": "r-baker", "text": "A baker whose bread fails invents a wood story before the lane invents a worse one for him, so the blame for the fallen loaves is his own alone this week." },
-    { "id": "r-flour", "text": "One bad flour lot explains a bad week with no villain at all, and flour merchants sell poor sacks every season." }
+    { "id": "r-skim", "text": "A new assistant, a scale and small loaves: the lane's arithmetic needed no tally to name the one who skimmed it, loaf by loaf and week by week, in plain sight of everyone." },
+    { "id": "r-baker", "text": "A baker whose bread fails invents a wood story before the lane invents a worse one for him, so the blame for the fallen loaves is his own alone this week and last." },
+    { "id": "r-flour", "text": "One bad flour lot explains a bad week with no villain at all, and flour merchants sell poor sacks every season, and nobody stands in court for a bad sack of it." }
   ],
   "solution": {
     "verdictId": "v-fahhad",

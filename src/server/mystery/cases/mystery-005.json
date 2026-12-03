@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-thread", "text": "Her dress thread is fresh in the box latch, her cuff is freshly torn, and a woman of the house went to the broker's alley at dawn." },
-    { "id": "r-blame", "text": "The hired cook is from another quarter and is always the first one blamed, and a stranger to the family is the easiest person to suspect." },
+    { "id": "r-blame", "text": "The hired cook is from another quarter and is always the first one blamed, and a stranger to the family is the easiest person to suspect first." },
     { "id": "r-party", "text": "A crowded party is a thief's best cover, so someone slipped in with the singers, went upstairs unnoticed and left before the dancing began." },
-    { "id": "r-test", "text": "The mother gains a broken wedding and a hard lesson for the groom's family, and she had every right to open the box without comment." }
+    { "id": "r-test", "text": "The mother gains a broken wedding and a hard lesson for the groom's family, and she had every right to open the box without a word to anyone." }
   ],
   "solution": {
     "verdictId": "v-widad",

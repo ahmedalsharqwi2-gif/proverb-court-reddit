@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-method", "text": "The same hooked-stick trick worked the pantry bars for eggs and the lattice for the purse; the hook carries blue silk and egg white." },
-    { "id": "r-boy", "text": "The boy was beaten for the eggs, so one hand for both thefts is the simplest account, and he had a reason to try the purse next after the eggs." },
+    { "id": "r-boy", "text": "The boy was beaten for the eggs, so one hand for both thefts is the simplest account, and he had a reason to try the purse next." },
     { "id": "r-inside", "text": "The purse was cut from a sleeping man's belt, so only someone sleeping in the dormitory with him could have reached it." },
-    { "id": "r-bill", "text": "A traveler crying loss pays no bill at the inn, so a staged theft costs nothing and pays well enough to be worth it." }
+    { "id": "r-bill", "text": "A traveler crying loss pays no bill at the inn, so a staged theft costs nothing and pays well enough to be worth the risk." }
   ],
   "solution": {
     "verdictId": "v-ghanim",

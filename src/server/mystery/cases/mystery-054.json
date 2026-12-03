@@ -172,7 +172,7 @@
     },
     {
       "id": "r-seal",
-      "text": "A depot seal proves the clerk sealed it deliberately, so whatever was inside the parcel was put there by the clerk."
+      "text": "A depot seal proves the clerk sealed it deliberately, so whatever was inside was put there by the clerk."
     },
     {
       "id": "r-hurry",
@@ -180,7 +180,7 @@
     },
     {
       "id": "r-access",
-      "text": "The parcel sat on their shelf before the coach, so they had the chance to open it and change what was inside."
+      "text": "The parcel sat on their shelf before the coach, so they had the chance to open it first."
     }
   ],
   "solution": {
