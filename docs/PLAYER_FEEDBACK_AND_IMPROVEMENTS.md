@@ -1,0 +1,35 @@
+# Player Feedback and Improvements
+
+Community-driven improvement log for Daily Verdict (Ahmed's fields, 2026-12-03): original note, date + link, problem revealed, fix implemented, proving test, player re-test status. Positive and negative notes recorded with equal weight. No player names or quotes are used in marketing material without permission; this file is the evidence record. An honest summary of this process may be used in the hackathon submission.
+
+Feedback source post: https://www.reddit.com/r/Devvit/comments/1ybbiws/ (r/Devvit feedback thread)
+
+## F1 — drmabry (2026-12-03, ~00:00 Cairo)
+
+- Original note: no tutorial; did not understand how to start playing. (Comment permalink: to be filled from live read, 14:00 session.)
+- Problem revealed: onboarding did not explain the 5 stages or the player's job.
+- Fix implemented: 3-step tour rewritten + "Your job" intro with Skip + explicit task line on the case screen (commit faf9aa6, deployed 0.1.17+).
+- Proving test: 28-screenshot full playthrough set (tour steps 1-3 with new copy), 275/275 tests.
+- Player re-test status: pending — re-contact draft with Ahmed for wording approval (2026-12-03).
+
+## F2 — arkeidolon (2026-12-03, ~02:00 Cairo)
+
+- Original note: "has potential"; criticized the gavel animation and answer choices that leaked the correct answer. (Comment permalink: to be filled from live read, 14:00 session.)
+- Problem revealed: (a) gavel looked wrong; (b) decoys were structurally detectable (only-answer-on-theme in 9 of 30 daily cases, answer-length outliers).
+- Fix implemented: gavel redrawn (commit 9961178, 0.1.17/0.1.18); daily decoy rebalance tranche 1 — 15 verbatim sourced-proverb swaps across 12 cases (ce0c63f, 0.1.19), independent re-audit fixes (40c3a2d, 0.1.20; 5b93250, 0.1.21). All decoys are verbatim sourced proverbs; no invented content.
+- Proving test: 275/275 tests at every commit; keyword-leak metric 9 -> 2 cases (003 accepted residual, 025 frozen for trailer filming); length outliers 0; independent Sanad audit: tranche-1 closes clean (2026-12-03).
+- Player re-test status: pending — re-contact draft with Ahmed for wording approval.
+
+## F3 — u/Acrobatic_Quiet_4833 (2026-12-03, ~09:30 Cairo)
+
+- Original note (positive + suggestion): numbered 1-5 tracker, "Your job" intro with Skip, tactile card flips, consistent art all praised; case text is dense on a phone-sized view — a bold key line in each clue would help skimming. (Comment permalink: to be filled from live read, 14:00 session.)
+- Problem revealed: mobile readability of clue text.
+- Fix implemented: bold key sentence per evidence card with answer-word carve-out guard, short paragraphs, line-height and font tuning (commit 12c8b62, deployed 0.1.22).
+- Proving test: width tests at 320/360/390/430px (no horizontal scroll, no overlap, screenshots in /downloads/readability-widths/); full fairness suite re-run 275/275 after text-rendering change.
+- Player re-test status: reply with Ahmed's verbatim text scheduled in the 14:00 session; player re-test pending.
+
+## Open items
+
+- 5-10 new playtesters via Ahmed's approved recruitment post (goes out after the 14:00 non-moderator visibility test).
+- Re-test of return-next-day intent and FULL case completion (not only first steps) for every tester.
+- Comment permalinks for F1-F3 to be recorded from the live thread at the 14:00 session.
