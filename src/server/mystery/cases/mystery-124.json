@@ -177,15 +177,15 @@
   },
   {
    "id": "r-cargo",
-   "text": "The cargo was Milos's own, so he must have wrecked the barge to collect on it and blamed the ice."
+   "text": "The cargo was Milos's own and heavily valued, so he must have wrecked the barge himself to collect on it and blamed the ice for what his own hands did."
   },
   {
    "id": "r-clerk",
-   "text": "The warning column stands blank, so the toll clerk must have falsified the log after the wreck."
+   "text": "The warning column stands blank where every other day is filled, so the toll clerk must have falsified the log after the wreck to hide the warning he never gave the barge."
   },
   {
    "id": "r-watcher",
-   "text": "The wreck proves the ice, so the ice watcher must have hidden her readings to avoid the blame."
+   "text": "The wreck proves the ice was real and moving that night, so the ice watcher must have hidden her readings to avoid the blame for a warning nobody sounded."
   }
  ],
  "solution": {

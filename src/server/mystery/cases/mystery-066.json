@@ -172,15 +172,15 @@
     },
     {
       "id": "r-lock",
-      "text": "The yard was locked at night, so only the master with the key could have done it, and no one else got in."
+      "text": "The yard was locked at night and the master keeps the only key on his belt, so only he could have come and gone without a sound, and no one else got in after the gate was shut."
     },
     {
       "id": "r-behind",
-      "text": "He was behind on the order and short of time, so he had every reason to cut a corner and hide it."
+      "text": "He was behind on the order and short of time with the buyer pressing, so he had every reason to cut a corner on the work and hide the shortcut before the delivery was due."
     },
     {
       "id": "r-apron",
-      "text": "The apron belongs to the master, so it was him, since nobody else in the yard wears one like it."
+      "text": "The apron belongs to the master and nobody else in the yard wears one like it, so it was him on the wall that night, since a borrowed apron would have been missed from its nail before morning."
     }
   ],
   "solution": {
