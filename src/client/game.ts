@@ -333,6 +333,7 @@ function stagePick(): void {
   root.append(topBar('pick'));
   root.append(el('h2', 'stage-title', 'Which saying fits?'));
   root.append(el('p', 'muted center', 'Pick the one proverb that matches the clues.'));
+  root.append(el('p', 'muted center', 'Match the point of the case, not the words of the clues.'));
   const list = el('div', 'opts');
   const go2 = bigButton('Next: why?', () => go('reason'));
   go2.disabled = st.selected === null;

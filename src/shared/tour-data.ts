@@ -25,7 +25,7 @@ export const PRACTICE = {
 };
 
 export const TOUR_STEPS: TourStep[] = [
-  { title: 'Your job', body: 'Each case is a small puzzle about a weather proverb. Find the saying that fits the clues.', pose: 'hoot-welcome', button: 'Next', kind: 'info' },
+  { title: 'Your job', body: 'Read the case, flip the evidence, then pick the old saying whose meaning fits the point, not the words the clues repeat.', pose: 'hoot-welcome', button: 'Next', kind: 'info' },
   { title: 'Try flipping a clue', body: 'Evidence cards hide a clue. Tap the practice card to flip it.', pose: 'hoot-examine', button: 'Next', kind: 'flip' },
   { title: 'Now pick an answer', body: 'Pick the answer the clue supports. This is practice only and never counts for your score.', pose: 'hoot-hero', button: 'Start playing', kind: 'pick' },
 ];
