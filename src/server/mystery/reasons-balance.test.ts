@@ -7,7 +7,13 @@ import { fileURLToPath } from 'node:url';
 // (and the longest in 110 of 110 cases). These bounds keep the lengths close.
 const dir = fileURLToPath(new URL('./cases/', import.meta.url));
 type C = { id: string; reasons: Array<{ id: string; text: string }>; solution: { reasonId: string } };
-const cases = readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(dir + f, 'utf8')) as C);
+const campaignDir = fileURLToPath(new URL('./campaign/', import.meta.url));
+const { MERCHANT_CHEST } = await import('./merchant-chest.ts');
+const cases: C[] = [
+  MERCHANT_CHEST as C,
+  ...readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(dir + f, 'utf8')) as C),
+  ...readdirSync(campaignDir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(campaignDir + f, 'utf8'))).filter((c): c is C => Array.isArray((c as C).reasons) && Boolean((c as C).solution)),
+];
 
 const ratio = (c: C): number => {
   const right = c.reasons.find((r) => r.id === c.solution.reasonId)!.text.length;

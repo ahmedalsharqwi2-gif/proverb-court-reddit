@@ -8,7 +8,13 @@ import { fileURLToPath } from 'node:url';
 // v0.1.5 audit: 48% before, chance is about 26%.
 const dir = fileURLToPath(new URL('./cases/', import.meta.url));
 type C = { id: string; intro: string; setting: string; questions: Array<{ text: string; answer: string }>; evidence: unknown[]; verdicts: Array<{ id: string; text: string }>; solution: { verdictId: string } };
-const cases = readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(dir + f, 'utf8')) as C);
+const campaignDir = fileURLToPath(new URL('./campaign/', import.meta.url));
+const { MERCHANT_CHEST } = await import('./merchant-chest.ts');
+const cases: C[] = [
+  MERCHANT_CHEST as C,
+  ...readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(dir + f, 'utf8')) as C),
+  ...readdirSync(campaignDir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(campaignDir + f, 'utf8'))).filter((c): c is C => Array.isArray((c as C).verdicts) && Boolean((c as C).solution)),
+];
 const STOP = new Set('the a an and of to in on at his her their was were is for with by from that this it as be had has not no one who took he she they them into out over after before'.split(' '));
 const toks = (s: string): string[] => (s.toLowerCase().match(/[a-z']+/g) ?? []).filter((w) => !STOP.has(w) && w.length > 2);
 
