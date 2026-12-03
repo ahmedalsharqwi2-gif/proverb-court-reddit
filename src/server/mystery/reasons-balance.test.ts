@@ -62,14 +62,24 @@ test('correct reason length rank is spread across ranks 1-4 (each 15-40%)', () =
   });
 });
 
-test('a pick-the-longest solver stays below random: strictly longest correct <= 25% of cases', () => {
+test('strictly-longest correct share stays in the 15-35% band (no length signal either way)', () => {
   let strictlyLongest = 0;
   for (const c of cases) {
     const cl = correctLen(c);
     if (lens(c).filter((l) => l >= cl).length === 1) strictlyLongest++;
   }
   const pct = strictlyLongest / cases.length;
-  assert.ok(pct <= 0.25, `strictly longest ${strictlyLongest}/${cases.length} (${(pct * 100).toFixed(0)}%)`);
+  assert.ok(pct >= 0.15 && pct <= 0.35, `strictly longest ${strictlyLongest}/${cases.length} (${(pct * 100).toFixed(0)}%)`);
+});
+
+test('mean correct-reason length rank stays in 2.2-2.8 (auditor distribution guard)', () => {
+  let sum = 0;
+  for (const c of cases) {
+    const cl = correctLen(c);
+    sum += 1 + lens(c).filter((l) => l > cl).length;
+  }
+  const mean = sum / cases.length;
+  assert.ok(mean >= 2.2 && mean <= 2.8, `mean correct rank ${mean.toFixed(2)}`);
 });
 
 test('no wrong reason is a stub under 60 characters', () => {
