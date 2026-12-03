@@ -172,7 +172,7 @@
     },
     {
       "id": "r-lock",
-      "text": "The yard was locked at night and the master keeps the only key on his belt, so only he could have come and gone without a sound, and no one got in after the gate was shut."
+      "text": "The yard is locked at night and the master keeps the only key on his belt, so only he could have come and gone without a sound, and no one got in after the gate was shut."
     },
     {
       "id": "r-behind",
@@ -180,7 +180,7 @@
     },
     {
       "id": "r-apron",
-      "text": "The apron belongs to the master and nobody else in the yard wears one like it, so it was him on the wall that night, since a borrowed apron would have been missed from its nail before morning."
+      "text": "The apron belongs to the master and nobody else in the yard wears one like it, so the man on the wall that night was him, since a borrowed apron would have been missed from its nail before morning."
     }
   ],
   "solution": {

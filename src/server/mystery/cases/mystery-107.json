@@ -177,11 +177,11 @@
   },
   {
    "id": "r-truck",
-   "text": "The courier handled the crate last before the shop, so he is the one who broke it on the road or at the door and said nothing when he handed it over to her."
+   "text": "The courier handled the crate last before the shop, so he is the one who broke it on the road or at the door and said nothing when he handed it over at the shop."
   },
   {
    "id": "r-pack",
-   "text": "The packer is responsible for the packing, so the loss is his, whatever the crate looked like when it arrived at the shop; bad fill breaks on any road."
+   "text": "The packer is responsible for the packing, so the loss is his: bad fill breaks on any road, whatever the crate looked like when it arrived at the shop."
   },
   {
    "id": "r-customs",
