@@ -4,7 +4,7 @@ Community-driven improvement log for Daily Verdict (Ahmed's fields, 2026-12-03):
 
 Feedback source post: https://www.reddit.com/r/Devvit/comments/1ybbiws/ (r/Devvit feedback thread)
 
-## F1 — drmabry (2026-12-03, ~00:00 Cairo)
+## F1 — drmabry (2026-12-03, ~00:00 Cairo) | thread: https://www.reddit.com/r/Devvit/comments/1ybbiws/feedback_wanted_daily_verdict_a_devvit_web/19tjaeykxqwe9/
 
 - Original note: no tutorial; did not understand how to start playing. (Comment permalink: to be filled from live read, 14:00 session.)
 - Problem revealed: onboarding did not explain the 5 stages or the player's job.
@@ -12,7 +12,7 @@ Feedback source post: https://www.reddit.com/r/Devvit/comments/1ybbiws/ (r/Devvi
 - Proving test: 28-screenshot full playthrough set (tour steps 1-3 with new copy), 275/275 tests.
 - Player re-test status: pending — re-contact draft with Ahmed for wording approval (2026-12-03).
 
-## F2 — arkeidolon (2026-12-03, ~02:00 Cairo)
+## F2 — arkeidolon (2026-12-03, ~02:00 Cairo) | thread: https://www.reddit.com/r/Devvit/comments/1ybbiws/feedback_wanted_daily_verdict_a_devvit_web/19tjfdsipcrk0/
 
 - Original note: "has potential"; criticized the gavel animation and answer choices that leaked the correct answer. (Comment permalink: to be filled from live read, 14:00 session.)
 - Problem revealed: (a) gavel looked wrong; (b) decoys were structurally detectable (only-answer-on-theme in 9 of 30 daily cases, answer-length outliers).
@@ -20,7 +20,7 @@ Feedback source post: https://www.reddit.com/r/Devvit/comments/1ybbiws/ (r/Devvi
 - Proving test: 275/275 tests at every commit; keyword-leak metric 9 -> 2 cases (003 accepted residual, 025 frozen for trailer filming); length outliers 0; independent Sanad audit: tranche-1 closes clean (2026-12-03).
 - Player re-test status: pending — re-contact draft with Ahmed for wording approval.
 
-## F3 — u/Acrobatic_Quiet_4833 (2026-12-03, ~09:30 Cairo)
+## F3 — u/Acrobatic_Quiet_4833 (2026-12-03, ~09:30 Cairo) | thread: https://www.reddit.com/r/Devvit/comments/1ybbiws/feedback_wanted_daily_verdict_a_devvit_web/19tjzy0c9zt6q/
 
 - Original note (positive + suggestion): numbered 1-5 tracker, "Your job" intro with Skip, tactile card flips, consistent art all praised; case text is dense on a phone-sized view — a bold key line in each clue would help skimming. (Comment permalink: to be filled from live read, 14:00 session.)
 - Problem revealed: mobile readability of clue text.
