@@ -173,11 +173,11 @@
  "reasons": [
   {
    "id": "r-replica",
-   "text": "Nikos's shop sign carries the same slip as the replica's band, and the register shows him signed in last, at closing, so Nikos made the replica."
+   "text": "Nikos says he left the viewing early, yet the register shows him signed in last, and his sign carries the same slip as the band, so he made the replica."
   },
   {
    "id": "r-keeper",
-   "text": "Eleni held the only key and the register shows the case opened once, with her key, for the viewing, so she alone could have swapped the cup."
+   "text": "Eleni held the only key and the case was opened for the viewing, so she alone could have swapped the cup, and she sold it and showed a replica."
   },
   {
    "id": "r-rival",
@@ -185,7 +185,7 @@
   },
   {
    "id": "r-ferry",
-   "text": "Petros keeps the ferry log and no crossings ran after dark, so only the ferryman could move the cup off the island, and he carried it away in his boat."
+   "text": "Petros keeps the ferry log and knows the boats, so only the ferryman could move the cup off the island, and he carried it to a mainland buyer."
   }
  ],
  "solution": {

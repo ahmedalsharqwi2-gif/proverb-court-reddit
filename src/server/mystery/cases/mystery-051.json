@@ -162,19 +162,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Dina saw a boy climb in at the window while Cato was at the well, and walnut ink was in Bram's case, so Bram changed his own mark."
+      "text": "Bram says he went straight home, yet Dina saw a boy climb in at the window and walnut ink was in his case, so Bram changed his own mark."
     },
     {
       "id": "r-key",
-      "text": "The monitor signed out the schoolroom key at a quarter to five, so Cato could open the room and alter the book whenever he pleased."
+      "text": "The monitor holds the schoolroom key and could open the room, so Cato could alter the book whenever he pleased and he changed the mark."
     },
     {
       "id": "r-gain",
-      "text": "Dina stood to gain from a changed mark and the pupil who profits from a changed mark is the one who changed it, so Dina changed it."
+      "text": "Dina stood to gain from a changed mark, and the pupil who profits from a changed mark is the one who changed it, so Dina changed it herself."
     },
     {
       "id": "r-slip",
-      "text": "The teacher marked the book in a hurry at the end of a long day, so Mistress Orla made an honest slip and nobody changed anything."
+      "text": "The teacher marked the book in a hurry at the end of a long day, so Mistress Orla made an honest slip and nobody changed anything in it."
     }
   ],
   "solution": {
