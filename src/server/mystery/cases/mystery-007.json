@@ -61,10 +61,10 @@
     { "id": "v-thieves", "text": "River thieves took the sacks toward the far bank" }
   ],
   "reasons": [
-    { "id": "r-tally", "text": "The ferry tallied two crossings he denies, the coffee seat held only a cloak for half the evening, and his own guild-stamped staff stood white with yard mud beside the hidden sacks." },
-    { "id": "r-boat", "text": "Grain goes missing by water; a boat crew is the natural suspect." },
-    { "id": "r-master", "text": "The keeper of a store is always the first suspect for its loss." },
-    { "id": "r-river", "text": "River thieves work this reach; everyone on the landing says so." }
+    { "id": "r-tally", "text": "The ferry tallied two crossings he denies, the coffee seat held only a cloak, and his own guild-stamped staff stood in yard mud beside the sacks." },
+    { "id": "r-boat", "text": "Grain goes missing by water, a boat crew landed that night, and the sacks stood near the stairs where only a boat could take them." },
+    { "id": "r-master", "text": "The master of a guild store is always the first suspect for its loss, and a few skimmed sacks are easily written off as spoilage." },
+    { "id": "r-river", "text": "River thieves work this reach, everyone on the landing says so, and six sacks left by the reeds is how they usually take grain." }
   ],
   "solution": {
     "verdictId": "v-anis",

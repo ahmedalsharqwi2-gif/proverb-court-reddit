@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-before",
-   "text": "Nabil's own letter, dated three days before the sale, already names the Mansour hanging as an old piece for the museum, while he says he only looked at it on the day he bought it."
+   "text": "Nabil's letter, dated three days before the sale, already names the Mansour hanging as an old piece for the museum, though he says he first saw it that day."
   },
   {
    "id": "r-cheap",
-   "text": "Twenty dinars is far below the real value, so the buyer must have cheated."
+   "text": "Twenty dinars is far below the real value of an old hanging, so the buyer must have cheated the heir who sold it to him."
   },
   {
    "id": "r-ignorant",
-   "text": "The heir and his father both thought it nothing special, so no one involved could have known its worth."
+   "text": "The heir and his father both thought it nothing special, so no one involved could have known its worth when the price was set."
   },
   {
    "id": "r-appraiser",
-   "text": "The appraiser looked at the estate before the sale, so he is the one who should have known."
+   "text": "The appraiser looked at the estate before the sale, so he is the one who should have known its worth and told someone."
   }
  ],
  "solution": {

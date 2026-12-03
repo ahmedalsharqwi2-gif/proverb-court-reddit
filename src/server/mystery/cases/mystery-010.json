@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-rope",
-      "text": "The rope is frayed through and parted under load, the jar was struck from above with its base ring still on the shelf, and the only eyes on the shelf watched the rope go; the loudest voice in the lane could not see the shelf at all."
+      "text": "The rope is frayed through and parted under load, and the jar was struck from above with its base ring still on the shelf, so the fall was an accident."
     },
     {
       "id": "r-boy",
-      "text": "The boy was at the well and the jar broke; the whole lane heard it the same way."
+      "text": "The boy was at the well when the jar broke, the whole lane heard it the same way, and boys playing near a shelf break things every week."
     },
     {
       "id": "r-stage",
-      "text": "Triple value claimed the same evening smells like a staged breakage."
+      "text": "Triple value was claimed the same evening, and a claim that big and that quick smells like a breakage staged to milk the potter."
     },
     {
       "id": "r-mule",
-      "text": "A mule at a well and a jar on a shelf: livestock explains broken pottery everywhere."
+      "text": "A mule stood at the well and a jar sat on a shelf beside the path, and livestock explains broken pottery in every market lane."
     }
   ],
   "solution": {

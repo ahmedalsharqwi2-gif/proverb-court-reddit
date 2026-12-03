@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-slip",
-   "text": "The thief knew the bag held only coins, a fact only the treasurer and the bank slip knew, and the tent-door stool was empty from the start of the procession."
+   "text": "The thief knew the bag held only coins, a fact only the treasurer and the bank slip knew, and the tent-door stool was empty from the start."
   },
   {
    "id": "r-door",
-   "text": "The thief had to pass the door, and the girl on the stool is the only one assigned to it."
+   "text": "The thief had to pass the door of the tent, and the girl on the stool is the only one assigned to watch it all night."
   },
   {
    "id": "r-alone",
-   "text": "The treasurer alone had the key to the bag and knew its contents, so he staged it."
+   "text": "The treasurer alone had the key to the bag and knew its contents, so he staged the theft to hide a shortfall of his own."
   },
   {
    "id": "r-sweets",
-   "text": "Honey crumbs in the bag prove the sweets seller handled it."
+   "text": "Honey crumbs were found in the bag, which proves the sweets seller handled it, and no one else sells anything that sticky."
   }
  ],
  "solution": {

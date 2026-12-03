@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His own account is contradicted: he claims he raised the mare, but her hirer's book and brand say otherwise, and his place at the feast stood empty through the late songs."
+      "text": "He claims he raised the mare, but her hirer's book and brand say otherwise, and his place at the feast stood empty through the late songs."
     },
     {
       "id": "r-motive",
-      "text": "He had a motive: the old case emptied his purse, and a hired mare makes a grand gift cheap."
+      "text": "The old case emptied his purse, and a hired mare makes a grand gift cheap, so he had the best reason to try the trick."
     },
     {
       "id": "r-keeper",
-      "text": "The keeper wanted his horse back and took her."
+      "text": "The keeper wanted his horse back and took her in the night, and an owner always has the easiest way into his own stable."
     },
     {
       "id": "r-boy",
-      "text": "The boy who slept in the yard had the easiest hand."
+      "text": "The boy who slept in the yard had the easiest hand, and nobody would have thought twice to see him lead a horse out."
     }
   ],
   "solution": {

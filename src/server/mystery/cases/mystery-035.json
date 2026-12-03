@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His own account is contradicted: the night was calm, his borrowed nets were never cast, and the hull carries green stake paint from the smugglers' creek."
+      "text": "Naji says a squall holed the boat, yet the night was calm, his borrowed nets were never cast, and the hull carries green stake paint from the creek."
     },
     {
       "id": "r-motive",
-      "text": "He had a motive: untaxed salt pays better than fish and asks only a borrowed boat."
+      "text": "Untaxed salt pays better than fish and asks only a borrowed boat, so a man short of money had every reason to take the risk."
     },
     {
       "id": "r-storm",
-      "text": "Storms rise suddenly; the sea keeps no calendar."
+      "text": "Storms rise suddenly on this coast and the sea keeps no calendar, so a squall could have driven any boat onto the harbor rocks."
     },
     {
       "id": "r-owner",
-      "text": "The owner gains a new hull by blaming family."
+      "text": "The owner gains a new hull from the repair work by blaming family, and a cousin can always claim that the damage was done."
     }
   ],
   "solution": {

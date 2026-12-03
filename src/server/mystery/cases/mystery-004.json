@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-weights",
-      "text": "The chests weighed the same at both ends and the seals were unbroken, so nothing left them on the road; the missing tea was never in them, and the false bottoms and the carpenter's bill show where the weight went."
+      "text": "The chests weighed the same at both ends and the seals were unbroken, so nothing left on the road; the false bottoms and the carpenter's bill show where the weight went."
     },
     {
       "id": "r-porters",
-      "text": "Porters pilfer; the road is the obvious place for tea to vanish."
+      "text": "Porters pilfer on long hauls, the road is the obvious place for tea to vanish, and sixteen chests offered plenty of chances to take a handful."
     },
     {
       "id": "r-damp",
-      "text": "A wet season shrinks tea; trade has natural losses and this is one."
+      "text": "A wet season shrinks tea in the chest, trade has natural losses every year, and this season's damp was worse than most along the river."
     },
     {
       "id": "r-buyer",
-      "text": "The buyer gains by claiming short weight and forcing money back."
+      "text": "The buyer gains by claiming short weight after delivery and forcing money back, and she was the last person to handle the chests."
     }
   ],
   "solution": {

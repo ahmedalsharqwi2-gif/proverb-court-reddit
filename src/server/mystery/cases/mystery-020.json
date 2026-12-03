@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-count",
-   "text": "Sixteen casks went aboard by the quay clerk's own count before the storm, and a man with the mate's red-cord key sold eight at Marsa while the mate swore he never left the boat and that all twenty-four sailed."
+   "text": "Sixteen casks went aboard by the clerk's count before the storm, and a man with the mate's red-cord key sold eight at Marsa while the mate stayed aboard."
   },
   {
    "id": "r-report",
-   "text": "The captain signed the loss report, so he must be the one who invented it."
+   "text": "The captain signed the loss report, so he must be the one who invented the storm story, and a signature is as good as a confession."
   },
   {
    "id": "r-gain",
-   "text": "The owner would be paid by the insurer, so the owner must have faked it."
+   "text": "The owner would be paid by the insurer for eight lost casks, so the owner must have faked the whole loss to collect the money."
   },
   {
    "id": "r-clerk",
-   "text": "The clerk is the only one who handled the casks on the quay, so she must have misplaced them."
+   "text": "The clerk is the only one who handled the casks on the quay, so she must have misplaced them in the dark before loading."
   }
  ],
  "solution": {

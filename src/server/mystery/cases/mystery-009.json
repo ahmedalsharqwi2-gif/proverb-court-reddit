@@ -61,10 +61,10 @@
     { "id": "v-mistake", "text": "An honest mistake: safflower sold for saffron by error" }
   ],
   "reasons": [
-    { "id": "r-test", "text": "The water bleeds red in a breath, the threads are flat safflower without trumpet tips, and his own jar is layered: true saffron on top for the smelling pinch, dyed safflower all the way down." },
-    { "id": "r-rival", "text": "The hall hates a cheap mat; a rigged bowl would clear the row nicely." },
-    { "id": "r-swap", "text": "The buyer gains a free ounce if the court refunds her." },
-    { "id": "r-error", "text": "Safflower and saffron travel together; a sack could be mixed in error." }
+    { "id": "r-test", "text": "The water bleeds red in a breath, the threads are flat safflower without trumpet tips, and his own jar holds true saffron only on top." },
+    { "id": "r-rival", "text": "The hall hates a cheap mat, so a rigged bowl would clear the row of him nicely, and a rival stood to gain from the verdict." },
+    { "id": "r-swap", "text": "The buyer gains a free ounce and her silver back if the court refunds her, and she alone handled the jar between purchase and test." },
+    { "id": "r-error", "text": "Safflower and saffron travel together in the same sacks, so a mix-up at the wholesaler is easy and nobody on the row meant any harm." }
   ],
   "solution": {
     "verdictId": "v-azmi",

@@ -61,10 +61,10 @@
     { "id": "lost", "text": "The will was simply lost in the house disorder" }
   ],
   "reasons": [
-    { "id": "r-contradicted", "text": "His own account is contradicted: he never entered the study, yet his sandal print stands in the box's wax; he owes no man, yet a lender holds his note against the inheritance." },
-    { "id": "r-motive", "text": "He had a motive: debts already spent against an inheritance the will cut in half." },
-    { "id": "r-ward", "text": "The ward gains most and could hide the paper." },
-    { "id": "r-draft", "text": "A draft is only a draft; the sealed will may have differed." }
+    { "id": "r-contradicted", "text": "He says he never entered the study, yet his sandal print stands in the box's wax, and a lender holds his note against the inheritance." },
+    { "id": "r-motive", "text": "Debts already spent against an inheritance the will cut in half give him a motive, and motive is all a court needs here." },
+    { "id": "r-ward", "text": "The ward gains most if the will is gone and could easily hide the paper, so she is the one who made it vanish." },
+    { "id": "r-draft", "text": "A draft is only a draft and the sealed will may have differed, so the notary could have falsified it against the true one." }
   ],
   "solution": {
     "verdictId": "anis",

@@ -61,10 +61,10 @@
     { "id": "v-boy", "text": "The shop boy sold the parcel on the side" }
   ],
   "reasons": [
-    { "id": "r-neverleft", "text": "The parcel was set down at the oil awning in the morning's hurry and kept there sealed; the manifest ticks two, the gate docket signs two, the rope shows two, and the 'stolen' box sits unopened with the wax intact." },
-    { "id": "r-keeping", "text": "The parcel rode on his cart; a man answers for what rides on his cart." },
-    { "id": "r-chalk", "text": "The oil merchant held the box all morning; possession is nine parts of suspicion." },
-    { "id": "r-boy", "text": "The shop boy struck out the third line on his slate; he knows where it went." }
+    { "id": "r-neverleft", "text": "The parcel was set down at the oil awning in the loading hurry and kept sealed there; the manifest, gate docket and rope all count two, and the box sits unopened." },
+    { "id": "r-keeping", "text": "The parcel rode on the oil merchant's cart, and a man who loads a cart answers for everything that is put on it or missing from it." },
+    { "id": "r-chalk", "text": "The oil merchant held the box all morning and chalked it himself, and possession of a missing thing is nine parts of suspicion." },
+    { "id": "r-boy", "text": "The shop boy struck the third line from his slate and was around at the loading, so he knows where the parcel went and who took it." }
   ],
   "solution": {
     "verdictId": "v-nobody",

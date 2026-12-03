@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His own account is contradicted: a man who enters every loan in the village book kept this one secret for two winters, and his fresh note is answered by the granary's paid tally."
+      "text": "A man who enters every loan in the village book kept this one secret for two winters, and his fresh note is answered by the granary's paid tally."
     },
     {
       "id": "r-motive",
-      "text": "He had a motive: his own ox died at ploughing time, and a kept ox is worth more than an old debt."
+      "text": "His own ox died at ploughing time, and a kept ox is worth more than an old debt, so he had every reason to hold on to it."
     },
     {
       "id": "r-debt",
-      "text": "A signed note is proof enough of a debt."
+      "text": "A signed note is proof enough of a debt, and a man who signs a note cannot later say that he did not owe the grain."
     },
     {
       "id": "r-tally",
-      "text": "The grain tallies could have been rewritten to shame him."
+      "text": "The grain tallies could have been rewritten to shame him, and whoever keeps the granary book can change any line in it."
     }
   ],
   "solution": {

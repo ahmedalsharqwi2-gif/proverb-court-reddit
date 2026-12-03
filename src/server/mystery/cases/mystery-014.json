@@ -177,15 +177,15 @@
   },
   {
    "id": "r-board",
-   "text": "The board shows Julian's peg first, so he arrived first."
+   "text": "The board shows Julian's peg first, so he arrived first, and nobody else touched a peg after the miller hung the board."
   },
   {
    "id": "r-ledger",
-   "text": "The miller wrote Julian first, and the miller's book decides."
+   "text": "The miller wrote Julian first in his book, and the miller's book decides who has the turn at the stone, whatever the pegs say."
   },
   {
    "id": "r-boy",
-   "text": "The boy was up before everyone and alone near the board."
+   "text": "The miller's boy was up before everyone and alone near the board, so only he could have moved a peg without being seen."
   }
  ],
  "solution": {

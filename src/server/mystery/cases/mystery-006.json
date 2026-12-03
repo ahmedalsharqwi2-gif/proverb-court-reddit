@@ -61,10 +61,10 @@
     { "id": "v-merchants", "text": "The merchants held back their dues on purpose" }
   ],
   "reasons": [
-    { "id": "r-notice", "text": "The collection was moved on a forged order, the register's noon column was rewritten smaller, and the box's red wax sits in the clerk's own pouch; the visitor only followed his own town's custom and waited to pay." },
-    { "id": "r-oddhour", "text": "A man at the dues bench at an hour no local would choose is a man up to something." },
-    { "id": "r-head", "text": "The head keeps the seal and the strongroom; the head keeps the money too." },
-    { "id": "r-slowweek", "text": "A slow week explains a light take better than a forged notice does." }
+    { "id": "r-notice", "text": "The collection was moved on a forged order, the register's noon column was rewritten smaller, and the box's red wax sits in the clerk's own pouch." },
+    { "id": "r-oddhour", "text": "A man at the dues bench at an hour no local would choose is a man up to something, and the visitor was the only stranger there." },
+    { "id": "r-head", "text": "The head keeps the seal and the strongroom, so the head keeps the money too, and nobody else had a reason to touch the box." },
+    { "id": "r-slowweek", "text": "A slow week explains a light take better than a forged notice does, and merchants hold back some dues in thin weeks every year." }
   ],
   "solution": {
     "verdictId": "v-fikri",

@@ -61,10 +61,10 @@
     { "id": "v-aziza", "text": "Sitt Aziza hid them herself to test the groom's family" }
   ],
   "reasons": [
-    { "id": "r-thread", "text": "Her dress thread is fresh in the box latch, her cuff is freshly torn, and a woman of the house went to the broker's alley at dawn while the cook never left the kitchen." },
-    { "id": "r-blame", "text": "The hired hand from another quarter is always blamed first; follow that." },
-    { "id": "r-party", "text": "A crowded party is a thief's cover; someone slipped in with the singers." },
-    { "id": "r-test", "text": "The mother gains a broken wedding and a lesson for the groom's family." }
+    { "id": "r-thread", "text": "Her dress thread is fresh in the box latch, her cuff is freshly torn, and a woman of the house went to the broker's alley at dawn." },
+    { "id": "r-blame", "text": "The hired cook is from another quarter and is always the first one blamed, and a stranger to the family is the easiest person to suspect." },
+    { "id": "r-party", "text": "A crowded party is a thief's best cover, so someone slipped in with the singers, went upstairs unnoticed and left before the dancing began." },
+    { "id": "r-test", "text": "The mother gains a broken wedding and a hard lesson for the groom's family, and she had every right to open the box without comment." }
   ],
   "solution": {
     "verdictId": "v-widad",

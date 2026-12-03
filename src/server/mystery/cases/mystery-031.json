@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His own account is contradicted: he denied owning any falconer's gear, yet he bought a hood and feed that day, and he knew the crate's worth."
+      "text": "Qamar said he kept no falconer's gear, yet he bought a hood and feed that very day and knew exactly what the crate was worth."
     },
     {
       "id": "r-motive",
-      "text": "He had a motive: he was refused the crate and said the buyer would regret it."
+      "text": "He was refused the crate and told the buyer she would regret it, and a man who says that has a reason to act on it."
     },
     {
       "id": "r-seller",
-      "text": "The seller knew the cargo's true worth and came back for it."
+      "text": "The seller knew the cargo's true worth and wanted the bird back, so he came for it as soon as the money was spent."
     },
     {
       "id": "r-staging",
-      "text": "The loss was staged to claim more than was paid."
+      "text": "The loss was staged by the owner himself to claim more money than was paid, since an empty crate proves nothing about a bird."
     }
   ],
   "solution": {

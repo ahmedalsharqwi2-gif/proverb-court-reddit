@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-tar",
-   "text": "A marked note from the tin turned up at the ice cart with black tar on it, the ridge was empty at quarter past three, and the rigger swore he never came down or touched cash."
+   "text": "A marked note from the tin turned up at the ice cart with black tar on it, the ridge was empty at quarter past three, and the rigger swore he never came down."
   },
   {
    "id": "r-near",
-   "text": "The rigger was the person nearest to the stall, so he did it."
+   "text": "The rigger was the person nearest to the stall all afternoon, and the one who stands nearest to a cash tin is the one who takes it."
   },
   {
    "id": "r-keys",
-   "text": "A watchman is trusted and passes the stall twice a round, so he is the likeliest."
+   "text": "A watchman is trusted and passes the stall twice a round, so he is the likeliest to know when the tin is left alone."
   },
   {
    "id": "r-owner",
-   "text": "The owner was careless to leave the tin under a cloth, so the case is hers."
+   "text": "The owner was careless to leave the tin under a cloth with nobody watching, so the case is hers and the loss is her own fault."
   }
  ],
  "solution": {

@@ -61,10 +61,10 @@
     { "id": "storm", "text": "A storm at the pass truly spoiled the wheat" }
   ],
   "reasons": [
-    { "id": "r-contradicted", "text": "His own account is contradicted: there was no storm, no camels were lost, and the good wheat was sold at the summit under his own brand." },
-    { "id": "r-motive", "text": "He had a motive: the northern villages pay silver for prime wheat, and spoiled sacks blame the weather." },
-    { "id": "r-broker", "text": "The broker loaded chaff to escape a bad bargain." },
-    { "id": "r-buyer", "text": "The buyer spoiled good sacks herself to void the contract." }
+    { "id": "r-contradicted", "text": "Sayyah blames a storm and lost camels, yet there was no storm, no camels were lost, and the good wheat was sold at the summit under his own brand." },
+    { "id": "r-motive", "text": "The northern villages pay silver for prime wheat, and spoiled sacks blame the weather, so a caravan master gains by a switch." },
+    { "id": "r-broker", "text": "The broker loaded chaff from the start to escape a bad bargain, and a broker paid by the sack has no reason to check them." },
+    { "id": "r-buyer", "text": "The buyer spoiled good sacks herself to void the contract, because a spoiled load lets her walk away from the agreed price." }
   ],
   "solution": {
     "verdictId": "sayyah",
