@@ -55,7 +55,7 @@
       "answer": "An honest man all his life, judge, until a father's heart outspent a treasurer's hand. I have watched men borrow from a box as from a brother; the sin is small only if the return is sure." }
   ],
   "verdicts": [
-    { "id": "v-darwish", "text": "Darwish the treasurer borrowed from the fund for the wedding and meant to repay" },
+    { "id": "v-darwish", "text": "Darwish the treasurer borrowed from the fund and meant to repay" },
     { "id": "v-selim", "text": "Selim the apprentice took the coin from the box at night" },
     { "id": "v-radi", "text": "Radi staged a shortage to bring down the treasurer and take his seat" },
     { "id": "v-shaaban", "text": "Master Shaaban the elder dipped into the box for his own needs" }

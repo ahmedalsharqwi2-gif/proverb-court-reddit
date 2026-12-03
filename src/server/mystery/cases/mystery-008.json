@@ -55,7 +55,7 @@
       "answer": "Every morning is a rushed morning on this row, judge. Only the shouting changes its subject." }
   ],
   "verdicts": [
-    { "id": "v-nobody", "text": "No theft happened: the parcel never left the row of stalls" },
+    { "id": "v-nobody", "text": "No theft: the parcel never left the stalls" },
     { "id": "v-sallam", "text": "Sallam the porter took the third parcel" },
     { "id": "v-zaytouni", "text": "Zaytouni the oil merchant took the box" },
     { "id": "v-boy", "text": "The shop boy sold the parcel on the side" }

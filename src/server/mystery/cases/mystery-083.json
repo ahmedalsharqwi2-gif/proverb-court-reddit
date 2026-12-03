@@ -55,7 +55,7 @@
       "answer": "I say what my log says, judge: he crossed from the port side at sunset, and men do not wait on the port bank at night for their health. The tally slate can say the rest." }
   ],
   "verdicts": [
-    { "id": "v-ayyash", "text": "Ayyash lost his silver at the dice-house and staged the theft at the inn" },
+    { "id": "v-ayyash", "text": "Ayyash lost his silver at dice and staged the theft" },
     { "id": "v-karam", "text": "Karam the innkeeper opened the room with his second key" },
     { "id": "v-servant", "text": "Durra the serving woman took the belt on her water rounds" },
     { "id": "v-thief", "text": "A night thief entered and left without trace" }

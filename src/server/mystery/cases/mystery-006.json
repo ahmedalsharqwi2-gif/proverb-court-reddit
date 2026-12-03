@@ -55,7 +55,7 @@
       "answer": "Every soul in the market, judge, and none of them ran. A slow morning with a fast rumor at the end of it." }
   ],
   "verdicts": [
-    { "id": "v-fikri", "text": "Fikri the clerk forged the schedule and skimmed the noon dues" },
+    { "id": "v-fikri", "text": "Fikri the clerk forged the schedule and skimmed" },
     { "id": "v-suleiman", "text": "Suleiman the visitor took the box" },
     { "id": "v-qasab", "text": "Master Qasab skimmed his own market" },
     { "id": "v-merchants", "text": "The merchants held back their dues on purpose" }

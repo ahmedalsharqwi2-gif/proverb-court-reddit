@@ -55,7 +55,7 @@
       "answer": "Aziz heard what I heard and repeated it laughing, that same night, at the same table. What has quieted him since, God knows, but the coffee house remembers even when porters forget." }
   ],
   "verdicts": [
-    { "id": "shakir", "text": "Shakir bought Aziz's silence to bury the spoken promise" },
+    { "id": "shakir", "text": "Shakir bought Aziz's silence to bury the promise" },
     { "id": "safta", "text": "Safta invented the promise to take the shop" },
     { "id": "aziz", "text": "Aziz lies now, and there was never a promise" },
     { "id": "unclear", "text": "Nothing can be proven; the shop goes to blood" }
