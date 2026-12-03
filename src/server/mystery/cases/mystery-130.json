@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-days",
-   "text": "The weather log shows twelve of the marked days closed to every boat, and the extra marks sit in another ink, matching the blue pen in Pawlu's own locker."
+   "text": "The weather log shows twelve marked days closed to every boat, and the extra marks sit in another ink, the blue pen in Pawlu's own locker."
   },
   {
    "id": "r-elder",
-   "text": "The elder kept the register and every mark in it, so he must have falsified it to favor the boy and cut the others out of their days on the water."
+   "text": "The elder kept the register and every mark in it, so Grezzju falsified it to favor Pawlu and cut the others out of their days on the water."
   },
   {
    "id": "r-mender",
-   "text": "The net mender watched the quay at all hours, so she must have lied about the closed days to cut his share of the winter catch this year."
+   "text": "The net mender watched the quay at all hours, so Marija lied about the closed days to cut Pawlu's share of the winter catch this year."
   },
   {
    "id": "r-buyer",
-   "text": "The buyer paid the money for the whole season, so he must have underpaid the co-op and forged his tally to cover the difference in his book."
+   "text": "The buyer paid the money for the whole season, so Salvu underpaid the co-op and forged his tally to cover the difference in his own book."
   }
  ],
  "solution": {
