@@ -198,6 +198,68 @@ function proverbText(text: string, cls = 'opt-text'): HTMLElement {
   return box;
 }
 
+
+/** Readability (Ahmed 2026-12-03): split long clue text into short paragraphs and bold one key sentence. */
+function splitSentences(text: string): string[] {
+  const m = text.match(/[^.!?]+[.!?]+["'\)]*|[^.!?]+$/g);
+  return (m ?? [text]).map((s) => s.trim()).filter(Boolean);
+}
+const CLUE_STOP = new Set(['the','a','an','and','or','of','to','in','on','at','it','is','was','are','were','be','been','with','without','from','that','this','these','those','you','your','they','them','their','its','his','her','not','but','as','by','for','so','if','then','than','when','will','would','can','could','has','have','had','day','days']);
+function clueWords(text: string): Set<string> {
+  return new Set((text.toLowerCase().match(/[a-z']+/g) ?? []).filter((w) => w.length > 3 && !CLUE_STOP.has(w)));
+}
+function enOf(text: string): string {
+  const parts = splitProverb(text);
+  return parts ? parts.en : text;
+}
+/** Words that appear in the correct answer's English text but in no decoy: bolding them could leak the answer. */
+function answerLeakWords(cd: NonNullable<typeof st.caseData>): Set<string> {
+  const ans = cd.options.find((o) => o.id === cd.answer);
+  if (!ans) return new Set();
+  const decoy = new Set<string>();
+  cd.options.filter((o) => o.id !== cd.answer).forEach((o) => clueWords(enOf(o.text)).forEach((w) => decoy.add(w)));
+  const out = new Set<string>();
+  clueWords(enOf(ans.text)).forEach((w) => { if (!decoy.has(w)) out.add(w); });
+  return out;
+}
+/** Short paragraphs (<=2 sentences). One key sentence per clue is bolded, but words that match the correct answer specifically are never bolded (Ahmed 2026-12-03). */
+function renderClueText(box: HTMLElement, text: string, leak: ReadonlySet<string> | null): void {
+  const sentences = splitSentences(text);
+  let keyIdx = -1;
+  if (leak) {
+    keyIdx = sentences.findIndex((s) => { for (const w of clueWords(s)) { if (leak.has(w)) return false; } return true; });
+    if (keyIdx < 0) keyIdx = 0; // every sentence touches an answer word: bold the first, leak words carved out below
+  }
+  for (let i = 0; i < sentences.length; i += 2) {
+    const p = el('p', 'clue-p');
+    const end = Math.min(i + 2, sentences.length);
+    for (let j = i; j < end; j++) {
+      const s = sentences[j]!;
+      if (j === keyIdx && leak) appendCarved(p, s, leak);
+      else p.append(document.createTextNode(s));
+      if (j + 1 < end) p.append(document.createTextNode(' '));
+    }
+    box.append(p);
+  }
+}
+/** Bold the key sentence except answer-matching words, which stay unbolded by design. */
+function appendCarved(p: HTMLElement, s: string, leak: ReadonlySet<string>): void {
+  let buf = el('strong', 'key-s');
+  let plain = 0;
+  for (const m of s.matchAll(/[A-Za-z']+|[0-9]+/g)) {
+    const tok = m[0];
+    const idx = m.index ?? 0;
+    if (leak.has(tok.toLowerCase())) {
+      if (idx > plain) buf.append(document.createTextNode(s.slice(plain, idx)));
+      if (buf.textContent) { p.append(buf); buf = el('strong', 'key-s'); }
+      p.append(document.createTextNode(tok));
+      plain = idx + tok.length;
+    }
+  }
+  if (plain < s.length) buf.append(document.createTextNode(s.slice(plain)));
+  if (buf.textContent) p.append(buf);
+}
+
 function topBar(stage: Stage | 'result' | 'archive'): HTMLElement {
   const bar = el('header', 'topbar');
   const logo = el('div', 'logo');
@@ -284,7 +346,7 @@ function stageCase(): void {
   root.append(speech('Order in the court! Here is today\'s case.', 'think'));
   root.append(el('p', 'task-line', 'Your task: find the saying that fits the clues. Flip the evidence cards, then pick one of four.'));
   const scen = el('div', 'paper');
-  scen.append(el('p', null, cd.scenario));
+  renderClueText(scen, cd.scenario, null);
   root.append(scen);
   root.append(bigButton('Look at the evidence', () => go('evidence')));
   renderFooter();
@@ -297,6 +359,7 @@ function stageEvidence(): void {
   root.append(el('h2', 'stage-title', 'Evidence'));
   root.append(el('p', 'muted center', 'Tap each card to flip it.'));
   const grid = el('div', 'ev-grid');
+  const leak = answerLeakWords(cd);
   const next = bigButton('Choose a saying', () => go('pick'));
   cd.evidence.forEach((ev, i) => {
     const card = el('div', 'flip' + (st.seen.has(i) ? ' flipped' : ''));
@@ -306,7 +369,8 @@ function stageEvidence(): void {
     const front = el('span', 'face front');
     front.append((() => { const ic = el('span', 'ev-icon'); ic.innerHTML = ico(evIcon(ev.title, i), 56); return ic; })(), el('strong', null, ev.title), el('small', null, 'Tap to flip'));
     const back = el('span', 'face back');
-    const backTxt = el('span', null, st.seen.has(i) ? ev.text : '');
+    const backTxt = el('span', 'clue');
+    if (st.seen.has(i)) renderClueText(backTxt, ev.text, leak);
     back.append(el('strong', null, ev.title), backTxt);
     back.setAttribute('aria-hidden', st.seen.has(i) ? 'false' : 'true');
     const inner = el('div', 'flip-in'); inner.append(front, back); card.append(inner);
@@ -315,7 +379,7 @@ function stageEvidence(): void {
     card.addEventListener('click', () => {
       card.classList.toggle('flipped');
       play('flip');
-      if (backTxt.textContent === '') backTxt.textContent = ev.text; // clue enters the DOM only after the first flip
+      if (backTxt.textContent === '') renderClueText(backTxt, ev.text, leak); // clue enters the DOM only after the first flip
       st.seen.add(i);
       card.setAttribute('aria-pressed', 'true');
       back.setAttribute('aria-hidden', card.classList.contains('flipped') ? 'false' : 'true');
