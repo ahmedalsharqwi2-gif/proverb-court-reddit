@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-wool",
-   "text": "The gate board chalks Dalia's flock in at twenty to five, and her blue-dyed wool hangs on the hatch latch beside the heap of rubble."
+   "text": "Dalia says her flock stayed on the ridge, yet the gate board chalks it in at twenty to five and her blue wool hangs on the latch, so she did it."
   },
   {
    "id": "r-key",
-   "text": "One man held the sluice key all that day and nobody else could open or close the hatch behind him, so the key-holder is the one who did it."
+   "text": "Yusuf says the sluice stayed locked and he holds the key, but he was away at market until dark and no one saw him there, so Yusuf did it that day."
   },
   {
    "id": "r-loss",
-   "text": "The one who lost most from the dry cistern had the strongest motive and the fields are dry, so the biggest loser is the one who did it."
+   "text": "Samira says her orchard is last in line and loses most from the dry cistern, so she had the strongest motive, and Samira dumped the rubble herself."
   },
   {
    "id": "r-ledger",
-   "text": "The one who keeps the water ledger can write any entry to cover himself, and a pen opens a sluice as well as a key, so he did it."
+   "text": "Tarek says he wrote up the turns in the hall that afternoon, but he keeps the water ledger and a pen opens a sluice, so Tarek did it for himself."
   }
  ],
  "solution": {

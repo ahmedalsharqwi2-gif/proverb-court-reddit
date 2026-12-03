@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-count",
-   "text": "Sixteen casks went aboard by the clerk's count, and a man with the mate's red-cord key sold eight at Marsa while the mate stayed aboard, so it was a sale."
+   "text": "Rashad says all the casks left Marsa, yet the clerk counted sixteen aboard and a man with the mate's red-cord key sold eight there, so it was a sale."
   },
   {
    "id": "r-report",
-   "text": "The captain signed the loss report and a signature is as good as a confession, so the captain invented the storm story to cover the sale he made."
+   "text": "Basil says he was below in the storm and took the mate's word, but he signed the loss report, so Basil sold eight casks and called it a loss."
   },
   {
    "id": "r-gain",
-   "text": "The owner would be paid by the insurer for eight lost casks, so the owner faked the whole loss to collect the money and blame the storm at sea."
+   "text": "Idris says every cask carries his brand and he wants the truth first, but the insurer pays for eight lost casks, so Idris faked the loss for money."
   },
   {
    "id": "r-clerk",
-   "text": "The clerk is the only one who handled the casks on the quay, so she misplaced eight of them in the dark before the loading began in earnest."
+   "text": "Wafaa says she counted sixteen casks on her quay, but she alone handled them before loading, so Wafaa misplaced eight in the dark herself."
   }
  ],
  "solution": {
