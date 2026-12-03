@@ -61,10 +61,10 @@
     { "id": "thief", "text": "An outside thief forced the chest" }
   ],
   "reasons": [
-    { "id": "r-contradicted", "text": "A handled spare key hangs in Bahlul's kitchen and his lamp burned late into the night, so the organizer took the pot himself and called it found." },
-    { "id": "r-motive", "text": "His father's trays were pledged with a week to repay, so a man in that much trouble would take the pot for himself and call it found." },
-    { "id": "r-next", "text": "The next member in line gains most by an emptied pot, since the round would have to start again with her at the top, so she took it early." },
-    { "id": "r-breakin", "text": "A lock can be picked without leaving a mark and the chest holds no trace, so an outside thief opened it and left nothing behind to find." }
+    { "id": "r-contradicted", "text": "Bahlul swears he has one key only, yet a handled spare hangs in his kitchen and his lamp burned late, so the organizer took the pot himself." },
+    { "id": "r-motive", "text": "Bahlul says he owes no man anything, but his trays were pledged with a week to repay, and a man in that trouble would take the pot for himself." },
+    { "id": "r-next", "text": "Sadeeq says he pays on a plan and his turn comes next month, but an emptied pot would restart the round with him at the top, so he took it early." },
+    { "id": "r-breakin", "text": "Huda says everyone knew the chest in the front room, and a lock can be picked without a mark, so an outside thief opened it and left no trace to find." }
   ],
   "solution": {
     "verdictId": "bahlul",

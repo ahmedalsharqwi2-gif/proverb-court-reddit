@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Fadl's satchel held clipped gold thread and the bales were resealed with his chipped die, so the appraiser swapped the gold himself at customs."
+      "text": "Fadl swears he never cut a thread, yet his satchel held gold filings and the bales were resealed with his chipped die, so he swapped the gold."
     },
     {
       "id": "r-motive",
-      "text": "Old debts and a sudden mare paid for in gold weight days after the cargo passed give the appraiser a motive, and motive speaks first in any court."
+      "text": "Fadl says an old debt is no crime, but a sudden mare paid for in gold weight days after the cargo passed gives the appraiser a motive, so he did it."
     },
     {
       "id": "r-warehouse",
-      "text": "The warehouse night was the only unlocked window and the agent's own bales were in it, so they were opened and sealed again by morning."
+      "text": "Musa says his store was bonded and locked, but the one unlocked night held the agent's own bales, so Musa opened and sealed them again by morning."
     },
     {
       "id": "r-river",
-      "text": "The river is dark and long and a bale is easily switched on the barge before the morning count, so the barge master swapped the cargo there."
+      "text": "Tarafa says no stranger came aboard and his log is signed, but a bale is easily switched on a dark river before the count, so the barge master did it."
     }
   ],
   "solution": {
