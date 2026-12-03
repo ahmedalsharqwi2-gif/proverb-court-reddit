@@ -34,3 +34,10 @@ Generated 2026-12-03 from shipped data at HEAD (feature/v0.1.5-ux). Scope: 30 da
 
 - Keyword/theme metrics are proxies; deep fairness review (are decoys convincing to a human) continues via Sanad re-audit and the 5-10 real playtesters per Ahmed's plan.
 - Leak-test suite (275/275) runs separately; this log is per-case data, not the test suite.
+
+## Reason-option style fairness (feature/v0.1.5-ux, 2026-12-03) - measured, target NOT met
+Measured locally with tools/verify/style.ts and tools/verify/style_nb.py (chance = 25%). Main branch e4834306 vs this branch:
+- style.ts hand-cue guess rate: 78.8% -> 58.9% (119 cases).
+- Leave-one-case-out naive-Bayes word model: 100% -> 95.8% at head 546adf5 (118 cases); it was 91.5% at an earlier commit. Target of 25-40% was not reached.
+- An independent reviewer's blind read (option ids visible, correct option listed first in the export) guessed 118/118. That test had position and id tells, so it is a floor, not a rate.
+These numbers do not show that reason options are balanced. A human blind test with ids hidden and order shuffled is pending. Do not describe the reason text as fair, balanced or unguessable.
