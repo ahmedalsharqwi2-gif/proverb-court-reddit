@@ -1,0 +1,26 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+// A "dumb solver" that picks the verdict sharing the most words with the case text. It never reads for meaning.
+// Some overlap is natural (the true story is what the clues describe), so this is a cap that stops it getting worse.
+// v0.1.5 audit: 48% before, chance is about 26%.
+const dir = fileURLToPath(new URL('./cases/', import.meta.url));
+type C = { id: string; intro: string; setting: string; questions: Array<{ text: string; answer: string }>; evidence: unknown[]; verdicts: Array<{ id: string; text: string }>; solution: { verdictId: string } };
+const cases = readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(dir + f, 'utf8')) as C);
+const STOP = new Set('the a an and of to in on at his her their was were is for with by from that this it as be had has not no one who took he she they them into out over after before'.split(' '));
+const toks = (s: string): string[] => (s.toLowerCase().match(/[a-z']+/g) ?? []).filter((w) => !STOP.has(w) && w.length > 2);
+
+test('word-overlap solver stays at or below 50% accuracy (chance about 26%)', () => {
+  let hit = 0;
+  for (const c of cases) {
+    const body = [c.intro, c.setting, ...c.questions.map((q) => `${q.text} ${q.answer}`), ...c.evidence.map((e) => JSON.stringify(e))].join(' ');
+    const bag = new Set(toks(body));
+    const sc = c.verdicts.map((v) => { const w = new Set(toks(v.text)); return { id: v.id, s: [...w].filter((x) => bag.has(x)).length / Math.max(1, w.size) }; });
+    const best = Math.max(...sc.map((x) => x.s));
+    const winners = sc.filter((x) => x.s === best).map((x) => x.id);
+    if (winners.includes(c.solution.verdictId)) hit += 1 / winners.length;
+  }
+  assert.ok(hit / cases.length <= 0.5, `solver accuracy ${(hit / cases.length).toFixed(2)}`);
+});
