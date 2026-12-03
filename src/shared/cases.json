@@ -129,8 +129,7 @@
     "explanation": "The first cold nights of autumn (this case is set in late October) fall in Babah, and the Egyptian saying says: in Babah, go inside and close up against the cold. The Kiahk saying names a different month, the Hathor saying names the month that follows Babah, and the Scottish saying is about taking off a coat in winter, not shutting the house against the first chill. Traditional lore from the Egyptian press, not a forecast.",
     "sources": [
       "Al-Tareeq + Youm7 (Egyptian press): https://www.altreeq.com/366225",
-      "Al-Tareeq + Youm7 (Egyptian press): https://www.youm7.com/story/2026/10/18/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D8%B9%D9%86-%D8%B4%D9%87%D8%B1-%D8%A8%D8%A7%D8%A8%D8%A9-%D9%88%D8%B9%D9%84%D8%A7%D9%82%D8%AA%D9%87%D8%A7-%D8%A8%D8%A7%D9%84%D8%B7%D9%82%D8%B3/7582843",
-      "Al-Tareeq + Dar Al-Hilal (Egyptian press): https://www.altreeq.com/366225"
+      "Al-Tareeq + Youm7 (Egyptian press): https://www.youm7.com/story/2026/10/18/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D8%B9%D9%86-%D8%B4%D9%87%D8%B1-%D8%A8%D8%A7%D8%A8%D8%A9-%D9%88%D8%B9%D9%84%D8%A7%D9%82%D8%AA%D9%87%D8%A7-%D8%A8%D8%A7%D9%84%D8%B7%D9%82%D8%B3/7582843"
     ],
     "difficulty": 2
   },
@@ -428,7 +427,7 @@
       {
         "id": "b",
         "text": "Pigeons wash before rain.",
-        "origin": "Inwards, Weather Lore (1898)"
+        "origin": "English weather lore (Inwards, 1898)"
       },
       {
         "id": "c",
@@ -867,8 +866,8 @@
       },
       {
         "id": "b",
-        "text": "A bull year, a glad year.",
-        "origin": "Holland"
+        "text": "Much wind brings rain.",
+        "origin": "France"
       },
       {
         "id": "c",
@@ -882,7 +881,7 @@
       }
     ],
     "answer": "a",
-    "explanation": "A drenched May, with the innkeeper looking ahead to July, fits the German rhyming couplet in Inwards: wet May, dry July. \"A bull year, a glad year\" is about the year as a whole, \"Year of frosts, year of cornstacks\" is about frost, and \"Morning rains are soon past\" is about a morning's rain, not what July will be. Lore, not a seasonal forecast.",
+    "explanation": "A drenched May, with the innkeeper looking ahead to July, fits the German rhyming couplet in Inwards: wet May, dry July. \"Much wind brings rain\" is about wind, which the clues never mention, \"Year of frosts, year of cornstacks\" is about frost, and \"Morning rains are soon past\" is about a morning's rain, not what July will be. Lore, not a seasonal forecast.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
