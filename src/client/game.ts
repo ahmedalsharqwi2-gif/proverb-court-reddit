@@ -215,8 +215,11 @@ function judge(mood: Mood, size = 120): HTMLElement {
   return wrap;
 }
 
+/** Gavel: the HEAD strikes the sound block. The hand holds the top of the handle (pivot 100,14);
+ *  at rotation 0 the head's underside rests exactly on the block top (y=150). */
+export const GAVEL_PIVOT = '100px 14px';
 function gavelSvg(): string {
-  return '<svg viewBox="0 0 200 200" width="170" height="170" aria-hidden="true"><g class="g-arm"><rect x="40" y="30" width="110" height="50" rx="10" fill="#4a2c1a" transform="rotate(-30 95 55)"/><rect x="30" y="34" width="20" height="58" rx="6" fill="#f2b431" transform="rotate(-30 40 63)"/><rect x="132" y="12" width="20" height="58" rx="6" fill="#f2b431" transform="rotate(-30 142 41)"/><rect x="88" y="70" width="18" height="110" rx="8" fill="#8a5a2b" transform="rotate(-30 95 55)"/></g><rect x="20" y="168" width="150" height="24" rx="10" fill="#7a4a24"/><rect x="30" y="162" width="130" height="10" rx="5" fill="#f2b431"/></svg>';
+  return '<svg viewBox="0 0 200 200" width="170" height="170" aria-hidden="true"><g class="g-arm"><rect x="94" y="10" width="12" height="104" rx="6" fill="#8a5a2b"/><rect x="60" y="108" width="80" height="42" rx="9" fill="#4a2c1a"/><rect x="60" y="108" width="12" height="42" rx="5" fill="#f2b431"/><rect x="128" y="108" width="12" height="42" rx="5" fill="#f2b431"/><rect x="72" y="114" width="56" height="5" rx="2.5" fill="#6b4226"/></g><rect x="30" y="150" width="140" height="26" rx="8" fill="#7a4a24"/><rect x="38" y="150" width="124" height="8" rx="4" fill="#f2b431"/></svg>';
 }
 
 const EV_ICONS: Array<[RegExp, string]> = [

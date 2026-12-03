@@ -129,14 +129,15 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 .file-body small { color: #8a5a2b; text-transform: uppercase; letter-spacing: .12em; }
 .file-body strong { font-family: Georgia, serif; font-size: 1.4rem; color: var(--burg); }
 .open-gavel { position: absolute; z-index: 3; bottom: 6%; right: 6%; opacity: 0; animation: gavelin .5s 2s ease forwards; }
-.open-gavel .g-arm { transform-origin: 90px 110px; animation: bangarm .45s 2.2s ease forwards; }
+.open-gavel .g-arm { transform-origin: 100px 14px; transform: rotate(-60deg); animation: bangarm .7s 2.2s ease-in forwards; }
 .open-title { position: absolute; z-index: 3; top: 7%; font-family: Georgia, serif; font-size: 2.2rem; color: var(--burg); opacity: 0; animation: fadeup .5s 1.8s ease forwards; }
 .open-title b { color: #b3701a; }
 .skip { position: absolute; z-index: 9; right: 14px; top: 14px; padding: 8px 16px; border-radius: 999px; background: rgba(61,15,36,.85); color: var(--parch); font-weight: 700; }
 
 /* verdict slam overlay */
 .slam { position: fixed; inset: 0; z-index: 50; background: rgba(40,8,24,.88); display: grid; place-items: center; overflow: hidden; animation: fadein .2s ease; }
-.slam-gavel { position: absolute; top: 18%; transform-origin: 50% 90%; animation: slam .7s ease-in forwards; }
+.slam-gavel { position: absolute; top: 18%; }
+.slam-gavel .g-arm { transform-origin: 100px 14px; transform: rotate(-70deg); animation: slamarm .62s ease-in forwards; }
 .flash { position: absolute; inset: 0; background: #fff; opacity: 0; animation: flash .35s .62s ease-out; }
 .slam-stamp { position: absolute; top: 56%; font-family: Georgia, serif; font-weight: 900; font-size: 2.6rem; letter-spacing: .05em; padding: 6px 22px; border: 6px solid currentColor; border-radius: 14px; transform: rotate(-6deg) scale(0); animation: stampbig .45s .75s cubic-bezier(.2,1.8,.4,1) forwards; }
 .slam.win .slam-stamp { color: #52e2b6; } .slam.lose .slam-stamp { color: #ff7a86; }
@@ -153,7 +154,7 @@ button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
 @keyframes doors { to { transform: translateX(var(--x)); } }
 @keyframes fileup { to { transform: translateY(0) rotate(-2deg); } }
 @keyframes gavelin { to { opacity: 1; } }
-@keyframes bangarm { 0% { transform: rotate(0); } 55% { transform: rotate(40deg); } 100% { transform: rotate(0); } }
+@keyframes bangarm { 0% { transform: rotate(-60deg); } 80% { transform: rotate(0); } 90% { transform: rotate(-7deg); } 100% { transform: rotate(0); } }
 @keyframes fadeup { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
 @keyframes slam { 0% { transform: translateY(-160px) rotate(-60deg); } 70% { transform: translateY(0) rotate(8deg); } 100% { transform: translateY(0) rotate(0); } }
@@ -495,3 +496,6 @@ a.src { min-width: 44px; padding: 0 4px; }
 .help-btn { margin-left: 8px; width: 30px; height: 30px; border-radius: 50%; border: 2px solid rgba(255,255,255,.35); background: rgba(255,255,255,.12); color: var(--parch); font-weight: 800; }
 .task-line { margin: 8px 0 0; padding: 10px 12px; border-radius: 14px; background: rgba(242,180,49,.18); color: #fff3d6; font-weight: 700; text-align: center; }
 @media (prefers-reduced-motion: reduce) { .sp-hoot, .tour-card { animation: none !important; } }
+
+@keyframes slamarm { 0% { transform: rotate(-70deg); } 88% { transform: rotate(0); } 94% { transform: rotate(-6deg); } 100% { transform: rotate(0); } }
+.open-gavel svg, .slam-gavel svg { overflow: visible; }
