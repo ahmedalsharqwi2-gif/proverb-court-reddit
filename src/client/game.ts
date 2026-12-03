@@ -348,6 +348,13 @@ function stageEvidence(): void {
   const grid = el('div', 'ev-grid');
   const leak = answerLeakWords(cd);
   const next = bigButton('Choose a saying', () => go('pick'));
+  // Approved rules: the saying cannot be chosen before every evidence card has been opened.
+  const syncGate = (): void => {
+    const left = cd.evidence.length - st.seen.size;
+    next.disabled = left > 0;
+    next.textContent = left > 0 ? `Flip all evidence first (${left} left)` : 'Choose a saying';
+  };
+  syncGate();
   cd.evidence.forEach((ev, i) => {
     const card = el('div', 'flip' + (st.seen.has(i) ? ' flipped' : ''));
     card.setAttribute('role', 'button'); card.tabIndex = 0;
@@ -374,6 +381,7 @@ function stageEvidence(): void {
       play('flip');
       if (backTxt.textContent === '') renderClueText(backTxt, ev.text, leak); // clue enters the DOM only after the first flip
       st.seen.add(i);
+      syncGate();
       card.setAttribute('aria-pressed', 'true');
       back.setAttribute('aria-hidden', card.classList.contains('flipped') ? 'false' : 'true');
       if (card.classList.contains('flipped')) {

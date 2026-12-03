@@ -16,8 +16,15 @@ export async function mockApi(path: string, init?: RequestInit): Promise<unknown
   const { c, date } = mockCase();
   const pub: PublicCase = {
     id: c.id, title: c.title, region: c.region, scenario: c.scenario,
-    evidence: c.evidence, options: c.options, difficulty: c.difficulty, date,
+    evidence: c.evidence.map((e) => ({ ...e })), options: c.options, difficulty: c.difficulty, date,
   };
+  // ?longtext=N (dev screenshots only): pad the first clue to N chars to prove any-length rendering.
+  const pad = Number(new URLSearchParams(location.search).get('longtext') || 0);
+  if (pad > 0 && pub.evidence[0]) {
+    const filler = ' The court records repeat the same steady detail, line after line, so the testimony stays complete.';
+    while (pub.evidence[0].text.length < pad) pub.evidence[0].text += filler;
+    pub.evidence[0].text = pub.evidence[0].text.slice(0, pad);
+  }
   const dist: Record<string, number> = {};
   c.options.forEach((o, i) => { dist[o.id] = [41, 27, 19, 13][i] ?? 5; });
   if (path === '/api/init') {
