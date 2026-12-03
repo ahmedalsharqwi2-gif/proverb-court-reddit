@@ -537,3 +537,12 @@ a.src { min-width: 44px; padding: 0 4px; }
 .proverb { display: flex; flex-direction: column; gap: 4px; }
 .prov-ar { direction: rtl; text-align: right; unicode-bidi: isolate; font-size: 1.08em; }
 .prov-en { direction: ltr; text-align: left; font-weight: 600; opacity: .92; }
+
+/* v0.1.5: lose screen layout: stamp, kind line and Hoot stack without overlapping on short screens. */
+.slam.lose .slam-stamp { top: 44%; }
+.slam.lose .slam-kind { top: 56%; }
+.slam.lose .slam-hoot { bottom: 6%; }
+.slam.lose .slam-hoot .judge svg, .slam.lose .slam-hoot img { max-height: 24vh; width: auto; }
+.slam { background: rgba(40,8,24,.97); }
+.slam-stamp { white-space: nowrap; }
+@media (max-width: 360px) { .slam-stamp { font-size: 1.9rem; padding: 6px 14px; } .slam.lose .slam-stamp { font-size: 1.45rem; } }
