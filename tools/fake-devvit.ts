@@ -11,6 +11,7 @@ export const redis = {
   set: async (k: string, v: string, o?: { nx?: boolean }) => { if (o?.nx && kv.has(k)) return null; kv.set(k, v); return 'OK'; },
   del: async (...k: string[]) => { k.forEach((x) => kv.delete(x)); },
   incrBy: async (k: string, n: number) => { const v = Number(kv.get(k) ?? 0) + n; kv.set(k, String(v)); return v; },
+  hGet: async (k: string, f: string) => hashes.get(k)?.get(f) ?? undefined,
   hGetAll: async (k: string) => Object.fromEntries(hashes.get(k) ?? []),
   hSet: async (k: string, o: Record<string, string>) => { const h = hashes.get(k) ?? new Map(); Object.entries(o).forEach(([a, b]) => h.set(a, b)); hashes.set(k, h); },
   hIncrBy: async (k: string, f: string, n: number) => { const h = hashes.get(k) ?? new Map(); const v = Number(h.get(f) ?? 0) + n; h.set(f, String(v)); hashes.set(k, h); return v; },
