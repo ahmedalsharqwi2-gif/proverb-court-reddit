@@ -61,3 +61,21 @@ Identity and rights of Sanad and Muse. The AI tools and the terms for each. The 
 
 ## 9. Proposed ownership declaration (draft, not applied anywhere)
 "Daily Verdict was built by Ahmed Alsharqwi with AI assistants (code, text and illustration assistance). The project code is released under the MIT License. Third-party libraries keep their own licenses (see THIRD_PARTY_NOTICES.md). The proverbs are traditional sayings, cited to their published sources. Illustrations and text were made with AI assistance; their rights status is described in docs/ASSET_PROVENANCE.md. The weather-lore cases use no external weather data service." Replace the last two sentences only after items 1 and 2 above are done.
+
+## 10. AI-tool outputs: one terms review per tool (owner policy, 2026-12-03)
+
+Owner position: the owner directs and decides; AI tools and agents are execution tools, not co-owners. Outputs are documented per tool and plan once, in batches. Being AI-generated is not a reason to replace an asset.
+
+### OpenAI / ChatGPT (verified live 2026-12-03, https://openai.com/policies/terms-of-use/, "Effective: January 1, 2026")
+- "Ownership of content": "As between you and OpenAI, and to the extent permitted by applicable law, you (a) retain your ownership rights in Input and (b) own the Output. We hereby assign to you all our right, title, and interest, if any, in and to Output."
+- "Similarity of content": output "may not be unique"; the assignment "does not extend to other users' output or any Third Party Output".
+- Users must follow the Sharing & Publication Policy and Usage Policies, and must evaluate Output before use.
+- What this does NOT show: that the output is copyrightable (that depends on applicable law and human authorship), that it is exclusive, or what plan the images were made on.
+- Classification: commercial/use rights from the provider = confirmed (as to OpenAI only). Exclusive ownership and copyright = not claimed. No extra permission request needed.
+
+### Still to fill by batch (owner/agents to state, not guessed)
+| Batch | Files | Tool and plan | Status |
+|---|---|---|---|
+| Hoot sprites, witness portraits, map, Muse art (171 .webp) | see ASSET_INVENTORY.csv | not recorded | needs the tool name per batch; then one terms check per tool |
+| V3 SVG set | see ASSET_PROVENANCE.md | drawn as code | documented |
+| Sounds | generated in code | not fully checked | to verify |
