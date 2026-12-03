@@ -29,7 +29,7 @@ export function showTour(onClose?: () => void): void {
       c.setAttribute('aria-label', 'Practice evidence card. Tap to flip.');
       c.innerHTML = `<div class="flip-in"><span class="face front"><strong>${PRACTICE.clueTitle}</strong><small>Tap to flip</small></span><span class="face back"><strong>${PRACTICE.clueTitle}</strong><span></span></span></div>`;
       (c.querySelector('.back span') as HTMLElement).textContent = PRACTICE.clueText;
-      const flipIt = (): void => { if (c.classList.contains('flipped')) return; c.classList.add('flipped'); play('flip'); live.textContent = PRACTICE.clueText; next.disabled = false; };
+      const flipIt = (): void => { if (c.classList.contains('flipped')) return; c.classList.add('flipped'); play('flip'); live.textContent = 'Clue flipped. Read it, then tap Next.'; next.disabled = false; };
       c.addEventListener('click', flipIt);
       c.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flipIt(); } });
       card.append(c);

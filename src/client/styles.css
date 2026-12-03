@@ -518,3 +518,15 @@ a.src { min-width: 44px; padding: 0 4px; }
 .tour-live { min-height: 1.3em; font-size: .92rem; color: var(--burg); margin: 2px 0; }
 .tour-card .cta:disabled { opacity: .5; }
 @media (prefers-reduced-motion: reduce) { .tour-hoot, .judge .eyes, .slam-hoot { animation: none !important; opacity: 1; } }
+
+/* v0.1.5: keep "Daily Verdict" whole on phones (it was truncating to "Daily V..."). */
+@media (max-width: 460px) {
+  .topbar { gap: 6px; }
+  .topbar .logo { font-size: .98rem; overflow: visible; text-overflow: clip; flex: 0 1 auto; }
+  .topbar .logo span:last-child { overflow: visible; text-overflow: clip; }
+  .topbar .logo-gavel { display: none; }
+  .topbar .help-btn { margin-left: 0; }
+  .steps { gap: 4px; }
+  .steps li { width: 22px; height: 22px; font-size: .7rem; }
+  .steps li.now { transform: scale(1.12); }
+}
