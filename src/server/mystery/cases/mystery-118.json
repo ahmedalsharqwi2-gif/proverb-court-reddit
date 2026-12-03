@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-pier",
-   "text": "Otto said he was home mending nets and owned no fine saw, but the kiosk stamped his coffee at the pier at the dawn bell, and the carpenter's register shows her fine saw lent to him, returned dull."
+   "text": "The kiosk stamped Otto's coffee at the pier at the dawn bell, and the carpenter's register shows her fine saw lent to him and returned dull."
   },
   {
    "id": "r-boy",
-   "text": "The crossing was the boy's, so the failure must be his own doing."
+   "text": "The crossing was the boy's own job, so the failure must be his own doing and nobody else's fault."
   },
   {
    "id": "r-carpenter",
-   "text": "The carpenter checked the boat last, so she must have left the pin weak."
+   "text": "The carpenter checked the boat last, so she must have left the pin weak and let the boat go out."
   },
   {
    "id": "r-harbor",
-   "text": "The harbormaster logged the morning, so he must have staged it."
+   "text": "The harbormaster logged the morning, so he must have staged the whole failure to hide a lapse."
   }
  ],
  "solution": {

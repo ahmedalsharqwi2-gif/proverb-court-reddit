@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-drafts",
-   "text": "Gwyn said he signed nothing touching the fund and no diversion came before him, but both bank drafts carry his single signature against the two-signature rule, and the diversion order in the minute book bears his initials."
+   "text": "Both bank drafts carry Gwyn's single signature against the two-signature rule, and the diversion order in the minute book bears his initials."
   },
   {
    "id": "r-treasurer",
-   "text": "The treasurer kept the books, so she must have diverted the fund through them."
+   "text": "The treasurer kept the books, so she must have diverted the fund through them and hidden it there."
   },
   {
    "id": "r-contractor",
-   "text": "The contractor was paid from the fund, so he must have billed for phantom work."
+   "text": "The contractor was paid from the fund, so he must have billed for phantom work and pocketed it."
   },
   {
    "id": "r-collector",
-   "text": "The schoolmistress handled the collection, so she must have kept part of it."
+   "text": "The schoolmistress handled the collection, so she must have kept part of it for herself."
   }
  ],
  "solution": {

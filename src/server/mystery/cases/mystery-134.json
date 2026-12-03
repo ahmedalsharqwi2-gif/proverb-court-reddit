@@ -173,11 +173,11 @@
  "reasons": [
   {
    "id": "r-lantern",
-   "text": "Chidi said he was home asleep and wanted no more land, but the watch log puts a lantern and his own dog on the lower path at midnight, and Ngozi keeps his written offer for the lower half, refused a week before the fire."
+   "text": "The watch log puts a lantern and Chidi's own dog on the lower path at midnight, and Ngozi keeps his written offer for the lower half, refused a week before the fire."
   },
   {
    "id": "r-neighbor",
-   "text": "It was her barn, so she must have burned it herself to blame him."
+   "text": "It was her barn, so she must have burned it herself to blame him and keep her place on the plot."
   },
   {
    "id": "r-master",
@@ -185,7 +185,7 @@
   },
   {
    "id": "r-potter",
-   "text": "Her kiln stands near the path, so she must have set the fire to take the ground."
+   "text": "Her kiln stands near the path, so she must have set the fire to take the ground for herself."
   }
  ],
  "solution": {

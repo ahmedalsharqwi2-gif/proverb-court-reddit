@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-ledger",
-   "text": "Bogdan said the apprentice ran the mill and his wagon never left the yard, but the spoiled night's lines bear his own initials and figures, and the toll book puts his wagon at the river, heavy, at the second hour."
+   "text": "Bogdan's own initials and figures are on the spoiled night's lines, and the toll book puts his wagon at the river, heavy, at the second hour."
   },
   {
    "id": "r-widow",
-   "text": "The widow owned the mill, so she must have stretched the harvest herself."
+   "text": "The widow owned the mill, so she must have stretched the harvest herself and blamed the miller."
   },
   {
    "id": "r-toll",
-   "text": "The wagon master saw the wagon, so he must have let the load pass for a fee."
+   "text": "The wagon master saw the wagon, so he must have let the load pass for a fee and kept quiet."
   },
   {
    "id": "r-girl",
-   "text": "The apprentice banked the fire last, so she must have run the spoiled batch."
+   "text": "The apprentice banked the fire last, so she must have run the spoiled batch through by mistake."
   }
  ],
  "solution": {

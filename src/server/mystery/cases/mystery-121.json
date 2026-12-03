@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-ledger",
-   "text": "Remy said every sou was in the ledger and the box stayed shut between counts, yet the ledger's trimmed sums run through eight seasons in his own hand, and the practice tallies he signed as checked carry different figures."
+   "text": "The ledger's trimmed sums run through eight seasons in Remy's own hand, and the practice tallies he signed as checked carry different figures."
   },
   {
    "id": "r-chair",
-   "text": "The chairwoman answered for the fund, so she must have spent it on her trip."
+   "text": "The chairwoman answered for the fund, so she must have spent it on her trip and covered it up."
   },
   {
    "id": "r-judge",
-   "text": "The weigher stood at every sale, so he must have sold honey off the books."
+   "text": "The weigher stood at every sale, so he must have sold honey off the books and kept the money."
   },
   {
    "id": "r-apprentice",
-   "text": "The apprentice's sums differed from the ledger, so she must have shaved it."
+   "text": "The apprentice's sums differed from the ledger, so she must have shaved the figures to take some."
   }
  ],
  "solution": {

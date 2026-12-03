@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-lantern",
-   "text": "Vaclav said the lantern burned shutter-open and the rope snapped, but the shutter stands closed with fresh tallow on its hinge, and the bow rope came off the bollard whole and sound."
+   "text": "The shutter stands closed with fresh tallow on its hinge, and the bow rope came off the bollard whole and sound, though Vaclav said the lantern burned shutter-open."
   },
   {
    "id": "r-cargo",
-   "text": "The cargo was Milos's own, so he must have wrecked the barge to collect on it."
+   "text": "The cargo was Milos's own, so he must have wrecked the barge to collect on it and blamed the ice."
   },
   {
    "id": "r-clerk",
-   "text": "The warning column stands blank, so the toll clerk must have falsified the log."
+   "text": "The warning column stands blank, so the toll clerk must have falsified the log after the wreck."
   },
   {
    "id": "r-watcher",
-   "text": "The wreck proves the ice, so the ice watcher must have hidden her readings."
+   "text": "The wreck proves the ice, so the ice watcher must have hidden her readings to avoid the blame."
   }
  ],
  "solution": {

@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-passage",
-   "text": "Luan said he left the feast only to quiet his horses, but the inn's stable book shows no horse brought round till dawn, and a silver clasp of no kin's pattern hangs in the passage bench where the box stood."
+   "text": "The inn's stable book shows no horse brought round till dawn, and a silver clasp of no kin's pattern hangs in the passage bench where the box stood."
   },
   {
    "id": "r-host",
-   "text": "The host kept the gift box, so he must have staged the theft to keep the gifts."
+   "text": "The host kept the gift box, so he must have staged the theft to keep the gifts for himself."
   },
   {
    "id": "r-mother",
-   "text": "The bride's mother counted the gifts at midnight, so she must have kept the money then."
+   "text": "The bride's mother counted the gifts at midnight, so she must have kept the money then and said nothing."
   },
   {
    "id": "r-cousin",
-   "text": "The cousin carried the box from the feast, so she must have kept it on the way."
+   "text": "The cousin carried the box from the feast, so she must have kept it on the way and hidden it."
   }
  ],
  "solution": {

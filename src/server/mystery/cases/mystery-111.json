@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-sold",
-   "text": "Dara said he sowed every grain and sold nothing, but the market tally shows him selling two sacks the second week of spring, and his field was never plowed at all."
+   "text": "The market tally shows Dara selling two sacks the second week of spring, and his field was never plowed at all, though he said he sowed every grain."
   },
   {
    "id": "r-keeper",
-   "text": "The granary keeper held the grain, so he must never have handed it over."
+   "text": "The granary keeper held the grain, so he must never have handed it over, and the grain simply stayed in his store."
   },
   {
    "id": "r-clerk",
-   "text": "The market clerk kept the tally, so the sale line must be her invention."
+   "text": "The market clerk kept the tally, so the sale line must be her invention, written to make the farmer look guilty."
   },
   {
    "id": "r-plowman",
-   "text": "The plowman worked every field, so a badly worked field is his doing."
+   "text": "The plowman worked every field, so a badly worked field is his doing and the farmer is not at fault."
   }
  ],
  "solution": {

@@ -173,15 +173,15 @@
  "reasons": [
   {
    "id": "r-key",
-   "text": "Kayode said he never held the key and owes no man, but the keeper's slate records the key in his hands that evening, and the moneylender's docket shows his debt cleared in mixed small coin two days after the fund vanished."
+   "text": "The keeper's slate records the key in Kayode's hands that evening, and his debt was cleared in mixed small coin two days after the fund vanished."
   },
   {
    "id": "r-keeper",
-   "text": "The chest was in the keeper's house, so she must have taken the fund from her own keeping."
+   "text": "The chest was in the keeper's house, so she must have taken the fund from her own keeping and said it was stolen."
   },
   {
    "id": "r-drummer",
-   "text": "The drummer leads the festival, so he must have taken the fund for new drums."
+   "text": "The drummer leads the festival, so he must have taken the fund for new drums for the band."
   },
   {
    "id": "r-alarm",

@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-page",
-   "text": "Linh said the recipe was his family's and that he sold only jars, but the apprentice roll puts him in the house five years ago, the book's first page is fresh paper, and the buyer's messages name the founder's page coming out."
+   "text": "The apprentice roll puts Linh in the house five years ago, the book's first page is fresh paper, and the buyer's messages name the founder's page coming out."
   },
   {
    "id": "r-daughter",
-   "text": "The daughter knew the board and the book best, so she must have cleared the name herself."
+   "text": "The daughter knew the board and the book best, so she must have cleared the name herself to keep the shop."
   },
   {
    "id": "r-boatman",
-   "text": "The boatman ferried everyone, so he must have carried the secret out."
+   "text": "The boatman ferried everyone to the house, so he must have carried the secret out and sold it."
   },
   {
    "id": "r-buyer",
-   "text": "The buyer wanted a clean story, so he must have had the name removed."
+   "text": "The buyer wanted a clean story for the recipe, so he must have had the founder's name removed."
   }
  ],
  "solution": {

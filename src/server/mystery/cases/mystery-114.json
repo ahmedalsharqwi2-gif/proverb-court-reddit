@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-samples",
-   "text": "Malee said she never touched the thread and went nowhere that evening, but her own ledger shows silver thread weighed out three times, and the lock log shows her boat with a parcel at the second bell."
+   "text": "Malee's own ledger shows silver thread weighed out three times, and the lock log shows her boat with a parcel at the second bell, though she said she went nowhere."
   },
   {
    "id": "r-weaver",
-   "text": "The weaver wanted the thread loudly, so he must have taken it."
+   "text": "The weaver wanted the thread loudly, so he must have taken it to settle an old quarrel over the price."
   },
   {
    "id": "r-elder",
-   "text": "The elder alone held the key, so she must have opened the cabinet."
+   "text": "The elder alone held the key, so she must have opened the cabinet and taken the silver thread."
   },
   {
    "id": "r-lock",
-   "text": "The lock keeper logged the boat, so he must have been in on it."
+   "text": "The lock keeper logged the boat, so he must have been in on it and taken his share."
   }
  ],
  "solution": {

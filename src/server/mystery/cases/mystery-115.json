@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-stall",
-   "text": "Joko said he handled no cooperative sacks and bought only twenty weighed sacks, but a red-stamped sack lay folded under his stall baskets, and his cart left the yard loaded six times against three weighings."
+   "text": "A red-stamped sack lay folded under Joko's stall baskets, and his cart left the yard loaded six times against three weighings."
   },
   {
    "id": "r-scale",
-   "text": "The scales keeper weighed everything, so the missing sacks must have passed with her help."
+   "text": "The scales keeper weighed everything, so the missing sacks must have passed with her help and her blessing."
   },
   {
    "id": "r-watch",
-   "text": "The watchman held the gate at night, so the sacks must have gone out under his lamp."
+   "text": "The watchman held the gate at night, so the sacks must have gone out under his lamp without a word."
   },
   {
    "id": "r-tally",
-   "text": "The clerk kept the tally, so she must have cooked the count."
+   "text": "The clerk kept the tally, so she must have cooked the count to hide sacks she had sold."
   }
  ],
  "solution": {

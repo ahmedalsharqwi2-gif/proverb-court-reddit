@@ -173,11 +173,11 @@
  "reasons": [
   {
    "id": "r-watch",
-   "text": "Eitan said his boy kept the night watch and his shed holds only kindling and tools, but the watch book is signed in his own hand on every night the margin appears, and a stamped sack of skimmed flour lies under his kindling."
+   "text": "The watch book is signed in Eitan's own hand on every night the margin appears, and a stamped sack of skimmed flour lies under his kindling."
   },
   {
    "id": "r-miller",
-   "text": "The sacks left the miller's mill light, so the miller must have shorted them himself."
+   "text": "The sacks left the miller's mill light, so the miller must have shorted them himself before they left."
   },
   {
    "id": "r-baker",
@@ -185,7 +185,7 @@
   },
   {
    "id": "r-ledger",
-   "text": "The bookkeeper kept the books, so she must have cooked them to hide a theft."
+   "text": "The bookkeeper kept the books, so she must have cooked them to hide a theft of her own."
   }
  ],
  "solution": {

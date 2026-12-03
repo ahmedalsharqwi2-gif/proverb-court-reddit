@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-crank",
-   "text": "Bram said he worked the crank every evening and the gate was sound, but the counter shows no turn all week, and a photograph the day before the flood shows a jet spouting from the gate."
+   "text": "The counter shows no turn of the crank all week, and a photograph the day before the flood shows a jet spouting from the gate, though Bram said he worked it every evening."
   },
   {
    "id": "r-carpenter",
-   "text": "The carpenter wanted the repair work, so he must have left the gate weak."
+   "text": "The carpenter wanted the repair work, so he must have left the gate weak and waited for the flood."
   },
   {
    "id": "r-teacher",
-   "text": "The schoolmistress complained about the keeper, so she must have faked the photograph."
+   "text": "The schoolmistress complained about the keeper, so she must have faked the photograph to shame him."
   },
   {
    "id": "r-farmer",
-   "text": "The farmer's fields were insured, so he must have let the flood in."
+   "text": "The farmer's fields were insured, so he must have let the flood in on purpose to collect."
   }
  ],
  "solution": {

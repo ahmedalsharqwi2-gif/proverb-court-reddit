@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-blue",
-   "text": "Sipho said the elders ordered the change and that he never buys blue ink, but the minutes confirm the list unchanged, and the altered line is written in the blue ink he had just signed for at the shop."
+   "text": "The minutes confirm the list unchanged, and the altered line is written in the blue ink Sipho had just signed for at the shop, though he said he never buys blue ink."
   },
   {
    "id": "r-family",
-   "text": "The family stood to gain a place, so the daughter must have made room for her own."
+   "text": "The family stood to gain a place, so the daughter must have made room for her own on the list."
   },
   {
    "id": "r-herd",
-   "text": "The herd master counts the cattle, so he must have rewritten the list to suit one herd."
+   "text": "The herd master counts the cattle, so he must have rewritten the list to suit one herd over the rest."
   },
   {
    "id": "r-council",
-   "text": "The clerk kept the minutes, so the order must have come from her desk."
+   "text": "The clerk kept the minutes, so the order must have come from her desk and not from the elders."
   }
  ],
  "solution": {

@@ -173,11 +173,11 @@
  "reasons": [
   {
    "id": "r-days",
-   "text": "Pawlu said he fished every marked day, but the weather log shows twelve of those days closed to every boat, and the extra marks sit in another ink, matching the blue pen in his own locker."
+   "text": "The weather log shows twelve of the marked days closed to every boat, and the extra marks sit in another ink, matching the blue pen in Pawlu's own locker."
   },
   {
    "id": "r-elder",
-   "text": "The elder kept the register, so he must have falsified it to favor the boy."
+   "text": "The elder kept the register, so he must have falsified it to favor the boy and cut the others."
   },
   {
    "id": "r-mender",
@@ -185,7 +185,7 @@
   },
   {
    "id": "r-buyer",
-   "text": "The buyer paid the money, so he must have underpaid the co-op and forged his tally."
+   "text": "The buyer paid the money, so he must have underpaid the co-op and forged his tally to cover it."
   }
  ],
  "solution": {
