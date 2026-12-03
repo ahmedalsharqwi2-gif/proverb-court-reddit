@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-slip",
-   "text": "The vase was whole at customs and arrived with no shocks logged, the shopkeeper signed for it in good condition, and a bag of shards left her shop that afternoon."
+   "text": "The vase was whole at customs, no shocks were logged, the shop signed for it, and a bag of shards left her shop, so Selin broke it."
   },
   {
    "id": "r-truck",
-   "text": "The courier handled the crate last before the shop, so he is the one who broke it on the road or at the door and said nothing when he handed it over at the shop."
+   "text": "The courier handled the crate last before the shop, so Emre broke it on the road or at the door and said nothing when he handed it over."
   },
   {
    "id": "r-pack",
-   "text": "The packer is responsible for the packing, so the loss is his: bad fill breaks on any road, whatever the crate looked like when it arrived at the shop."
+   "text": "The packer is responsible for the packing, so Hakan packed it badly: bad fill breaks on any road, whatever the crate looked like on arrival."
   },
   {
    "id": "r-customs",
-   "text": "The inspector is the only one who ever took the vase out of its crate, so she damaged it at the bench and hid the cracks, then sealed it again and logged it sound for the road."
+   "text": "The inspector alone took the vase out of its crate, so Leyla damaged it at the bench, hid the cracks and logged it sound for the road."
   }
  ],
  "solution": {
