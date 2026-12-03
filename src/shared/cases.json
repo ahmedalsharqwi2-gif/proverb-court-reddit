@@ -18,12 +18,12 @@
       {
         "id": "a",
         "text": "توت يقول للحر موت - \"Tout says to the heat: die\"",
-        "origin": "Egypt (Coptic calendar lore)"
+        "origin": "Egypt (Coptic calendar lore). Month of Tout: about 11 Sep to 10 Oct"
       },
       {
         "id": "b",
         "text": "طوبة تخلي الشابة كركوبة - \"Touba makes the young woman hunch over (from cold)\"",
-        "origin": "Egypt (Coptic calendar lore)"
+        "origin": "Egypt (Coptic calendar lore). Month of Touba: about 9 Jan to 7 Feb"
       },
       {
         "id": "c",
@@ -33,11 +33,11 @@
       {
         "id": "d",
         "text": "مسرى تجرى فيه كل ترعة عِسرة - \"In Misra, every sluggish canal flows\"",
-        "origin": "Egypt (Coptic calendar lore)"
+        "origin": "Egypt (Coptic calendar lore). Month of Misra: about 7 Aug to 5 Sep"
       }
     ],
     "answer": "b",
-    "explanation": "The evidence is a deep, persistent cold in the heart of the Coptic month Touba, which is exactly what the Egyptian saying describes: Touba's cold makes even a young woman hunch over. Amshir is about gales, not cold, and Baramhat belongs to the spring field work. This is traditional Coptic-calendar lore recorded in the Egyptian press, not a scientific climate claim.",
+    "explanation": "Seven nights below 10C in mid-January fall in the Coptic month of Touba, and the Egyptian saying says Touba's cold makes even a young woman hunch over. \"Tout says to the heat: die\" and \"In Misra, every sluggish canal flows\" name other months, and the French saying is about frost and wheat, not a cold month. This is traditional Coptic-calendar lore recorded in the Egyptian press, not a scientific climate claim.",
     "sources": [
       "Al-Masry Al-Youm + Al-Tareeq (Egyptian press): https://www.almasryalyoum.com/news/details/3074541",
       "Al-Masry Al-Youm + Al-Tareeq (Egyptian press): https://www.altreeq.com/366225"
@@ -68,12 +68,12 @@
       {
         "id": "b",
         "text": "هاتور أبو الدهب منتور - \"Hathor, father of scattered gold\"",
-        "origin": "Egypt (Coptic calendar lore)"
+        "origin": "Egypt (Coptic calendar lore). Month of Hathor: about 10 Nov to 9 Dec"
       },
       {
         "id": "c",
         "text": "أمشير أبو الزعابيب الكتير ياخد العجوزة ويطير - \"Amshir, father of many gales, picks up the old woman and flies away\"",
-        "origin": "Egypt (Coptic calendar lore)"
+        "origin": "Egypt (Coptic calendar lore). Month of Amshir: about 8 Feb to 9 Mar"
       },
       {
         "id": "d",
@@ -82,7 +82,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "Violent, repeated gusts in Amshir match the Egyptian saying about Amshir, 'father of many gales', which is strong enough to pick up the old woman and fly away. A halo around the moon is a different lore sign, and the Portuguese May saying is the wrong month. Folklore attested in the Egyptian press; not a meteorological verdict.",
+    "explanation": "Violent, repeated gusts in late February fall in Amshir, and the Egyptian saying calls Amshir \"father of many gales\", strong enough to pick up the old woman and fly away. The Hathor saying names a different month, the Chinese saying is about fine winter days, and the Scottish saying is about foam in a river. Folklore attested in the Egyptian press; not a meteorological verdict.",
     "sources": [
       "Al-Tareeq + Dar Al-Hilal (Egyptian press): https://www.altreeq.com/366225"
     ],
@@ -107,12 +107,12 @@
       {
         "id": "a",
         "text": "بابة خش واقفل الدرابة - \"In Babah, go inside and close up against the cold.\"",
-        "origin": "Egypt (Coptic calendar lore)"
+        "origin": "Egypt (Coptic calendar lore). Month of Babah: about 11 Oct to 9 Nov"
       },
       {
         "id": "b",
         "text": "كياك صباحك مساك، شيل يدك من غداك، وحطها في عشاك - \"Kiahk: your morning is your evening; take your hand from your lunch and put it in your dinner\"",
-        "origin": "Egypt (Coptic calendar lore)"
+        "origin": "Egypt (Coptic calendar lore). Month of Kiahk: about 10 Dec to 8 Jan"
       },
       {
         "id": "c",
@@ -126,7 +126,7 @@
       }
     ],
     "answer": "a",
-    "explanation": "The first cold nights of Babah match the Egyptian saying: in Babah, go inside and close up against the cold. Touba's saying is about mid-winter cold, months away, and the Italian line about winter is a general claim, not this seasonal moment. Traditional lore from the Egyptian press, not a forecast.",
+    "explanation": "The first cold nights of late October fall in Babah, and the Egyptian saying says: in Babah, go inside and close up against the cold. The Kiahk saying names a different month, the Scottish saying is about taking off a coat in winter, and the Italian line is about the days growing longer. Traditional lore from the Egyptian press, not a forecast.",
     "sources": [
       "Al-Tareeq + Youm7 (Egyptian press): https://www.altreeq.com/366225",
       "Al-Tareeq + Youm7 (Egyptian press): https://www.youm7.com/story/2026/10/18/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D8%B9%D9%86-%D8%B4%D9%87%D8%B1-%D8%A8%D8%A7%D8%A8%D8%A9-%D9%88%D8%B9%D9%84%D8%A7%D9%82%D8%AA%D9%87%D8%A7-%D8%A8%D8%A7%D9%84%D8%B7%D9%82%D8%B3/7582843"
@@ -162,7 +162,7 @@
       {
         "id": "c",
         "text": "برمهات روح الغيط وهات - \"Baramhat: go to the field and bring it back\"",
-        "origin": "Egypt (Coptic calendar lore)"
+        "origin": "Egypt (Coptic calendar lore). Month of Baramhat: about 10 Mar to 8 Apr"
       },
       {
         "id": "d",
@@ -171,7 +171,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "Baramhat is the Coptic month of returning to farm work, captured by the Egyptian saying: Baramhat, go to the field and bring it back. The Spanish and German options are about rain and thunder, not the call to the field. Lore recorded in the Egyptian press and Arabic Wikipedia; not an agronomic claim.",
+    "explanation": "Mid-March falls in Baramhat, the Coptic month of returning to farm work, and the Egyptian saying says: Baramhat, go to the field and bring it back. The Spanish sayings are about mist and about January flowers, and the German one is about early crops before St. John's Day. Lore recorded in the Egyptian press and Arabic Wikipedia; not an agronomic claim.",
     "sources": [
       "Al-Treeq + Arabic Wikipedia: https://www.altreeq.com/366225",
       "Al-Treeq + Arabic Wikipedia: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D9%82%D9%88%D9%8A%D9%85_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
@@ -216,7 +216,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "Rain on St Swithin's Day is the condition of the famous English rhyme: if it rains on July 15, forty days of rain will follow. The other options talk about droughts, thunder, or a red morning sky, none of which is the dated sign in the evidence. Recorded by the Met Office and BBC as traditional lore; the 40-day claim is legend, not science.",
+    "explanation": "Steady rain on 15 July, St Swithin's Day, in a village that watches this one day, is the condition of the English rhyme: if it rains on that day, forty days of rain follow. The other options are about thunder, a wolf in February and a bull year, none tied to that date. Recorded by the Met Office and BBC as traditional lore; the forty-day claim is legend, not science.",
     "sources": [
       "BBC Newsround + Met Office weather lore: https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/red-sky-at-night",
       "BBC Newsround + Met Office weather lore: https://www.bbc.co.uk/newsround/48991574"
@@ -261,7 +261,7 @@
       }
     ],
     "answer": "d",
-    "explanation": "An east wind on Candlemas Day is exactly the dated condition of the old English rhyme: it will stick until the second of May. The Chinese saying about the east wind breaking frost describes a different effect, and the March proverb is the wrong month. Printed in Inwards' 1898 collection; traditional lore, not a forecast.",
+    "explanation": "An east wind on 2 February, Candlemas, fits the old English rhyme: it will stick until the second of May. \"The east wind breaks up the frost\" is also about an east wind, but it says the frost ends, not that the wind stays. The March saying is about another month and the evening one is about praising a day. Printed in Inwards' 1898 collection; traditional lore, not a forecast.",
     "sources": [
       "M.E.S. Wright, A Medley of Weather Lore, via Project Gutenberg: https://www.gutenberg.org/files/46338/46338-h/46338-h.htm",
       "Book of Horoscopes English proverbs entry, citing Inwards, Weather Lore (1893/1898): https://bookofhoroscopes.com/en/proverbs/when-the-winds-in-the-east-on-candlemas-day-there-it-will-stick-till"
@@ -272,7 +272,7 @@
     "id": "case-007",
     "title": "Lion In, Lamb Out",
     "region": "England",
-    "scenario": "The first day of the month arrives with a howling gale and sleet in a Yorkshire village in early spring. By the last week, the same village is mild, still, and full of lambs.",
+    "scenario": "The first day of March arrives with a howling gale and sleet in a Yorkshire village in early spring. By the last week, the same village is mild, still, and full of lambs.",
     "evidence": [
       {
         "title": "The first day",
@@ -306,7 +306,7 @@
       }
     ],
     "answer": "d",
-    "explanation": "A fierce start and gentle end to March is the classic English proverb: in like a lion, out like a lamb. Candlemas is a February sign and the May saying is the wrong season. Documented by the Met Office and Wikipedia as a traditional proverb; a saying, not a climate rule.",
+    "explanation": "A fierce first day of March and a gentle last week is the classic English proverb: in like a lion, out like a lamb. \"If Candlemas Day be fair and bright\" is about 2 February, \"A load of March dust\" is about dry weather, and \"Snow in February\" is about another month. Documented by the Met Office and Wikipedia as a traditional proverb; a saying, not a climate rule.",
     "sources": [
       "Wikipedia Weather lore + Met Office (traditional English proverb, 17th c.+): https://en.wikipedia.org/wiki/Weather_lore",
       "Wikipedia Weather lore + Met Office (traditional English proverb, 17th c.+): https://www.metoffice.gov.uk/weather/learn-about/weather/weather-and-art/weather-lore",
@@ -326,7 +326,7 @@
       },
       {
         "title": "The farmer",
-        "text": "He calls it free fertilizer and says February rain feeds the crop like dung."
+        "text": "He says the soil is better fed than it has been in years and he will not need to spread anything this spring."
       }
     ],
     "options": [
@@ -352,7 +352,7 @@
       }
     ],
     "answer": "d",
-    "explanation": "Beneficial February rain on growing wheat matches the French saying that February rain is as good as manure. France also keeps the opposite saying (rain only good to fill ditches) for when the ground is already waterlogged, which is not this case. Printed in Inwards' 1898 collection; lore, not agronomy.",
+    "explanation": "Gentle rain on dry, workable soil that feeds the young wheat fits the French saying that February rain is as good as manure. \"Dry vintage, good wine\" is about dry weather, and the snow and cockchafer sayings are about snow and insects, none of which are in the clues. France also keeps the opposite saying for waterlogged ground, which is a different case. Printed in Inwards' 1898 collection; lore, not agronomy.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -370,7 +370,7 @@
       },
       {
         "title": "The farmer",
-        "text": "He says this rain does nothing but fill ditches."
+        "text": "He says nothing is soaking in any more and the rain is only adding to the flooding."
       }
     ],
     "options": [
@@ -396,7 +396,7 @@
       }
     ],
     "answer": "b",
-    "explanation": "Rain on already-waterlogged ground is useless, which is the dismissive French saying: February rain is only good to fill ditches. France records both sayings, one praising February rain and one damning it, and the evidence here (saturated soil, rotting seed) fits the dismissive one. Lore often disagrees with itself; the court only asks which saying the evidence matches. From Inwards' 1898 collection.",
+    "explanation": "Rain on ground that is already saturated, with seed rotting, fits the dismissive French saying: February rain is only good to fill ditches. \"January or February do fill or empty the granary\" is about the granary, and the clues say nothing about the harvest. The gnat and Christmas sayings are about other signs. France records both sayings about February rain; lore often disagrees with itself, so the court only asks which saying the evidence matches. From Inwards' 1898 collection.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -413,8 +413,8 @@
         "text": "Almost nothing has fallen since the equinox."
       },
       {
-        "title": "The saying he quotes",
-        "text": "A dry spring, he says, buys a rainy summer."
+        "title": "The farmer",
+        "text": "The fields are hard and the seedlings are small, and he is wondering how summer will treat them."
       }
     ],
     "options": [
@@ -440,7 +440,7 @@
       }
     ],
     "answer": "a",
-    "explanation": "A rainless spring leading to a wet summer is the French pairing recorded by Inwards: a dry spring, rainy summer. The German wet-May and Cornish wet-June sayings start from wet conditions, the opposite of this evidence. Traditional lore, not a seasonal forecast.",
+    "explanation": "A spring with almost no rain, and a farmer looking ahead to summer, is the French pairing: a dry spring, rainy summer. The other options are about fog and a small moon, flies in March, and sun at Christmas, none of which are in the clues. Traditional lore recorded by Inwards, not a seasonal forecast.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -458,7 +458,7 @@
       },
       {
         "title": "The parish talk",
-        "text": "Nobody went begging this year; the dry summer fed everyone."
+        "text": "Nobody in the village needed charity this year; the barns held enough for everyone."
       }
     ],
     "options": [
@@ -484,7 +484,7 @@
       }
     ],
     "answer": "b",
-    "explanation": "A dry summer that still brings abundance is the Somerset saying: a dry summer never begs its bread. The Italian option praises a wet August instead, and the Swedish one is about snow. From Inwards' 1898 collection; a farmer's saying, not economics.",
+    "explanation": "A dry summer that still fills the barns is the Somerset saying: a dry summer never begs its bread. \"Much snow, much hay\" and the February snow saying are about snow, and the hoar-frost saying is about frost and vines; the clues describe a dry, sunny summer. From Inwards' 1898 collection; a farmer's saying, not economics.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -502,7 +502,7 @@
       },
       {
         "title": "The shepherd",
-        "text": "He says winter never rots in the sky; it always comes down eventually."
+        "text": "He is not worried: he says the cold has only been delayed."
       }
     ],
     "options": [
@@ -519,7 +519,7 @@
       {
         "id": "c",
         "text": "بشنس يكنس الغيط كنس - \"Bashans sweeps the field clean\"",
-        "origin": "Egypt (Coptic calendar lore)"
+        "origin": "Egypt (Coptic calendar lore). Month of Bashans: about 9 May to 7 Jun"
       },
       {
         "id": "d",
@@ -528,7 +528,7 @@
       }
     ],
     "answer": "a",
-    "explanation": "The worry that winter might fail is answered by the Italian saying recorded by Inwards: winter never rots in the sky, meaning it always arrives in the end. The Scottish mist sign and the snowy-year saying predict specific conditions, not winter's reliability. Lore, not a seasonal outlook.",
+    "explanation": "A mild December where winter is only late fits the Italian saying: winter never rots in the sky, meaning it always arrives in the end. \"Water in May is bread all the year\" and the Bashans saying name other seasons, and \"A haw year, a snaw year\" predicts a snowy year from haws; the clues give no such sign. Recorded by Inwards; lore, not a seasonal outlook.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -546,7 +546,7 @@
       },
       {
         "title": "The farmer",
-        "text": "He calls it a promise: March thunder means a fruitful year."
+        "text": "He is cheerful about the storm and says the fields will do well this year."
       }
     ],
     "options": [
@@ -572,7 +572,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "March thunder as a harvest omen is the German saying in Inwards: thunder in March betokens a fruitful year. The French option only links thunder to more rain, and the halo sign is about wind. Traditional lore, not agronomy.",
+    "explanation": "Loud thunder in mid-March taken as a good sign fits the German saying: thunder in March betokens a fruitful year. \"A March without water dowers the hind's daughter\" is about a March without water, \"When it rains in the morning, it will be fine at night\" is about one day's weather, and the earthquake saying is about quakes. From Inwards; traditional lore, not agronomy.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -586,11 +586,11 @@
     "evidence": [
       {
         "title": "The vineyard and the wheat",
-        "text": "Cold nights hold the vines back but the grain thrives."
+        "text": "Cold nights slow the vines but do no damage, and the wheat stands strong."
       },
       {
-        "title": "The cellar talk",
-        "text": "The elders say a cold April gives both bread and wine."
+        "title": "The elders",
+        "text": "They are not worried: they think the cold will do the farms good."
       }
     ],
     "options": [
@@ -616,7 +616,7 @@
       }
     ],
     "answer": "d",
-    "explanation": "A cold April credited with helping both grain and vine is the French saying: cold April gives bread and wine. Spain keeps a narrower version, much bread and little wine, for a cold April that hurts the vintage, and the evidence here has the winemaker content, so the French saying is the match. Both are from Inwards' 1898 collection; lore can disagree across borders.",
+    "explanation": "A cold April that suits both the wheat and the vines fits the French saying: cold April gives bread and wine. The other options are about bees, March sun and Candlemas, none of which are in the clues. Spain keeps a narrower version for a cold April that hurts the vines, which is a different case. From Inwards' 1898 collection; lore can disagree across borders.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -660,7 +660,7 @@
       }
     ],
     "answer": "d",
-    "explanation": "Grain thriving while the vine suffers in a cold April is exactly the Spanish version: a cold April, much bread and little wine. The French saying promises wine too, which this evidence contradicts. Two real, conflicting national sayings from Inwards' 1898 collection; the court asks which one fits today's evidence.",
+    "explanation": "Wheat thriving while late frost thins the vines fits the Spanish version: a cold April, much bread and little wine. \"In May much straw and little grain\" sounds close but is about May. The other two options are about St. Valentine and about March and April weather. A saying that promised wine as well would not fit, because the vines here are damaged. From Inwards' 1898 collection; the court asks which saying fits the evidence.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -677,8 +677,8 @@
         "text": "Every April shower is caught and stored; none is wasted."
       },
       {
-        "title": "The saying",
-        "text": "The family says an April drop is worth a thousand later."
+        "title": "The family",
+        "text": "They keep every pot and bucket out during showers, even for a few drops."
       }
     ],
     "options": [
@@ -704,7 +704,7 @@
       }
     ],
     "answer": "b",
-    "explanation": "April rain treated as precious is the Spanish saying recorded by Inwards: in April each drop counts for a thousand. The May sayings are about a different month. Lore, not hydrology.",
+    "explanation": "Small April showers saved because each one matters fits the Spanish saying: in April each drop counts for a thousand. \"Dappled sky is not for long\" is a sky sign, the March dust saying is about March, and \"In January wane fell your timber\" is about timber. Recorded by Inwards; lore, not hydrology.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -722,7 +722,7 @@
       },
       {
         "title": "The boatmen",
-        "text": "Great heat, they say, brings wind, and they are getting ready for it."
+        "text": "They are tying everything down, as if the weather is about to change."
       }
     ],
     "options": [
@@ -734,7 +734,7 @@
       {
         "id": "b",
         "text": "بؤونة فلاق الحجر - \"Baouna splits the stones\"",
-        "origin": "Egypt (Coptic calendar lore)"
+        "origin": "Egypt (Coptic calendar lore). Month of Baouna: about 8 Jun to 7 Jul"
       },
       {
         "id": "c",
@@ -748,7 +748,7 @@
       }
     ],
     "answer": "a",
-    "explanation": "Extreme heat read as a forerunner of wind is the saying Inwards attributes to China: great heat brings wind. The Egyptian gale saying belongs to the month of Amshir, and the halo sign comes from the night sky, not a heat wave. Traditional lore, not a forecast.",
+    "explanation": "Days of extreme, still heat and boatmen getting ready for a blow fit the saying Inwards attributes to China: great heat brings wind. \"Baouna splits the stones\" is about a month's heat, not wind coming after it, the south-east and north-west saying is a rule for watching the sky, and the cat saying is about cold. Traditional lore, not a forecast.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -765,8 +765,8 @@
         "text": "Three weddings in one rainy month."
       },
       {
-        "title": "The old joke",
-        "text": "Rainy May marries peasants, they laugh, and nobody is quite sure why."
+        "title": "The villagers",
+        "text": "Nobody puts a wedding off; they say the rain makes no difference to who marries."
       }
     ],
     "options": [
@@ -792,7 +792,7 @@
       }
     ],
     "answer": "a",
-    "explanation": "The pairing of May rain and peasant weddings is the literal French saying recorded by Inwards: rainy May marries peasants. The Scottish milk-and-meal saying praises May rain too, but for the dairy, not the altar. One of lore's stranger lines, quoted as printed in 1898.",
+    "explanation": "Rain in May alongside a run of village weddings fits the literal French saying: rainy May marries peasants. The other options are about St. Barnabas' Day sun, a windy wet March, and snow on trees in November. One of lore's stranger lines, quoted as printed in Inwards' 1898 collection.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -836,7 +836,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "May rain feeding both dairy and grain is the Scottish saying: May showers bring milk and meal. The Swedish snow saying is about winter, and the Spanish April line is a month early. From Inwards' 1898 collection.",
+    "explanation": "May rain that feeds both the dairy and the oats fits the Scottish saying: May showers bring milk and meal. The other options are about the Sunday after Easter, February, and frost around three saints' days, none of which are in the clues. From Inwards' 1898 collection.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -846,7 +846,7 @@
     "id": "case-020",
     "title": "Wet May, Dry July",
     "region": "Germany",
-    "scenario": "May drowns a German village in rain. The innkeeper shrugs and says the summer will pay it back, especially July.",
+    "scenario": "May drowns a German village in rain. Fields are soaked, and the innkeeper wonders aloud what the summer will bring.",
     "evidence": [
       {
         "title": "May",
@@ -854,7 +854,7 @@
       },
       {
         "title": "The innkeeper",
-        "text": "He predicts a dry July, as the old couplet says."
+        "text": "He is already planning the summer haymaking."
       }
     ],
     "options": [
@@ -880,7 +880,7 @@
       }
     ],
     "answer": "a",
-    "explanation": "May rain traded for a dry July is the German rhyming couplet in Inwards: wet May, dry July. The Spanish mud-May saying promises grain in August instead, and the French dry-spring saying starts dry, not wet. Lore, not a seasonal forecast.",
+    "explanation": "A drenched May, with the innkeeper looking ahead to July, fits the German rhyming couplet in Inwards: wet May, dry July. \"In the middle of May comes the tail of the winter\" is about late cold, \"Year of frosts, year of cornstacks\" is about frost, and the north wind saying is about wind. Lore, not a seasonal forecast.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -890,7 +890,7 @@
     "id": "case-021",
     "title": "Mud Now, Grain Later",
     "region": "Spain",
-    "scenario": "May turns the tracks of a Spanish farm to deep mud. The farmer slogs through it cheerfully: mud now, he says, is grain in August.",
+    "scenario": "May turns the tracks of a Spanish farm to deep mud. The farmer slogs through it cheerfully.",
     "evidence": [
       {
         "title": "The track",
@@ -898,7 +898,7 @@
       },
       {
         "title": "The farmer",
-        "text": "He is already talking about the August harvest."
+        "text": "He is already talking about the harvest."
       }
     ],
     "options": [
@@ -910,7 +910,7 @@
       {
         "id": "b",
         "text": "برمودة دُق العامودة - \"Baramouda: thresh the piled wheat\"",
-        "origin": "Egypt (Coptic calendar lore)"
+        "origin": "Egypt (Coptic calendar lore). Month of Baramouda: about 9 Apr to 8 May"
       },
       {
         "id": "c",
@@ -924,7 +924,7 @@
       }
     ],
     "answer": "a",
-    "explanation": "May mud as a down payment on the August harvest is the Spanish saying: mud in May, grain in August. The German wet-May couplet predicts a dry July, not a granary. From Inwards' 1898 collection; a saying, not a soil science result.",
+    "explanation": "Weeks of May mud and a farmer already talking about the harvest fit the Spanish saying: mud in May, grain in August. \"Baramouda: thresh the piled wheat\" is about threshing, and the other two are May sayings that do not link mud to a harvest. From Inwards' 1898 collection; a saying, not a soil science result.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -934,7 +934,7 @@
     "id": "case-022",
     "title": "June's Bargain with September",
     "region": "Cornwall",
-    "scenario": "June soaks a Cornish coastal farm. The farmer is unmoved: a wet June, he says, buys a dry September for the harvest.",
+    "scenario": "June soaks a Cornish coastal farm. The farmer is unmoved and is already thinking about the harvest.",
     "evidence": [
       {
         "title": "June",
@@ -942,7 +942,7 @@
       },
       {
         "title": "The farmer",
-        "text": "He is counting on a dry September in exchange."
+        "text": "He is counting on better weather by harvest time."
       }
     ],
     "options": [
@@ -968,7 +968,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "The trade of a wet June for a dry September is the Cornish saying in Inwards: a wet June makes a dry September. The German couplet trades May for July, different months entirely. Traditional lore, not a forecast.",
+    "explanation": "A soaked June with hopes for harvest weather fits the Cornish saying in Inwards: a wet June makes a dry September. The other options are about a windy Christmas, sparks from a peat fire, and rain from the north-east in Germany. Traditional lore, not a forecast.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -986,7 +986,7 @@
       },
       {
         "title": "The crew",
-        "text": "Nobody trusted the beautiful morning; nobody ever does in July."
+        "text": "They kept their oilskins on all day, despite the bright start."
       }
     ],
     "options": [
@@ -1012,7 +1012,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "A July sky that cannot be trusted is the Shetland saying in Inwards: ne'er trust a July sky. The red-morning sign reads one sunrise, not a fickle month. Lore from the islands, printed in 1898.",
+    "explanation": "A bright July morning, rain by noon and sun again by supper fits the Shetland saying in Inwards: ne'er trust a July sky. \"Between twelve and two you'll see what the day will do\" is about reading the day, \"The autumn night is changeable\" is about autumn, and the March saying is about snow. Lore from the islands, printed in 1898.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -1030,7 +1030,7 @@
       },
       {
         "title": "The elders",
-        "text": "A wet August, they say, never brings want."
+        "text": "They are glad of the water and say the village will eat well this year."
       }
     ],
     "options": [
@@ -1056,7 +1056,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "August rain as protection against scarcity is the Italian saying recorded by Inwards: a wet August never brings dearth. The Somerset saying praises a dry summer overall, not an August reprieve. Lore, not economics.",
+    "explanation": "August rain taken as protection against scarcity fits the Italian saying recorded by Inwards: a wet August never brings dearth. The two Christmas sayings are about the winter holiday, and \"St. Giles finishes the walnuts\" is about a saint's day. Lore, not economics.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -1073,8 +1073,8 @@
         "text": "Green fields, no frost, no snow."
       },
       {
-        "title": "The prediction",
-        "text": "A green Christmas, they say, means a white Easter."
+        "title": "The old people",
+        "text": "They look at the green fields and start planning for Easter."
       }
     ],
     "options": [
@@ -1100,7 +1100,7 @@
       }
     ],
     "answer": "b",
-    "explanation": "A snowless Christmas paired with a snowy Easter is the German proverb in Inwards: a green Christmas, a white Easter. The Rutland version promises a heavy harvest instead, which this evidence does not mention. Traditional lore, not a seasonal forecast.",
+    "explanation": "A snowless, mild Christmas with talk of Easter fits the German proverb in Inwards: a green Christmas, a white Easter. The other options are about birds whistling in January, Candlemas and a fig year, none of which are in the clues. Traditional lore, not a seasonal forecast.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -1118,7 +1118,7 @@
       },
       {
         "title": "The talk at table",
-        "text": "Rain on Easter, they say, betokens a good harvest."
+        "text": "The farmers say today's rain is good news."
       }
     ],
     "options": [
@@ -1144,7 +1144,7 @@
       }
     ],
     "answer": "b",
-    "explanation": "Easter rain as a harvest omen is the French saying in Inwards: a rainy Easter betokens a good harvest. The April-drop and May sayings are about other dates on the calendar. Lore, not agronomy.",
+    "explanation": "Easter rain taken as good news fits the French saying in Inwards: a rainy Easter betokens a good harvest. The other options are about gnats in March, St. Matthew's rain and St. Michael's rain, which name other times. Lore, not agronomy.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -1162,7 +1162,7 @@
       },
       {
         "title": "The ferryman",
-        "text": "Morning red, he says, means rain by midday."
+        "text": "He reads the sky as a warning for the day."
       }
     ],
     "options": [
@@ -1188,7 +1188,7 @@
       }
     ],
     "answer": "b",
-    "explanation": "A red sunrise read as a rain sign is the German line in Inwards: morning red, of rain's a sign, a cousin of the wider red-sky family of sayings. The moon halo is a wind sign and the river foam a storm sign, neither matches the red dawn. Traditional lore, printed 1898.",
+    "explanation": "A blood-red sunrise with clouds building from the west, read as a warning, fits the German line in Inwards: morning red, of rain's a sign. The pillars saying is about damp stone, the falling stars saying is about wind, and the Monday saying is about the week. Traditional lore, printed 1898.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -1206,7 +1206,7 @@
       },
       {
         "title": "The crews",
-        "text": "They expect wind, not rain, and reef the sails accordingly."
+        "text": "They double their moorings and reef the sails before turning in."
       }
     ],
     "options": [
@@ -1232,7 +1232,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "A lunar halo read as a wind sign is the saying Inwards attributes to China: a halo round the moon is a sign of wind. The red-morning saying points to rain instead, and the crews here expect wind. Lore, not meteorology, though halo lore is among the better-known sky signs.",
+    "explanation": "A ring round the moon through thin high cloud, with crews reefing sails, fits the saying Inwards attributes to China: a halo round the moon is a sign of wind. \"Streaky clouds across the wind foreshow rain\" is a cloud sign about rain, \"A mild winter makes a full graveyard\" is about winter, and the St. Margaret saying is about nuts. Lore, not meteorology.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -1250,7 +1250,7 @@
       },
       {
         "title": "The keeper",
-        "text": "White mist in winter, he says, means frost coming."
+        "text": "He is bringing the sheep down from the high ground before dark."
       }
     ],
     "options": [
@@ -1276,7 +1276,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "Winter white mist as a frost sign is the Scottish line in Inwards: white mist in winter indicates frost. The Spanish mists saying is about water below, a different arrangement. Traditional lore, not a forecast.",
+    "explanation": "Thick white mist on a still winter morning, with the keeper expecting a hard frost, fits the Scottish line in Inwards: white mist in winter indicates frost. \"Mists above, water below\" is about mist and water, \"Circle near, water far\" is a ring sign, and the Swedish saying is about a date after Christmas. Traditional lore, not a forecast.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
@@ -1294,7 +1294,7 @@
       },
       {
         "title": "The dike master",
-        "text": "Great droughts, he says, are paid back with great rains."
+        "text": "He says it is no surprise, and has the sluices checked."
       }
     ],
     "options": [
@@ -1320,7 +1320,7 @@
       }
     ],
     "answer": "d",
-    "explanation": "A drought broken by heavy rain is the Dutch saying in Inwards: after great droughts come great rains. The French thunder and morning-rain sayings describe ordinary sequences, not the end of a drought. Lore, not a climate rule.",
+    "explanation": "A record drought ending in a September storm fits the Dutch saying in Inwards: after great droughts come great rains. \"If the weather is fine, put on your cloak\" and \"Morning rains are soon past\" are about single days, and \"A dry year never beggars the master\" is about the harvest after a dry year, not how it ends. Lore, not a climate rule.",
     "sources": [
       "Richard Inwards, Weather Lore, 3rd ed. (London: Elliot Stock, 1898); public domain. Scanned text: https://archive.org/details/cu31924011803958"
     ],
