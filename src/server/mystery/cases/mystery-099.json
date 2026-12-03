@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-clinic",
-   "text": "On the day the deed was supposedly countersigned, the agronomist lay in a city clinic, and the dealer was never on the guild's list."
+   "text": "On the day the order was countersigned, the agronomist lay in a city clinic, and the dealer was never on the list, so Tamer signed with his name."
   },
   {
    "id": "r-agronomist",
-   "text": "The countersignature is the agronomist's, so the agronomist approved the sale and must answer for the seed and its failure in the field."
+   "text": "The countersignature on the order is the agronomist's own name, so Wagdy approved the sale and must answer for the failure in the field."
   },
   {
    "id": "r-dealer",
-   "text": "The dealer sold bad seed to the cooperative, so the dealer cheated them and nobody else is to blame for the bad stand of the crop."
+   "text": "The dealer wrote that the lot was untreated and sold it to the cooperative, so Amal cheated them by false pretences and nobody else is to blame."
   },
   {
    "id": "r-secretary",
-   "text": "The secretary keeps the list and the minutes, so she is responsible for the lapse in the checking and the missing names on it, line by line."
+   "text": "The secretary keeps the list and the minutes, so Nermin let the order through despite the rule and is responsible for the lapse in the checks."
   }
  ],
  "solution": {
