@@ -13,7 +13,7 @@ Built for the **Reddit Game of the Day Hackathon** (Devvit Web). Free and open s
 ## Against the four judging criteria
 
 - **Delightful UX**: illustrated Old City map, hands-on puzzles (scales, harbor timeline, torn documents, cipher, inn floor plan, seal marks), Hoot hints, mobile first.
-- **Polish**: 242 of 242 tests pass; 119 of 119 cases pass solvability and answer-leak checks; hidden puzzle keys never reach the client.
+- **Polish**: 275 of 275 tests pass; 119 of 119 cases pass solvability and answer-leak checks; hidden puzzle keys never reach the client.
 - **Reddity**: one shared case per day in a Reddit post, community vote, weekly board, share card, async duels.
 - **Daily Content**: 30 weather-lore daily cases, 111 investigation cases, an 8-case campaign, 56 sourced proverb pages.
 
@@ -91,7 +91,7 @@ Real renders of the built client in local mock mode:
 
 ## Verification (Dec 2, 2026)
 
-242 of 242 unit tests pass; `tsc --build` and `vite build` are clean; scoring golden 21/21; solvability and leak checks 119/119 cases; hidden puzzle keys are absent from the client bundle. Raw output is in `docs/proofs/output/`. The Book of Wisdom holds 56 sourced proverb pages.
+275 of 275 unit tests pass; `tsc --build` and `vite build` are clean; scoring golden 21/21; solvability and leak checks 119/119 cases; hidden puzzle keys are absent from the client bundle. Raw output is in `docs/proofs/output/`. The Book of Wisdom holds 56 sourced proverb pages.
 
 ## Docs
 
