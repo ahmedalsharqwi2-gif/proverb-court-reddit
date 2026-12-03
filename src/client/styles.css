@@ -546,3 +546,11 @@ a.src { min-width: 44px; padding: 0 4px; }
 .slam { background: rgba(40,8,24,.97); }
 .slam-stamp { white-space: nowrap; }
 @media (max-width: 360px) { .slam-stamp { font-size: 1.9rem; padding: 6px 14px; } .slam.lose .slam-stamp { font-size: 1.45rem; } }
+
+/* v0.1.5: stamp and the kind line live in ONE column so they can never overlap, at any height. */
+.slam .slam-msg { position: absolute; left: 0; right: 0; top: 34%; display: flex; flex-direction: column; align-items: center; gap: 44px; padding: 0 16px; }
+.slam .slam-msg .slam-stamp, .slam .slam-msg .slam-kind { position: static; top: auto; }
+.slam .slam-msg .slam-kind { max-width: 320px; }
+.slam .slam-gavel { top: 6%; }
+.slam .slam-gavel svg { height: min(150px, 20vh); width: auto; }
+@keyframes stampbig { 0% { transform: rotate(-6deg) scale(0); } 70% { transform: rotate(-6deg) scale(1.08); } 100% { transform: rotate(-6deg) scale(1); } }

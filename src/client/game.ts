@@ -463,7 +463,7 @@ function celebrate(correct: boolean): Promise<void> {
   return new Promise((resolve) => {
     const ov = el('div', 'slam ' + (correct ? 'win' : 'lose'));
     ov.setAttribute('aria-live', 'polite');
-    ov.innerHTML = `<div class="slam-gavel">${gavelSvg()}</div>${correct ? '<div class="flash"></div>' : ''}<div class="slam-stamp">${correct ? 'SPOT ON!' : 'NOT THIS TIME'}</div>${correct ? '' : '<p class="slam-kind">Good try. The record will show you why.</p>'}`;
+    ov.innerHTML = `<div class="slam-gavel">${gavelSvg()}</div>${correct ? '<div class="flash"></div>' : ''}<div class="slam-msg"><div class="slam-stamp">${correct ? 'SPOT ON!' : 'NOT THIS TIME'}</div>${correct ? '' : '<p class="slam-kind">Good try. The record will show you why.</p>'}</div>`;
     const colors = correct ? ['#f2b431', '#16a37f', '#4cc3e8', '#ff6b6b', '#a78bfa', '#fff3d6'] : ['#9db4d6', '#c9d6ea', '#7d93b8'];
     const n = correct ? 46 : 10;
     for (let i = 0; i < n; i++) {
