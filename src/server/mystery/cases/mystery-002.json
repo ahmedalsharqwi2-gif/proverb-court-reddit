@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-paper", "text": "Only three people knew the hiding place, the flour kept his sandal print, and he protested about a paper nobody had mentioned." },
-    { "id": "r-debt", "text": "A borrower's note was in the box, and taking coins and note together would cancel her twenty-coin debt." },
-    { "id": "r-gate", "text": "A folded paper turned up in the lane drain, so someone carried the box out through the busy gate and away." },
-    { "id": "r-keeper", "text": "The keeper is always the first suspect for a lost pool, and she alone gains by staging the loss so the payout is never made." }
+    { "id": "r-debt", "text": "A borrower's note was in the box, and taking coins and note together would cancel her twenty-coin debt at a stroke." },
+    { "id": "r-gate", "text": "A folded paper turned up in the lane drain, so someone carried the box out through the busy gate and away from the lane." },
+    { "id": "r-keeper", "text": "The keeper is always the first suspect for a lost pool, and she alone gains by staging the loss so the payout is never made at all." }
   ],
   "solution": {
     "verdictId": "v-fathy",

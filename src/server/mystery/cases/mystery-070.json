@@ -172,7 +172,7 @@
     },
     {
       "id": "r-sign",
-      "text": "His sign promises fresh herbs, so he is honest, and a man who writes that over his door sells nothing stale to anyone on the row, as everyone knows."
+      "text": "His sign promises fresh herbs, so he is honest, and a man who writes that over his door sells nothing stale to anyone on the row."
     },
     {
       "id": "r-grower",
@@ -180,7 +180,7 @@
     },
     {
       "id": "r-inspect",
-      "text": "The inspector passed the shop last month, so the stock was clean then and the complaint must be false or spiteful gossip."
+      "text": "The inspector passed the shop last month, so the stock was clean then, and the complaint must be false or spiteful gossip from a rival."
     }
   ],
   "solution": {

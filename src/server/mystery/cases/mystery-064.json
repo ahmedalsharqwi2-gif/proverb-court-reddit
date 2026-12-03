@@ -176,11 +176,11 @@
     },
     {
       "id": "r-late",
-      "text": "The courier delivered it late, so the delay gave someone time to open it and he is to blame for that delay."
+      "text": "The courier delivered it late, so the delay gave someone time to open it, and he is to blame for that delay and its whole cost."
     },
     {
       "id": "r-seal",
-      "text": "The seal is whole, so no one tampered with the parcel and the contents must have been wrong from the very start."
+      "text": "The seal is whole, so no one tampered with the parcel, and the contents must have been wrong from the very start of the journey."
     }
   ],
   "solution": {

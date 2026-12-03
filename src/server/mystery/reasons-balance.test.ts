@@ -3,8 +3,11 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-// The right reason must not be spotted by length alone. v0.1.4 had it 2.2x longer than the wrong ones on average
-// (and the longest in 110 of 110 cases). These bounds keep the lengths close.
+// Fairness guards against length tells (v0.1.5, after external audit).
+// The correct reason must not be findable by length: all four options sit in a tight band
+// (chars and words), no two-long/two-short bimodal split survives, and the correct reason's
+// length rank is spread across ranks 1-4 instead of clustering on "always longest" or
+// "never longest". Reported to the auditor as: strictly longest N, tied-top M.
 const dir = fileURLToPath(new URL('./cases/', import.meta.url));
 type C = { id: string; reasons: Array<{ id: string; text: string }>; solution: { reasonId: string } };
 const campaignDir = fileURLToPath(new URL('./campaign/', import.meta.url));
@@ -15,29 +18,60 @@ const cases: C[] = [
   ...readdirSync(campaignDir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(campaignDir + f, 'utf8'))).filter((c): c is C => Array.isArray((c as C).reasons) && Boolean((c as C).solution)),
 ];
 
-const ratio = (c: C): number => {
-  const right = c.reasons.find((r) => r.id === c.solution.reasonId)!.text.length;
-  const wrong = c.reasons.filter((r) => r.id !== c.solution.reasonId).map((r) => r.text.length);
-  return right / (wrong.reduce((a, b) => a + b, 0) / wrong.length);
-};
+const lens = (c: C): number[] => c.reasons.map((r) => r.text.length);
+const words = (c: C): number[] => c.reasons.map((r) => r.text.trim().split(/\s+/).length);
+const correctLen = (c: C): number => c.reasons.find((r) => r.id === c.solution.reasonId)!.text.length;
 
-test('right reason is never more than 2.1x the average wrong reason', () => {
-  for (const c of cases) assert.ok(ratio(c) <= 2.1, `${c.id} ratio ${ratio(c).toFixed(2)}`);
+test('all four options stay within a 1.18x character band per case', () => {
+  for (const c of cases) {
+    const l = lens(c);
+    const band = Math.max(...l) / Math.min(...l);
+    assert.ok(band <= 1.18, `${c.id} char band ${band.toFixed(2)} (${l.join('/')})`);
+  }
 });
 
-test('on average the right reason is within 1.15x of the wrong ones', () => {
-  const mean = cases.reduce((a, c) => a + ratio(c), 0) / cases.length;
-  assert.ok(mean <= 1.15, `mean ratio ${mean.toFixed(2)}`);
+test('all four options stay within a 1.3x word band per case', () => {
+  for (const c of cases) {
+    const w = words(c);
+    const band = Math.max(...w) / Math.min(...w);
+    assert.ok(band <= 1.3, `${c.id} word band ${band.toFixed(2)} (${w.join('/')})`);
+  }
+});
+
+test('no bimodal two-long/two-short split: max adjacent sorted gap <= 10% of case max', () => {
+  for (const c of cases) {
+    const l = lens(c).sort((a, b) => a - b);
+    const max = l[l.length - 1]!;
+    let worst = 0;
+    for (let i = 1; i < l.length; i++) worst = Math.max(worst, (l[i]! - l[i - 1]!) / max);
+    assert.ok(worst <= 0.1, `${c.id} adjacent gap ${(worst * 100).toFixed(0)}% (${l.join('/')})`);
+  }
+});
+
+test('correct reason length rank is spread across ranks 1-4 (each 15-40%)', () => {
+  const ranks = [0, 0, 0, 0];
+  for (const c of cases) {
+    const cl = correctLen(c);
+    const rank = lens(c).filter((l) => l > cl).length; // 0..3
+    ranks[rank]!++;
+  }
+  const n = cases.length;
+  ranks.forEach((count, i) => {
+    const pct = count / n;
+    assert.ok(pct >= 0.15 && pct <= 0.4, `rank ${i + 1} holds ${count}/${n} (${(pct * 100).toFixed(0)}%)`);
+  });
+});
+
+test('a pick-the-longest solver stays below random: strictly longest correct <= 25% of cases', () => {
+  let strictlyLongest = 0;
+  for (const c of cases) {
+    const cl = correctLen(c);
+    if (lens(c).filter((l) => l >= cl).length === 1) strictlyLongest++;
+  }
+  const pct = strictlyLongest / cases.length;
+  assert.ok(pct <= 0.25, `strictly longest ${strictlyLongest}/${cases.length} (${(pct * 100).toFixed(0)}%)`);
 });
 
 test('no wrong reason is a stub under 60 characters', () => {
   for (const c of cases) for (const r of c.reasons) if (r.id !== c.solution.reasonId) assert.ok(r.text.length >= 60, `${c.id}/${r.id} is ${r.text.length} chars`);
-});
-
-test('the right reason is never the strictly longest option', () => {
-  for (const c of cases) {
-    const right = c.reasons.find((r) => r.id === c.solution.reasonId)!.text.length;
-    const maxWrong = Math.max(...c.reasons.filter((r) => r.id !== c.solution.reasonId).map((r) => r.text.length));
-    assert.ok(right <= maxWrong, `${c.id} right reason ${right} > max wrong ${maxWrong}`);
-  }
 });
