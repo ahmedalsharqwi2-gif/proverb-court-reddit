@@ -1,3 +1,4 @@
+import { monthNote, splitProverb } from '../shared/option-view';
 import './styles.css';
 import './share.css';
 import { openHub, openMystery } from './mystery';
@@ -241,6 +242,17 @@ const REASON_ICONS: Record<Reasoning, string> = { experience: 'eye', pattern: 'c
 const STAGES: Stage[] = ['case', 'evidence', 'pick', 'reason', 'verdict'];
 const STAGE_NAMES = ['Case', 'Evidence', 'Saying', 'Reason', 'Verdict'];
 
+/** Arabic and its English translation each get their own line, with the right direction and language tag. */
+function proverbText(text: string, cls = 'opt-text'): HTMLElement {
+  const parts = splitProverb(text);
+  if (!parts) return el(cls === 'opt-text' ? 'span' : 'p', cls, text);
+  const box = el(cls === 'opt-text' ? 'span' : 'p', cls + ' proverb');
+  const ar = el('span', 'prov-ar', parts.ar); ar.setAttribute('dir', 'rtl'); ar.setAttribute('lang', 'ar');
+  const en = el('span', 'prov-en', parts.en); en.setAttribute('lang', 'en');
+  box.append(ar, en);
+  return box;
+}
+
 function topBar(stage: Stage | 'result' | 'archive'): HTMLElement {
   const bar = el('header', 'topbar');
   const logo = el('div', 'logo');
@@ -300,7 +312,7 @@ function renderOpening(): void {
   const scene = el('div', 'opening');
   scene.innerHTML = `
     <div class="door door-l"><i></i></div><div class="door door-r"><i></i></div>
-    <div class="file"><div class="file-tab">CASE FILE</div><div class="file-body"><small>${cd.region}</small><strong>${cd.title.replace(/</g, '&lt;')}</strong></div></div>
+    <div class="file"><div class="file-tab">CASE FILE</div><div class="file-body"><small>Today's case</small><strong>${cd.title.replace(/</g, '&lt;')}</strong></div></div>
     <div class="open-gavel">${gavelSvg()}</div>
     <div class="open-title">Daily <b>Verdict</b></div>`;
   const skip = el('button', 'skip', 'Skip');
@@ -318,7 +330,7 @@ function stageCase(): void {
   const cd = st.caseData!;
   root.append(topBar('case'));
   const hero = el('section', 'hero');
-  hero.append(el('span', 'tag', `${cd.date} · ${cd.region}`));
+  hero.append(el('span', 'tag', cd.date));
   hero.append(el('h1', null, cd.title));
   const pill = el('div', 'diff');
   pill.textContent = 'Difficulty ' + '★'.repeat(cd.difficulty) + '☆'.repeat(3 - cd.difficulty);
@@ -380,7 +392,9 @@ function stagePick(): void {
     b.setAttribute('aria-pressed', st.selected === o.id ? 'true' : 'false');
     const badge = el('span', 'opt-badge', String.fromCharCode(65 + i));
     const body = el('span', 'opt-body');
-    body.append(el('span', 'opt-text', o.text), el('small', null, o.origin));
+    body.append(proverbText(o.text));
+    const note = monthNote(o.origin);
+    if (note) body.append(el('small', null, note));
     b.append(badge, body);
     b.addEventListener('click', () => {
       st.selected = o.id;
@@ -423,7 +437,7 @@ function stageVerdict(): void {
   root.append(el('h2', 'stage-title', 'Your verdict'));
   const mine = cd.options.find((o) => o.id === st.selected);
   const paper = el('div', 'paper seal');
-  paper.append(el('small', 'muted', 'You say:'), el('p', 'big', mine?.text ?? ''));
+  paper.append(el('small', 'muted', 'You say:'), proverbText(mine?.text ?? '', 'big'), el('small', 'muted', mine?.origin ?? ''));
   root.append(judge('think', 110), paper);
   const go1 = bigButton('Deliver the verdict!', async () => {
     go1.disabled = true;
@@ -494,7 +508,7 @@ function renderResults(res: ResultsPayload, cd: PublicCase): void {
   const right = cd.options.find((o) => o.id === res.answer);
   const cmp = el('div', 'cmp');
   const a = el('div', 'paper'); a.append(el('small', 'muted', 'Your verdict'), el('p', 'big', mine?.text ?? ''));
-  const b = el('div', 'paper gold'); b.append(el('small', 'muted', 'Court record'), el('p', 'big', right?.text ?? ''));
+  const b = el('div', 'paper gold'); b.append(el('small', 'muted', 'Court record'), proverbText(right?.text ?? '', 'big'), el('small', 'muted', right?.origin ?? ''));
   cmp.append(a, b);
   root.append(cmp);
 

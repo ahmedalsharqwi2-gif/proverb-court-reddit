@@ -530,3 +530,8 @@ a.src { min-width: 44px; padding: 0 4px; }
   .steps li { width: 22px; height: 22px; font-size: .7rem; }
   .steps li.now { transform: scale(1.12); }
 }
+
+/* v0.1.5: Arabic proverb and English translation on separate lines, each with its own direction. */
+.proverb { display: flex; flex-direction: column; gap: 4px; }
+.prov-ar { direction: rtl; text-align: right; unicode-bidi: isolate; font-size: 1.08em; }
+.prov-en { direction: ltr; text-align: left; font-weight: 600; opacity: .92; }
