@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His account of how the parcel left the depot is contradicted by the courier and by the depot's own day book."
+      "text": "The courier was waved to the returned-goods shelf and the day book lists two parcels a minute apart, so Ruben mixed them up."
     },
     {
       "id": "r-seal",
-      "text": "A depot seal proves the clerk sealed it deliberately, so whatever was inside was put there by the clerk."
+      "text": "The parcel carries the depot's own red seal, which shows it was sealed on purpose, so the courier swapped the contents on the road."
     },
     {
       "id": "r-hurry",
-      "text": "He was in a hurry with the last coach about to leave, so he must be at fault for any mix-up at the counter."
+      "text": "The courier had the last coach about to leave and a long round to finish, so Tavi must have swapped the contents in his haste."
     },
     {
       "id": "r-access",
-      "text": "The parcel sat on their shelf before the coach came, so they had the chance to open it first of all."
+      "text": "The parcel sat on the neighbour's shelf before the coach came, so Ada had the chance to open it and swap the seed for stones."
     }
   ],
   "solution": {
