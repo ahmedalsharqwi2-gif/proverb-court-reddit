@@ -463,6 +463,7 @@ function renderResults(res: ResultsPayload, cd: PublicCase): void {
 
   root.append(el('h2', 'stage-title', 'Why'));
   const ex = el('div', 'paper');
+  if (!res.correct) ex.append(el('p', 'muted', 'These sayings are old weather lore from many places; each one carries its origin under it. Here is why the court record fits the clues, and why the others do not.'));
   ex.append(el('p', null, res.explanation));
   res.sources.forEach((s) => ex.append(el('p', 'src', `Source: ${s}`)));
   root.append(ex);
