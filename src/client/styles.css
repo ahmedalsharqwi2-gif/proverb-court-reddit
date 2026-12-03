@@ -136,7 +136,7 @@ a.cta-link { text-align: center; text-decoration: none; box-sizing: border-box; 
 .skip { position: absolute; z-index: 9; right: 14px; top: 14px; padding: 8px 16px; border-radius: 999px; background: rgba(61,15,36,.85); color: var(--parch); font-weight: 700; }
 
 /* verdict slam overlay */
-.slam { position: fixed; inset: 0; z-index: 50; background: rgba(40,8,24,.88); display: grid; place-items: center; overflow: hidden; animation: fadein .2s ease; }
+.slam { position: fixed; inset: 0; z-index: 60; background: rgba(40,8,24,.88); display: grid; place-items: center; overflow: hidden; animation: fadein .2s ease; }
 .slam-gavel { position: absolute; top: 18%; }
 .slam-gavel .g-arm { transform-origin: 204px 110px; transform: rotate(62deg); animation: slamarm .62s ease-in forwards; }
 .flash { position: absolute; inset: 0; background: #fff3d6; opacity: 0; animation: flash .6s .62s ease-out; }
