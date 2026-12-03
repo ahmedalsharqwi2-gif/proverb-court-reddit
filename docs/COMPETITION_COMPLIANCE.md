@@ -17,7 +17,7 @@ Sources of truth (all official Devpost pages for this hackathon, fetched live 20
 | Daily game | One new case per UTC day, deterministic rotation; archive for missed days |
 | New-project rule: newly created, or significantly updated since Nov 11 with an explanation (rules s.4) | Newly created: first commit 2026-12-01 21:34 Cairo. The Devvit code was written for this hackathon; no software was ported. The game reuses research and content from the owner's own project Proverb Court (see "Origin and relationship to Proverb Court" below) |
 | Previous Reddit hackathon winners ineligible (rules s.4) | This project has never entered or won a Reddit hackathon |
-| Third-party SDK/API/data need license authorization (rules s.4) | Only Reddit's Devvit SDK + MIT-licensed libraries; no third-party data APIs |
+| Third-party SDK/API/data need license authorization (rules s.4) | Reddit's Devvit SDK (BSD-3-Clause) and 25 other bundled libraries under BSD-3-Clause, MIT and Apache-2.0 (see THIRD_PARTY_NOTICES.md); development tools carry other licenses but are not shipped; no third-party data API is called |
 | No financial/preferential support from Reddit or Devpost (rules s.4) | None |
 | App listing link: developers.reddit.com/apps/{app-name}, exists after upload | PENDING: `devvit upload` + playtest, then app link |
 | Demo post: test subreddit + a post running the game; sub PUBLIC, or install https://developers.reddit.com/apps/devvit-dev-bot so admins can join; public sub with < 200 members preferred (rules s.4, Overview) | PENDING: sub exists (r/proverb_verdict_dev); make it public or add devvit-dev-bot before submitting |
