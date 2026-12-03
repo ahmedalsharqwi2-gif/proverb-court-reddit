@@ -63,7 +63,7 @@
   "reasons": [
     { "id": "r-label", "text": "The label is scraped and reused, a thick volume's gap holds a thin volume, and the bookseller's receipt sits in the junior scribe's basket beside her rent money." },
     { "id": "r-senior", "text": "The fees quarrel is a motive on the shelf, and the senior scribe had the skill to know what the treatise was worth." },
-    { "id": "r-reader", "text": "The simplest theft is a reader, a cloak and an unwatched door, so a stranger took the treatise on a quiet afternoon." },
+    { "id": "r-reader", "text": "The simplest theft is a reader, a cloak and an unwatched door, so a stranger took the treatise on a quiet afternoon when the reading room stood empty and the door unwatched." },
     { "id": "r-chief", "text": "The keeper of keys and register can move any volume and then count it missing, so the chief of the library did it." }
   ],
   "solution": {

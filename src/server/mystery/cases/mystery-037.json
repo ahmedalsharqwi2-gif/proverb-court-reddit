@@ -64,7 +64,7 @@
     { "id": "r-contradicted", "text": "He said there was one key and no lamp lit, yet a handled spare key hangs in his kitchen and his lamp burned late into the night." },
     { "id": "r-motive", "text": "His father's trays were pledged with a week to repay, so a man in that much trouble would take the pot for himself." },
     { "id": "r-next", "text": "The next member in line gains most by an emptied pot, since the round would have to start again with her at the top." },
-    { "id": "r-breakin", "text": "Locks can be picked without leaving marks, so an outside thief could have opened the chest and left nothing behind to find." }
+    { "id": "r-breakin", "text": "Locks can be picked without leaving marks, so an outside thief could have opened the chest and left nothing behind to find or follow." }
   ],
   "solution": {
     "verdictId": "bahlul",

@@ -64,7 +64,7 @@
     { "id": "r-tally", "text": "Marked jars at the press, a tally dated the evening before the storm, hammer-broken bellies, and a sliced anchor rope." },
     { "id": "r-boy", "text": "An unpaid deckhand seen at the press had both motive and moment, so he is the one who broke the jars." },
     { "id": "r-river", "text": "Rivers take cargo in storms, so the press stack is a coincidence and the tally is a coincidence twice over." },
-    { "id": "r-merchant", "text": "A merchant who cries loss collects twice, sympathy from the court and freight from the boatman, so he staged it." }
+    { "id": "r-merchant", "text": "A merchant who cries loss collects twice, sympathy from the court and freight from the boatman, so he staged it for the double take." }
   ],
   "solution": {
     "verdictId": "v-masoud",
