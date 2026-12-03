@@ -64,7 +64,7 @@
     { "id": "r-stories", "text": "The roof is tight, the courier's log shows no parcel, and the double-loop knot and a burned day-book scrap put the lanterns at the Willow Inn, so Kamal sold them." },
     { "id": "r-courier", "text": "The courier carries parcels over mountain passes where goods vanish, and the lanterns never reached the Row, so Tariq lost or took the parcel." },
     { "id": "r-storm", "text": "The storm was severe that week, paper and pine spoil in water, and the lanterns never arrived at the Willow Inn, so the storm ruined them on the way." },
-    { "id": "r-profit", "text": "The Willow Inn needed lanterns and ended up with them, and goods are followed to whoever profits most, so the inn took them without paying." }
+    { "id": "r-profit", "text": "The Willow Inn needed lanterns and goods follow whoever profits most, so the inn simply took them without paying, whatever the maker's papers say." }
   ],
   "solution": {
     "verdictId": "v-kamal",
