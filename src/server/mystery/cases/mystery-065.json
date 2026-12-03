@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His claim of leaving at six and never selling is contradicted by the water carrier and by the boat captain's note."
+      "text": "The water carrier and the boat captain's note put him at the gate after six, with a pail from the cistern, so Ehab watered the syrup and sold it."
     },
     {
       "id": "r-mother",
-      "text": "His mother vouches for him and has known him all his life, so he is honest and the blame lies elsewhere."
+      "text": "His mother vouches for him and has known him all his life, so he is honest and the blame lies with Samir, who watered the syrup in the shop."
     },
     {
       "id": "r-honey",
-      "text": "The honey is thin and runny, so the honey seller is at fault for watering it before it reached the shop."
+      "text": "The honey is thin and runny, so the honey seller is at fault for watering it before it reached the shop, and Umm Hind sold thin honey."
     },
     {
       "id": "r-ledger",
-      "text": "The ledger shows less syrup sold than was made, so the healer is guilty of keeping some back for herself."
+      "text": "The ledger shows less syrup sold than was made, so the healer is guilty of keeping some back and Haj Sobhy watered his own syrup."
     }
   ],
   "solution": {

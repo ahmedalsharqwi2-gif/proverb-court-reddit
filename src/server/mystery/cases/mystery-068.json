@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His claim that the pot was stolen at the call is contradicted by the boy and by the caravan master's note of a sale at the gate."
+      "text": "The boy saw the pot leave the hearth before the call and the caravan master's note records a sale at the gate, so Abu Ward sold the feast."
     },
     {
       "id": "r-cook",
-      "text": "The cook always cooks the feast and handles the money for it, so he is guilty of the shortfall in the feast fund."
+      "text": "The cook always cooks the feast and handles the money for it, so he is guilty of the shortfall in the fund, and Sayed took the pot."
     },
     {
       "id": "r-cart",
-      "text": "A cart was seen near the shed that night, so the cart man is guilty of carrying away what went missing from the shelves."
+      "text": "A cart was seen near the shed that night, so the cart man is guilty of carrying away the pot, and Gaber took it before the evening call."
     },
     {
       "id": "r-fund",
-      "text": "The fund is short and the organiser keeps the fund, so the organiser is guilty of taking from it bit by bit all year."
+      "text": "The fund is short and the organiser keeps the fund, so Umm Fathy took from it bit by bit all year and sold the feast to cover it."
     }
   ],
   "solution": {
