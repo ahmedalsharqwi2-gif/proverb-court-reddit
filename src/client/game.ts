@@ -189,13 +189,14 @@ function enOf(text: string): string {
   return parts ? parts.en : text;
 }
 /** Words that appear in the correct answer's English text but in no decoy: bolding them could leak the answer. */
+// Words appearing in exactly ONE of the four options (any option, not only the correct one).
+// Computable from the public options alone: the client never learns the answer (it is never sent pre-verdict),
+// yet bold can never mark answer-specific words — Ahmed's rule holds a fortiori, in mock AND production.
 function answerLeakWords(cd: NonNullable<typeof st.caseData>): Set<string> {
-  const ans = cd.options.find((o) => o.id === cd.answer);
-  if (!ans) return new Set();
-  const decoy = new Set<string>();
-  cd.options.filter((o) => o.id !== cd.answer).forEach((o) => clueWords(enOf(o.text)).forEach((w) => decoy.add(w)));
+  const count = new Map<string, number>();
+  cd.options.forEach((o) => clueWords(enOf(o.text)).forEach((w) => count.set(w, (count.get(w) ?? 0) + 1)));
   const out = new Set<string>();
-  clueWords(enOf(ans.text)).forEach((w) => { if (!decoy.has(w)) out.add(w); });
+  count.forEach((n, w) => { if (n === 1) out.add(w); });
   return out;
 }
 /** Short paragraphs (<=2 sentences). One key sentence per clue is bolded, but words that match the correct answer specifically are never bolded (Ahmed 2026-12-03). */
@@ -340,6 +341,16 @@ function stageCase(): void {
   if (!tourSeen()) setTimeout(() => showTour(), 250);
 }
 
+// Ahmed 2026-12-03 (manual semantic review, 13 flagged cases): on these clues EVERY span mirrors the
+// answer's outcome (e.g. case-008 farmer "soil better fed / nothing to spread" both paraphrase "manure"),
+// so any bold would be a guessing tell. Bold is suppressed on these clue indexes only; the sibling clue
+// keeps its fact-bold for readability (case-018: bold stays on the register FACT 'Three weddings in one month';
+// the villagers line asserting the rain-marriage link is suppressed). Answers, clue text and player results are untouched.
+const NO_BOLD: Record<string, ReadonlySet<number>> = {
+  'case-003': new Set([1]), 'case-008': new Set([1]), 'case-009': new Set([1]), 'case-011': new Set([1]),
+  'case-018': new Set([1]), 'case-020': new Set([1]), 'case-021': new Set([1]), 'case-022': new Set([1]),
+  'case-024': new Set([1]), 'case-026': new Set([1]), 'case-030': new Set([1]),
+};
 function stageEvidence(): void {
   const cd = st.caseData!;
   root.append(topBar('evidence'));
@@ -364,8 +375,9 @@ function stageEvidence(): void {
     front.append((() => { const ic = el('span', 'ev-icon'); ic.innerHTML = ico(evIcon(ev.title, i), 56); return ic; })(), el('strong', null, ev.title), el('small', null, 'Tap to flip'));
     const back = el('span', 'face back');
     const backTxt = el('span', 'clue');
+    const noBold = NO_BOLD[cd.id]?.has(i) ?? false;
     if (st.seen.has(i)) {
-      renderClueText(backTxt, ev.text, leak);
+      renderClueText(backTxt, ev.text, noBold ? null : leak);
       requestAnimationFrame(() => {
         const titleH = (back.querySelector('strong') as HTMLElement | null)?.offsetHeight ?? 0;
         card.style.height = `${Math.max(120, titleH + backTxt.offsetHeight + 34)}px`;
@@ -379,7 +391,7 @@ function stageEvidence(): void {
     card.addEventListener('click', () => {
       card.classList.toggle('flipped');
       play('flip');
-      if (backTxt.textContent === '') renderClueText(backTxt, ev.text, leak); // clue enters the DOM only after the first flip
+      if (backTxt.textContent === '') renderClueText(backTxt, ev.text, noBold ? null : leak); // clue enters the DOM only after the first flip
       st.seen.add(i);
       syncGate();
       card.setAttribute('aria-pressed', 'true');
