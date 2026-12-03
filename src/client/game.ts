@@ -217,11 +217,12 @@ function judge(mood: Mood, size = 120): HTMLElement {
   return wrap;
 }
 
-/** Gavel: the HEAD strikes the sound block. The hand holds the top of the handle (pivot 100,14);
- *  at rotation 0 the head's underside rests exactly on the block top (y=150). */
-export const GAVEL_PIVOT = '100px 14px';
+/** Gavel: the head is a cylinder with its axis vertical at impact and the handle horizontal, held at its right end
+ *  (pivot 204,110). The head's bottom END FACE lands flat on the sound block (top y=150), then it bounces a little.
+ *  The handle never stands vertically above the head. */
+export const GAVEL_PIVOT = '204px 110px';
 function gavelSvg(): string {
-  return '<svg viewBox="0 0 200 200" width="170" height="170" aria-hidden="true"><g class="g-arm"><rect x="94" y="10" width="12" height="104" rx="6" fill="#8a5a2b"/><rect x="60" y="108" width="80" height="42" rx="9" fill="#4a2c1a"/><rect x="60" y="108" width="12" height="42" rx="5" fill="#f2b431"/><rect x="128" y="108" width="12" height="42" rx="5" fill="#f2b431"/><rect x="72" y="114" width="56" height="5" rx="2.5" fill="#6b4226"/></g><rect x="30" y="150" width="140" height="26" rx="8" fill="#7a4a24"/><rect x="38" y="150" width="124" height="8" rx="4" fill="#f2b431"/></svg>';
+  return '<svg viewBox="-15 0 230 200" width="195" height="170" aria-hidden="true"><g class="g-arm"><rect x="100" y="104" width="104" height="12" rx="6" fill="#8a5a2b"/><rect x="79" y="70" width="42" height="80" rx="9" fill="#4a2c1a"/><rect x="79" y="70" width="42" height="12" rx="5" fill="#f2b431"/><rect x="79" y="138" width="42" height="12" rx="5" fill="#f2b431"/><rect x="86" y="86" width="5" height="48" rx="2.5" fill="#6b4226"/></g><rect x="30" y="150" width="140" height="26" rx="8" fill="#7a4a24"/><rect x="38" y="150" width="124" height="8" rx="4" fill="#f2b431"/></svg>';
 }
 
 const EV_ICONS: Array<[RegExp, string]> = [
@@ -462,9 +463,9 @@ function celebrate(correct: boolean): Promise<void> {
   return new Promise((resolve) => {
     const ov = el('div', 'slam ' + (correct ? 'win' : 'lose'));
     ov.setAttribute('aria-live', 'polite');
-    ov.innerHTML = `<div class="slam-gavel">${gavelSvg()}</div><div class="flash"></div><div class="slam-stamp">${correct ? 'SPOT ON!' : 'OVERRULED!'}</div>`;
-    const colors = correct ? ['#f2b431', '#16a37f', '#4cc3e8', '#ff6b6b', '#a78bfa', '#fff3d6'] : ['#d8404f', '#8a1c2f', '#4cc3e8'];
-    const n = correct ? 46 : 16;
+    ov.innerHTML = `<div class="slam-gavel">${gavelSvg()}</div>${correct ? '<div class="flash"></div>' : ''}<div class="slam-stamp">${correct ? 'SPOT ON!' : 'NOT THIS TIME'}</div>${correct ? '' : '<p class="slam-kind">Good try. The record will show you why.</p>'}`;
+    const colors = correct ? ['#f2b431', '#16a37f', '#4cc3e8', '#ff6b6b', '#a78bfa', '#fff3d6'] : ['#9db4d6', '#c9d6ea', '#7d93b8'];
+    const n = correct ? 46 : 10;
     for (let i = 0; i < n; i++) {
       const p = el('i', correct ? 'confetti' : 'drop');
       p.style.left = `${Math.random() * 100}%`;
@@ -477,9 +478,8 @@ function celebrate(correct: boolean): Promise<void> {
     document.body.append(ov);
     setTimeout(() => play('gavel'), 545);
     setTimeout(() => play(correct ? 'revelation' : 'balanceCreak'), 800);
-    setTimeout(() => document.body.classList.add('shake'), 545);
-    setTimeout(() => document.body.classList.remove('shake'), 1000);
-    if (navigator.vibrate) { try { navigator.vibrate(correct ? [40, 40, 80] : [120]); } catch { /* ignore */ } }
+    if (correct) { setTimeout(() => document.body.classList.add('shake'), 545); setTimeout(() => document.body.classList.remove('shake'), 1000); }
+    if (navigator.vibrate) { try { navigator.vibrate(correct ? [40, 40, 80] : [40]); } catch { /* ignore */ } }
     setTimeout(() => { ov.remove(); resolve(); }, 2600);
   });
 }
@@ -500,8 +500,8 @@ function renderResults(res: ResultsPayload, cd: PublicCase): void {
   root.append(topBar('result'));
   const hero = el('section', 'result-hero ' + (res.correct ? 'win' : 'lose'));
   hero.append(judge(res.correct ? 'happy' : 'sad', 130));
-  hero.append(el('div', 'stamp ' + (res.correct ? 'good' : 'bad'), res.correct ? 'Spot on!' : 'Overruled!'));
-  hero.append(el('p', 'hero-sub', res.correct ? 'The court agrees with you.' : 'Not this time. Here is what the record says.'));
+  hero.append(el('div', 'stamp ' + (res.correct ? 'good' : 'bad'), res.correct ? 'Spot on!' : 'Not this time'));
+  hero.append(el('p', 'hero-sub', res.correct ? 'The court agrees with you.' : 'Good try. Here is what the record says.'));
   root.append(hero);
 
   const mine = cd.options.find((o) => o.id === res.choice);
