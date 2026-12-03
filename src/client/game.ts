@@ -301,15 +301,19 @@ function stageEvidence(): void {
     const front = el('span', 'face front');
     front.append((() => { const ic = el('span', 'ev-icon'); ic.innerHTML = ico(evIcon(ev.title, i), 56); return ic; })(), el('strong', null, ev.title), el('small', null, 'Tap to flip'));
     const back = el('span', 'face back');
-    back.append(el('strong', null, ev.title), el('span', null, ev.text));
+    const backTxt = el('span', null, st.seen.has(i) ? ev.text : '');
+    back.append(el('strong', null, ev.title), backTxt);
+    back.setAttribute('aria-hidden', st.seen.has(i) ? 'false' : 'true');
     const inner = el('div', 'flip-in'); inner.append(front, back); card.append(inner);
     card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); card.click(); } });
     card.style.setProperty('--d', `${i * 90}ms`);
     card.addEventListener('click', () => {
       card.classList.toggle('flipped');
       play('flip');
+      if (backTxt.textContent === '') backTxt.textContent = ev.text; // clue enters the DOM only after the first flip
       st.seen.add(i);
       card.setAttribute('aria-pressed', 'true');
+      back.setAttribute('aria-hidden', card.classList.contains('flipped') ? 'false' : 'true');
       if (navigator.vibrate) { try { navigator.vibrate(12); } catch { /* ignore */ } }
     });
     grid.append(card);
@@ -515,7 +519,7 @@ function renderFooter(): void {
   arch.addEventListener('click', () => { st.view = 'archive'; render(); });
   const mys = el('button', 'cta mys-btn', 'Court of Mysteries: new case');
   mys.addEventListener('click', launchMystery);
-  f.append(mys, arch);
+  f.append(mys, el('p', 'muted center mys-sub', 'A separate investigation mode: ask questions, weigh the evidence, earn XP and stamps.'), arch);
   root.append(f);
 }
 
@@ -582,7 +586,18 @@ function render(): void {
   root.innerHTML = '';
   if (st.error) {
     root.append(topBar('archive'));
-    root.append(judge('sad', 110), el('p', 'center', st.error));
+    root.append(judge('sad', 110));
+    if (/log ?in|logged in/i.test(st.error)) {
+      root.append(el('h2', 'stage-title', 'Log in to deliver your verdict'));
+      root.append(el('p', 'muted center', 'Verdicts, streaks and scores are saved to your Reddit account. Log in to Reddit, then come back and the court will reopen.'));
+      const login = el('a', 'cta cta-link', 'Log in to Reddit');
+      login.href = 'https://www.reddit.com/login';
+      login.target = '_blank';
+      login.rel = 'noopener';
+      root.append(login);
+    } else {
+      root.append(el('p', 'center', st.error.charAt(0).toUpperCase() + st.error.slice(1)));
+    }
     const back = el('button', 'ghost', 'Back');
     back.addEventListener('click', () => { st.error = null; render(); });
     root.append(back);

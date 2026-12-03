@@ -34,6 +34,10 @@ export async function mockApi(path: string, init?: RequestInit): Promise<unknown
     return { status: 'ok', postId: 'mock', username: 'court_reporter', caseData: pub, answered: false, totalVotes: 87, serverTime: new Date().toISOString() };
   }
   if (path === '/api/answer') {
+    // ?anon simulates a signed-out player, for local testing of the login wall.
+    if (new URLSearchParams(location.search).has('anon')) {
+      return { status: 'error', message: 'You need to be logged in to Reddit to deliver a verdict' };
+    }
     const req = JSON.parse(String(init?.body ?? '{}')) as { choice: string };
     return {
       status: 'ok',

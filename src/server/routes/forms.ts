@@ -37,7 +37,9 @@ forms.post('/post-case-submit', async (c) => {
 async function redditPost(caseId: string, date: string, bonus: boolean) {
   const { reddit } = await import('@devvit/web/server');
   const post = await reddit.submitCustomPost({
-    title: `⚖️ Daily Verdict - ${getCase(caseId)!.title}${bonus ? ' (bonus case)' : ''} (${date})`,
+    title: bonus
+      ? `⚖️ Daily Verdict - ${getCase(caseId)!.title} (bonus case)`
+      : `⚖️ Daily Verdict - ${getCase(caseId)!.title} (${date})`, // manual stand-in dailies keep their real post date
     subredditName: context.subredditName,
   });
   await redis.set(`postcase:${post.id}`, JSON.stringify({ caseId, date, bonus: bonus || undefined }));

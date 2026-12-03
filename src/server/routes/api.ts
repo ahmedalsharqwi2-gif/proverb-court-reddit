@@ -97,7 +97,7 @@ api.post('/answer', async (c) => {
   const username = await currentUsername();
   if (username === 'anonymous') {
     return c.json<AnswerResponse>(
-      { status: 'error', message: 'you need to be logged in to Reddit to deliver a verdict' },
+      { status: 'error', message: 'You need to be logged in to Reddit to deliver a verdict' },
       401,
     );
   }

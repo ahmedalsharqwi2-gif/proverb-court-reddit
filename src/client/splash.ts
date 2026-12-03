@@ -18,5 +18,6 @@ root.innerHTML = `
   </ol>
   <button class="cta" id="go">Enter the courtroom</button>
   <p class="sp-note">A new case every day. Takes about two minutes.</p>
+  <p class="sp-note">Log in to Reddit to deliver your verdict.</p>
 </div>`;
 document.getElementById('go')!.addEventListener('click', (e) => requestExpandedMode(e, 'game'));
