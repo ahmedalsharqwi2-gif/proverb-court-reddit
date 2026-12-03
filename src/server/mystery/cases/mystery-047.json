@@ -173,7 +173,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Zaqzouq's account is contradicted by the bench and the sleeve: he says he sat all day in view, yet the coffee-keeper watched his bench stand empty twice, and rope chalk he has not touched in ten years is ground fresh into his cuff beside a rigging knife wrapped in his old troupe's cord."
+      "text": "Zaqzouq says he sat all day in view, yet the coffee-keeper watched his bench stand empty twice, and fresh rope chalk is ground into his cuff."
     },
     {
       "id": "r-craft",
@@ -181,11 +181,11 @@
     },
     {
       "id": "r-boy",
-      "text": "The boy had the gear in his hands all day; the nearest hand is the likeliest."
+      "text": "The boy had the gear in his hands all day, and the nearest hand is the likeliest hand to have cut a rope or fouled a tin."
     },
     {
       "id": "r-chance",
-      "text": "Ropes part and tins go bad; the fair is superstitious and sees plots in accidents."
+      "text": "Ropes part and tins go bad on any fair day, and the crowd is superstitious and sees plots in what are plain accidents."
     }
   ],
   "solution": {

@@ -173,7 +173,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Fwaz's account is contradicted twice over: he says he passed the whole nights upriver, yet the mender's tally sends him away before the second watch; he says there is no brass on his hands, yet fresh brass filings sit in the soft tar of his skiff, matching the bore hole's burrs."
+      "text": "Fwaz says he passed the nights upriver, yet the mender's tally sends him away before the second watch, and fresh brass filings sit in his skiff's tar."
     },
     {
       "id": "r-timing",
@@ -181,11 +181,11 @@
     },
     {
       "id": "r-keeper",
-      "text": "The keeper alone touched the vessel nightly; where there is a keeper there is a door for suspicion."
+      "text": "The keeper alone touched the vessel every night, and where there is a keeper there is always a door for suspicion."
     },
     {
       "id": "r-river",
-      "text": "Rivers silt and pots age; the cheapest explanation is mud, and mud needs no trial."
+      "text": "Rivers silt and pots age, so the cheapest explanation is mud, and mud needs no trial and no one to blame at all."
     }
   ],
   "solution": {

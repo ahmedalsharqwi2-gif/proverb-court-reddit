@@ -172,15 +172,15 @@
     },
     {
       "id": "r-key",
-      "text": "The spare key was known to all the apprentices."
+      "text": "The spare key was known to all the apprentices, so any one of them could have opened the chest on Friday."
     },
     {
       "id": "r-pawn",
-      "text": "The pawn slip proves who sold them."
+      "text": "The pawn slip proves who sold them, so the name on it settles the matter without any further evidence."
     },
     {
       "id": "r-gate",
-      "text": "He was at the gate that afternoon."
+      "text": "He was at the gate that afternoon and could easily have slipped round to the chest before the feast began."
     }
   ],
   "solution": {

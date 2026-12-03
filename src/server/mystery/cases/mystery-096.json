@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-door",
-   "text": "The splinters were pushed out from inside, a ferry stub puts Mona back on the market side at twenty to midnight though she said she stayed across the river, and her letter to the guild shows a reason to ruin Hatem."
+   "text": "The splinters were pushed out from inside, and a ferry stub puts Mona back on the market side at twenty to midnight though she said she stayed across the river."
   },
   {
    "id": "r-feud",
-   "text": "Hatem had the open quarrel with Mona, so he is the likeliest."
+   "text": "Hatem had the open quarrel with Mona, so he is the likeliest, and a man in a public feud has the clearest reason."
   },
   {
    "id": "r-watch",
-   "text": "The watchman was the only one nearby all night, so he must have let it happen."
+   "text": "The watchman was the only one nearby all night, so he must have let it happen or done it with his own hands."
   },
   {
    "id": "r-wall",
-   "text": "The neighbor shares a wall and could have heard or done it."
+   "text": "The neighbor shares a wall with the shop and could have heard the door or done it without anyone knowing."
   }
  ],
  "solution": {

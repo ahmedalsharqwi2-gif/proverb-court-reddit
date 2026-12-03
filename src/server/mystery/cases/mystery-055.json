@@ -172,15 +172,15 @@
     },
     {
       "id": "r-rival",
-      "text": "She competes with the healer for customers."
+      "text": "She competes with the healer for customers, so she gains whenever the healer's tea turns patients away from the stall."
     },
     {
       "id": "r-supplier",
-      "text": "She supplied the herb."
+      "text": "She supplied the herb in the first place, so anything wrong in the jar must have started with her bundle."
     },
     {
       "id": "r-access",
-      "text": "The jar was within anyone's reach."
+      "text": "The jar stood open within anyone's reach all afternoon, so any customer or neighbor could have mixed something in."
     }
   ],
   "solution": {

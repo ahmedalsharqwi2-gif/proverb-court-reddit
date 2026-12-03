@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-rag",
-   "text": "The scale was perfect at noon, the key was signed out in the caretaker's own hand from four until six, a rag with acid and sand was in his bucket, and he swore he used only a dry cloth and never went back in after noon."
+   "text": "The scale was perfect at noon, the key was signed out in the caretaker's own hand from four until six, and a rag with acid and sand was in his bucket."
   },
   {
    "id": "r-trade",
-   "text": "The metalworker is the only one with the skill and the tools to scour brass."
+   "text": "The metalworker is the only one with the skill and the tools to scour brass, so the damage must be his work."
   },
   {
    "id": "r-hall",
-   "text": "The registrar works in the same hall and could have slipped in."
+   "text": "The registrar works in the same hall and could have slipped in after the lessons while no one was watching."
   },
   {
    "id": "r-class",
-   "text": "The children were the last known to be in the room."
+   "text": "The children were the last known to be in the room, so one of them scoured the brass before leaving."
   }
  ],
  "solution": {

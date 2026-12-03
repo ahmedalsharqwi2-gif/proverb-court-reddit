@@ -172,15 +172,15 @@
     },
     {
       "id": "r-burned",
-      "text": "He has no draft, so he must have copied."
+      "text": "He has no draft to show, so he must have copied the poem from someone else's work and burned the proof."
     },
     {
       "id": "r-accuse",
-      "text": "He accused first, so he must be right."
+      "text": "He accused first before the stamp book was opened, so he must be right and the other pupil must be the copier."
     },
     {
       "id": "r-stamp",
-      "text": "Only the stamped draft is hers, so she is honest."
+      "text": "Only the stamped draft is hers and nothing of his is stamped, so she is honest and he is not."
     }
   ],
   "solution": {

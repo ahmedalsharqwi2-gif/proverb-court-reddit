@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-note",
-   "text": "The joiner said he copied the plan exactly and checked twice, but the plan reads 4.80 and his own notebook reads 4.08, and the saw log shows two minutes from clamping to sawing."
+   "text": "The plan reads 4.80 and the joiner's own notebook reads 4.08, and the saw log shows two minutes from clamping to sawing."
   },
   {
    "id": "r-draw",
-   "text": "The plan was the starting point, so the draftswoman's figure must have been wrong."
+   "text": "The plan was the starting point, so the draftswoman's figure must have been wrong, whatever the joiner copied."
   },
   {
    "id": "r-foreman",
-   "text": "The foreman assigned the job and signs the log, so he is responsible."
+   "text": "The foreman assigned the job and signs the log, so he is responsible for any cut that was wrong."
   },
   {
    "id": "r-checker",
-   "text": "The checker is the last to see a plan, so any error passed through her."
+   "text": "The checker is the last to see a plan, so any error in it passed through her hands unnoticed."
   }
  ],
  "solution": {

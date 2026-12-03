@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-receipt",
-   "text": "Mabel said she baked everything and bought nothing at Hartley's, but a Hartley's receipt for a large fruitcake, timed that morning, was folded in her apron, and the market rota shows her at her stall, not at home baking."
+   "text": "A Hartley's receipt for a large fruitcake, timed that morning, was folded in Mabel's apron, and the market rota shows her at her stall, not at home baking."
   },
   {
    "id": "r-swap",
-   "text": "The steward handled every box, so he could have swapped the cake before sealing."
+   "text": "The steward handled every box, so he could have swapped the cake before sealing it for the judges."
   },
   {
    "id": "r-judge",
-   "text": "The head judge awarded the prize, so she must have known the cake was bought."
+   "text": "The head judge awarded the prize, so she must have known the cake was bought and let it stand."
   },
   {
    "id": "r-plant",
-   "text": "The rival baker stood to take the prize when she fell, so he must have planted the cake."
+   "text": "The rival baker stood to take the prize when she fell, so he must have planted the bought cake."
   }
  ],
  "solution": {

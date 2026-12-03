@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-seal",
-   "text": "The clerk says he never opened the box after closing and was home from half past six, but the gate book has his badge in at ten past nine and the wax seal was cut and pressed again with his ring."
+   "text": "The gate book has the clerk's badge in at ten past nine, though he says he was home from half past six, and the wax seal was cut and pressed again with his ring."
   },
   {
    "id": "r-buyer",
-   "text": "The buyer is the only one who profits from not paying twice."
+   "text": "The buyer is the only one who profits from not paying twice, so she is the one who made the money vanish."
   },
   {
    "id": "r-driver",
-   "text": "The cart driver was nearest to the office and had the least to lose."
+   "text": "The cart driver was nearest to the office and had the least to lose, so he is the one who took the box."
   },
   {
    "id": "r-books",
-   "text": "The bookkeeper sees every number, so she is the one who knew what was in the box."
+   "text": "The bookkeeper sees every number, so she is the one who knew what was in the box and when to take it."
   }
  ],
  "solution": {

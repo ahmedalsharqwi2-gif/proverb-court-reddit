@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-chart",
-   "text": "The potter said he ran the slow program, and that the kiln has a hot spot, but the chart shows a manual steep climb on his own key, the cones show no hot spot, and the same kiln and clay fired a full load whole on Sunday."
+   "text": "The chart shows a manual steep climb on the potter's own key, the cones show no hot spot, and the same kiln and clay fired a full load whole on Sunday."
   },
   {
    "id": "r-build",
-   "text": "The kiln was built by Anil, so any fault in it is his."
+   "text": "The kiln was built by Anil, so any fault in it is his, and a kiln that fails is a kiln built badly."
   },
   {
    "id": "r-clay",
-   "text": "The clay was the main material, so it is the clay supplier's fault."
+   "text": "The clay was the main material, so it is the clay supplier's fault when a whole firing cracks."
   },
   {
    "id": "r-cert",
-   "text": "The inspector certified it, so she answers for the failure."
+   "text": "The inspector certified it, so she answers for the failure of a kiln she signed as sound."
   }
  ],
  "solution": {

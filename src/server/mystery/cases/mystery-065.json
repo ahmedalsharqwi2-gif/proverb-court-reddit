@@ -172,15 +172,15 @@
     },
     {
       "id": "r-mother",
-      "text": "His mother vouches for him, so he is honest."
+      "text": "His mother vouches for him and has known him all his life, so he is honest and the blame lies elsewhere."
     },
     {
       "id": "r-honey",
-      "text": "The honey is thin, so the honey seller is at fault."
+      "text": "The honey is thin and runny, so the honey seller is at fault for watering it before it reached the shop."
     },
     {
       "id": "r-ledger",
-      "text": "The ledger shows less syrup sold, so the healer is guilty."
+      "text": "The ledger shows less syrup sold than was made, so the healer is guilty of keeping some back for herself."
     }
   ],
   "solution": {

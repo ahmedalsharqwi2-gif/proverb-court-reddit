@@ -172,15 +172,15 @@
     },
     {
       "id": "r-key",
-      "text": "They held a key to the shop."
+      "text": "They held a key to the shop, so they could take a pinch of saffron at any hour without breaking in."
     },
     {
       "id": "r-rival",
-      "text": "They compete with the herbalist."
+      "text": "They compete with the herbalist for the same buyers, so thinning his stock is a way to ruin his name."
     },
     {
       "id": "r-count",
-      "text": "The count proves someone inside took it."
+      "text": "The count proves someone inside took it, since saffron cannot go missing from a closed shop by any other way."
     }
   ],
   "solution": {

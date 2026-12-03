@@ -173,7 +173,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Barakat's account is contradicted on both ends: he says he never left the village, yet his donkey's bell walked the well road loaded and came back light; he says the seal sat whole under his eye, yet it was broken and re-pressed by a thumb, not a stamp."
+      "text": "Barakat says he never left the village, yet his donkey's bell walked the well road loaded and came back light, and the seal was re-pressed by a thumb, not a stamp."
     },
     {
       "id": "r-money",
@@ -181,11 +181,11 @@
     },
     {
       "id": "r-custom",
-      "text": "The custom of shared watch is to blame, and the village should change the custom, not accuse a man."
+      "text": "The custom of shared watch is to blame for the loss, and the village should change the custom instead of accusing one man."
     },
     {
       "id": "r-scribe",
-      "text": "The scribe sat on what he knew all winter; a silent pen is as guilty as a long knife."
+      "text": "The scribe sat on what he knew all winter and said nothing, and a silent pen is as guilty as a long knife in the dark."
     }
   ],
   "solution": {

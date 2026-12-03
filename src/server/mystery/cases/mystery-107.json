@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-slip",
-   "text": "The vase was whole at customs and arrived with no shocks logged, the shopkeeper signed for it checked and in good condition, and she said she signed only for the box, while a bag of shards left her shop that afternoon."
+   "text": "The vase was whole at customs and arrived with no shocks logged, the shopkeeper signed for it in good condition, and a bag of shards left her shop that afternoon."
   },
   {
    "id": "r-truck",
-   "text": "The courier handled the crate last, so he is the one who broke it."
+   "text": "The courier handled the crate last, so he is the one who broke it on the road or at the door."
   },
   {
    "id": "r-pack",
-   "text": "The packer is responsible for the packing, so the loss is his."
+   "text": "The packer is responsible for the packing, so the loss is his, whatever the crate looked like on arrival."
   },
   {
    "id": "r-customs",
-   "text": "The inspector is the only one who took the vase out of the crate, so she damaged it."
+   "text": "The inspector is the only one who took the vase out of the crate, so she damaged it and hid it."
   }
  ],
  "solution": {

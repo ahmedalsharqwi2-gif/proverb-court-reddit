@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-log",
-   "text": "The merchant said he paid and never touched the transfer, but his receipt only says scheduled, and the bank log shows he cancelled it from his own phone the next morning, with no credit on the statement."
+   "text": "His receipt only says scheduled, and the bank log shows he cancelled the transfer from his own phone the next morning, with no credit on the statement."
   },
   {
    "id": "r-books",
-   "text": "The treasurer keeps the books, so the missing money is hers."
+   "text": "The treasurer keeps the books, so the missing money is hers to explain and the fault lies in her records."
   },
   {
    "id": "r-baker",
-   "text": "The baker's pledge was ticked, so the baker must have taken the other."
+   "text": "The baker's pledge was ticked, so the baker must have taken the other one and kept it for himself."
   },
   {
    "id": "r-mason",
-   "text": "The stonemason stands to gain the money, so he took it early."
+   "text": "The stonemason stands to gain the money, so he took it early and let the others take the blame."
   }
  ],
  "solution": {

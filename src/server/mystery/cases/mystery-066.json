@@ -172,15 +172,15 @@
     },
     {
       "id": "r-lock",
-      "text": "The yard was locked, so only the master could have done it."
+      "text": "The yard was locked at night, so only the master with the key could have done it, and no one else got in."
     },
     {
       "id": "r-behind",
-      "text": "He was behind on the order."
+      "text": "He was behind on the order and short of time, so he had every reason to cut a corner and hide it."
     },
     {
       "id": "r-apron",
-      "text": "The apron belongs to the master, so it was him."
+      "text": "The apron belongs to the master, so it was him, since nobody else in the yard wears one like it."
     }
   ],
   "solution": {

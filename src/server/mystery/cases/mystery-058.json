@@ -172,15 +172,15 @@
     },
     {
       "id": "r-empty",
-      "text": "The box was empty, so it was an inside job."
+      "text": "The box was empty when it was opened, so it was an inside job by someone who knew where the money had gone."
     },
     {
       "id": "r-key",
-      "text": "They had a key to the hut."
+      "text": "They had a key to the hut, so they could have gone in and out at any hour of the night without being noticed."
     },
     {
       "id": "r-quarrel",
-      "text": "They quarrelled with the committee."
+      "text": "They quarrelled with the committee over the takings this year, so they had a grudge and a reason to empty the box."
     }
   ],
   "solution": {

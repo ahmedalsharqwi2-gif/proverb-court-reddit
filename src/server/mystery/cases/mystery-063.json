@@ -172,15 +172,15 @@
     },
     {
       "id": "r-box",
-      "text": "The box was locked by him, so he is guilty."
+      "text": "The box was locked by him and handed over, so whatever was missing from it is on his hands alone."
     },
     {
       "id": "r-light",
-      "text": "The box was light, so it was swapped on the road."
+      "text": "The box was light when it arrived, so the gold was swapped on the road by someone who handled the parcel."
     },
     {
       "id": "r-trust",
-      "text": "He is the family jeweller, so he is above suspicion."
+      "text": "He is the family jeweller and has served for years, so he is above suspicion and the fault lies elsewhere."
     }
   ],
   "solution": {

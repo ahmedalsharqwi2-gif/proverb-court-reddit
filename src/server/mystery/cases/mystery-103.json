@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-help",
-   "text": "The storekeeper said he closed alone and stayed home, but he was tallied through the lake gate beside a heavy handcart at twenty to eight, and the labor book shows a porter paid on his mark for lifting after closing."
+   "text": "He was tallied through the lake gate beside a heavy handcart at twenty to eight, and the labor book shows a porter paid on his mark for lifting after closing."
   },
   {
    "id": "r-key",
-   "text": "The watchman holds the other key and walks the road, so he took it."
+   "text": "The watchman holds the other key and walks the road, so he took the salt while the store was shut."
   },
   {
    "id": "r-trade",
-   "text": "The trader knows the salt trade best and gains most, so she did it."
+   "text": "The trader knows the salt trade best and gains most, so she is the one who moved it in the night."
   },
   {
    "id": "r-oxen",
-   "text": "The carter is the only one who owns the means to haul so much, so she did it."
+   "text": "The carter is the only one who owns the means to haul so much, so she carried it away herself."
   }
  ],
  "solution": {

@@ -172,15 +172,15 @@
     },
     {
       "id": "r-keys",
-      "text": "He held the shop keys."
+      "text": "He held the shop keys and kept them on his belt, so the one man who could open every door is the one to blame."
     },
     {
       "id": "r-late",
-      "text": "The courier delivered it late, so he is to blame."
+      "text": "The courier delivered it late, so the delay gave someone time to open it and he is to blame for that."
     },
     {
       "id": "r-seal",
-      "text": "The seal is whole, so no one tampered."
+      "text": "The seal is whole, so no one tampered with the parcel and the contents must have been wrong from the start."
     }
   ],
   "solution": {

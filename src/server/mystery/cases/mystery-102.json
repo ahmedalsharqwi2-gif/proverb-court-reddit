@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-card",
-   "text": "The stage manager said he was at the lighting desk and never used his card, but the lock log shows his master card on both rooms at 8:34 and 8:41, and the cue sheet shows him out of the booth while the assistant ran the headset."
+   "text": "The lock log shows the stage manager's master card on both rooms at 8:34 and 8:41, and the cue sheet shows him out of the booth while the assistant ran the headset."
   },
   {
    "id": "r-key",
-   "text": "The cleaner has access to the third floor and stairs, so he used it to reach the rooms."
+   "text": "The cleaner has access to the third floor and the stairs, so he used it to reach the rooms and take the violins."
   },
   {
    "id": "r-stage",
-   "text": "The cellist knew the violins and the building best, so he did it."
+   "text": "The cellist knew the violins and the building best, so he is the one who took them while the others rehearsed."
   },
   {
    "id": "r-desk",
-   "text": "The concierge sees everyone who enters the building, so she is the one who let the thief in."
+   "text": "The concierge sees everyone who enters the building, so she is the one who let the thief in at night."
   }
  ],
  "solution": {

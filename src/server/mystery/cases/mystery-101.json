@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-key",
-   "text": "The clerk said he never used a pen on the map and was home on Tuesday night, but his card opened the catalog room at twelve past nine and a pen with the matching modern ink was in his tray."
+   "text": "His card opened the catalog room at twelve past nine and a pen with the matching modern ink was in his tray, though he said he never used a pen on the map."
   },
   {
    "id": "r-owner",
-   "text": "The owner gains most from a high price, so she added it."
+   "text": "The owner gains most from a high price for the map, so she added the line to make it look older."
   },
   {
    "id": "r-frame",
-   "text": "The framer handled the map closely and could easily have added it."
+   "text": "The framer handled the map closely and could easily have added the line while it was out of its frame."
   },
   {
    "id": "r-cons",
-   "text": "The conservator is the only one trained to work on the paper, so she did it."
+   "text": "The conservator is the only one trained to work on old paper, so she is the one who added the line."
   }
  ],
  "solution": {

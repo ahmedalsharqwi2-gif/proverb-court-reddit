@@ -172,15 +172,15 @@
     },
     {
       "id": "r-cook",
-      "text": "The cook always cooks the feast, so he is guilty."
+      "text": "The cook always cooks the feast and handles the money for it, so he is guilty of the shortfall in the fund."
     },
     {
       "id": "r-cart",
-      "text": "A cart was seen, so the cart man is guilty."
+      "text": "A cart was seen near the shed that night, so the cart man is guilty of carrying away what was missing."
     },
     {
       "id": "r-fund",
-      "text": "The fund is short, so the organiser is guilty."
+      "text": "The fund is short and the organiser keeps the fund, so the organiser is guilty of taking from it."
     }
   ],
   "solution": {

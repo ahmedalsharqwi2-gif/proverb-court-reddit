@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-clinic",
-   "text": "On the day the deed was supposedly countersigned, the agronomist lay in a city clinic, and the dealer was never on the guild's list, though the treasurer swore both that the countersignature was given and that he chose from the list."
+   "text": "On the day the deed was supposedly countersigned, the agronomist lay in a city clinic, and the dealer was never on the guild's list."
   },
   {
    "id": "r-agronomist",
-   "text": "The countersignature is the agronomist's, so the agronomist approved it."
+   "text": "The countersignature is the agronomist's, so the agronomist approved the sale and must answer for the seed."
   },
   {
    "id": "r-dealer",
-   "text": "The dealer sold bad seed, so the dealer cheated the cooperative."
+   "text": "The dealer sold bad seed to the cooperative, so the dealer cheated them and nobody else is to blame."
   },
   {
    "id": "r-secretary",
-   "text": "The secretary keeps the list and the minutes, so she is responsible for the lapse."
+   "text": "The secretary keeps the list and the minutes, so she is responsible for the lapse in the checking."
   }
  ],
  "solution": {

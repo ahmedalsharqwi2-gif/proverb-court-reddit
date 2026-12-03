@@ -172,15 +172,15 @@
     },
     {
       "id": "r-paid",
-      "text": "She paid the bill, so she gained from it."
+      "text": "She paid the bill in full at the gate, so the one who handled the money is the one who gained from the change."
     },
     {
       "id": "r-seal",
-      "text": "The broken seal proves the courier opened it."
+      "text": "The broken seal proves the courier opened it on the road, since only the man who carried it could have broken it."
     },
     {
       "id": "r-away",
-      "text": "The master was away, so the household is guilty."
+      "text": "The master was away when the letter came, so the household is guilty of whatever was done while he was gone."
     }
   ],
   "solution": {

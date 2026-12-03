@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-radio",
-   "text": "The operator claimed he wound the gate at one and was awake and hearing the radio, but the winch counter did not move and the patrol logged no answer to two warnings."
+   "text": "The winch counter did not move, and the patrol logged no answer to two warnings, though the operator claimed he wound the gate at one."
   },
   {
    "id": "r-buyer",
-   "text": "The neighbor wanted to buy the beds, so he ruined them to get a lower price."
+   "text": "The neighbor wanted to buy the beds, so he ruined them to get a lower price from the owner."
   },
   {
    "id": "r-owner",
-   "text": "The owner is responsible for the gate, so the loss is hers."
+   "text": "The owner is responsible for the gate, so the loss of the beds is hers and nobody else's."
   },
   {
    "id": "r-inspect",
-   "text": "The inspector saw the gate open last, so she should have closed it."
+   "text": "The inspector saw the gate open last, so she should have closed it and the blame is hers."
   }
  ],
  "solution": {

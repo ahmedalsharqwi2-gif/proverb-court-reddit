@@ -61,10 +61,10 @@
     { "id": "unclear", "text": "Nothing can be proven; the shop goes to blood" }
   ],
   "reasons": [
-    { "id": "r-contradicted", "text": "The silence itself is contradicted: Aziz 'remembers nothing,' yet he repeated the promise that very night, and his crushing debt was settled through a hidden hand after the death." },
-    { "id": "r-motive", "text": "Shakir had the motive: a spoken gift halves his blood inheritance." },
-    { "id": "r-invention", "text": "A hopeful apprentice could invent a generous promise." },
-    { "id": "r-memory", "text": "Two-year-old coffee-house talk is no foundation for a shop." }
+    { "id": "r-contradicted", "text": "Aziz says he remembers nothing, yet he repeated the promise that very night, and his crushing debt was settled through a hidden hand after the death." },
+    { "id": "r-motive", "text": "A spoken gift halves Shakir's blood inheritance, so Shakir had the motive to deny that any promise was ever made at all." },
+    { "id": "r-invention", "text": "A hopeful apprentice could invent a generous promise, and nobody but the dead man could ever have confirmed or denied it." },
+    { "id": "r-memory", "text": "Two-year-old coffee-house talk is no foundation for a shop, and a court should not hang a family's property on old talk." }
   ],
   "solution": {
     "verdictId": "shakir",

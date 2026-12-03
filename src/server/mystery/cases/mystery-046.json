@@ -173,7 +173,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Shalabi's account is contradicted on the ground and in the dark: he says stones do not walk, yet three sit in fresh pits with sockets empty behind them; he says his donkey is penned at night, yet tracks, drag marks and a cloth-quieted bell cross the dew from his pen to each socket."
+      "text": "Shalabi says his donkey is penned at night, yet tracks, drag marks and a cloth-quieted bell cross the dew from his pen to each empty socket."
     },
     {
       "id": "r-paper",
@@ -181,11 +181,11 @@
     },
     {
       "id": "r-council",
-      "text": "The diwan's own silence is the true culprit; punish the meeting, not the man."
+      "text": "The diwan's own silence is the true culprit, so the court should punish the meeting that never settled it, not the man."
     },
     {
       "id": "r-boy",
-      "text": "A boy's night fancies and a surveyor's pride are thin rope to hang a neighbor's name on."
+      "text": "A boy's night fancies and a surveyor's pride are thin rope to hang a neighbor's name on, so the court should let it drop."
     }
   ],
   "solution": {

@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His own account is contradicted: he was never at the coffee house, yet the coffee keeper and his named cushion say otherwise; Rizq was a wage porter, yet the ledger holds no wages and shows partner's advances."
+      "text": "He was never at the coffee house, yet the keeper and his named cushion say otherwise, and the ledger shows partner's advances, not a porter's wages."
     },
     {
       "id": "r-motive",
-      "text": "He had a motive: the season's profit was large, and a porter's lie would double his half."
+      "text": "The season's profit was large, and a porter's lie would double his half, so he had every reason to claim a partner's share."
     },
     {
       "id": "r-porter",
-      "text": "Carrying baskets is porter's work, and a wage is not a share."
+      "text": "Carrying baskets is porter's work, and a wage is not a share, so whatever Rizq did, he did it as a hired man."
     },
     {
       "id": "r-forgery",
-      "text": "A napkin and a mark are easily made after the fact."
+      "text": "A napkin and a mark are easily made after the fact, and a handshake with no witness can be written up by anyone later."
     }
   ],
   "solution": {

@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-aid",
-   "text": "The end-stall baker fell ill at ten to one, before any judging began, and a large measure of the herb was bought on Friday under the license of stall seven, though he claimed he was well all day and never used the chemist."
+   "text": "The end-stall baker fell ill at ten to one, before any judging began, and a large measure of the herb was bought on Friday under the license of stall seven."
   },
   {
    "id": "r-fav",
-   "text": "The favorite to win has the most at stake, so she did it."
+   "text": "The favorite to win has the most at stake, so she is the one who did it to keep her place."
   },
   {
    "id": "r-steward",
-   "text": "The steward poured the syrup and handled the plates, so she did it."
+   "text": "The steward poured the syrup and handled the plates, so she is the one who added the herb to them."
   },
   {
    "id": "r-chem",
-   "text": "The chemist sold the herb, so he must have used it."
+   "text": "The chemist sold the herb to the baker, so he must have used it himself or put it into the syrup."
   }
  ],
  "solution": {

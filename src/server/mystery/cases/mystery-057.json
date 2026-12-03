@@ -172,15 +172,15 @@
     },
     {
       "id": "r-past",
-      "text": "He was fined for a similar trick before."
+      "text": "He was fined for a similar trick before, so a man with that record is the likeliest to have tried it again."
     },
     {
       "id": "r-dye",
-      "text": "Dye on the fleece proves who dyed it."
+      "text": "Dye on the fleece proves who dyed it, so whoever owns the dye pot is the one who swapped the ram."
     },
     {
       "id": "r-rival",
-      "text": "He is the rival who loses most if she wins."
+      "text": "He is the rival who loses most if she wins, so he is the one with the strongest reason to take her ram."
     }
   ],
   "solution": {

@@ -61,10 +61,10 @@
     { "id": "v-thief", "text": "A night thief entered and left without trace" }
   ],
   "reasons": [
-    { "id": "r-dice", "text": "His losses sit in the dice-house tally on the night before, the ferry log puts him at the port landing that evening, and the empty belt was sewn in his own saddle-bag's lining, relaxed from long emptiness." },
-    { "id": "r-keeper", "text": "One second key exists and one man holds it; a locked room under his roof is his doing." },
-    { "id": "r-servant", "text": "The serving woman passed the room twice nightly; opportunity wears an apron." },
-    { "id": "r-thief", "text": "Thieves leave no trace when they are good; a good thief is invisible by definition." }
+    { "id": "r-dice", "text": "His losses sit in the dice-house tally the night before, the ferry log puts him at the port landing that evening, and the empty belt is sewn in his saddle-bag." },
+    { "id": "r-keeper", "text": "One second key exists and one man holds it, so a locked room under his roof is his doing and nobody else's." },
+    { "id": "r-servant", "text": "The serving woman passed the room twice nightly, so opportunity wears an apron and she is the one to blame." },
+    { "id": "r-thief", "text": "Thieves leave no trace when they are good, so a good thief is invisible by definition and no suspect is needed." }
   ],
   "solution": {
     "verdictId": "v-ayyash",

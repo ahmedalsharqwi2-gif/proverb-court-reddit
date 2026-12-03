@@ -172,15 +172,15 @@
     },
     {
       "id": "r-stung",
-      "text": "The thief was stung, so the one who was stung did it."
+      "text": "The thief was stung while taking the honey, so the one who shows the stings is the one who did it."
     },
     {
       "id": "r-market",
-      "text": "She was short of honey, so she had a motive."
+      "text": "She was short of honey at the market, so she had a motive to take some from a neighbor's hives."
     },
     {
       "id": "r-donkey",
-      "text": "Her donkey has a clipped hoof."
+      "text": "Her donkey has a clipped hoof, so the tracks by the hives were hers and she was the one who came."
     }
   ],
   "solution": {

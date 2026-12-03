@@ -61,10 +61,10 @@
     { "id": "v-nafisa", "text": "Nafisa sold the bell herself and cried loss to quiet her mother-in-law" }
   ],
   "reasons": [
-    { "id": "r-hatch", "text": "A second door latched from the wood side, the keeper's book putting the fuel girl at the pegs in the empty half-hour, a snapped link in her kindling, polish on her apron, and the bell sold the next morning." },
-    { "id": "r-attendant", "text": "The dozing attendant alone held the room; the first loss in twenty years needs no second door." },
-    { "id": "r-bather", "text": "Pegs hang side by side; a neighbor's hand is quicker than any hatch." },
-    { "id": "r-bride", "text": "A bride who fears her mother-in-law sells a bell and invents a theft to explain a lighter chain." }
+    { "id": "r-hatch", "text": "A second door latched from the wood side, the keeper's book putting the fuel girl at the pegs in the empty half-hour, and a snapped link in her kindling." },
+    { "id": "r-attendant", "text": "The dozing attendant alone held the room, so the first loss in twenty years needs no second door to explain it." },
+    { "id": "r-bather", "text": "Pegs hang side by side in the dressing room, so a neighbor's hand is quicker than any hatch or hidden door." },
+    { "id": "r-bride", "text": "A bride who fears her mother-in-law sells a bell and invents a theft to explain a lighter chain on her neck." }
   ],
   "solution": {
     "verdictId": "v-qamar",

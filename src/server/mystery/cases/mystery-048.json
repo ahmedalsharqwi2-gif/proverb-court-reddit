@@ -173,7 +173,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Madbuli's account is contradicted by his own urn and his own path: he says nobody opens the urn but him, yet three purses' coins sit in its foot with a merchant's wax-sealed dinars; he says a tray does not circle, yet two watchers marked his tray circling the laughing men at exactly the three beats."
+      "text": "Madbuli says nobody opens the urn but him, yet three purses' coins sit in its foot with a merchant's dinars, and his tray circled the laughing men at the three beats."
     },
     {
       "id": "r-tools",
@@ -181,11 +181,11 @@
     },
     {
       "id": "r-boy",
-      "text": "The purse was at the beggar's feet and the crowd saw what it saw; a caught boy needs no deeper story."
+      "text": "The purse was at the beggar's feet and the crowd saw what it saw, so a boy caught there needs no deeper story than that."
     },
     {
       "id": "r-showman",
-      "text": "Only the showman knew the beats; the man who owns the clock owns the hour."
+      "text": "Only the showman knew the beats of the act, and the man who owns the clock owns the hour when the purses are lifted."
     }
   ],
   "solution": {

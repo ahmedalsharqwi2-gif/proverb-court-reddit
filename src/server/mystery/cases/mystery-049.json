@@ -173,7 +173,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Nour's account is contradicted twice: he says the box was beneath his notice, yet his own sash lay folded inside it and his key ring carries a wax-pressed duplicate of its key; he says his allowance is a river, yet a Cairo tailor's dunning letter, half-burned in the camp fire, says the river ran dry."
+      "text": "Nour says the box was beneath his notice, yet his own sash lay folded inside it and his key ring carries a wax-pressed copy of its key."
     },
     {
       "id": "r-drum",
@@ -181,11 +181,11 @@
     },
     {
       "id": "r-leader",
-      "text": "The rais held the only key and the books; the hand that counts the money is the hand that knows its weight."
+      "text": "The rais held the only key and the books, and the hand that counts the money is the hand that knows exactly how it weighs."
     },
     {
       "id": "r-star",
-      "text": "The dancer was cheated all season in plain view; a season of insults is motive enough."
+      "text": "The dancer was cheated all season in plain view, and a season of insults is motive enough to take the box in the night."
     }
   ],
   "solution": {

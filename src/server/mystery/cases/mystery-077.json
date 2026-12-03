@@ -61,10 +61,10 @@
     { "id": "v-shaaban", "text": "Master Shaaban the elder dipped into the box for his own needs" }
   ],
   "reasons": [
-    { "id": "r-iou", "text": "An unforced box opened by a key-holder, a ledger adjusted in fresher ink, a feast beyond a year's wage, an IOU to the box in the treasurer's own hand, and a repayment purse already gathered." },
-    { "id": "r-boy", "text": "The stranger sleeps where the box sleeps; fear needs no better proof than that." },
-    { "id": "r-seat", "text": "The next in line gains the seat by the treasurer's fall; a staged shortage costs only a shout." },
-    { "id": "r-elder", "text": "One of two keys opened the box, and the elder's thirty years are no armor against need." }
+    { "id": "r-iou", "text": "An unforced box opened by a key-holder, a ledger adjusted in fresher ink, a feast beyond a year's wage, and an IOU to the box in the treasurer's own hand." },
+    { "id": "r-boy", "text": "The stranger boy sleeps in the room where the box sleeps, so fear of the newcomer needs no better proof than that." },
+    { "id": "r-seat", "text": "The next in line gains the seat by the treasurer's fall, and a staged shortage costs only a shout in the hall." },
+    { "id": "r-elder", "text": "One of two keys opened the box, and the elder's thirty years are no armor against need or against a heavy debt." }
   ],
   "solution": {
     "verdictId": "v-darwish",

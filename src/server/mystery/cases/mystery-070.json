@@ -172,15 +172,15 @@
     },
     {
       "id": "r-sign",
-      "text": "His sign promises fresh herbs, so he is honest."
+      "text": "His sign promises fresh herbs, so he is honest, and a man who writes that over his door sells nothing stale."
     },
     {
       "id": "r-grower",
-      "text": "The herbs came from a grower, so the grower is to blame."
+      "text": "The herbs came from a grower upriver, so the grower is to blame for anything wrong with the stock."
     },
     {
       "id": "r-inspect",
-      "text": "The inspector passed the shop, so the stock was clean."
+      "text": "The inspector passed the shop last month, so the stock was clean and the complaint must be false."
     }
   ],
   "solution": {

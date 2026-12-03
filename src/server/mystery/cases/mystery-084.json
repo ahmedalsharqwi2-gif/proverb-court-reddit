@@ -61,10 +61,10 @@
     { "id": "v-stranger", "text": "A stranger thief took the only paper in the box by chance" }
   ],
   "reasons": [
-    { "id": "r-niche", "text": "An unforced box opened by lamplight, a wax key-pressing brought to the smith by a young man of the borrower's house, a lingerer at the prayer hooks, and the note itself behind the loose brick of the son's lamp niche, while the dead father's own ledger records the loan." },
-    { "id": "r-clerk", "text": "A clerk in debt with the keys on his errands is a thief the shop already pays for." },
-    { "id": "r-lender", "text": "A hidden note manufactures outrage; the court enforces what it pities." },
-    { "id": "r-stranger", "text": "A box opened and one paper taken: chance is a strange thief's whole toolkit." }
+    { "id": "r-niche", "text": "A wax key-pressing was brought to the smith by a young man of the borrower's house, and the note sits behind the loose brick of the son's lamp niche." },
+    { "id": "r-clerk", "text": "A clerk in debt with the keys on his errands is a thief the shop already pays for, and he had the chance." },
+    { "id": "r-lender", "text": "A hidden note manufactures outrage, and the court enforces what it pities, so the lender made the whole story up." },
+    { "id": "r-stranger", "text": "A box opened and one paper taken: chance is a strange thief's whole toolkit, so a passing stranger did it." }
   ],
   "solution": {
     "verdictId": "v-shibl",

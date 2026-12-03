@@ -61,10 +61,10 @@
     { "id": "v-nur", "text": "Master Nur staged the wreck to void a commission the guild could not deliver" }
   ],
   "reasons": [
-    { "id": "r-crack", "text": "An old wax-patched casting crack under the fresh smash, shutters pried from inside, the shop's own hammer in the wreckage, a quiet watchman and a quieter dog, and a full fee drawn by one name with the teams dismissed." },
-    { "id": "r-grudge", "text": "A dismissed apprentice, tools withheld, seen in the lane after dark: revenge with a date on it." },
-    { "id": "r-rival", "text": "A rival guild gains by the wreck; shutters are pried by whoever profits." },
-    { "id": "r-elder", "text": "An elder unable to deliver voids the commission in wreckage rather than in shame." }
+    { "id": "r-crack", "text": "An old wax-patched casting crack under the fresh smash, shutters pried from inside, the shop's own hammer in the wreckage, and a full fee drawn by one name." },
+    { "id": "r-grudge", "text": "A dismissed apprentice with his tools withheld, seen in the lane after dark, is revenge with a date on it." },
+    { "id": "r-rival", "text": "A rival guild gains by the wreck, and shutters are pried by whoever profits from the loss of the bell." },
+    { "id": "r-elder", "text": "An elder unable to deliver voids the commission in wreckage rather than in shame, so the old caster did it." }
   ],
   "solution": {
     "verdictId": "v-khalaf",

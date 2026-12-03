@@ -172,15 +172,15 @@
     },
     {
       "id": "r-walls",
-      "text": "The walls are thin, so he must have overheard."
+      "text": "The walls are thin, so he must have overheard the sum being counted and decided to take it that night."
     },
     {
       "id": "r-trust",
-      "text": "The courier was trusted, so the innkeeper is the only suspect."
+      "text": "The courier was trusted by the whole house, so the innkeeper is the only suspect left to blame for the loss."
     },
     {
       "id": "r-sum",
-      "text": "The sum was large, so anyone would be tempted."
+      "text": "The sum was large enough that anyone who knew of it would be tempted, so any guest could have done it."
     }
   ],
   "solution": {
