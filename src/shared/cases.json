@@ -3,7 +3,7 @@
     "id": "case-001",
     "title": "The Coldest Month in Cairo",
     "region": "Egypt",
-    "scenario": "It is mid-January in Cairo. A cold snap has settled over the city for a week: nights near 7C, raw mornings, and everyone layered in every sweater they own.",
+    "scenario": "It is deep winter in Cairo. A cold snap has settled over the city for a week: nights near 7C, raw mornings, and everyone layered in every sweater they own.",
     "evidence": [
       {
         "title": "The thermometer",
@@ -37,7 +37,7 @@
       }
     ],
     "answer": "b",
-    "explanation": "Seven nights below 10C in mid-January fall in the Coptic month of Touba, and the Egyptian saying says Touba's cold makes even a young woman hunch over. \"Tout says to the heat: die\" and \"In Misra, every sluggish canal flows\" name other months, and the French saying is about frost and wheat, not a cold month. This is traditional Coptic-calendar lore recorded in the Egyptian press, not a scientific climate claim.",
+    "explanation": "Seven nights below 10C in deep winter (this case is set in mid-January) fall in the Coptic month of Touba, and the Egyptian saying says Touba's cold makes even a young woman hunch over. \"Tout says to the heat: die\" and \"In Misra, every sluggish canal flows\" name other months, and the French saying is about frost and wheat, not a cold month. This is traditional Coptic-calendar lore recorded in the Egyptian press, not a scientific climate claim.",
     "sources": [
       "Al-Masry Al-Youm + Al-Tareeq (Egyptian press): https://www.almasryalyoum.com/news/details/3074541",
       "Al-Masry Al-Youm + Al-Tareeq (Egyptian press): https://www.altreeq.com/366225"
@@ -48,7 +48,7 @@
     "id": "case-002",
     "title": "The Month of Gales",
     "region": "Egypt",
-    "scenario": "It is late February in Alexandria. For three days the Mediterranean has been white-capped, shutters bang along the Corniche, and gusts have knocked over a cafe awning.",
+    "scenario": "It is the tail end of winter in Alexandria. For three days the Mediterranean has been white-capped, shutters bang along the Corniche, and gusts have knocked over a cafe awning.",
     "evidence": [
       {
         "title": "The harbor log",
@@ -82,7 +82,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "Violent, repeated gusts in late February fall in Amshir, and the Egyptian saying calls Amshir \"father of many gales\", strong enough to pick up the old woman and fly away. The Hathor saying names a different month, the Chinese saying is about fine winter days, and the Scottish saying is about foam in a river. Folklore attested in the Egyptian press; not a meteorological verdict.",
+    "explanation": "Violent, repeated gusts at the tail end of winter (this case is set in late February) fall in Amshir, and the Egyptian saying calls Amshir \"father of many gales\", strong enough to pick up the old woman and fly away. The Hathor saying names a different month, the Chinese saying is about fine winter days, and the Scottish saying is about foam in a river. Folklore attested in the Egyptian press; not a meteorological verdict.",
     "sources": [
       "Al-Tareeq + Dar Al-Hilal (Egyptian press): https://www.altreeq.com/366225"
     ],
@@ -92,7 +92,7 @@
     "id": "case-003",
     "title": "Close the Shutters",
     "region": "Egypt",
-    "scenario": "It is late October in Cairo. The first real chill of the season has arrived: evenings turn cold fast, and the family drags blankets out of storage.",
+    "scenario": "It is autumn in Cairo. The first real chill of the season has arrived: evenings turn cold fast, and the family drags blankets out of storage.",
     "evidence": [
       {
         "title": "The evening air",
@@ -126,7 +126,7 @@
       }
     ],
     "answer": "a",
-    "explanation": "The first cold nights of late October fall in Babah, and the Egyptian saying says: in Babah, go inside and close up against the cold. The Kiahk saying names a different month, the Scottish saying is about taking off a coat in winter, and the Italian line is about the days growing longer. Traditional lore from the Egyptian press, not a forecast.",
+    "explanation": "The first cold nights of autumn (this case is set in late October) fall in Babah, and the Egyptian saying says: in Babah, go inside and close up against the cold. The Kiahk saying names a different month, the Scottish saying is about taking off a coat in winter, and the Italian line is about the days growing longer. Traditional lore from the Egyptian press, not a forecast.",
     "sources": [
       "Al-Tareeq + Youm7 (Egyptian press): https://www.altreeq.com/366225",
       "Al-Tareeq + Youm7 (Egyptian press): https://www.youm7.com/story/2026/10/18/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D8%B9%D9%86-%D8%B4%D9%87%D8%B1-%D8%A8%D8%A7%D8%A8%D8%A9-%D9%88%D8%B9%D9%84%D8%A7%D9%82%D8%AA%D9%87%D8%A7-%D8%A8%D8%A7%D9%84%D8%B7%D9%82%D8%B3/7582843"
@@ -137,7 +137,7 @@
     "id": "case-004",
     "title": "Back to the Field",
     "region": "Egypt",
-    "scenario": "It is mid-March in a Nile Delta village. The clover is high, the wheat is filling out, and after a week of warm wind everyone is out working the land.",
+    "scenario": "It is early spring in a Nile Delta village. The clover is high, the wheat is filling out, and after a week of warm wind everyone is out working the land.",
     "evidence": [
       {
         "title": "The farmland",
@@ -171,7 +171,7 @@
       }
     ],
     "answer": "c",
-    "explanation": "Mid-March falls in Baramhat, the Coptic month of returning to farm work, and the Egyptian saying says: Baramhat, go to the field and bring it back. The Spanish sayings are about mist and about January flowers, and the German one is about early crops before St. John's Day. Lore recorded in the Egyptian press and Arabic Wikipedia; not an agronomic claim.",
+    "explanation": "Early spring (this case is set in mid-March) falls in Baramhat, the Coptic month of returning to farm work, and the Egyptian saying says: Baramhat, go to the field and bring it back. The Spanish sayings are about mist and about January flowers, and the German one is about early crops before St. John's Day. Lore recorded in the Egyptian press and Arabic Wikipedia; not an agronomic claim.",
     "sources": [
       "Al-Treeq + Arabic Wikipedia: https://www.altreeq.com/366225",
       "Al-Treeq + Arabic Wikipedia: https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D9%82%D9%88%D9%8A%D9%85_%D8%A7%D9%84%D9%82%D8%A8%D8%B7%D9%8A"
