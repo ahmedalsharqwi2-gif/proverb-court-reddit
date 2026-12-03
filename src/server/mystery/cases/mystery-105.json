@@ -177,15 +177,15 @@
   },
   {
    "id": "r-books",
-   "text": "The treasurer keeps the books, so the missing money is hers to explain and the fault lies in her records."
+   "text": "The treasurer keeps the books and every pen that touches them, so the missing money is hers to explain, and the fault lies in her records and no one else's."
   },
   {
    "id": "r-baker",
-   "text": "The baker's pledge was ticked, so the baker must have taken the other one and kept it for himself."
+   "text": "The baker's pledge was ticked before anyone checked, so the baker must have taken the other one and kept it for himself and his ovens."
   },
   {
    "id": "r-mason",
-   "text": "The stonemason stands to gain the money, so he took it early and let the others take the blame."
+   "text": "The stonemason stands to gain the money for his unfinished work, so he took it early from the box and let the others take the blame."
   }
  ],
  "solution": {

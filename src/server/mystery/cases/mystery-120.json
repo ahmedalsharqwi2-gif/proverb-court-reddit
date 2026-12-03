@@ -177,15 +177,15 @@
   },
   {
    "id": "r-widow",
-   "text": "The widow owned the mill, so she must have stretched the harvest herself and blamed the miller."
+   "text": "The widow owned the mill and every sack it ground, so she must have stretched the harvest herself and blamed the miller for the short weight."
   },
   {
    "id": "r-toll",
-   "text": "The wagon master saw the wagon, so he must have let the load pass for a fee and kept quiet."
+   "text": "The wagon master saw the wagon at the second hour, so he must have let the load pass for a fee and kept quiet about the weight."
   },
   {
    "id": "r-girl",
-   "text": "The apprentice banked the fire last, so she must have run the spoiled batch through by mistake."
+   "text": "The apprentice banked the fire last that night, so she must have run the spoiled batch through by mistake and hidden it in the good sacks."
   }
  ],
  "solution": {
