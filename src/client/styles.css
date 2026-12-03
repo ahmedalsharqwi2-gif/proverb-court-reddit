@@ -55,7 +55,7 @@ p { margin: 6px 0; }
 
 /* buttons */
 button { font: inherit; cursor: pointer; border: 0; }
-button:focus-visible { outline: 4px solid var(--sky); outline-offset: 2px; }
+button:focus-visible, .flip:focus-visible, [tabindex]:focus-visible { outline: 3px solid #ffd36b; outline-offset: 2px; box-shadow: 0 0 0 6px #3d0f24; border-radius: inherit; }
 .cta { display: block; width: 100%; margin: 18px 0 6px; padding: 15px 18px; border-radius: 18px; font-weight: 800; font-size: 1.1rem; color: var(--burg-d); background: linear-gradient(180deg, #ffd45c, var(--gold)); box-shadow: 0 6px 0 var(--gold-d), 0 12px 18px rgba(0,0,0,.3); transition: transform .08s, box-shadow .08s; }
 .cta:active:not(:disabled) { transform: translateY(5px); box-shadow: 0 1px 0 var(--gold-d); }
 .cta:disabled { opacity: .55; cursor: not-allowed; }
@@ -499,3 +499,22 @@ a.src { min-width: 44px; padding: 0 4px; }
 
 @keyframes slamarm { 0% { transform: rotate(-70deg); } 88% { transform: rotate(0); } 94% { transform: rotate(-6deg); } 100% { transform: rotate(0); } }
 .open-gavel svg, .slam-gavel svg { overflow: visible; }
+
+/* v0.1.5 interactive tour, Hoot motion, verdict reaction */
+.tour-hoot.wave { transform-origin: 50% 90%; animation: hwave 3.2s ease-in-out infinite; }
+.tour-hoot.point { transform-origin: 50% 90%; animation: hpoint 1.6s ease-in-out infinite; }
+@keyframes hwave { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-4deg); } 75% { transform: rotate(4deg); } }
+@keyframes hpoint { 0%,100% { transform: translateX(0); } 50% { transform: translateX(6px) rotate(3deg); } }
+.judge .eyes { transform-box: fill-box; transform-origin: center; animation: hblink 4.8s infinite; }
+@keyframes hblink { 0%,93%,100% { transform: scaleY(1); } 96% { transform: scaleY(.08); } }
+.slam-hoot { position: absolute; bottom: 12%; opacity: 0; animation: hootin .4s .8s ease forwards; }
+@keyframes hootin { from { opacity: 0; transform: translateY(20px) scale(.8); } to { opacity: 1; transform: none; } }
+.tour-flip { height: 110px; margin: 8px auto; max-width: 260px; cursor: pointer; }
+.tour-q { font-weight: 700; margin: 6px 0; }
+.tour-opts { display: grid; gap: 8px; margin: 6px 0; }
+.tour-opt { padding: 12px; border-radius: 12px; border: 2px solid #d9c08a; background: #fff8e6; color: var(--ink); font-weight: 700; font-size: 1rem; }
+.tour-opt.good { border-color: #16a37f; background: #d8f5ea; }
+.tour-opt.bad { border-color: #c0392b; background: #fbe0dc; }
+.tour-live { min-height: 1.3em; font-size: .92rem; color: var(--burg); margin: 2px 0; }
+.tour-card .cta:disabled { opacity: .5; }
+@media (prefers-reduced-motion: reduce) { .tour-hoot, .judge .eyes, .slam-hoot { animation: none !important; opacity: 1; } }

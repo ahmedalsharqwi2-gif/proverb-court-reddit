@@ -2,7 +2,8 @@ import './styles.css';
 import './share.css';
 import { openHub, openMystery } from './mystery';
 import { showTour } from './tour';
-import { tourSeen } from './tour-steps';
+import { tourSeen, setTourPlayer } from './tour-steps';
+import { play, unlock, isMuted, setMuted } from './audio';
 import { CASES } from '../shared/content';
 import { caseForDay, utcMidnight, DAY_MS } from '../shared/rotation';
 import type {
@@ -249,6 +250,11 @@ function topBar(stage: Stage | 'result' | 'archive'): HTMLElement {
   help.setAttribute('aria-label', 'How to play');
   help.addEventListener('click', () => showTour());
   bar.append(help);
+  const mute = el('button', 'help-btn', isMuted() ? '\u{1F507}' : '\u{1F50A}');
+  const paintMute = (): void => { mute.textContent = isMuted() ? '\u{1F507}' : '\u{1F50A}'; mute.setAttribute('aria-label', isMuted() ? 'Sound is off. Turn on' : 'Sound is on. Turn off'); mute.setAttribute('aria-pressed', String(!isMuted())); };
+  paintMute();
+  mute.addEventListener('click', () => { unlock(); setMuted(!isMuted()); paintMute(); if (!isMuted()) play('flip'); });
+  bar.append(mute);
   const idx = STAGES.indexOf(stage as Stage);
   if (idx >= 0) {
     const dots = el('ol', 'steps');
@@ -303,6 +309,7 @@ function renderOpening(): void {
   scene.append(skip);
   root.append(scene);
   if (REDUCED) { setTimeout(done, 400); return; }
+  setTimeout(() => { if (st.stage === 'open') play('gavel'); }, 2760);
   setTimeout(() => { if (st.stage === 'open') done(); }, 3300);
 }
 
@@ -348,6 +355,7 @@ function stageEvidence(): void {
     card.style.setProperty('--d', `${i * 90}ms`);
     card.addEventListener('click', () => {
       card.classList.toggle('flipped');
+      play('flip');
       st.seen.add(i);
       card.setAttribute('aria-pressed', 'true');
       if (navigator.vibrate) { try { navigator.vibrate(12); } catch { /* ignore */ } }
@@ -376,6 +384,7 @@ function stagePick(): void {
     b.append(badge, body);
     b.addEventListener('click', () => {
       st.selected = o.id;
+      play('weightClink');
       list.querySelectorAll('.opt').forEach((x) => x.setAttribute('aria-pressed', 'false'));
       b.setAttribute('aria-pressed', 'true');
       go2.disabled = false;
@@ -435,7 +444,7 @@ function stageVerdict(): void {
 }
 
 function celebrate(correct: boolean): Promise<void> {
-  if (REDUCED) return Promise.resolve();
+  if (REDUCED) { play('gavel'); setTimeout(() => play(correct ? 'revelation' : 'balanceCreak'), 250); return Promise.resolve(); }
   return new Promise((resolve) => {
     const ov = el('div', 'slam ' + (correct ? 'win' : 'lose'));
     ov.setAttribute('aria-live', 'polite');
@@ -450,9 +459,12 @@ function celebrate(correct: boolean): Promise<void> {
       p.style.animationDuration = `${1.4 + Math.random() * 1.2}s`;
       ov.append(p);
     }
+    const reactor = el('div', 'slam-hoot'); reactor.append(judge(correct ? 'happy' : 'sad', 120)); ov.append(reactor);
     document.body.append(ov);
-    document.body.classList.add('shake');
-    setTimeout(() => document.body.classList.remove('shake'), 900);
+    setTimeout(() => play('gavel'), 545);
+    setTimeout(() => play(correct ? 'revelation' : 'balanceCreak'), 800);
+    setTimeout(() => document.body.classList.add('shake'), 545);
+    setTimeout(() => document.body.classList.remove('shake'), 1000);
     if (navigator.vibrate) { try { navigator.vibrate(correct ? [40, 40, 80] : [120]); } catch { /* ignore */ } }
     setTimeout(() => { ov.remove(); resolve(); }, 2600);
   });
@@ -643,6 +655,7 @@ async function boot(): Promise<void> {
   if (res.status !== 'ok') { st.error = res.message; render(); return; }
   st.caseData = res.caseData;
   st.username = res.username;
+  setTourPlayer(res.username);
   if (res.answered) { st.answered = true; st.results = res.results; }
   else {
     st.totalVotes = res.totalVotes;
