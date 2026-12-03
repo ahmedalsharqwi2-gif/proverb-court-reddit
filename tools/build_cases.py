@@ -1,5 +1,16 @@
 #!/usr/bin/env python3
-"""Generate src/shared/cases.json for Daily Verdict.
+"""SUPERSEDED 2026-12-03: do NOT run this to regenerate cases.json.
+
+This script generated the first version of src/shared/cases.json. The shipped
+file has since evolved through later content passes (V3 de-leak, fairness
+rewrites, decoy rebalancing) that this script does not know about. Running it
+would REVERT those passes. It is kept for history and for its verbatim
+verification helpers only. Edit src/shared/cases.json directly.
+
+Historical docstring follows.
+"""
+
+Original purpose: generate src/shared/cases.json for Daily Verdict.
 
 Content rules (Ahmed's protocol):
 - Every option is a REAL proverb with a REAL source. Nothing invented.
