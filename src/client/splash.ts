@@ -3,12 +3,20 @@ import { requestExpandedMode } from '@devvit/web/client';
 
 const root = document.getElementById('root')!;
 root.innerHTML = `
-<div class="splash">
-  <div class="splash-badge" aria-hidden="true">
-    <svg viewBox="0 0 200 200" width="120" height="120"><circle cx="100" cy="100" r="92" fill="#fff3d6" stroke="#f2b431" stroke-width="8"/><g transform="rotate(-30 100 100)"><rect x="52" y="56" width="96" height="44" rx="10" fill="#4a2c1a"/><rect x="42" y="60" width="18" height="52" rx="6" fill="#f2b431"/><rect x="140" y="44" width="18" height="52" rx="6" fill="#f2b431"/><rect x="92" y="96" width="16" height="74" rx="7" fill="#8a5a2b"/></g><rect x="50" y="158" width="100" height="20" rx="8" fill="#7a1f45"/></svg>
+<div class="splash2">
+  <div class="sp-head">
+    <img class="sp-hoot" src="art/hoot/hoot-welcome.webp" alt="" aria-hidden="true" width="96" height="96" decoding="async">
+    <div>
+      <h1>Daily <b>Verdict</b></h1>
+      <p class="sp-goal">Put a weather proverb on trial. Read the clues, pick the saying that fits.</p>
+    </div>
   </div>
-  <h1>Daily <b>Verdict</b></h1>
-  <p class="splash-sub">Put a weather proverb on trial. A new case every day.</p>
+  <ol class="sp-steps" aria-label="How to play">
+    <li><b>1</b><span>Read the case</span></li>
+    <li><b>2</b><span>Flip the clues</span></li>
+    <li><b>3</b><span>Pick the saying</span></li>
+  </ol>
   <button class="cta" id="go">Enter the courtroom</button>
+  <p class="sp-note">A new case every day. Takes about two minutes.</p>
 </div>`;
 document.getElementById('go')!.addEventListener('click', (e) => requestExpandedMode(e, 'game'));

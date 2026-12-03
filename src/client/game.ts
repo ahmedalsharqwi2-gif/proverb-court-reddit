@@ -1,6 +1,8 @@
 import './styles.css';
 import './share.css';
 import { openHub, openMystery } from './mystery';
+import { showTour } from './tour';
+import { tourSeen } from './tour-steps';
 import { CASES } from '../shared/content';
 import { caseForDay, utcMidnight, DAY_MS } from '../shared/rotation';
 import type {
@@ -240,6 +242,10 @@ function topBar(stage: Stage | 'result' | 'archive'): HTMLElement {
   const logo = el('div', 'logo');
   logo.innerHTML = `<span class="logo-gavel">${ico('scales', 22)}</span><span>Daily <b>Verdict</b></span>`;
   bar.append(logo);
+  const help = el('button', 'help-btn', '?');
+  help.setAttribute('aria-label', 'How to play');
+  help.addEventListener('click', () => showTour());
+  bar.append(help);
   const idx = STAGES.indexOf(stage as Stage);
   if (idx >= 0) {
     const dots = el('ol', 'steps');
@@ -308,12 +314,14 @@ function stageCase(): void {
   pill.textContent = 'Difficulty ' + '★'.repeat(cd.difficulty) + '☆'.repeat(3 - cd.difficulty);
   hero.append(pill);
   root.append(hero);
-  root.append(speech('Order in the court! Here is today\'s case. Read it, look at the clues, then pick the saying that fits.', 'think'));
+  root.append(speech('Order in the court! Here is today\'s case.', 'think'));
+  root.append(el('p', 'task-line', 'Your task: find the saying that fits the clues. Flip the evidence cards, then pick one of four.'));
   const scen = el('div', 'paper');
   scen.append(el('p', null, cd.scenario));
   root.append(scen);
   root.append(bigButton('Look at the evidence', () => go('evidence')));
   renderFooter();
+  if (!tourSeen()) setTimeout(() => showTour(), 250);
 }
 
 function stageEvidence(): void {
