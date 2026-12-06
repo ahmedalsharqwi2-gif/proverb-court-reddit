@@ -42,3 +42,11 @@ Measured locally at the shipped text (chance = 25%):
 - Leave-one-case-out naive-Bayes word model: 97.5% over 118 cases.
 - Blind human test (reader Sanad, 30 cases, seed 20261203, ids hidden, options shuffled, run on the attempted rewrite text, not the shipped text): 28/30 = 93.3%. Misses: blind cases 5 and 11. Reader's cues: the correct option stacks 2-3 concrete checkable items; wrong options argue from role or motive; hedging reads as a wrong option.
 Conclusion: a reader can usually pick the right reason from style alone. Do not describe the reason text as fair, balanced, neutral or unguessable. The verdict and evidence steps still require the case clues; only the reason step is style-guessable. Planned follow-up: rewrite wrong options to carry equal concrete detail, then retest with a fresh reader.
+
+## Reason rewrite pass (2026-12-07) - UNVERIFIED by a fresh reader
+Wrong reason options in about 110 mystery cases (src/server/mystery/cases) were rewritten to cite concrete items from each case's own evidence, at roughly the original length so reasons-balance.test.ts still holds. Cases 051-070 also had their correct reasons reworded. Season cases (campaign/) and mystery-117/122 were not touched; their wrong options already carry checkable detail and similar length.
+Measured locally after the pass:
+- tools/verify/style.ts hand-cue model: about 60% (was 63.5%).
+- Leave-one-case-out naive-Bayes word model: 94.1% (was 97.5%). Still far above chance (25%).
+- Unit suite: 279 pass, 0 fail, 1 skipped.
+No fresh blind human reader has seen this text. The reasons are still style-guessable by the local models. Do not call them fair, balanced or unguessable until a fresh reader scores them.
