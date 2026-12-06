@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-tally", "text": "The ferry tallied two crossings he denies, the coffee seat held only a cloak, and his own guild-stamped staff stood in yard mud beside the sacks." },
-    { "id": "r-boat", "text": "Grain goes missing by water, a boat crew landed that night, and the sacks stood near the stairs where only a boat could take them away." },
-    { "id": "r-master", "text": "The master of a guild store is always the first suspect for its loss, and a few skimmed sacks are easily written off as spoilage in any busy season." },
-    { "id": "r-river", "text": "River thieves work this reach, everyone on the landing says so, and six sacks left by the reeds is how they usually take grain when they can." }
+    { "id": "r-boat", "text": "The six sacks stood in the reeds near the water stairs, so a boat crew landed at the stairs that night and carried them off by water." },
+    { "id": "r-master", "text": "Master Bassem's guild store lost six sacks and the yard bar was lifted from inside, so the master who keeps the bar skimmed the grain and wrote it off." },
+    { "id": "r-river", "text": "River thieves work this reach and the sacks carry yard mud, so they dragged six sacks to the reeds and were driven off before crossing." }
   ],
   "solution": {
     "verdictId": "v-anis",

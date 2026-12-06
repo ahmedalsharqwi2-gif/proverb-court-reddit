@@ -177,15 +177,15 @@
   },
   {
    "id": "r-draw",
-   "text": "The plan was the starting point, so the draftswoman's figure must have been wrong, whatever the joiner copied from it that morning."
+   "text": "The plan was the starting point and the length on it is Dasha's, so she drew the wrong length, whatever the joiner copied from it that morning."
   },
   {
    "id": "r-foreman",
-   "text": "The foreman assigned the job and signs the log, so he is responsible for any cut that was wrong on his watch that day."
+   "text": "Mikhail assigned the job and signs the saw log, so he ordered the saw run at the wrong length on his watch."
   },
   {
    "id": "r-checker",
-   "text": "The checker is the last to see a plan, so any error in it passed through her hands unnoticed and signed off that way."
+   "text": "Katya the plan checker is the last to see a plan and countersigned it on Monday, so any error in it passed through her hands unnoticed."
   }
  ],
  "solution": {

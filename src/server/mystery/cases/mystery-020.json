@@ -177,15 +177,15 @@
   },
   {
    "id": "r-report",
-   "text": "The captain signed the loss report, so he must be the one who invented the storm story, and a signature is as good as a confession."
+   "text": "The captain signed the loss report and a real storm hit on the third night, so he invented the loss, and a signature is a confession."
   },
   {
    "id": "r-gain",
-   "text": "The owner would be paid by the insurer for eight lost casks, so the owner must have faked the whole loss to collect the money and blame the sea."
+   "text": "The insurer pays the owner for eight lost casks and eight casks were sold at Marsa, so Idris faked the loss to collect and blame the sea."
   },
   {
    "id": "r-clerk",
-   "text": "The clerk is the only one who handled the casks on the quay, so she must have misplaced them in the dark before the loading began in earnest."
+   "text": "Wafaa's tally counts sixteen casks aboard at nine and she alone handled them on the quay, so she misplaced eight in the dark before loading."
   }
  ],
  "solution": {

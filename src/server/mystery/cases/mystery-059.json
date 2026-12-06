@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Her account of the letter is contradicted by the courier's account and by the ink on her own kitchen shelf."
+      "text": "The extra 0 is in brown-black ink darker than the page, and the same ink pot stands in the Hajj's kitchen."
     },
     {
       "id": "r-paid",
-      "text": "She paid the bill in full at the gate, so the one who handled the money is the one who gained from the change."
+      "text": "Layla paid the runner four hundred at the gate, so the one who handled the money gained, whatever the ink shows."
     },
     {
       "id": "r-seal",
-      "text": "The broken seal proves the courier opened it on the road, since only the man who carried it could have broken it."
+      "text": "The seal was warmed and pressed back with a coin, and only the carrier could have broken it, so Rashad did it."
     },
     {
       "id": "r-away",
-      "text": "The master was away when the letter came, so the household is guilty of whatever was done while he was gone."
+      "text": "The Hajj was away and Mona's copy says forty coins, so Mona wrote the sum wrong and the household answers."
     }
   ],
   "solution": {

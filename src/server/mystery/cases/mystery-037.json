@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-contradicted", "text": "He said there was one key and no lamp lit, yet a handled spare key hangs in his kitchen and his lamp burned late into the night." },
-    { "id": "r-motive", "text": "His father's trays were pledged with a week to repay, so a man in that much trouble would take the pot for himself and call it found." },
-    { "id": "r-next", "text": "The next member in line gains most by an emptied pot, since the round would have to start again with her at the top." },
-    { "id": "r-breakin", "text": "Locks can be picked without leaving marks, so an outside thief could have opened the chest and left nothing behind to find." }
+    { "id": "r-motive", "text": "Bahlul pledged his brass trays for twenty dirhams due in a week, so a man cornered by debt took the pot himself and called it found." },
+    { "id": "r-next", "text": "Huda is next in line and the round restarts with her at the top if the pot is emptied, so she took her pot early." },
+    { "id": "r-breakin", "text": "The lock was opened with no scratches or bent hasp, and locks are picked without marks, so an outside thief left nothing to find." }
   ],
   "solution": {
     "verdictId": "bahlul",

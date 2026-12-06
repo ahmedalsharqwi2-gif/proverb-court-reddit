@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-contradicted", "text": "Sayyah blames a storm and lost camels, yet there was no storm, no camels were lost, and the good wheat was sold at the summit under his own brand." },
-    { "id": "r-motive", "text": "The northern villages pay silver for prime wheat, and spoiled sacks blame the weather, so a caravan master gains by a switch and lets the sky answer for it." },
-    { "id": "r-broker", "text": "The broker loaded the chaff from the start to escape a bad bargain, and a broker paid by the sack has no reason to check what he was paid not to see." },
-    { "id": "r-buyer", "text": "The buyer spoiled good sacks herself to void the contract, because a spoiled load lets her walk away from the agreed price without owing anything." }
+    { "id": "r-motive", "text": "The northern villages pay silver for prime wheat and spoiled sacks blame the weather, so a caravan master gains by a switch and lets a storm answer for it." },
+    { "id": "r-broker", "text": "Dib sold one hundred sacks at a price fixed in spring and the harvest was good, so he loaded chaff from the start to escape that losing bargain with the mill." },
+    { "id": "r-buyer", "text": "Rawda received sacks stamped with the summit mill's mark and red pass-sand, so she spoiled good wheat herself to void the contract and the price." }
   ],
   "solution": {
     "verdictId": "sayyah",

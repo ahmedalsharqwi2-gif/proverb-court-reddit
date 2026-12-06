@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His claims of hearing nothing and writing nothing down are contradicted by the guest above the kitchen and by his own ledger margin."
+      "text": "A speaking pipe runs from the common room to the kitchen with a stool beneath it, and the innkeeper's own ledger margin beside Qadry's name notes the road 'by the old canal, third hour before dawn' with a sketch of the bend."
     },
     {
       "id": "r-walls",
-      "text": "The walls are thin, so he must have overheard the sum being counted through the wall and decided to take it that same night."
+      "text": "The walls between the rooms are thin, so Tawfik overheard the sum being counted through the wall and decided to take it that same night."
     },
     {
       "id": "r-trust",
-      "text": "The courier was trusted by the whole house, so the innkeeper is the only suspect left to blame for the loss of the letter and its seal."
+      "text": "The courier was trusted by the whole house, so the innkeeper is the only suspect left for the loss of the letter and its seal."
     },
     {
       "id": "r-sum",
-      "text": "The sum was large enough that anyone who knew of it would be tempted, so any guest under that roof could have done it and denied it."
+      "text": "The sum was large enough to tempt anyone who knew of it and the ambush bend lies on the old canal road, so a guest under the roof sold the route and denied it."
     }
   ],
   "solution": {

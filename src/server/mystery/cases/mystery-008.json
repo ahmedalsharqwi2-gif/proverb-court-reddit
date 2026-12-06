@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-neverleft", "text": "The parcel was set down at the oil awning in the loading hurry and kept sealed there; the manifest, gate docket and rope all count two, and the box sits unopened." },
-    { "id": "r-keeping", "text": "The parcel rode on the oil merchant's cart, and a man who loads a cart answers for everything that is put on it or missing from it when the gate counts the load at dusk." },
-    { "id": "r-chalk", "text": "The oil merchant held the box all morning and chalked it himself, and possession of a missing thing is nine parts of suspicion in any court of law." },
-    { "id": "r-boy", "text": "The shop boy struck the third line from his slate and was around at the loading, so he knows where the parcel went and who took it, say what he will." }
+    { "id": "r-keeping", "text": "The third line of the manifest carries no tick and the box was found behind the oil jars, so the oil merchant who loaded the cart answers for it when the gate counts at dusk." },
+    { "id": "r-chalk", "text": "The oil merchant's board chalks 'one box, spoons, left at the awning' in his own hand, and a man who writes up a missing parcel shields himself." },
+    { "id": "r-boy", "text": "The shop boy struck the third line from his slate and was at the loading, and the gate docket counts only two parcels, so he sold the third on the side." }
   ],
   "solution": {
     "verdictId": "v-nobody",

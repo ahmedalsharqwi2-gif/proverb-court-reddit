@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-stories", "text": "Both accounts fail against documents: the roof is sound and the log shows no parcel, while his own knot and day-book put the lanterns at the Willow Inn." },
-    { "id": "r-courier", "text": "Parcels vanish on mountain roads all the time, and the weak link in any delivery is the one who carries it over the passes from town to town." },
-    { "id": "r-storm", "text": "The storm was real and severe that week, and water damage to paper and pine is the simplest account for lanterns that never arrived, whatever the log says later." },
-    { "id": "r-profit", "text": "The Willow Inn needed lanterns and ended up with them, and when goods change hands the one who profits most is the one to follow, and the inn profited most of all." }
+    { "id": "r-courier", "text": "The log lists no lantern parcel that week, yet one changed hands unlisted on a mountain road, and the courier is the one who carried it." },
+    { "id": "r-storm", "text": "The storm was real and severe that week, and rain on paper-and-bamboo lanterns packed in the racks ruined twenty of them, whatever the new roof tiles look like now." },
+    { "id": "r-profit", "text": "The Willow Inn hung twenty pine-crest lanterns in its hall and used them, and the one who ends up holding the goods is the one who took them without paying." }
   ],
   "solution": {
     "verdictId": "v-kamal",

@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His account of his whereabouts and his poverty is contradicted by a witness and by what is in his corner."
+      "text": "A second key hangs behind the water jar, and a new jack plane sits in Zaki's corner though he claimed poverty."
     },
     {
       "id": "r-key",
-      "text": "The spare key was known to all the apprentices, so any one of them could have opened the chest on Friday night."
+      "text": "The spare key behind the water jar was known to every apprentice, so any of them opened the chest on Friday."
     },
     {
       "id": "r-pawn",
-      "text": "The pawn slip proves who sold them, so the name on it settles the matter without more evidence at all."
+      "text": "The pawn slip lists eight chisels with a star mark, in the broker's hand, so his word settles who sold them."
     },
     {
       "id": "r-gate",
-      "text": "He was at the gate that afternoon and could easily have slipped round to the chest before the feast began."
+      "text": "Hosny stood at the gate that afternoon and the chest was opened with a key, so he slipped round before the feast."
     }
   ],
   "solution": {

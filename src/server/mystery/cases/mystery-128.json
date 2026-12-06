@@ -177,15 +177,15 @@
   },
   {
    "id": "r-treasurer",
-   "text": "The treasurer kept the books and every draft in the drawer, so she must have diverted the fund through them, draft by draft."
+   "text": "Eleri the treasurer kept the books and every draft in her drawer, so she diverted the fund through them, draft by draft."
   },
   {
    "id": "r-contractor",
-   "text": "The contractor was paid from the fund for the work, so he must have billed for phantom work and pocketed the difference himself."
+   "text": "Rhys was paid from the fund for road work billed as 'span works', so he billed for phantom work and pocketed the difference himself."
   },
   {
    "id": "r-collector",
-   "text": "The schoolmistress handled the collection plate every week, so she must have kept part of it for herself before the counting was done."
+   "text": "Mair the schoolmistress handled the collection plate every week, so she kept part of the door-to-door collection for herself before the count."
   }
  ],
  "solution": {

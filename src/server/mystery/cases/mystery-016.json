@@ -177,15 +177,15 @@
   },
   {
    "id": "r-cheap",
-   "text": "Twenty dinars is far below the real value of an old hanging, so the buyer must have cheated the heir who sold it to him, and a cheat that big is a theft by another name."
+   "text": "The bill of sale says twenty dinars for 'one old gray wool hanging, worn', far below what an old piece fetches, so the buyer cheated the heir and a cheat that big is theft."
   },
   {
    "id": "r-ignorant",
-   "text": "The heir and his father both thought it nothing special, so no one involved could have known its worth when the price was set and the papers signed, whatever the letter says."
+   "text": "Dr. Farid's note says he knows nothing of old textiles and the bill says 'sold as seen, worn', so everyone involved was ignorant of its worth when the price was set and signed."
   },
   {
    "id": "r-appraiser",
-   "text": "The appraiser looked at the estate before the sale, so he is the one who should have known its worth and told someone before the hanging left the family for twenty dinars."
+   "text": "Dr. Farid looked over the estate on the first and wrote to Tamer about the hanging, so he is the one who should have known its worth and said so before it went for twenty dinars."
   }
  ],
  "solution": {

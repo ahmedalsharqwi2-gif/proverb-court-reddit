@@ -177,15 +177,15 @@
   },
   {
    "id": "r-build",
-   "text": "The kiln is Anil's own work and answers to his name, so any fault in it is his, and a kiln that fails a full firing was built badly from the start."
+   "text": "Anil built the kiln and his name is on it, and a full firing cracked in a single night, so a kiln that fails a full load was built badly from the start, whatever the cones show."
   },
   {
    "id": "r-clay",
-   "text": "The clay was the main material of every pot on that cart, so it is the clay supplier's fault when a whole firing cracks in a single night on a good kiln."
+   "text": "Every pot on that cart was made from Divya's clay and the whole firing cracked in one night, so a bad lot of clay is the cause even on a good kiln."
   },
   {
    "id": "r-cert",
-   "text": "The inspector certified the kiln and took the fee, so she answers for the failure of a kiln she signed as sound with her own hand and her own stamp on the paper."
+   "text": "Farah the inspector countersigned the kiln's test firing and took her fee, so she answers for a kiln she signed as sound with her own stamp."
   }
  ],
  "solution": {

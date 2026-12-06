@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His account of how the parcel left the depot is contradicted by the courier and by the depot's own day book."
+      "text": "Two four-kilo parcels were weighed a minute apart, and the stones are tied with the depot's blue string."
     },
     {
       "id": "r-seal",
-      "text": "A depot seal proves the clerk sealed it deliberately, so whatever was inside was put there by the clerk."
+      "text": "The stones sit under a depot seal, and a depot seal proves the clerk sealed it, so he put them in."
     },
     {
       "id": "r-hurry",
-      "text": "He was in a hurry with the last coach about to leave, so he must be at fault for any mix-up at the counter."
+      "text": "The last coach was about to leave and the clerk was rushed at the counter, so any mix-up is his fault."
     },
     {
       "id": "r-access",
-      "text": "The parcel sat on their shelf before the coach came, so they had the chance to open it first of all."
+      "text": "The parcel sat on the courier's shelf before the coach came, so Tavi had the first chance to open it."
     }
   ],
   "solution": {

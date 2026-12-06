@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His claims of original labels and no new chamomile are contradicted by his apprentice and by the signed slip for damp chamomile."
+      "text": "Each jar label is pasted over an older one with the paste still tacky, and a delivery slip signed with the herbalist's shop stamp records damp chamomile from the flood boat accepted at half price."
     },
     {
       "id": "r-sign",
-      "text": "His sign promises fresh herbs, so he is honest, and a man who writes that over his door sells nothing stale to anyone on the row."
+      "text": "His sign promises fresh herbs, and a man who writes that over his door sells nothing stale to anyone on the row, so the jars are not his doing."
     },
     {
       "id": "r-grower",
-      "text": "The herbs came from a grower upriver, so the grower is to blame for anything wrong with the stock before it ever reached the shop shelves."
+      "text": "The sack of chamomile came damp from a grower upriver, so the grower is to blame for the stock before it ever reached the shop shelves."
     },
     {
       "id": "r-inspect",
-      "text": "The inspector passed the shop last month, so the stock was clean then, and the complaint must be false or spiteful gossip from a rival."
+      "text": "The inspector passed the shop last month and found the stock clean, so the complaint is false and spiteful gossip from a rival."
     }
   ],
   "solution": {

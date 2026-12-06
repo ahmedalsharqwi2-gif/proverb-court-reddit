@@ -177,15 +177,15 @@
   },
   {
    "id": "r-books",
-   "text": "The treasurer keeps the books and every pen that touches them, so the missing money is hers to explain, and the fault lies in her records."
+   "text": "Giulia the treasurer keeps the books and every pen that touches them, so she took the pledged money and the fault lies in her records."
   },
   {
    "id": "r-baker",
-   "text": "The baker's pledge was ticked before anyone checked, so the baker must have taken the other one and kept it for himself and his ovens."
+   "text": "Chiara's pledge was ticked in the book before anyone checked the bank, so she withheld it and the tick was never true."
   },
   {
    "id": "r-mason",
-   "text": "The stonemason stands to gain the money for his unfinished work, so he took it early from the box and let the others take the blame for it."
+   "text": "Lorenzo the stonemason stands to gain money for his unfinished work, so he took an advance early from the fund box and let the others take the blame."
   }
  ],
  "solution": {

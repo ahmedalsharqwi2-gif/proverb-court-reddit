@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-notice", "text": "The collection was moved on a forged order, the register's noon column was rewritten smaller, and the box's red wax sits in the clerk's own pouch." },
-    { "id": "r-oddhour", "text": "A man at the dues bench at an hour no local would choose is a man up to something, and the visitor was the only stranger there." },
-    { "id": "r-head", "text": "The head keeps the seal and the strongroom, so the head keeps the money too, and nobody else had a reason or a way to touch the box." },
-    { "id": "r-slowweek", "text": "A slow week explains a light take better than a forged notice does, and merchants hold back some dues in thin weeks every year." }
+    { "id": "r-oddhour", "text": "Suleiman is the only stranger in the market, and his satchel holds a sealed letter and samples no local carries to a bench." },
+    { "id": "r-head", "text": "Master Qasab keeps the seal and the strongroom, and the notice bears the head's seal in red wax, so the order and money came from him." },
+    { "id": "r-slowweek", "text": "The noon column shows a smaller total with the merchants' marks still on the lines, so a slow week explains the light box." }
   ],
   "solution": {
     "verdictId": "v-fikri",

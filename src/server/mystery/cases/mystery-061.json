@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His claim of writing it alone is contradicted by a witness and by a slip in spelling that only her draft explains."
+      "text": "Hala's stamped draft spells 'wall' with an extra letter, and Waleed's clean copy repeats that slip with no crossings."
     },
     {
       "id": "r-burned",
-      "text": "He has no draft of his own to show, so he must have copied the poem from someone else's work and burned the proof."
+      "text": "Waleed has no draft of his own to show and no crossings-out, so he copied someone's work and burned the proof."
     },
     {
       "id": "r-accuse",
-      "text": "He accused first before the stamp book was opened, so he must be right and the other pupil must be the copier."
+      "text": "Waleed accused first, before the stamp book was opened, so he must be right and Hala is the copier of his poem."
     },
     {
       "id": "r-stamp",
-      "text": "Only the stamped draft is hers and nothing of his is stamped at all, so she is the honest one and he is not."
+      "text": "Only Hala's draft is stamped, on Monday morning, and nothing of Waleed's is stamped, so the stamp settles it."
     }
   ],
   "solution": {

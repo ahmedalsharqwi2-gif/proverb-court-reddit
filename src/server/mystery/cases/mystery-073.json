@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-label", "text": "The label is scraped and reused, a thick volume's gap holds a thin volume, and the bookseller's receipt sits in the junior scribe's basket beside her rent money." },
-    { "id": "r-senior", "text": "The fees quarrel is a motive on the shelf, and the senior scribe had the skill to know what the treatise was worth and where a rare book finds a buyer with coin." },
-    { "id": "r-reader", "text": "The simplest theft is a reader, a cloak and an unwatched door, so a stranger took the treatise on a quiet afternoon and walked out under his cloak unseen." },
-    { "id": "r-chief", "text": "The keeper of keys and register can move any volume and then count it missing at the next check, so the chief of the library did it and wrote the gap himself in the register." }
+    { "id": "r-senior", "text": "Maqdisi quarrelled over fees and knew what the treatise was worth and where a rare book finds a buyer, so the senior scribe took it and left the thick gap on the shelf." },
+    { "id": "r-reader", "text": "The shelf gap shows a thick volume's outline and the door stood unwatched on a quiet afternoon, so a reader walked out with the treatise under his cloak." },
+    { "id": "r-chief", "text": "Ustadh Labib keeps the keys and the register and moves any volume he likes, so he sold it quietly and wrote the gap into the register himself to raise the alarm." }
   ],
   "solution": {
     "verdictId": "v-warqa",

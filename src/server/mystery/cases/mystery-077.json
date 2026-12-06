@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-iou", "text": "An unforced box opened by a key-holder, a ledger adjusted in fresher ink, a feast beyond a year's wage, and an IOU to the box in the treasurer's own hand." },
-    { "id": "r-boy", "text": "The stranger boy sleeps in the room where the box sleeps, so fear of the newcomer needs no better proof than that in this household." },
-    { "id": "r-seat", "text": "The next in line gains the seat by the treasurer's fall, and a staged shortage costs only a shout in the hall and a pointed finger at the right man." },
-    { "id": "r-elder", "text": "One of two keys opened the box, and the elder's thirty years are no armor against need or against a heavy debt, whatever his years say." }
+    { "id": "r-boy", "text": "Selim, the stranger boy, sleeps in the room where the fund box sleeps, so he took the coin at night, and the unforced lock shows only that he knew where the key hung." },
+    { "id": "r-seat", "text": "Radi is next in line for the seat and a staged shortage costs only a shout in the hall and a pointed finger, so he emptied the box and adjusted the ledger to bring down the treasurer." },
+    { "id": "r-elder", "text": "One of two keys opened the box and Master Shaaban holds the other, and thirty years are no armor against a heavy debt, so the elder dipped into the box for his own needs." }
   ],
   "solution": {
     "verdictId": "v-darwish",

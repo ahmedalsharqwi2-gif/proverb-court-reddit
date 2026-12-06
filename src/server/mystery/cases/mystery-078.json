@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-tally", "text": "Marked jars at the press, a tally dated the evening before the storm, hammer-broken bellies, and a sliced anchor rope." },
-    { "id": "r-boy", "text": "An unpaid deckhand seen at the press had both motive and moment, so he is the one who broke the jars that night by the press." },
-    { "id": "r-river", "text": "Rivers take cargo in storms every season, so the press stack is a coincidence and the tally is a coincidence twice over." },
-    { "id": "r-merchant", "text": "A merchant who cries loss collects twice, sympathy from the court and freight from the boatman, so he staged the whole thing." }
+    { "id": "r-boy", "text": "Nafea, the deckhand, was unpaid and was seen at the press, so he had the motive and the moment, and he broke the jars one by one that night." },
+    { "id": "r-river", "text": "A north gale blew that night and rivers take cargo in storms every season, so the stack at the press is a coincidence and the storm took the jars at the bend." },
+    { "id": "r-merchant", "text": "Qasim cried loss over the jars, and a merchant who claims a loss wins the court's sympathy and refuses the freight, so he staged the wreck and hammered the jars himself." }
   ],
   "solution": {
     "verdictId": "v-masoud",

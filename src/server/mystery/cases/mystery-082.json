@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-know", "text": "He described the loose board and the shed before any search; the box is locked by his hand alone; the weight is hollowed and the shaving is steady and month-long." },
-    { "id": "r-boy", "text": "The boy stands nearest the box all day from morning to dusk, so opportunity needs no lock, and the nearest hand is the likeliest hand, as every miller knows." },
-    { "id": "r-season", "text": "A dry season grinds poor flour, and hungry villages see theft in honest loss when the sacks come up short at the weighing stone, as happens." },
-    { "id": "r-road", "text": "Loads pass through one pair of hands between the villages and the mill, so the carter shorted every sack on the road and kept the grain for himself." }
+    { "id": "r-boy", "text": "The scale boy Saftawi stands nearest the measure box from morning to dusk, so opportunity needs no lock and the nearest hand bled the box into the shed sack." },
+    { "id": "r-season", "text": "A dry season grinds poor flour and the sacks came up short at the weighing stone, so the farmers turned an honest loss into a theft." },
+    { "id": "r-road", "text": "Every load passes through the carter's hands between the villages and the mill, so Salman shorted each sack on the road and kept the grain, whatever the box shows." }
   ],
   "solution": {
     "verdictId": "v-hanna",

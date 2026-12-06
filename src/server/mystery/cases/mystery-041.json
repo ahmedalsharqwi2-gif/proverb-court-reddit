@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-contradicted", "text": "Aziz says he remembers nothing, yet he repeated the promise that very night, and his crushing debt was settled through a hidden hand after the death." },
-    { "id": "r-motive", "text": "A spoken gift halves Shakir's blood inheritance, so Shakir had the motive to deny that any promise was ever made at all, and half a shop is no small thing." },
-    { "id": "r-invention", "text": "A hopeful apprentice could invent a generous promise after a death, and nobody but the dead man in his grave could ever have confirmed or denied it to this court." },
-    { "id": "r-memory", "text": "Two-year-old coffee-house talk is no foundation for a shop, and a court should not hang a family's whole property on old talk that nobody wrote down or witnessed." }
+    { "id": "r-motive", "text": "A spoken gift halves Shakir's blood inheritance, so he had the motive to deny any promise, and half a shop is no small thing, wage book or no wage book." },
+    { "id": "r-invention", "text": "Safta's wages stop two years before Rustom's death, yet an apprentice who hopes for a shop invents a promise after the death, and only the dead man could say." },
+    { "id": "r-memory", "text": "The deed stands in Rustom's name untouched and nobody wrote the promise down, so two-year-old coffee-house talk is no foundation for a shop and it goes to blood." }
   ],
   "solution": {
     "verdictId": "shakir",
