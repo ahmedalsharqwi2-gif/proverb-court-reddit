@@ -177,15 +177,15 @@
     },
     {
       "id": "r-money",
-      "text": "A new plow on a storekeeper's wage was paid for the same weeks a drover bought twelve ardebbs in cash, so whoever bought the plow sold the grain, and no stick matters."
+      "text": "A new plow on a storekeeper's wage was paid for in the same weeks a drover bought twelve ardebbs in cash, so whoever bought the plow sold the grain."
     },
     {
       "id": "r-custom",
-      "text": "The granary door was watched by four men in turn, so the shared watch lost the twelve ardebbs and the custom should change, not one man."
+      "text": "The granary door was watched by four men in turn, so the shared watch lost the twelve ardebbs and the village custom should change, not one man's name."
     },
     {
       "id": "r-scribe",
-      "text": "The scribe kept a folded copy of the autumn count all winter and said nothing, so his silence hid the theft, and a silent pen is as guilty as a long knife in the dark."
+      "text": "The scribe kept a folded copy of the autumn count all winter and said nothing, so his silence hid the theft, and a silent pen is as guilty as a knife."
     }
   ],
   "solution": {

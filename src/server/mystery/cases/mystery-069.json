@@ -168,15 +168,15 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "A speaking pipe runs from the common room to the kitchen with a stool beneath it, and the innkeeper's own ledger margin beside Qadry's name notes the road 'by the old canal, third hour before dawn' with a sketch of the bend."
+      "text": "Above a stool in the common room a speaking pipe runs to the kitchen, and the innkeeper's ledger margin by Qadry's name notes the canal road and bend."
     },
     {
       "id": "r-walls",
-      "text": "The walls between the rooms are thin, so Tawfik overheard the sum being counted through the wall and decided to take it that same night."
+      "text": "The walls between the rooms are thin, so Tawfik overheard the sum being counted through the wall and decided to take it that very night on the road."
     },
     {
       "id": "r-trust",
-      "text": "The courier was trusted by the whole house, so the innkeeper is the only suspect left for the loss of the letter and its seal."
+      "text": "The courier was trusted by the whole house and never left his room, so the innkeeper is the only suspect left for the loss of the letter and its seal."
     },
     {
       "id": "r-sum",

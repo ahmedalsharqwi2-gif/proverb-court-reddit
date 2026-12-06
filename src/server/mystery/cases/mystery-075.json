@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-solder", "text": "White southern solder no city furnace uses, a foreign maker's ghost under a fresh punch, and a ledger line for one fine ewer sold to a guild candidate." },
-    { "id": "r-envy", "text": "Jurjis, a senior smith, watched a young man rise past him and the guild votes on the candidate's bowl, so his cry of bought work is envy and the white solder proves nothing." },
-    { "id": "r-ledger", "text": "The metal merchant's ledger names one fine ewer sold to a guild candidate, but a merchant's pen writes any buyer's trade, so Miqdad forged the line to ruin the guild's name." },
-    { "id": "r-mix", "text": "The candidate's mark sits over an older one on a busy fair day when tables and wrappings mix, so two ewers were exchanged honestly on the examination table and no crime was done." }
+    { "id": "r-envy", "text": "Jurjis, a senior smith, watched a young man rise past him and the guild votes on the candidate's bowl, so his cry of bought work is envy and the solder proves nothing." },
+    { "id": "r-ledger", "text": "The metal merchant's ledger names one fine ewer sold to a guild candidate, but a merchant's pen writes any buyer's trade, so Miqdad forged the line to ruin the guild." },
+    { "id": "r-mix", "text": "The candidate's mark sits over an older one on a busy fair day when tables and wrappings mix, so two ewers were swapped honestly on the table and no crime was done." }
   ],
   "solution": {
     "verdictId": "v-saalim",

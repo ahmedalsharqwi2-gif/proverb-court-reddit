@@ -168,7 +168,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "A boat captain's note records twelve blue bottles bought at night for six coins from the boy at the dispensary's back gate, and the level marks on the blue bottle show it was topped up with water."
+      "text": "A boat captain's note records twelve blue bottles bought at night from the boy at the back gate, and the level marks show water added."
     },
     {
       "id": "r-mother",
@@ -176,11 +176,11 @@
     },
     {
       "id": "r-honey",
-      "text": "The syrup is thin and the honey sinks in a heavy layer at the bottom of the bottle, so Umm Hind sold honey that was watered before it reached the shop."
+      "text": "Thin syrup with the honey sunk in a heavy layer at the bottom of the bottle means Umm Hind sold honey watered before it reached the shop."
     },
     {
       "id": "r-ledger",
-      "text": "The ledger shows less syrup sold than was made, so Haj Sobhy watered his own syrup to stretch it and kept some back for himself."
+      "text": "The ledger shows less syrup sold than was made, so Haj Sobhy watered his own syrup to stretch it and kept some back for himself at night."
     }
   ],
   "solution": {

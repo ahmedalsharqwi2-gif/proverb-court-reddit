@@ -173,11 +173,11 @@
  "reasons": [
   {
    "id": "r-chart",
-   "text": "On the potter's own key the chart shows a manual steep climb, the cones show no hot spot, and the same kiln and clay fired a full load whole on Sunday."
+   "text": "On the potter's own key the chart shows a manual steep climb, the cones show no hot spot, and the same kiln and clay fired a full load whole Sunday."
   },
   {
    "id": "r-build",
-   "text": "Anil built the kiln and his name is on it, and a full firing cracked in a single night, so a kiln that fails a full load was built badly from the start, whatever the cones show."
+   "text": "Anil built the kiln and his name is on it, and a full firing cracked in a night, so a kiln that fails a full load was built badly, whatever the cones show."
   },
   {
    "id": "r-clay",
@@ -185,7 +185,7 @@
   },
   {
    "id": "r-cert",
-   "text": "Farah the inspector countersigned the kiln's test firing and took her fee, so she answers for a kiln she signed as sound with her own stamp."
+   "text": "Farah the inspector countersigned the kiln's test firing and took her fee, so she answers for a kiln she signed as sound with her own stamp, unchecked."
   }
  ],
  "solution": {

@@ -168,7 +168,7 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Each jar label is pasted over an older one with the paste still tacky, and a delivery slip signed with the herbalist's shop stamp records damp chamomile from the flood boat accepted at half price."
+      "text": "Each jar label is pasted over an older one with tacky paste, and a stamped delivery slip records damp chamomile accepted at half price."
     },
     {
       "id": "r-sign",
@@ -180,7 +180,7 @@
     },
     {
       "id": "r-inspect",
-      "text": "The inspector passed the shop last month and found the stock clean, so the complaint is false and spiteful gossip from a rival."
+      "text": "The inspector passed the shop last month and found the stock clean, so the complaint is false and is spiteful gossip from a rival on the row."
     }
   ],
   "solution": {

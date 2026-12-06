@@ -61,9 +61,9 @@
     { "id": "v-thief", "text": "A night thief entered and left without trace" }
   ],
   "reasons": [
-    { "id": "r-dice", "text": "His losses sit in the dice-house tally the night before, the ferry log puts him at the port landing that evening, and the empty belt is sewn in his saddle-bag." },
+    { "id": "r-dice", "text": "His losses sit in the dice-house tally the night before, the ferry log puts him at the port landing that evening, and the empty belt is in his saddle-bag." },
     { "id": "r-keeper", "text": "Only one second key exists and Karam holds it on his ring, so the locked room under his roof was opened by him with that key, whatever the dice-house says." },
-    { "id": "r-servant", "text": "Durra passed the room twice nightly with her lamp, so opportunity wears an apron and she took the belt on her water rounds." },
+    { "id": "r-servant", "text": "Durra passed the room twice nightly with her lamp, so opportunity wears an apron and she took the belt on her water rounds when the house slept." },
     { "id": "r-thief", "text": "The room shows no trace of entry and the belt was found empty, so a good night thief came and left unseen and no one in the house needs naming." }
   ],
   "solution": {

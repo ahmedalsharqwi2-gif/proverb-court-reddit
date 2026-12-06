@@ -62,8 +62,8 @@
   ],
   "reasons": [
     { "id": "r-craft", "text": "The chest is sealed under a season of dust, the two crimsons are made by different mordants, and the son's waste pits hold two years of failed trials." },
-    { "id": "r-son", "text": "Basil knew the crimson as a boy and the two crimsons match in color, so knowledge carried out of the workshop is theft carried out, and the son stole the formula." },
-    { "id": "r-apprentice", "text": "Wasif had the grievance, could read, and visited the son's house, so the apprentice carried the secret out to the son's waste pits." },
+    { "id": "r-son", "text": "Basil knew the crimson as a boy and the two crimsons match in color, so knowledge carried out of the workshop is theft, and the son stole the formula." },
+    { "id": "r-apprentice", "text": "Wasif had the grievance, could read, and visited the son's house often, so the apprentice carried the secret out to the son's waste pits." },
     { "id": "r-father", "text": "Zafaran's market slipped year by year and the chest's wax seal is unbroken, so he invented a theft to burn a rival who happens to be his son." }
   ],
   "solution": {

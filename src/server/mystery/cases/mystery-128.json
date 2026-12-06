@@ -173,11 +173,11 @@
  "reasons": [
   {
    "id": "r-drafts",
-   "text": "Both bank drafts carry Gwyn's single signature against the two-signature rule, and the diversion order in the minute book bears his initials."
+   "text": "Both drafts carry Gwyn's single signature against the two-signature rule, and the diversion order in the minute book bears his initials."
   },
   {
    "id": "r-treasurer",
-   "text": "Eleri the treasurer kept the books and every draft in her drawer, so she diverted the fund through them, draft by draft."
+   "text": "Eleri the treasurer kept the books and every draft in her drawer, so she diverted the fund through them, draft by draft, month by month."
   },
   {
    "id": "r-contractor",
@@ -185,7 +185,7 @@
   },
   {
    "id": "r-collector",
-   "text": "Mair the schoolmistress handled the collection plate every week, so she kept part of the door-to-door collection for herself before the count."
+   "text": "Mair the schoolmistress handled the collection plate every week, so she kept part of the collection for herself before the count."
   }
  ],
  "solution": {

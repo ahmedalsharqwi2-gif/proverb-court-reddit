@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "The fire was put out with water well before the evening call and the pot's three iron stands are bent inward under a heavy lift, and a caravan master's note records a great pot of rice and lamb bought for sixty coins at the north gate at dusk."
+      "text": "The pot's iron stands are bent inward under a heavy lift, and a caravan master's note records a great pot of rice bought at the north gate at dusk."
     },
     {
       "id": "r-cook",
-      "text": "The cook always cooks the feast and handles the money for it, so Abu Ward is guilty of the shortfall in the feast fund."
+      "text": "The cook always cooks the feast and handles the money for it, so Abu Ward is guilty of the shortfall in the feast fund, whatever the stands show."
     },
     {
       "id": "r-cart",
-      "text": "A cart was seen near the shed that night, so Gaber, who drives it, took the pot and carried it off."
+      "text": "A cart was seen near the shed that night, so Gaber, who drives it, took the pot and carried it off on his cart before the evening call."
     },
     {
       "id": "r-fund",
-      "text": "The fund is short and Umm Fathy keeps it, so she took from it bit by bit all year and sold the feast."
+      "text": "The fund is short and Umm Fathy keeps it, so she took from it bit by bit all year and sold the feast to cover the gap in the book."
     }
   ],
   "solution": {

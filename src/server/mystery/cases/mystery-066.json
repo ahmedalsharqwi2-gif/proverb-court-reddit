@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "A compensation form in the master's hand is dated Monday and a clerk's note says it was filed that afternoon, before the vat was ruined on Tuesday morning, and lime was poured in by the sackful from above."
+      "text": "A compensation form in the master's hand is dated Monday and a clerk's note says it was filed that afternoon, before the vat was ruined."
     },
     {
       "id": "r-lock",
-      "text": "The yard gate is locked at night and the master keeps the only key on his belt, so only he came and went without a sound and no one got in after the gate was shut."
+      "text": "The yard gate is locked at night and the master keeps the only key on his belt, so only he came and went without a sound after the gate was shut."
     },
     {
       "id": "r-behind",
-      "text": "Salah was behind on a large order with a penalty and the buyer pressing, so Nabil, his rival, ruined the vat to make him miss the delivery."
+      "text": "Salah was behind on a large order with a penalty and the buyer pressing, so Nabil, his rival, ruined the vat to make him miss the delivery date."
     },
     {
       "id": "r-apron",
-      "text": "Heba saw an apron on the wall and nobody else in the yard wears one like the master's, so the man on the wall was him, since a borrowed apron would have been missed from its nail."
+      "text": "Heba saw an apron on the wall and nobody else in the yard wears one like the master's, so the man was him, since a borrowed apron would be missed."
     }
   ],
   "solution": {

@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "A torn left-hand glove with stings in the leather is too small for Saber and Ramy, and Wafaa's twelve stall jars are sealed with wax carrying a print cut from the apiary's own frames."
+      "text": "A torn left-hand glove with stings in the leather is too small for Saber and Ramy, and Wafaa's stall jars are sealed with wax bearing the apiary's frame print."
     },
     {
       "id": "r-stung",
-      "text": "The thief was stung through a glove, so the one who shows stings on her arms is the one who did it, whatever the jars show."
+      "text": "The thief was stung through a glove, so the one who shows stings on her arms is the one who did it, whatever the jars show or the sealing wax says."
     },
     {
       "id": "r-market",
-      "text": "Wafaa was short of honey at the market with buyers asking, so she took some from a neighbor's hives and sold it as her own."
+      "text": "Wafaa was short of honey at the market with buyers asking all morning, so she took some from a neighbor's hives and sold it as her own that day."
     },
     {
       "id": "r-donkey",
-      "text": "A donkey cart passed at night with one light wheel track, so Gamal, who owns the donkey, came down the hive road and took the combs."
+      "text": "At night a lone cart left one light wheel track on the hive road, so Gamal, who owns the only donkey in the village, came down and took the combs."
     }
   ],
   "solution": {
