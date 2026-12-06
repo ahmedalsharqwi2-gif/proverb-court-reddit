@@ -177,15 +177,15 @@
   },
   {
    "id": "r-keeper",
-   "text": "The granary keeper held the grain, so he must never have handed it over, and the grain simply stayed in his store the whole spring untouched and unweighed."
+   "text": "The granary ledger signs two sacks out to Dara but the repayment column is empty, so Rostam never handed the grain over and it stayed untouched in his store all spring."
   },
   {
    "id": "r-clerk",
-   "text": "The market clerk kept the tally, so the sale line must be her invention, written to make the farmer look guilty, and a tally book can be made to say anything she likes."
+   "text": "Shirin kept the market tally and the sale line is in her hand, so she invented it to make the farmer look guilty, and a tally book says what its keeper likes."
   },
   {
    "id": "r-plowman",
-   "text": "The plowman worked every field, so a badly worked field is his doing and the farmer is not at fault for any of it, field by field, furrow by furrow."
+   "text": "Parviz plowed every field in the valley, so a badly worked field is his doing and he hid it, and the farmer is not at fault for any furrow of it."
   }
  ],
  "solution": {

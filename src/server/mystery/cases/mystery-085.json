@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-crack", "text": "An old wax-patched casting crack under the fresh smash, shutters pried from inside, the shop's own hammer in the wreckage, and a full fee drawn by one name." },
-    { "id": "r-grudge", "text": "A dismissed apprentice with his tools withheld and his wage unpaid, seen in the lane after dark with a sack, is revenge with a date and a witness on it, start to finish." },
-    { "id": "r-rival", "text": "A rival guild gains by the wreck of the commission, and shutters are pried by whoever profits from the loss of the bell and its fee, and a rival profits most." },
-    { "id": "r-elder", "text": "An elder unable to deliver voids the commission in wreckage rather than in shame, so the old caster did it himself in the night and blamed whoever passed by." }
+    { "id": "r-grudge", "text": "Hassouna was dismissed with his tools withheld and his wage unpaid and was seen in the lane after dark with a sack, so he smashed the lamp in revenge." },
+    { "id": "r-rival", "text": "A rival guild gains from the wreck of the commission and shutters are pried by whoever profits, and a rival profits most, so its men wrecked the lamp." },
+    { "id": "r-elder", "text": "Master Nur, unable to deliver, voids the commission in wreckage rather than in shame, so the old caster staged the wreck in the night and blamed whoever passed by." }
   ],
   "solution": {
     "verdictId": "v-khalaf",

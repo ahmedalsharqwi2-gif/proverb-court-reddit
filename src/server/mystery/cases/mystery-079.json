@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-gear", "text": "His own nets hang holed and dry, a toll slate logs his patched skiff out before the dawn call, and his luck is exactly as old as the empty weirs." },
-    { "id": "r-mender", "text": "The mender's splice on the gate points at the hand that taught the creek its knots, so the mender is to blame for the empty weirs." },
-    { "id": "r-reek", "text": "Full baskets need no explanation at all, because weirs fail on their own and neighbors count wrong when they count in anger at the weir before dawn." },
-    { "id": "r-rival", "text": "A keeper who sells his own dawn take early and cries theft buries a rival and keeps the price for himself alone, and the rival pays." }
+    { "id": "r-mender", "text": "Faddal's weir gate was re-tied with a mender's splice three mornings running, so Qadri the net-mender lifted the weir and fenced the take through Saad." },
+    { "id": "r-reek", "text": "A basket of eels and barbel is a lucky day's catch and weirs fail on their own, so neighbors counting in anger at dawn were wrong and Saad's luck is real." },
+    { "id": "r-rival", "text": "Faddal sold his own dawn take early and cried theft over the empty weir, so he buried his rival Saad and kept the price for himself." }
   ],
   "solution": {
     "verdictId": "v-saad",

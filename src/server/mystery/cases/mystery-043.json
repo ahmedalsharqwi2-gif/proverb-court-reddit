@@ -177,15 +177,15 @@
     },
     {
       "id": "r-money",
-      "text": "Follow the money: a new plow on a storekeeper's wage, paid in the same weeks a drover bought twelve ardebbs of palm-village grain in hard cash at the market."
+      "text": "A new plow on a storekeeper's wage was paid for in the same weeks a drover bought twelve ardebbs in cash, so whoever bought the plow sold the grain."
     },
     {
       "id": "r-custom",
-      "text": "The custom of shared watch is to blame for the loss, and the village should change the custom instead of accusing one man of breaking it alone."
+      "text": "The granary door was watched by four men in turn, so the shared watch lost the twelve ardebbs and the village custom should change, not one man's name."
     },
     {
       "id": "r-scribe",
-      "text": "The scribe sat on what he knew all winter and said nothing, and a silent pen is as guilty as a long knife in the dark, and his silence kept the theft hidden all winter."
+      "text": "The scribe kept a folded copy of the autumn count all winter and said nothing, so his silence hid the theft, and a silent pen is as guilty as a knife."
     }
   ],
   "solution": {

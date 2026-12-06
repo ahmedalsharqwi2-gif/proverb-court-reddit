@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-niche", "text": "A wax key-pressing was brought to the smith by a young man of the borrower's house, and the note sits behind the loose brick of the son's lamp niche." },
-    { "id": "r-clerk", "text": "A clerk in debt with the keys on his errands is a thief the shop already pays for, and he had the chance on every errand through the whole week." },
-    { "id": "r-lender", "text": "A hidden note manufactures outrage, and the court enforces what it pities, so the lender made the whole story up to move the court's pity to his side." },
-    { "id": "r-stranger", "text": "A box opened and one paper taken: chance is a strange thief's whole toolkit, so a passing stranger did it and vanished down the road before anyone thought to look." }
+    { "id": "r-clerk", "text": "Anbar the clerk was in debt and carried the keys on his errands all week, so he took the note to trade against his own debt at the market." },
+    { "id": "r-lender", "text": "Faris hid the note, and a missing note manufactures outrage while the court enforces what it pities, so the lender made up the story to win pity." },
+    { "id": "r-stranger", "text": "The strongbox was opened with a key and one paper taken, so a passing stranger opened it by chance and vanished down the road before anyone looked." }
   ],
   "solution": {
     "verdictId": "v-shibl",

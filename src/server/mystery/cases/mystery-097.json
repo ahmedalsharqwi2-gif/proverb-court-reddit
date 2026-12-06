@@ -177,15 +177,15 @@
   },
   {
    "id": "r-trade",
-   "text": "The metalworker is the only one with the skill and the tools to scour brass, so the damage must be his work and no apprentice's or child's."
+   "text": "Ramy the metalworker alone has the skill and the tools to scour brass, so the damage before the restoration was his work and no apprentice's or child's."
   },
   {
    "id": "r-hall",
-   "text": "The registrar works in the same hall and keeps late hours, so he could have slipped in after the lessons while no one was watching the door."
+   "text": "The registrar works in the same hall and keeps late hours, so he slipped in after the lessons while nobody watched the door and scoured the brass himself."
   },
   {
    "id": "r-class",
-   "text": "The children were the last known to be in the room, so one of them scoured the brass before leaving for the day, by mischief or by accident."
+   "text": "Hoda's children were the last known to be in the room, so one of them scoured the brass before leaving for the day, by mischief or by accident."
   }
  ],
  "solution": {

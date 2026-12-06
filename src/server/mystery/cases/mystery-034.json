@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Fadl says he never cut a thread of any cargo, yet his satchel held clipped gold thread and the bales were resealed with his chipped die."
+      "text": "Fadl says he never cut a thread of any cargo, yet his satchel held clipped gold thread and filings, and the bales were resealed with his chipped die."
     },
     {
       "id": "r-motive",
-      "text": "Old debts and a sudden mare paid for in gold weight days after the cargo passed give the appraiser a motive, and motive speaks first in any court."
+      "text": "Fadl owed old debts and paid for a mare in gold weight days after the cargo passed, so the appraiser took the gold, and motive speaks first in any court."
     },
     {
       "id": "r-warehouse",
-      "text": "The warehouse night was the only unlocked window, so the agent's own bales were the ones that could have been opened and sealed again by morning."
+      "text": "The warehouse window was the one unlocked opening that night, so Musa's own bales were opened and sealed again inside his warehouse before morning came."
     },
     {
       "id": "r-river",
-      "text": "The river is dark and long, and anyone on the barge could switch a bale between the quay and the customs shed unseen in the dark hours before the morning count."
+      "text": "The weight book shows the bales four ounces heavier on the way out and the barge crossed in the dark, so Tarafa switched a bale between quay and shed."
     }
   ],
   "solution": {

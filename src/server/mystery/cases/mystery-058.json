@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His claims of being asleep and owning no lantern are contradicted by the watchman and by what is in his toolbox."
+      "text": "Ladder dents sit under the forced shutter, and a green-glass lantern lies in the toolbox, though Tarek denied owning one."
     },
     {
       "id": "r-empty",
-      "text": "The box was empty when it was opened, so it was an inside job by someone who knew where the money had gone."
+      "text": "The box held only thirty-eight coins and the takings were banked at noon, so Hajja Samira staged the theft."
     },
     {
       "id": "r-key",
-      "text": "They had a key to the hut, so they could have gone in and out at any hour of the night without being noticed."
+      "text": "Dalia held a key to the hut, so she went in and out at any hour unnoticed and scraped the sill to look forced."
     },
     {
       "id": "r-quarrel",
-      "text": "They quarrelled with the committee over the takings this year, so they had a grudge and a reason to empty the box."
+      "text": "Emad quarrelled with the committee over the takings and was out at the ironmonger's that night, so he had a grudge and time."
     }
   ],
   "solution": {

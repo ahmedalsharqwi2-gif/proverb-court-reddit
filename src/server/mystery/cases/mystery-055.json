@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "Her denials are contradicted by the gatherer's slip and by a witness at the tea shelf."
+      "text": "A slip sold ghostmint to the sweet stall, and Hana never stocks the ghostmint in her jar."
     },
     {
       "id": "r-rival",
-      "text": "She competes with the healer for customers, so she gains when the tea turns patients away."
+      "text": "Sela sells sweets across from the healer and minty tea turns patients away, so she gains."
     },
     {
       "id": "r-supplier",
-      "text": "She supplied the herb in the first place, so anything wrong started with her bundle."
+      "text": "Kiro supplied the herbs and the look-alike leaves came in his bundle, so he started it."
     },
     {
       "id": "r-access",
-      "text": "The jar stood open within anyone's reach all day, so anyone could have mixed something in."
+      "text": "The jar stood open all day, so any passer-by mixed ghostmint in and no one can be named."
     }
   ],
   "solution": {

@@ -173,19 +173,19 @@
  "reasons": [
   {
    "id": "r-replica",
-   "text": "Nikos's shop sign carries the same slip as the replica's band, and the register shows him last, at closing, though he said he left the viewing early."
+   "text": "Nikos's shop sign carries the same slip as the replica's band, and the register shows him last, though he said he left the viewing early."
   },
   {
    "id": "r-keeper",
-   "text": "The keeper alone held the key to the case, so the swap of the cup must be hers and nobody else could have made it happen unseen that night."
+   "text": "Eleni keeps the only key to the display case, so she sold the cup and showed a replica, since nobody else could have made the swap unseen."
   },
   {
    "id": "r-rival",
-   "text": "The rival wanted the cup and came second three years running, so he is the one who took it, and a replica band is easy to carry out of a hall."
+   "text": "Stavros came second three years running and wanted the cup, so he took it, and a thin tin replica is easy to carry into a hall and swap in."
   },
   {
    "id": "r-ferry",
-   "text": "Only the ferryman could move the cup off the island unseen, so he is the one who carried it away in the bottom of his boat that very night."
+   "text": "Petros the ferryman alone could move the cup off the island unseen, so he carried it away in the bottom of his boat that same night."
   }
  ],
  "solution": {

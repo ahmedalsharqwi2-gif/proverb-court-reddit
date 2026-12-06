@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-paper", "text": "Only three people knew the hiding place, the flour kept his sandal print, and he protested about a paper nobody had mentioned." },
-    { "id": "r-debt", "text": "A borrower's note was in the box, and taking coins and note together would cancel her twenty-coin debt at a stroke." },
-    { "id": "r-gate", "text": "A folded paper turned up in the lane drain, so someone carried the box out through the busy gate and away from the lane." },
-    { "id": "r-keeper", "text": "The keeper is always the first suspect for a lost pool, and she alone gains by staging the loss so the payout is never made at all." }
+    { "id": "r-debt", "text": "A borrower's note sat in the box with the coins, and taking both cancels the neighbor's own twenty-coin debt at once." },
+    { "id": "r-gate", "text": "A folded paper lay in the lane drain, so a stranger carried the box out through the busy gate and dropped the paper." },
+    { "id": "r-keeper", "text": "The baker's own chit counts forty-seven coins and the empty box stood by her oven, so she staged the loss to avoid paying out." }
   ],
   "solution": {
     "verdictId": "v-fathy",

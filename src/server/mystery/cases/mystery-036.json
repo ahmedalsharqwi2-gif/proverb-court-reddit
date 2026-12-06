@@ -173,19 +173,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "A man who enters every loan in the village book kept this one secret for two winters, and his fresh note is answered by the granary's paid tally."
+      "text": "A man who enters every loan in the village book kept this one secret for two winters, and his note is answered by the granary's paid tally."
     },
     {
       "id": "r-motive",
-      "text": "His own ox died at ploughing time, and a kept ox is worth more than an old debt, so he had every reason to hold on to it through the winter."
+      "text": "Thawr lost his own ox at ploughing time and a kept ox is worth more than an old debt, so he held on to Hamdan's whatever the village book shows."
     },
     {
       "id": "r-debt",
-      "text": "A signed note is proof enough of a debt, and a man who signs a note cannot later say that he did not owe the grain in the first place."
+      "text": "The note carries Hamdan's mark for thirty dirhams of seed grain, and a signed note is proof of a debt, so Hamdan owes it and must pay."
     },
     {
       "id": "r-tally",
-      "text": "The grain tallies could have been rewritten to shame him, and whoever keeps the granary book can change any line in it after the counting is done."
+      "text": "Sabah's tally shows Hamdan paid for his seed, and whoever keeps the granary book rewrites any line, so the tally was falsified against Thawr."
     }
   ],
   "solution": {

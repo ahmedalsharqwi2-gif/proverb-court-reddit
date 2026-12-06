@@ -62,9 +62,9 @@
   ],
   "reasons": [
     { "id": "r-contradicted", "text": "He says he never entered the study, yet his sandal print stands in the box's wax, and a lender holds his note against the inheritance." },
-    { "id": "r-motive", "text": "Debts already spent against an inheritance the will cut in half give him a motive, and motive is all a court needs here." },
-    { "id": "r-ward", "text": "The ward gains most if the will is gone and could easily hide the paper, so she is the one who made it vanish from the shelf." },
-    { "id": "r-draft", "text": "A draft is only a draft and the sealed will may have differed, so the notary could have falsified it against the true one." }
+    { "id": "r-motive", "text": "Anis took a loan of two hundred dirhams against an inheritance the will halved, so he is the thief, and motive is all a court needs." },
+    { "id": "r-ward", "text": "Zainab was raised in the house and knows the study shelf, yet the will gave her half, so she hid the paper to force more." },
+    { "id": "r-draft", "text": "A strip of the notary's blue ribbon lay in the ash and a draft is only a draft, so he burned the true will and kept a copy." }
   ],
   "solution": {
     "verdictId": "anis",

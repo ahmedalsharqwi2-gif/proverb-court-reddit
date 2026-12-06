@@ -177,15 +177,15 @@
   },
   {
    "id": "r-agronomist",
-   "text": "The countersignature is the agronomist's, so the agronomist approved the sale and must answer for the seed and its failure in the field."
+   "text": "The countersign line carries the agronomist's name, so the agronomist approved the sale and answers for the seed and its failure in the field."
   },
   {
    "id": "r-dealer",
-   "text": "The dealer sold bad seed to the cooperative, so the dealer cheated them and nobody else is to blame for the bad stand of the crop."
+   "text": "Amal's invoice sold the seed to the cooperative and the stand failed, so the dealer cheated them and nobody else is to blame, listed or not."
   },
   {
    "id": "r-secretary",
-   "text": "The secretary keeps the list and the minutes, so she is responsible for the lapse in the checking and the missing names on it, line by line."
+   "text": "Nermin keeps the approved dealer list and the minutes, so she is responsible for the lapse in checking and for the dealer's missing name, line by line."
   }
  ],
  "solution": {

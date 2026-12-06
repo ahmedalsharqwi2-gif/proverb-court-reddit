@@ -168,19 +168,19 @@
   "reasons": [
     {
       "id": "r-contradicted",
-      "text": "His claim of weighing everything in the open is contradicted by the carter, and the beam itself was altered."
+      "text": "Bright solder under the beam arm makes it read one sack in twelve light, and the guild weights are true."
     },
     {
       "id": "r-trust",
-      "text": "He is the most trusted man in the valley and has never been caught short, so the beam cannot be to blame."
+      "text": "Selim is the most trusted man in the valley, so the beam is not to blame and Onsi skimmed the sacks."
     },
     {
       "id": "r-weights",
-      "text": "The guild weights are false, so every sack weighed against them came out light through no fault of anyone."
+      "text": "Every sack came out light against the guild weights, so the weights are false and no one is at fault."
     },
     {
       "id": "r-check",
-      "text": "The guild check was incomplete that week, so a fault in the scale could have gone unnoticed by anyone at all."
+      "text": "Rabab checked the weights and not the pivot eight days ago, so the fault is hers, by tampering or by miss."
     }
   ],
   "solution": {
