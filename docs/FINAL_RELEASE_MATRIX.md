@@ -36,7 +36,7 @@ Evidence labels: **LIVE** = verified on real Reddit (r/proverb_verdict_dev,
 |---|---|---|
 | Validated cases | **119** (111 rotation + 8 campaign; every case passes `validateCase` + solvability + leaks) | "30 cases", "113 cases" |
 | Procedural templates | **10 registered, 5 active** (`LIVE_TEMPLATES` in `procedural.ts`; the other 5 stay gated pending human review of generated output) | "t6–t11 registered" |
-| Unit tests | **242 pass / 0 fail** @ c92366d (97 server + 145 shared) | "9/9", "55 pass", "199 pass" |
+| Unit tests | **242 pass / 0 fail** @ c92366d (97 server + 145 shared), historical; current head 0e21d67 ran 280 tests, 279 pass, 1 skipped, 0 fail on Dec 7 | "9/9", "55 pass", "199 pass" |
 | Verifiers | **7 exit 0**: campaign-repo, campaign-real, leaks, solvability, scoring-golden, hoot-consistency, personal-adventures | — |
 | Campaign deployment | **LIVE on 0.1.2** | stale "engine + data only, no UI/routes" |
 | Book of Wisdom UI | **Built and LIVE-verified** | stale "NOT BUILT" |

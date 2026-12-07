@@ -13,7 +13,7 @@ Built for the **Reddit Game of the Day Hackathon** (Devvit Web). Free and open s
 ## Against the four judging criteria
 
 - **Delightful UX**: illustrated Old City map, hands-on puzzles (scales, harbor timeline, torn documents, cipher, inn floor plan, seal marks), Hoot hints, mobile first.
-- **Polish**: 275 of 275 tests pass; 119 of 119 cases pass solvability and answer-leak checks; hidden puzzle keys never reach the client.
+- **Polish**: 280 unit tests run (279 pass, 1 skipped, 0 fail; last run Dec 7); 119 of 119 investigation and campaign cases pass solvability and answer-leak checks; hidden puzzle keys never reach the client.
 - **Reddity**: one shared case per day in a Reddit post, community vote, weekly board, share card, async duels.
 - **Daily Content**: 30 weather-lore daily cases, 111 investigation cases, an 8-case campaign, 56 sourced proverb pages.
 
@@ -32,7 +32,7 @@ Answers, scores and progress live on the server, under your Reddit username. The
 ## What is in the game
 
 - Investigation engine: server-checked verdicts, deterministic scoring, solvability and leak checks over every case (`tools/verify/`).
-- A weather-lore daily set of 30 cases plus 111 investigation cases and an eight-case campaign (119 of 119 pass the solvability and leak checks). Every proverb is recorded with its sources (`docs/provenance/`). No invented origins or translations; religious-text attributions and real people are excluded.
+- A weather-lore daily set of 30 cases plus 111 investigation cases and an eight-case campaign (the 111 investigation cases and 8 campaign cases, 119 in all, pass the solvability and leak checks; the 30 weather-lore cases are checked separately). Every proverb is recorded with its sources (`docs/provenance/`). No invented origins or translations; religious-text attributions and real people are excluded.
 - Hoot: animated mascot with moods, a hint system, and an on-request wisdom lens that names the kind of trick to watch for without being evidence.
 - Mobile first: checked at 360 and 390 px wide.
 
@@ -89,13 +89,14 @@ Real renders of the built client in local mock mode:
 | Verdict + community results | docs/screenshots/results-mobile.png | docs/screenshots/results-desktop.png |
 | Splash | docs/screenshots/splash-mobile.png | |
 
-## Verification (Dec 2, 2026)
+## Verification (Dec 2, 2026; unit test count re-run Dec 7)
 
-275 of 275 unit tests pass; `tsc --build` and `vite build` are clean; scoring golden 21/21; solvability and leak checks 119/119 cases; hidden puzzle keys are absent from the client bundle. Raw output is in `docs/proofs/output/`. The Book of Wisdom holds 56 sourced proverb pages.
+On Dec 2, 275 of 275 unit tests passed. A re-run on Dec 7 at the current head ran 280 tests: 279 pass, 1 skipped, 0 fail.
+Also: `tsc --build` and `vite build` are clean; scoring golden 21/21; solvability and leak checks 119/119 cases; hidden puzzle keys are absent from the client bundle. Raw output is in `docs/proofs/output/`. The Book of Wisdom holds 56 sourced proverb pages.
 
 ## Known limit: reason options are style-guessable
 
-A blind test (30 cases, ids hidden, shuffled) was read correctly 28/30 (93%) on style alone; chance is 25%. Our own models score 63.5% (hand cues) and 97.5% (naive Bayes). Details in `docs/CASE_QUALITY_LOG.md`. We make no claim that the reason options are balanced.
+A blind test (30 cases, ids hidden, shuffled) was read correctly 28/30 (93%) on style alone; chance is 25%. That blind test ran on an attempted rewrite that was reverted, not on the shipped text. On the shipped text only our own models were run: 63.5% (hand cues) and 97.5% (naive Bayes). No human has been tested on the shipped text. A later rewrite of the wrong options is on the branch `reason-rewrite-unverified`; it is not deployed, and its models score about 60% and 94.1%, with no fresh human reader. Details in `docs/CASE_QUALITY_LOG.md`. We make no claim that the reason options are balanced.
 
 ## Docs
 
